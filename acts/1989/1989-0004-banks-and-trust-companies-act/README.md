@@ -1,5 +1,5 @@
 # Banks and Trust Companies Act
 
-Item number 1989-0004. Version: 2000 Revision 2. In force from 2000-09-11.
+Item number 1989-0004. Version: 2001 Revision. In force from 2001-04-30.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0004/1989-0004_2000%20Revision%202.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0004/1989-0004_2001%20Revision.pdf
