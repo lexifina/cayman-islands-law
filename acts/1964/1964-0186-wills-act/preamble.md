@@ -8,21 +8,24 @@ WILLS LAW
 
 
 
+
 PUBLISHING DETAILS
-Cap. 186 of the 1963 Revised  Edition of the Laws consolidated with Laws 27 of
-1997(part), 9 of 1995 (part) and 4 of 2003 (part).
+Cap. 186 of the 1963 Revised Edition of the Laws consolidated with Laws 27 of 1997
+(part), 9 of 1995 (part) and 4 of 2003 (part).
+
 Revised under the authority of the Law Revision Law (1999 Revision).
-Originally enacted-
+
+Originally enacted —
 Cap. 186 -1st January, 1964
 Law 27 of 1997-5th December, 1997
 Law 9 of 1995-13th September, 1995
 Law 4 of 2003-13th June, 2003.
+
 Consolidated and revised this 6th day of July, 2004.
+
 Note (not forming part of the Law): This revision replaces the 1997 Revision which
 should now be discarded.
 
-Wills Law
-Arrangement of Sections
 
 
 CAYMAN ISLANDS
@@ -48,7 +51,7 @@ Execution of wills .............................................................
 7.
 Appointments made by wills.......................................................................................................7
 8.
-Publication not necessary ..........................................................................................................8
+Publication not necessary ..........................................................................................................7
 9.
 Will not to be invalid for incompetency of attesting witness ........................................................8
 10.
@@ -83,13 +86,13 @@ Devise without words of limitation to be construed to pass the fee .............
 How certain words are to be construed .................................................................................... 11
 25.
 Real estate devised to trustee or executor ............................................................................... 11
+26.
+Real estate devised to trustee without express limitation ......................................................... 11
 
 Arrangement of Sections
 Wills Law
 
 
-26.
-Real estate devised to trustee without express limitation ......................................................... 11
 27.
 Devises of estate tail ................................................................................................................ 11
 28.
@@ -107,4 +110,3 @@ CAYMAN ISLANDS
 
 WILLS LAW
 (2004 Revision)
-ENACTED by the Legislature of the Cayman Islands.
