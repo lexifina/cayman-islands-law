@@ -3,10 +3,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -48,15 +48,15 @@ T
 
 
 1
-.9
-9
-9
-1 ,h
-cra
-M
+.0
+0
+0
+2 ,lir
+p
+A
  ht5
-1 f
-o 6 .o
+2 f
+o 9 .o
 N
  ette
 z
@@ -69,7 +69,7 @@ e
 h
 silb
 u
-p 8 .o
+p 5 .o
 N
  tn
 e
@@ -147,10 +147,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 
 
@@ -205,13 +205,20 @@ o 5 ,5
 8
 9
 1
-.8
+.9
 9
 9
 1 f
 o 3 d
 n
-a 7
+a 8
+9
+9
+1 f
+o 3 ,)tra
+p
+(
+7
 9
 9
 1 f
@@ -220,11 +227,13 @@ o 4 ,3
 
 
 .)
-5
-7
+n
+oisiv
+e
+R
+ 9
 9
-1 f
-o 9
+9
 1
 (
 w
@@ -330,16 +339,20 @@ S
  ht7
 1
 
-4
-8
-9
-1 f
+f
 o 4
 1
 w
 a
 L
+4
+8
+9
+1
 -
+4
+8
+9
 1 ,ts
 u
 g
@@ -347,9 +360,6 @@ u
 A
  ht7
 1
-4
-8
-9
 
 5
 8
@@ -453,20 +463,26 @@ cra
 M
  ht4
 
-
-
-.9
 9
 9
-1 ,y
-ra
-u
-n
+9
+1 f
+o 3
+w
 a
-J f
-o y
-a
-d ht5 siht d
+L
+-
+9
+9
+9
+1 ,lir
+p
+A
+ ht4
+1
+
+
+siht d
 e
 siv
 er d
@@ -478,10 +494,50 @@ s
 n
 o
 C
-
-
-
+.0
+0
+0
+2 ,y
+ra
+u
 r
+b
+e
+F
+ f
+o y
+a
+d ht5
+1
+
+
+ n
+oisiv
+e
+R
+ 9
+9
+9
+1
+ e
+ht s
+e
+alp
+e
+r
+ n
+oisiv
+e
+r
+ sih
+T
+ :)
+w
+a
+L
+ e
+ht fo
+ tr
 a
 p
  g
@@ -492,32 +548,6 @@ of to
 n
 ( eto
 N
- fo
- n
-oisiv
-e
-R
- 5
-9
-9
-1
- e
-ht s
-e
-alp
-e
-r n
-oisiv
-e
-r sih
-T
- :)
-w
-a
-L
- e
-ht fo
- t
 .d
 e
 d
@@ -534,30 +564,16 @@ n h
 cih
 w
 
-w
-a
-L
- x
-a
-T
- le
-v
-a
-r
-T
- e
-ht
-
 
 )
 n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -605,10 +621,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -714,10 +730,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 
 
@@ -747,11 +763,11 @@ A
 
 
 .1
-eltit tr
+ltit tr
 o
 h
 S
-
+e
 .2
 s
 n
@@ -759,16 +775,15 @@ oitinife
 D
 
 .3
-bis
+sreirra
+c f
+o ytilibis
 n
 o
 p
 s
 e
 R
-sreirra
-c f
-o ytili
 
 .4
 stn
@@ -831,10 +846,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -882,10 +897,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -991,29 +1006,14 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 
 
 .1
-ra
-p
-e
-D
-( le
-v
-ar
-T
- e
-ht s
-a
- d
-etic
- e
-b
  y
 a
 m
@@ -1038,16 +1038,30 @@ a
 a
 T
  er
-ut
+utra
+p
+e
+D
+( le
+v
+ar
+T
+ e
+ht s
+a
+ d
+etic
+ e
+b
 .)
 n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -1127,17 +1141,7 @@ ailp
 m
 o
 
- ytir
-o
-htu
-A
- n
-oitaiv
-A
- livi
-C
- e
-ht s
+ s
 n
 a
 e
@@ -1165,7 +1169,17 @@ e
 h
 silb
 ats
-e
+e ytir
+o
+htu
+A
+ n
+oitaiv
+A
+ livi
+C
+ e
+ht
 .)
 n
 oisiv
@@ -1215,17 +1229,6 @@ m
  ”reirra
 “
 
- f
-o 2 n
-oitc
-e
-s re
-d
-n
-u h
-u
-s s
-a d
 etnio
 p
 p
@@ -1251,7 +1254,17 @@ ello
 C
 “
  e
-ht
+ht f
+o 2 n
+oitc
+e
+s re
+d
+n
+u h
+u
+s s
+a d
 ;)
 n
 oisiv
@@ -1352,20 +1365,6 @@ siu
 rc
 “
 -
-ir
-u
-ot f
-o
- ss
-e
-nis
-u
-b
- e
-ht ni d
-e
-g
-a
 g
 n
 e
@@ -1381,7 +1380,20 @@ n
 a
 
 m
-s
+sir
+u
+ot f
+o
+ ss
+e
+nis
+u
+b
+ e
+ht ni d
+e
+g
+a
 ra
 e
 y a d
@@ -1446,12 +1458,7 @@ m
 m
 olpid
 “
- r
-o s
-d
-n
-alsI e
-ht f
+t f
 o
 w
 al re
@@ -1483,7 +1490,16 @@ e
 g
 elivir
 P
-r
+ r
+o s
+d
+n
+alsI e
+h
+;g
+nitir
+w
+ ni r
 o
 n
 re
@@ -1493,10 +1509,6 @@ G
  e
 ht y
 b
-;g
-nitir
-w
- ni
 
  e
 ht
@@ -1575,7 +1587,12 @@ m
  ”tsir
 u
 ot“
-cid
+ih
+s ta
+ht elih
+w
+;n
+oitcid
 sir
 uj e
 ht nihti
@@ -1583,78 +1600,7 @@ w
  s
 nia
 m
-er pih
-s ta
-ht elih
-w
-;n
-oit
-
- d
-n
-a re
-hto
-n
-a ot n
-oita
-ol n
-gier
-o
-f e
-n
-o
-m
-o
-rf g
-nille
-v
-art n
-o
-sre
-p a si ”re
-g
-n
-e
-ss
-a
-p
- tis
-n
-art“
-ytn
-e
-w
-t f
-o ss
-e
-x
-e ni to
-n d
-oire
-p a r
-o
-f s
-d
-n
-alsI e
-ht ni y
-e
-n
-r
-u
-oj sih g
-nik
-a
-er
-b
--
-;sr
-u
-o
-h r
-u
-o
-f
+er p
 
 n
 a
@@ -1669,17 +1615,83 @@ e
 m
  ”relle
 v
-art
+art“
 -
 )a(
-;
+ tfarcria e
+ht n
+o
+ d
+eirra
+c g
+nie
+b
+ tfarcria n
+a f
+o
+
 w
-erc
+erc e
+ht f
+o
+ re
+b
+m
+e
+m
+ a
+ n
+o
+ s
+e
+civ
+re
+s f
+o
+ n
+oisiv
+o
+r
+p
+ e
+ht ni tra
+p
+ g
+nik
+at f
+o
+ e
+s
+o
+p
+r
+u
+p
+ elo
+s e
+ht r
+o
+f
+;tfarcria e
+ht
 
 )
 b
 (
 
+r
+o ;ta
+m
+olpid a
+
+)c(
+lih
+c a
+d
+n
+a ;e
+g
+a f
 o sra
 e
 y e
@@ -1688,16 +1700,7 @@ w
 t re
 d
 n
-u dlih
-c a
-;e
-g
-a f
-
-)c(
-;ta
-m
-olpid a
+u d
 
 eltit tr
 o
@@ -1742,10 +1745,10 @@ n
 oisiv
 e
 R
- 9
-9
-9
-1
+ 0
+0
+0
+2
 (
 w
 a
@@ -1787,268 +1790,6 @@ T
 
 
 6
-)
-d
-(
-
-;tsir
-u
-ot a
-
-)e(
-;re
-g
-n
-e
-ss
-a
-p tis
-n
-art a
-
-)f(
- e
-ht f
-o
- e
-s
-o
-p
-r
-u
-p
- e
-ht r
-o
-f
- ylelo
-s
- s
-d
-n
-alsI
- e
-ht
- ni
- tn
-e
-s
-er
-p
- n
-o
-sre
-p
- a
- d
-n
-a
- y
-ra
-ss
-e
-e
-n
- g
-nivie
-er
- r
-o
-f
- r
-o
- le
-ss
-e
-v
- a
- f
-o
- g
-niciv
-re
-s
- y
-ra
-ss
-e
-e
-n
-;tn
-e
-m
-ta
-ert la
-cid
-e
-m
- y
-n
-e
-g
-re
-m
-e
-
-)
-g
-(
-
-lsI e
-ht
-m
-o
-rf g
-nitra
-p
-e
-d
- n
-o
-sre
-p
- a
- la
-cid
-e
-m
- e
-vie
-er ot re
-d
-r
-o
- ni s
-d
-n
-a
- re
-ciff
-O
- la
-cid
-e
-M
- tn
-e
-m
-n
-re
-v
-o
-G
- a
- f
-o
- e
-civ
-d
-a
- e
-ht
- n
-o
- tn
-e
-m
-ta
-ert
-r
-o ;g
-nitir
-w
- ni re
-ciff
-o ta
-ht y
-b d
-eifitre
-
-)
-h
-(
-
-,g
-nitir
-w
- ni r
-o
-n
-re
-v
-o
-G
- e
-ht y
-b d
-etp
-m
-e
-x
-e ylla
-cific
-e
-p
-s n
-o
-sre
-p a
-
-o
-p
-r
-u
-p
- e
-ht r
-o
-f le
-ss
-e
-v
- d
-n
-u
-o
-b
- d
-ra
-w
-tu
-o
- n
-a n
-o
- k
-ra
-b
-m
-e ot tu
-o
-b
-a si o
-h
-w
- g
-nitra
-p
-e
-d
- f
-o
- e
-s
-d
-n
-a ;s
-d
-n
-alsI e
-ht
-m
-o
-rf
-
  ot s
 d
 n
@@ -2121,6 +1862,10 @@ p
 s
 er e
 ht si tI
+a
+w
+tu
+o
 .ts
 eretni n
 a s
@@ -2137,10 +1882,7 @@ n
 u
 o
 b d
-ra
-w
-tu
-o
+r
 
 .4
  f
@@ -2212,7 +1954,8 @@ o
 rf srallo
 d xis
 
-e
+a
+ si e
 h
  h
 cih
@@ -2247,8 +1990,6 @@ a
 etnio
 p
 p
-a
- si
  ,d
 n
 a ytir
@@ -2312,7 +2053,9 @@ s
 a
  e
 ht ni
-llo
+d
+etc
+ello
 c s
 m
 u
@@ -2342,9 +2085,7 @@ p
 d
 n
 u
- d
-etc
-e
+
  dia
 s e
 ht y
@@ -2395,7 +2136,8 @@ a
 1
 (
 
-3 n
+4 r
+o 3 n
 oitc
 e
 s f
@@ -2421,8 +2163,7 @@ c y
 re
 v
 E
- 4 r
-o
+
  y
 a
 m
@@ -2522,6 +2263,8 @@ u
 o
 m
 a
+isic
+e
 d e
 s
 o
@@ -2532,8 +2275,7 @@ nif e
 b lla
 h
 s n
-oisic
-e
+o
 
 )
 2
@@ -2601,7 +2343,9 @@ d
 3
 (
 
-y
+ )e
+b
+ y
 a
 m
  e
@@ -2632,9 +2376,6 @@ A
 d
 n
 u
- )e
-b
-
 .stb
 e
 d livic s
@@ -2656,94 +2397,6 @@ b
 u
 s
 
-sreirra
-c f
-o ytilibis
-n
-o
-p
-s
-e
-R
-
-stn
-e
-g
-a f
-o ytu
-D
-
-n
-o
-n f
-o e
-n
-e
-u
-q
-e
-s
-n
-o
-C
--
-e
-n
-ailp
-m
-o
-
-
-)
-n
-oisiv
-e
-R
- 9
-9
-9
-1
-(
-w
-a
-L
- )e
-e
-F
- n
-oitc
-eto
-r
-P
- latn
-e
-m
-n
-o
-riv
-n
-E
- d
-n
-a x
-a
-T
- e
-r
-utr
-a
-p
-e
-D
-( le
-v
-a
-r
-T
-
-
-
-7
 .6
 )
 1
@@ -2783,6 +2436,7 @@ a y
 re
 v
 E
+
 m
 u
 s re
@@ -2811,7 +2465,9 @@ o le
 ss
 e
 v
-
+m
+ s
+a
  re
 d
 n
@@ -2849,9 +2505,6 @@ p
  e
 b
  y
-a
-m
- s
 a
 .)
 4
@@ -2933,7 +2586,9 @@ o
 o
 m
  ti
-e
+ini
+M
+ e
 ht
 s
 a
@@ -2954,9 +2609,7 @@ m
 it e
 ht r
 o
-f retsini
-M
-
+f rets
 -
 )a(
  e
@@ -3048,6 +2701,112 @@ n
 a rallo
 d
 
+sreirra
+c f
+o ytilibis
+n
+o
+p
+s
+e
+R
+
+stn
+e
+g
+a f
+o ytu
+D
+
+n
+o
+n f
+o e
+n
+e
+u
+q
+e
+s
+n
+o
+C
+-
+e
+n
+ailp
+m
+o
+
+ n
+oitc
+eto
+r
+p latn
+e
+m
+n
+o
+riv
+n
+E
+s
+e
+ef
+
+
+)
+n
+oisiv
+e
+R
+ 0
+0
+0
+2
+(
+w
+a
+L
+ )e
+e
+F
+ n
+oitc
+eto
+r
+P
+ latn
+e
+m
+n
+o
+riv
+n
+E
+ d
+n
+a x
+a
+T
+ e
+r
+utr
+a
+p
+e
+D
+( le
+v
+a
+r
+T
+
+
+
+7
+ht d
+e
 div
 o
 r
@@ -3081,8 +2840,6 @@ o
 G
  e
 ht ta
-ht d
-e
  ni )
 2
 ( d
@@ -3162,6 +2919,7 @@ oitaler
 3
 (
 
+eific
 e
 p
 s to
@@ -3191,7 +2949,6 @@ d
 r
 o
 a ni d
-eific
  e
 b
  lla
@@ -3271,7 +3028,8 @@ s
 4
 (
 
-jb
+t tc
+ejb
 u
 s
  s
@@ -3301,8 +3059,7 @@ er e
 vita
 m
 riffa
- ot tc
-e
+ o
 .9
 9
 9
@@ -3381,7 +3138,9 @@ a
 6
 (
 
-s
+o
+ le
+ss
 e
 v
  a
@@ -3411,9 +3170,6 @@ re
 v
 E
  r
-o
- le
-s
  r
 o
 f ,tfarcria r
@@ -3494,6 +3250,9 @@ errefer
 
 .7
 s
+er
+p
+ s
 n
 oitalu
 g
@@ -3529,10 +3288,6 @@ o
 f
  g
 nibirc
-s
-er
-p
-
 .5 ot 3 s
 n
 oitc
@@ -3566,80 +3321,6 @@ a
 
 
 
- n
-oitc
-eto
-r
-p latn
-e
-m
-n
-o
-riv
-n
-E
-s
-e
-ef
-
-s
-n
-oitalu
-g
-e
-R
-
-
-)
-n
-oisiv
-e
-R
- 9
-9
-9
-1
-(
-w
-a
-L
- )e
-e
-F
- n
-oitc
-eto
-r
-P
- latn
-e
-m
-n
-o
-riv
-n
-E
- d
-n
-a x
-a
-T
- e
-r
-utr
-a
-p
-e
-D
-( le
-v
-a
-r
-T
-
-
-
-8
  ni
  r
 o
@@ -3682,30 +3363,29 @@ oita
 cilb
 u
 P
-.9
-9
-9
-1 ,y
+.0
+0
+0
+2 ,y
 ra
 u
-n
-a
-J f
+r
+b
+e
+F
+ f
 o y
 a
-d ht5 siht lic
+d ht5
+1 siht lic
 n
 u
 o
 C
 
 
-
-s
-n
-o
-sra
-P
+relta
+W
  .
 H
  a
@@ -3715,7 +3395,11 @@ m
 ra
 C
 
-e
+n
+u
+o
+C
+ e
 vitu
 e
 x
@@ -3725,7 +3409,10 @@ o k
 rel
 C
 lic
+
+s
 n
-u
-o
-C
+oitalu
+g
+e
+R
