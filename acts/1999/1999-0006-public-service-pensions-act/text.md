@@ -1,12 +1,12 @@
-Public Service Pensions Law (2003 Revision)
+Public Service Pensions Law (2004 Revision)
 
 
  PUBLIC SERVICE PENSIONS LAW
 
-(2003 Revision)
+(2004 Revision)
 
 
-Law 6 of 1999 consolidated with Law 1 of 2000 (part) and 12 of 2002.
+Law 6 of 1999 consolidated with Law 1 of 2000 and 12 of 2002.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -17,19 +17,18 @@ Law 1 of 2000-13th April, 2000
 Law 12 of 2002-15th July, 2002.
 
 
-Consolidated and revised this 10th day of June, 2003.
+Consolidated and revised this 6th day of April, 2004.
 
 
-Note (not forming part of the Law):  This revision replaces the 2001 Revision
+Note (not forming part of the Law):  This revision replaces the 2003 Revision
 which should now be discarded.
 
-Public Service Pensions Law (2003 Revision)
- 2
+Public Service Pensions Law (2004 Revision)
+2
 
-Public Service Pensions Law (2003 Revision)
-3
+Public Service Pensions Law (2004 Revision)
 PUBLIC SERVICE PENSIONS LAW
-(2003 Revision)
+(2004 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - General
 Introductory
@@ -69,9 +68,9 @@ Miscellaneous
 21. Cessation of payment of a child’s pension
 22. Inflation protection
 23. Participation upon re-employment after retirement
+3
 
-Public Service Pensions Law (2003 Revision)
-4
+Public Service Pensions Law (2004 Revision)
 24. Participant rights
 25. Pensions not to be assignable
 26. Non-resident non-Caymanians
@@ -104,9 +103,9 @@ Applicability and Eligibility
 46. Defined contribution eligibility
 47. No transfers to defined benefit part
 
+4
 
-Public Service Pensions Law (2003 Revision)
-5
+Public Service Pensions Law (2004 Revision)
 Accounts
 48. Maintenance of accounts
 49. Transfer of assets into Fund from an approved plan
@@ -134,23 +133,28 @@ PART IV - Transitional Provisions
 First Schedule: Constitution and procedure of Board; duties of the Director
 
 Second Schedule: Approved Investments
+5
 
-Public Service Pensions Law (2003 Revision)
+Public Service Pensions Law (2004 Revision)
 6
 
-Public Service Pensions Law (2003 Revision)
-7
+Public Service Pensions Law (2004 Revision)
 PUBLIC SERVICE PENSIONS LAW
-(2003 Revision)
+(2004 Revision)
 PART I - General
 Introductory
 1.
-This Law may be cited as the Public Service Pensions Law (2003 Revision).
+This Law may be cited as the Public Service Pensions Law (2004 Revision).
+Short title
 2.
 On and after the 14th April, 1999, the pension rights of all participants shall
 be determined under provisions of the Plan as set out in this Law.
+Pension rights to be
+determined under this
+Law
 3.
 In this Law-
+Definitions
 “accounts” mean-
 (a) a participant contribution account for the benefit of a participant
 under the defined benefit part of the Plan;
@@ -178,14 +182,9 @@ acting appointment;
 Actuaries in England, the Faculty of Actuaries in Scotland,
 the Societies of Actuaries in the United States of America or
 the Canadian Institute of Actuaries in Canada and who is a
-Short title
-Pension rights to be
-determined under this
-Law
-Definitions
+7
 
-Public Service Pensions Law (2003 Revision)
-8
+Public Service Pensions Law (2004 Revision)
 current member in good standing of one of those
 professional associations; or
 
@@ -225,11 +224,14 @@ Government;
 receive upon retirement, in lieu of his full pension under this Law, an immediate
 lump sum payment of a portion of the present value of his accrued benefit and a
 reduced pension equal in value to the remainder of his accrued benefit after
+8
 
-Public Service Pensions Law (2003 Revision)
-9
+Public Service Pensions Law (2004 Revision)
 deducting the lump sum payment, determined in accordance with rules prescribed
 by regulations;
+“contracted officer’s supplement” means the supplement paid in accordance with
+General Orders to employees who are employed with the Government under local
+or overseas contracts;
 “credited rate of return” means-
 (a) the rate of investment return to be credited to accounts on an
 account adjustment date, as determined by the Administrator on
@@ -267,12 +269,12 @@ carrying out duties in excess of a participant’s substantive office where an a
 allowance cannot be paid;
 “early retirement” means retirement under section 33 or 50 on or after attaining
 early retirement age but before attaining normal retirement age;
+9
+
+Public Service Pensions Law (2004 Revision)
 “early retirement age” means any age between ages fifty and fifty-nine inclusive,
 provided that the participant has completed at least ten years of qualifying
 service;
-
-Public Service Pensions Law (2003 Revision)
-10
 “employee” means an employee of an employer;
 “employer” means-
 (a) the Government; or
@@ -304,17 +306,17 @@ prior to being qualified for retirement under the Plan;
 university or other institution of tertiary education;
 “Fund” means the Public Service Pensions Fund which is a continuation of the
 Public Service Pensions Fund established under section 5 of the prior law;
-“Governor”, other than in section 54(1) and in the First Schedule means Governor
-in Council;
+“Governor”, other than in section 54(2) and in the First Schedule means Governor
+in Cabinet;
 “investment grade” means a grade given to any security or other obligation by any
 two or more internationally recognised credit rating agencies to indicate that the
 security or other obligation is eligible for investment and it has at least an
 adequate capacity to pay interest and repay principal;
+10
+
+Public Service Pensions Law (2004 Revision)
 “investment manager” means a person or entity who meets the qualifications for
 an investment manager in accordance with rules prescribed by regulations;
-
-Public Service Pensions Law (2003 Revision)
-11
 “investment return” means the annual earnings on Fund investments, less
 expenses of the Fund for the same period;
 “late retirement” means retirement under section 33 or 51 after attaining normal
@@ -350,15 +352,16 @@ permanent;
 “Plan” means the scheme set up by this Law and regulations which set out the
 provisions of pension benefits granted to participants under the general, defined
 benefit and defined contribution Parts;
+11
 
-Public Service Pensions Law (2003 Revision)
-12
+Public Service Pensions Law (2004 Revision)
 “Plan actuarial tables” mean actuarial tables used by the Administrator, in
 consultation with the actuary, in the determination of the amounts of benefits
 payable under the Plan and in the determination of actuarially equivalent values;
 “prior law” and “prior plan” mean the Pensions Law (1999 Revision) (now
 repealed) and subsidiary legislation made thereunder, as in effect on the 13th
 April, 1999 and the pension scheme thereby established;
+1999 Revision
 “Public Service” means employment by the Government;
 “qualifying service” means service which, under rules prescribed by regulations,
 may be taken into account in determining whether a participant is eligible for
@@ -386,16 +389,15 @@ the defined benefit or defined contribution parts under section 34 or 55.
 Pension Regulations
 4.
 (1) The Governor may make regulations-
+Regulations
 (a) to prescribe the particulars which may be prescribed under
 sections 3, 10, 15, 17, 28, 30, 31, 32, 34, 36, 37, 41, 42, 43, 44,
 48, 53, 55, 58, 59, 60, 61, 62 and 63; and
 (b) such as may be required for the effective implementation of this
 Law.
-1999 Revision
-Regulations
+12
 
-Public Service Pensions Law (2003 Revision)
-13
+Public Service Pensions Law (2004 Revision)
 
 (2) The regulations may, from time to time, be amended, added to or
 revoked by regulations made by the Governor after the Board has considered the
@@ -411,6 +413,8 @@ Public Service Pensions Board
 (1) There is established the Public Service Pensions Board in which the
 Fund shall be vested and which shall, subject to this Law, be responsible for
 administering the Fund.
+Public Service Pensions
+Board
 
 (2) The Board may employ a person to serve as Administrator, a person to
 serve as Director, Public Service Pensions (who may be the same person) and
@@ -434,6 +438,8 @@ authenticated by the signature of either the Chairman or the Deputy Chairman,
 and of the Secretary.
 6.
 (1) The Board shall be responsible for-
+Powers and duties of
+Board
 (a) the administration of the Fund including-
 
 (i) receiving into the Fund all sums due to it;
@@ -443,13 +449,9 @@ under this Law;
 
 (iii) payments from the Fund necessary for the administration of
 the Fund;
-Public Service Pensions
-Board
-Powers and duties of
-Board
+13
 
-Public Service Pensions Law (2003 Revision)
-14
+Public Service Pensions Law (2004 Revision)
 
 (iv) investment of the Fund in accordance with this Law;
 
@@ -492,25 +494,27 @@ of the operations of the Board.
 7.
 The Board shall cause to be established one or more custody accounts into
 which the assets of the Fund shall be deposited and held.
+Custody of Plan assets
 8.
 A pension provided under this Law shall be calculated by the Administrator
 based on Plan actuarial tables and in accordance with the provisions of the Plan in
 effect on the date of a participant’s resignation, death, permanent disability or
 retirement except as provided in sections 22, 27(2) and 42(2).
+Calculation of benefits
 9.
 The Board shall establish a procedure which enables any person to bring to
 the Board’s attention a failure of administrative process which has prevented a
-Custody of Plan assets
-Calculation of benefits
 Correction of mistakes
 in administering
 pensions
+14
 
-Public Service Pensions Law (2003 Revision)
-15
+Public Service Pensions Law (2004 Revision)
 pension from being paid or that has resulted in the incorrect calculation of the
 amount of a pension.
 10. The Board shall provide in writing to each participant or beneficiary-
+Communications to
+participants
 (a) a handbook summarising the provisions of the Plan;
 (b) an annual benefit statement;
 (c) a statement of retirement benefits at retirement;
@@ -522,6 +526,8 @@ any other information prescribed by regulations.
 11. (1) The financial statements of the Board shall be prepared and maintained
 in accordance with the standards prescribed for this purpose by the Financial
 Secretary.
+Accounts, book-keeping
+and reporting
 
 (2) Within the period of four months after the 31st December in each year
 the Board shall prepare and submit to the Auditor-General in respect of that year-
@@ -550,17 +556,14 @@ General’s report, if any.
 statements and the Auditor-General’s report, if any, shall be laid by the Financial
 Secretary on the table of the Legislative Assembly for twenty-one days as soon as
 practicable after he receives it, and such report of the Board shall be gazetted.
-Communications to
-participants
-Accounts, book-keeping
-and reporting
+15
 
-Public Service Pensions Law (2003 Revision)
-16
+Public Service Pensions Law (2004 Revision)
 12. (1) On the coming into force of this Law, and at such other times
 thereafter as it deems appropriate, but in no event later than the three-year
 anniversary of the latest review, the Board shall cause a review to be carried out
 to assess and evaluate the assets and liabilities of the Fund in order-
+Actuarial valuation
 (a) to determine whether it remains capable of meeting its liabilities
 for the following period of at least forty years at the rate or rates
 of contribution then in force;
@@ -584,7 +587,10 @@ such report shall be gazetted.
 Funding and Investments
 13. The Public Service Pensions Fund established under the prior law shall be
 continued under this Law.
+Continuation of Public
+Service Pensions Fund
 14. There shall be paid into the Fund-
+Payments into Fund
 (a) all participant and employer contributions;
 (b) all assets transferred from an approved plan on behalf of a
 defined contribution participant under section 49;
@@ -594,16 +600,12 @@ the assets of the Fund;
 (e) such other sums as may be received and accepted by the Board on
 behalf of the Fund.
 15. (1) There shall be paid out of the Fund-
-(a) all pension benefits;
-Actuarial valuation
-Continuation of Public
-Service Pensions Fund
-Payments into Fund
 Disbursements from
 Fund
+(a) all pension benefits;
+16
 
-Public Service Pensions Law (2003 Revision)
-17
+Public Service Pensions Law (2004 Revision)
 (b) all expenses properly incurred in the administration of the Plan
 and of the Fund;
 (c) upon the direction of the Administrator, payment under section 34
@@ -620,6 +622,7 @@ the circumstances in which, ex-gratia pensions may be granted under subsection
 (1)(d) and such regulations may have retrospective effect.
 16. (1) The Fund shall be invested by the Board in approved investments as
 set out in the Second Schedule.
+Fund investments
 
 (2) The Board may appoint one or more investment managers to whom the
 Board may delegate any or all of its investment duties hereunder.
@@ -634,6 +637,7 @@ property of another.
 17. (1) Participants shall contribute to the Fund at the rate prescribed by
 regulations, and in default of such prescription, at the rate of six per cent of their
 pensionable earnings.
+Contributions to Fund
 
 (2) (a) Employers (including statutory authorities to which a participant
 has been seconded or employed) shall contribute to the Fund the
@@ -647,11 +651,9 @@ participant, be deemed a participating statutory authority .
 
 (3) A participant’s contribution shall be deducted each pay period by the
 Accountant General (or by an employing statutory authority with which a
-Fund investments
-Contributions to Fund
+17
 
-Public Service Pensions Law (2003 Revision)
-18
+Public Service Pensions Law (2004 Revision)
 participant has been seconded or employed) from such participant’s pensionable
 earnings and paid by the Accountant General into the Fund on a monthly basis or,
 in the case of deductions made by an employing statutory authority, such
@@ -687,19 +689,19 @@ Miscellaneous
 Law and regulations and shall advise the Governor of its findings prior to such
 amendment being considered by the Governor or laid before the Legislative
 Assembly.
+Plan amendments:
+financial impact
 19. (1) Each participant shall be given the opportunity to designate a
 beneficiary or beneficiaries who shall be entitled to receive benefits under section
 43, 60, 62, 63 or 65 and regulations in the event of the participant’s death.
-
-(2) A participant shall be permitted to change a beneficiary designated
-under subsection (1) at any time prior to his death.
-Plan amendments:
-financial impact
 Designation of
 beneficiary
 
-Public Service Pensions Law (2003 Revision)
-19
+(2) A participant shall be permitted to change a beneficiary designated
+under subsection (1) at any time prior to his death.
+18
+
+Public Service Pensions Law (2004 Revision)
 
 (3) In the event that a participant dies without designating a beneficiary, or
 if no designated beneficiary survives the participant, any benefit that would have
@@ -712,8 +714,13 @@ the age of eighteen) or to such other person or persons as the Administrator may
 in his discretion, consider to be fit and proper persons, to apply the same for the
 benefit of such child, and after such payment the Fund shall be free of all
 responsibility in respect of such payment.
+Payment and
+administration of
+children’s pensions
 21. Any pension payable to a child under section 42, 44, 59 or 61 shall cease
 upon the latest to occur of-
+Cessation of payment of
+a child’s pension
 (a) the child’s attainment of the age of eighteen;
 (b) if the child is in full-time education on his eighteenth birthday,
 the first to occur of-
@@ -727,6 +734,7 @@ the date on which the child is capable of employment.
 22. (1) Notwithstanding any other provisions of this Law, pensions in payment
 shall be adjusted for inflation on an annual basis as of the first day of each
 calendar year as follows-
+Inflation protection
 (a) when the increase in CPI is less than or equal to 5%, pension
 benefits shall be increased at a rate equal to 100% of the CPI,
 providing a maximum increase of 5%;
@@ -742,21 +750,19 @@ CPI, providing a maximum increase of 9.8%; or
 shall be increased at a minimum rate of 9.8% and the Board shall
 determine, and the Governor shall approve, any increases in
 pension benefits in excess of 9.8%.
-Payment and
-administration of
-children’s pensions
-Cessation of payment of
-a child’s pension
-Inflation protection
+19
 
-Public Service Pensions Law (2003 Revision)
-20
+Public Service Pensions Law (2004 Revision)
 23. A retired participant who is receiving a pension and who is subsequently re-
 employed in Service shall continue to receive that pension without interruption
 upon re-employment but shall be ineligible to make contributions or accrue
 further benefits under the Plan.
+Participation upon re-
+employment after
+retirement
 24. (1) No participant shall lose his right to a pension under this Law because
 he is-
+Participant rights
 (a) adjudicated bankrupt or declared insolvent by a competent Court;
 or
 (b) sentenced to a term of imprisonment by a competent Court for
@@ -766,6 +772,8 @@ any offence.
 attachment or any other process in respect of any debt or claim of a creditor,
 except for the purposes specified in paragraph (a)(i) and (ii) of section 25.
 25. A pension provided under this Law shall not be-
+Pensions not to be
+assignable
 (a) transferable or assignable by a participant or beneficiary, except
 for the purpose of satisfying-
 
@@ -779,8 +787,13 @@ pension has been granted; or
 payment thereof.
 26. (1) Notwithstanding any provision to the contrary, a retired or deferred
 vested participant who-
-(a) is not the holder of Caymanian status as defined in section 15 of
-the Immigration Law (2003 Revision); and
+Non-resident non-
+Caymanians
+
+
+Law 34 of 2003
+(a) is not the holder of Caymanian status as defined in section 20 of
+the Immigration Law, 2003; and
 (b) ceases to reside in the Islands,
 may, upon such cessation in residency, elect to receive the present value of the
 remainder of his accrued benefit (actuarially adjusted to take into account any
@@ -791,26 +804,20 @@ ceases to be resident in the Islands.
 
 (2) The Administrator shall exempt from the coverage of the Plan any non-
 resident of the Islands who is not the holder of Caymanian status as defined in
-section 15 of the Immigration Law (2003 Revision) if the non-resident, non-
-Participation upon re-
-employment after
-retirement
-Participant rights
-Pensions not to be
-assignable
-Non-resident non-
-Caymanians
+section 20 of the Immigration Law, 2003 if the non-resident, non-Caymanian
+20
 
-
-2003 Revision
-
-Public Service Pensions Law (2003 Revision)
-21
-Caymanian requests such exemption and can demonstrate to the satisfaction of the
+Public Service Pensions Law (2004 Revision)
+requests such exemption and can demonstrate to the satisfaction of the
 Administrator that he is a current participant in another pension plan.
+
+(3) An employee who is entitled to a contracted officer’s supplement shall
+not be entitled to coverage of the Plan and the Administrator shall exempt such an
+employee from the coverage of the Plan.
 PART II - Defined Benefits
 Applicability and Eligibility
 27. (1) This Part shall apply to all defined benefit participants.
+Applicability
 
 (2) Each participant –
 (a)  who retired or resigned from Service prior to the 14th April,
@@ -825,6 +832,8 @@ of benefits adopted and maintained by the Board under section 6(1)(h), which
 benefits, in the case of a participant specified in paragraph (a), shall in no event be
 lesser in value than the benefits that would have been accrued or payable on the
 13th April, 1999.
+Defined benefit
+eligibility
 28. (1) An active participant under the prior plan on the 13th April, 1999 shall
 become an active defined benefit participant under this Plan on the 14th April,
 1999 and the participant shall be entitled to benefits under this Plan which shall
@@ -838,20 +847,17 @@ part of this Plan.
 (3) An active defined benefit participant who transfers from Service to a
 non-participating statutory authority may, with the approval of the Board and the
 employing statutory authority, continue as an active defined benefit participant.
+21
+
+Public Service Pensions Law (2004 Revision)
 
 (4) An active defined benefit participant who incurs a permitted break in
 service (as prescribed in regulations) may continue as an active defined benefit
 participant upon his return to Service.
 29. (1) An active defined benefit participant may transfer his participation
 from the defined benefit part to the defined contribution part of the Plan.
-Applicability
-Defined benefit
-eligibility
 Option to transfer to
 defined contribution part
-
-Public Service Pensions Law (2003 Revision)
-22
 
 (2) A participant who transfers to the defined contribution part shall not
 accrue or receive benefits under the defined benefit part, but shall, from the date
@@ -865,6 +871,8 @@ prior law and who is entitled to a scheduled benefit under the Plan under sectio
 27(2), and for any beneficiary of a deceased defined benefit participant, for so
 long as the Plan maintains an obligation to pay to or on behalf of such participant
 or beneficiary a benefit under this Law, a participant contribution account.
+Participant contribution
+account
 
 (2) The Administrator shall determine a participant contribution account
 balance as at the 31st December, 1997 for each participant described in subsection
@@ -884,24 +892,23 @@ participant shall be entitled to receive an immediate pension equal to his norma
 retirement benefit under this defined benefit part, as determined pursuant to rules
 prescribed by regulations, based on the participant’s pensionable service and final
 average pensionable earnings at normal retirement age.
+Normal retirement
+22
+
+Public Service Pensions Law (2004 Revision)
 32. Upon the attainment of early retirement age, an active defined benefit
 participant shall be eligible to retire from Service with an immediate pension
 equal to his early retirement benefit under this defined benefit part, as determined
 pursuant to rules prescribed by regulations, based on the participant’s age,
 pensionable service and final average pensionable earnings at his actual date of
 retirement.
-Participant contribution
-account
-Normal retirement
 Early retirement
-
-Public Service Pensions Law (2003 Revision)
-23
 33. An active defined benefit participant who continues employment with an
 employer after attaining normal retirement age shall be deemed to have retired
 from Service on the date he attained normal retirement age and to have been re-
 employed in Service the following day, and section 23 shall apply to any such
 participant.
+Late retirement
 34. (1) An active defined benefit participant who resigns from Service prior to
 becoming eligible for retirement under this Law may, at any time after his
 resignation date, elect either to leave his accrued benefit in the Fund until he
@@ -910,6 +917,9 @@ account will continue to be credited with interest in accordance with rules
 prescribed by regulations) or to have the Board transfer to an approved plan,
 subject to the limitations prescribed in subsection (2), an amount equal to the
 greater of-
+Resignation from
+Service prior to
+retirement
 (a) the participant contribution account balance of a participant; or
 (b) the actuarial equivalent present value of the former participant’s
 accrued benefit on the date of resignation (determined by
@@ -930,6 +940,10 @@ under subsection (1) shall be transferred to the approved plan.
 disabled shall be eligible to retire from Service with an immediate pension,
 effective on the date of his permanent disability, if his permanent disability is
 certified by the Chief Medical Officer.
+Disability retirement
+23
+
+Public Service Pensions Law (2004 Revision)
 
 (2) Where a participant to whom a pension is being provided under this
 section (or to whom a pension on medical grounds was granted under the prior
@@ -938,14 +952,6 @@ appointed to his prior office or appointed to an office in Service which the
 Administrator determines to be similar, the payment of his pension shall be
 suspended until the earlier of-
 (a) the participant’s attainment of normal retirement age; or
-Late retirement
-Resignation from
-Service prior to
-retirement
-Disability retirement
-
-Public Service Pensions Law (2003 Revision)
-24
 (b) the later to occur of the participant’s subsequent termination from
 Service or attainment of early retirement age.
 
@@ -962,6 +968,7 @@ disability, section 23 shall apply to the participant.
 manner as the participant’s normal retirement benefit, except that his pensionable
 service and final average pensionable earnings shall be determined on his actual
 date of disability retirement.
+Disability benefit
 
 (2) If an active defined benefit participant is permanently disabled due to
 injuries incurred-
@@ -976,10 +983,15 @@ retirement benefit under this Part, as determined pursuant to regulations and wi
 reference to Plan actuarial tables, based on the participant’s age, pensionable
 service and final average pensionable earnings on his actual special retirement
 date, upon-
+Retirement under special
+circumstances
 (a) the abolition of the participant’s office; or
 (b) his removal from office for the purpose of facilitating
 improvement in the organisation of the department to which the
 participant belongs.
+24
+
+Public Service Pensions Law (2004 Revision)
 
 (2) The Governor may determine that a participant who retires due to
 special circumstances may, in addition to the pension provided in subsection (1),
@@ -987,18 +999,13 @@ be provided an ex-gratia pension. In that event, as required by paragraph (d) of
 section 15, the Government shall make a pre-payment to the Fund of an amount
 equal to the actuarial value of the ex-gratia pension commitments as agreed
 between the Board and the Government based on the recommendation of the
-Disability benefit
-Retirement under special
-circumstances
-
-Public Service Pensions Law (2003 Revision)
-25
 actuary which shall take into account any related death or inflation protection
 obligations.
 38. (1) No pension provided under the defined benefit part of this Law to a
 participant shall, prior to commutation, exceed a monthly amount equal to two-
 thirds of the highest pensionable earnings drawn by him during any full calendar
 month of his Service, except as provided in section 39.
+Maximum pensions
 
 (2) No pension provided under the defined benefit part of this Law to a
 participant who has been granted a pension in respect of Other Public Service
@@ -1021,6 +1028,8 @@ than four hundred dollars except that such minimum pension payments shall not
 apply to a retired participant whose benefits commenced prior to his attainment of
 the age of fifty-five, a deferred vested participant, or to benefits payable to a
 surviving spouse or child upon the death of the participant.
+Minimum pension
+payments
 
 (2) The aggregate amount of pension payments under this Law made to or
 on behalf of any defined benefit participant shall in no event be less than an
@@ -1028,27 +1037,27 @@ amount equal to his participant contribution account balance at the time of
 retirement or death. Where the total amount of pension paid to or on behalf of a
 defined benefit participant is less than his participant contribution account balance
 on the date of the participant’s death or the death of the participant’s last
+25
+
+Public Service Pensions Law (2004 Revision)
 surviving beneficiary, the difference shall be paid in cash to the participant’s or
 beneficiary’s estate.
 40. The accrued benefit of a defined benefit participant shall, at all times, be
 fully vested and shall not be subject to forfeiture for any reason.
+Vesting
 41. The pension payable to or on behalf of a retired, deferred vested or deceased
 defined benefit participant under this Law shall be paid in accordance with the
-Maximum pensions
-Minimum pension
-payments
-Vesting
-Forms of benefit and
-methods of payment
-
-Public Service Pensions Law (2003 Revision)
-26
 forms of benefit and methods of payment as elected by such participant pursuant
 to regulations.
+Forms of benefit and
+methods of payment
 Death Benefits
 42. (1) Upon the death of an active, retired or deferred vested defined benefit
 participant there shall be paid to the participant’s surviving spouse and children, if
 any, a pension determined in accordance with regulations.
+Pensions payable to
+surviving spouse and
+children
 
 (2) Where a participant of the prior plan died before the 14th April, 1999,
 the pensions, if any, payable to the deceased participant’s beneficiaries under this
@@ -1057,6 +1066,7 @@ Board under paragraph (h) of section 6(1).
 43. (1) If an active defined benefit participant dies in Service, upon his death
 there shall be paid to the deceased participant’s designated beneficiary an amount
 equal to the excess, if any, of the greater of-
+In-service death benefit
 (a) twelve times the participant’s final average pensionable earnings,
 determined as at the date of his death; or
 (b) his participant contribution account balance determined as at the
@@ -1071,35 +1081,34 @@ beneficiary, the amount payable under this section shall be paid to the
 participant’s estate.
 44. Where an active defined benefit participant dies while in Service as a result
 of injuries received-
-(a) whilst in the actual discharge of his duty; and
-(b) without his own default,
-in addition to any benefit payable to the deceased participant’s designated
-beneficiaries or estate under section 43, there shall be paid to the participant’s
-beneficiaries, if any, a pension determined in accordance with regulations.
-
-
-Pensions payable to
-surviving spouse and
-children
-In-service death benefit
 Pensions to beneficiaries
 where a participant is
 killed on duty
+(a) whilst in the actual discharge of his duty; and
+(b) without his own default,
+in addition to any benefit payable to the deceased participant’s designated
+26
 
-Public Service Pensions Law (2003 Revision)
-27
+Public Service Pensions Law (2004 Revision)
+beneficiaries or estate under section 43, there shall be paid to the participant’s
+beneficiaries, if any, a pension determined in accordance with regulations.
 PART III - Defined Contributions
 Applicability and Eligibility
 45. This Part shall apply to all defined contribution participants.
+Applicability
 46. An employee who is not participating in the defined benefit part shall, unless
-exempted under section 26(2), become an active defined contribution participant
-on the later of-
-(a) the 14th April, 1999;
+exempted pursuant to section 26(2) or (3), become an active defined contribution
+participant on the later of-
+Defined contribution
+eligibility
+(a) the 1st January, 2000;
 (b) the first day of the month next following the date on which the
 employee attains the age of eighteen; or
 (c) the date he is first employed in Service.
 47. No transfers of participation will be permitted from the defined contribution
 part to the defined benefit part of the Plan.
+No transfers to defined
+benefit part
 Accounts
 48. (1) The Administrator shall maintain on the books of the Fund for each
 active, deferred vested and retired defined contribution participant (and each
@@ -1109,6 +1118,7 @@ deferred vested benefit which remains in the Fund), and for any beneficiary of a
 deceased defined contribution participant, for so long as the Plan maintains an
 obligation to pay to or on behalf of the participant or beneficiary a benefit under
 this Law-
+Maintenance of accounts
 (a) a participant contribution account;
 (b) an employer contribution account; and
 (c) such other accounts and sub-accounts which the Administrator
@@ -1123,18 +1133,12 @@ transfer.
 (3) The participant contribution account balance for each such participant
 shall equal the sum of the contributions made by the participant up to the date of
 transfer plus interest credited in accordance with regulations.
+27
+
+Public Service Pensions Law (2004 Revision)
 
 (4) The employer contribution account balance for each such participant
 shall equal the excess, if any, of the actuarial equivalent present value of the
-Applicability
-Defined contribution
-eligibility
-No transfers to defined
-benefit part
-Maintenance of accounts
-
-Public Service Pensions Law (2003 Revision)
-28
 participant’s accrued benefit under the defined benefit part on the date of transfer
 (determined by reference to Plan actuarial tables and based on pensionable service
 and final pensionable earnings on such date) over an amount equal to the value of
@@ -1146,6 +1150,9 @@ prescribed by regulations.
 49. An active defined contribution participant may elect at any time to have any
 assets which are or were held in an approved plan on his behalf transferred to the
 Fund and credited to his participant contribution account.
+Transfer of assets into
+Fund from an approved
+plan
 
 Retirement Benefits
 50. Upon retirement from Service at any time after attaining early retirement
@@ -1153,16 +1160,20 @@ age, an active defined contribution participant shall be entitled to receive his
 accrued benefit determined on his benefit commencement date, which shall not be
 later than his normal retirement age, and distributed in accordance with section
 58.
+Accrued benefit payable
+upon retirement
 51. An active defined contribution participant who continues employment with
 an employer after attaining normal retirement age shall be deemed to have retired
 from Service on the date he attained normal retirement age and to have been re-
 employed in Service the following day, and section 23 shall apply to any such
 participant.
+Late retirement
 52. (1) An active defined contribution participant who becomes permanently
 disabled shall be eligible to retire from Service with an immediate pension,
 effective on the date of his permanent disability, provided such permanent
 disability is certified by the Chief Medical Officer, and shall be entitled to
 receive-
+Disability retirement
 (a) his accrued benefit determined on his benefit commencement date
 distributed in accordance with section 58; and
 (b) an amount equal to the excess, if any, of twelve times such
@@ -1170,19 +1181,12 @@ participant’s final average pensionable earnings determined on
 the date of his retirement over the actuarially equivalent present
 value of the participant’s accrued benefit, payable to the
 participant as a lump sum.
+28
+
+Public Service Pensions Law (2004 Revision)
 
 (2) Where a participant to whom a pension is being provided under
 subsection (1) is found by the Chief Medical Officer to be no longer disabled or is
-Transfer of assets into
-Fund from an approved
-plan
-Accrued benefit payable
-upon retirement
-Late retirement
-Disability retirement
-
-Public Service Pensions Law (2003 Revision)
-29
 re-appointed to his prior office or appointed to an office in Service which the
 Administrator determines to be similar, the payment of his pension shall be
 suspended until the earlier of-
@@ -1200,6 +1204,7 @@ to be dissimilar to the office he held immediately prior to the onset of permane
 disability, section 23 shall apply to the participant.
 53. (1) A pension payable to a participant under section 52 shall be determined
 in the same manner as if the participant had retired in accordance with section 50.
+Disability benefit
 
 (2) If an active defined contribution participant is permanently disabled
 due to injuries incurred-
@@ -1212,6 +1217,8 @@ determined in accordance with rules prescribed by regulations.
 37(1), an active defined contribution participant shall be eligible to retire from
 Service with an immediate pension equal to his accrued benefit determined on his
 benefit commencement date and distributed in accordance with section 58.
+Retirement under special
+circumstances
 
 (2) The Governor may determine that a participant who retires due to
 special circumstances may, in addition to the pension provided in subsection (1),
@@ -1222,16 +1229,13 @@ resignation date, elect either to leave his accrued benefit in the Fund until he
 becomes eligible for retirement (in which case such participant’s accounts will
 continue to be credited with interest prescribed by regulations) or to have the
 Board transfer to an approved plan an amount equal to the sum of-
-(a) the participant’s participant contribution account balance; and
-Disability benefit
-Retirement under special
-circumstances
 Resignation from
 Service prior to
 retirement
+29
 
-Public Service Pensions Law (2003 Revision)
-30
+Public Service Pensions Law (2004 Revision)
+(a) the participant’s participant contribution account balance; and
 (b) the participant’s employer contribution account balance, subject
 to the limitations prescribed in subsections (2) and (3).
 
@@ -1258,6 +1262,7 @@ case such participant’s accounts will continue to earn interest credited in
 accordance with regulations).
 56. The accrued benefit of a defined contribution participant shall, at all times,
 be fully vested and shall not be subject to forfeiture for any reason.
+Vesting
 57. The aggregate amount of benefit payments under this Law made to or on
 behalf of any defined contribution participant or beneficiary of a participant shall
 not be less than an amount equal to the participant contribution account balance of
@@ -1266,25 +1271,27 @@ that the total amount of benefits paid to or on behalf of a defined contribution
 participant is less than the participant contribution account balance on the date of
 the participant’s death, the remaining balance shall be paid in cash to the
 participant’s or beneficiary’s estate.
+Distribution of
+participant contribution
+account balance
 58. Except as otherwise specifically provided in this Law, the accrued benefits
 payable to or on behalf of a retired, deferred vested or deceased defined
 contribution participant under this Law shall be paid in accordance with the forms
 of benefit and methods of payment as elected by such participant pursuant to
 regulations.
-
-Vesting
-Distribution of
-participant contribution
-account balance
 Forms of benefit and
 methods of payment
 
-Public Service Pensions Law (2003 Revision)
-31
+30
+
+Public Service Pensions Law (2004 Revision)
 Death Benefits
 59. Upon the death of an active or deferred vested defined contribution
 participant there shall be paid to the participant’s surviving spouse and children, if
 any, a pension determined in accordance with the rules prescribed by regulations.
+Pensions payable to
+surviving spouse and
+children
 60. If an active defined contribution participant dies in Service, upon his death
 there shall be paid to the deceased participant’s designated beneficiary an amount
 equal to the excess, if any, of twelve times the participant’s final average
@@ -1292,8 +1299,12 @@ pensionable earnings determined on the date of his death over the actuarially
 equivalent present value determined by reference to Plan actuarial tables of the
 benefits, if any, payable to the participant’s beneficiaries in accordance with
 section 59 and rules prescribed by regulations.
+In-service death benefit
 61. Where an active defined contribution participant dies while in Service as a
 result of injuries received-
+Pensions to beneficiaries
+where a participant is
+killed on duty
 (a) whilst in the actual discharge of his duty; and
 (b) without his own default,
 in addition to any benefit payable to the deceased participant’s designated
@@ -1307,38 +1318,31 @@ benefit determined on the date of his death, less any prior distributions, over 
 actuarially equivalent present value determined by reference to Plan actuarial
 tables of the benefits, if any, payable to such participant’s beneficiaries in
 accordance with section 59 and regulations.
+Death after resignation
+but prior to benefit
+commencement date
 63. Upon the death of a retired defined contribution participant after the
 participant’s benefit commencement date, the designated beneficiary of the
 participant shall be entitled to receive such benefit as is provided under the
 distribution form elected by the participant under section 58 or as may be
 prescribed by regulations.
+Death after benefit
+commencement date
 64. If a deceased participant has failed to designate a beneficiary, or if his
 designated beneficiary has predeceased him, the amount payable under sections
 60, 62 and 63 shall be paid to the participant’s estate.
-65. If a deceased participant dies with no spouse and no children surviving him,
-the amount payable under section 59 shall be paid in a single lump sum to the
-Pensions payable to
-surviving spouse and
-children
-In-service death benefit
-Pensions to beneficiaries
-where a participant is
-killed on duty
-Death after resignation
-but prior to benefit
-commencement date
-Death after benefit
-commencement date
 Benefit paid to estate if
 no surviving designated
 beneficiaries
+65. If a deceased participant dies with no spouse and no children surviving him,
+the amount payable under section 59 shall be paid in a single lump sum to the
 Benefit paid to
 beneficiary if no
 surviving spouse or
 children
+31
 
-Public Service Pensions Law (2003 Revision)
-32
+Public Service Pensions Law (2004 Revision)
 participant’s designated beneficiary, or if his designated beneficiary has
 predeceased him, the amount shall be paid in a single lump sum to his estate.
 PART IV - Transitional Provisions
@@ -1353,9 +1357,9 @@ full year’s payments to such participant.
 Payment of ex-gratia
 allowances under prior
 law
+32
 
-Public Service Pensions Law (2003 Revision)
-33
+Public Service Pensions Law (2004 Revision)
 FIRST SCHEDULE
 section 5
 PART  - 1 - Constitution and Procedure of Board
@@ -1396,9 +1400,9 @@ The Director, Public Service Pensions, shall have the following duties-
 Board under section 16(2);
 (b) managing the cash flow of the Fund;
 (c) liaising with Plan actuaries;
+33
 
-Public Service Pensions Law (2003 Revision)
-34
+Public Service Pensions Law (2004 Revision)
 (d) assisting auditors;
 (e) developing funding policies;
 (f)
@@ -1430,16 +1434,16 @@ which invest in investment grade bonds, mortgages or equities.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Council this 10th day of June, 2003.
+Cabinet this 6th day of April, 2004.
 
 
 Carmena Watler
-Clerk of Executive Council
+Clerk of Cabinet
 
 
+34
 
-Public Service Pensions Law (2003 Revision)
-35
+Public Service Pensions Law (2004 Revision)
 Note: Law 1 of 2000 contained certain validation and consequential provisions
 which are set out hereafter in revised form-
 A.
@@ -1449,8 +1453,17 @@ contrary to section 10(8) of that law, such failure is validated and the contrib
 concerned shall lawfully remain a defined benefit participant under the principal
 Law in all respects as though he had entered into Public Service before the 14th
 April, 1998.
+Validation of failure to
+transfer
+1999 Revision
 B.
 Where, after the 14th April, 1999 and before the 4th July, 2000-
+Validation of failure to
+treat as defined
+contribution participant
+
+
+Law 6 of 1999
 (a) there was a failure to make an employee in Service a defined
 contribution participant, and to deduct and make contributions in
 accordance with Part III of the Public Service Pensions Law,
@@ -1460,36 +1473,27 @@ referred to in paragraph (a) as though he were a defined benefit
 participant,
 the failure to treat the employee as a defined contribution participant is validated
 and the employee shall lawfully remain a defined benefit participant under the
-Public Service Pensions Law (2000 Revision).
+Public Service Pensions Law (2004 Revision).
+2004 Revision
 C.
 Where, between the 14th April, 1999 and the 4th July, 2000, there has been
 a failure to treat an employee in Service who is entitled to a contracted officer’s
-supplement, as defined in section 26(3) of the Public Service Pensions Law (2000
+supplement, as defined in section 26(3) of the Public Service Pensions Law (2004
 Revision), as a participant contrary to that Law, such failure is validated and the
 employee shall continue in all respects as though he were exempted from the
 coverage of the Plan from the 14th April, 1999.
+Validation of failure to
+include contracted
+officers in the Plan
 D.
 Sections A, B and C shall have effect for the purposes of any proceedings
 begun on or after the 14th April, 1999, whether before or after the 4th July, 2000,
 but shall not affect proceedings begun before the 14th April, 1999.
-Validation of failure to
-transfer
-1999 Revision
-Validation of failure to
-treat as defined
-contribution participant
-
-
-Law 6 of 1999
-2000 Revision
-Validation of failure to
-include contracted
-officers in the Plan
 Effect of sections A, B
 and C  on proceedings
+35
 
-Public Service Pensions Law (2003 Revision)
-36
+Public Service Pensions Law (2004 Revision)
 
 
 
@@ -1533,3 +1537,4 @@ Public Service Pensions Law (2003 Revision)
 
 
 (Price $ 7.20)
+36
