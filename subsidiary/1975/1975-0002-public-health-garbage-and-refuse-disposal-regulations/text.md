@@ -1,25 +1,22 @@
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
-
-1
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 
-THE PUBLIC HEALTH LAW (6 of 1981)
+THE PUBLIC HEALTH LAW
+
+(1996 Revision)
 
 THE PUBLIC HEALTH (GARBAGE AND REFUSE DISPOSAL)
 REGULATIONS
 
-(1995 Revision)
-
-
+(1998 Revision)
 
 Revised under the authority of the Law Revision Law (19 of 1975).
-
 
 The Garbage and Refuse Disposal Regulations, 1975 (sic) made the 31st
 December, 1974.
 
-
-Consolidated with the-
+Consolidated with Law 4 of 1997 (part) enacted the 24th March, 1997, and with
+the-
 Public Health (Garbage and Refuse Disposal) (Amendment) Regulations, 1981
 made the 17th November, 1981
 Public Health (Garbage and Refuse Disposal) (Amendment) Regulations, 1984
@@ -37,25 +34,22 @@ October, 1994
 Garbage and Refuse Disposal (Amendment) (No. 2) Regulations, 1994 made the
 20th December, 1994
 
+Consolidated and revised this 6th day of January, 1998.
 
+Note (not forming part of the Regulations): This revision replaces the 1996
+Revision which should now be discarded.
 
-
-Consolidated and revised this 8th day of August, 1995.
-
-
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 2
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 3
-PUBLIC HEALTH LAW (6 of 1981)
-
 PUBLIC HEALTH (GARBAGE AND REFUSE DISPOSAL)
 REGULATIONS
 
-(1995 Revision)
+(1998 Revision)
 
 ARRANGEMENT OF REGULATIONS
 
@@ -79,27 +73,26 @@ Dead animals
 9.
 Large containers
 10. Fees
+11. Waiver of fees: Cayman Brac, Little Cayman
 
 Schedule: Fees for Garbage and Refuse Disposal Collection
 
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 4
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 5
-PUBLIC HEALTH LAW (6 of 1981)
-
 PUBLIC HEALTH (GARBAGE AND REFUSE DISPOSAL)
 REGULATIONS
 
-(1995 Revision)
+(1998 Revision)
 
 1.
 These Regulations may be cited as the Public Health (Garbage and Refuse
-Disposal) Regulations (1995 Revision).
+Disposal) Regulations (1998 Revision).
 2.
 In these Regulations-
 “construction waste material” includes waste building material from the
@@ -108,12 +101,10 @@ such as lumber, concrete, steel, roofing, etc.;
 “Department” means the Environmental Health Department;
 “garbage” includes waste food, vegetables, fruits, meats and other putrescible
 matter;
-“Law” means the Public Health Law, 1981;
-“refuse” includes waste paper, bottles, cans, boxes, yard clippings and trash;
-“Schedule” means Schedule to these Regulations;
-“section” means a section of the Law; and
-“service area” means an area designated by the Department, subject to the
-approval of the Member, to be provided with a garbage and refuse collection
+ “refuse” includes waste paper, bottles, cans, boxes, yard clippings and trash;
+“Schedule” means Schedule to these Regulations; and
+ “service area” means an area designated by the Department, subject to the
+approval of the Minister, to be provided with a garbage and refuse collection
 service.
 3.
 All occupiers of premises in service areas shall-
@@ -127,20 +118,19 @@ Provided that, for commercial establishments and residences
 having small volumes of garbage and refuse, plastic bags with
 openings securely tied, with wet garbage wrapped in several
 thickness of paper, may be used in lieu of containers.
-Citation
-Definitions
-Law 6 of 1981
-Duties of occupiers of
-premises
-
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
-
-6
 (c) place the containers or bags for collection in front or at the side of
 premises on streets abutting the premises or in such other place as
 may be approved by the Department;
 (d) remove containers from streets after collection;
 (e) so place containers as not to obstruct traffic; and
+Citation
+Definitions
+Duties of occupiers of
+premises
+
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
+
+6
 (f)
 refrain from dumping any garbage or refuse on any property
 belonging to another or on or within the vicinity of any public
@@ -175,20 +165,21 @@ It shall be the responsibility of contractors to remove and dispose of all
 construction waste material resulting from new construction or other works on or
 at any premises, and such waste construction material will be accepted at the
 landfill.
+8.
+Dead animals not slaughtered for consumption shall be disposed of by burial
+at a depth of not less than two feet of earth or as directed by a public health
+inspector.
 Disposal of garbage
 Collection service
 Designation of garbage
 vehicles
 Removal of construction
 waste
+Dead animals
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 7
-8.
-Dead animals not slaughtered for consumption shall be disposed of by burial
-at a depth of not less than two feet of earth or as directed by a public health
-inspector.
 9.
 Large containers specially approved by the Department shall be placed and
 serviced by the Department, and access to these containers shall be kept clear at
@@ -221,20 +212,24 @@ refuse disposal collection that would, apart from this subregulation, be due and
 payable by the occupier of premises at which that collection is carried out.
 (7) The amounts by which any fee may be abated under subregulation (6)
 shall be determined by the Financial Secretary having regard to-
-Dead animals
-Large containers
-Fees
-
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
-
-8
 (a) the costs of operating the recycling scheme and any revenue or
 other financial benefit derived by the Department from the
 recycling scheme; and
+Large containers
+Fees
+
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
+
+8
 (b) the extent to which the occupier who is liable to pay the fee to be
 abated has complied with the conditions of the recycling scheme.
+11. The Governor in Council may, from time to time, waive or reduce any or all
+of the fees specified in paragraphs 1, 2 and 3 of the Schedule in relation to any
+person or group of persons in Cayman Brac or Little Cayman.
+Waiver of fees: Cayman
+Brac, Little Cayman
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 9
 SCHEDULE
@@ -250,139 +245,139 @@ Provided that the Financial Secretary may, in his discretion, waive this fee in
 whole or in part, whether prospectively or retrospectively, if he is satisfied that
 (having regard to the financial circumstances of the person liable under these
 Regulations for payment of the fee) it is equitable for him to do so.
-(2) Condominium units                                                   $ 150
+(2) Condominium units                                                   $ 180
 
 (3) Hotels with-
 1 to 19 bedrooms
-$ 800
+$ 960
 20 to 39 bedrooms
-$ 1,600
+$ 1,920
 40 to 60 bedrooms
-$ 2,500
-61 to 100 bedrooms
 $ 3,000
+61 to 100 bedrooms
+$ 3,600
 101 to 150 bedrooms
-$ 4,000
+$ 4,800
 over 150 bedrooms
-$ 5,500
+$ 6,600
 
-(4) Lodging houses (other than hotels)                           $ 225
+(4) Lodging houses (other than hotels)                           $ 270
 
-(5) Restaurants (without bars) capable of seating-
-1 to 15 persons
-$ 250
-16 to 30 persons
-$ 500
-31 to 50 persons
-$ 600
-51 to 75 persons
-$ 800
-over 75 persons
-$ 1,000
-
-(6) Restaurants (with bars) capable of seating-
-1 to 15 persons
+(5) Restaurants (without bars)-
+with 1 to 15 seats
 $ 300
-16 to 30 persons
+with 16 to 30 seats
 $ 600
-31 to 50 persons
-$ 800
-51 to 75 persons
-$ 1,000
-over 75 persons
+with 31 to 50 seats
+$ 720
+with 51 to 75 seats
+$ 960
+with over 75 seats
 $ 1,200
 
-(7) Bars (without restaurants)                                          $ 800
+(6) Restaurants (with bars)-
+with 1 to 15 seats
+$ 360
+with 16 to 30 seats
+$ 720
+with 31 to 50 seats
+$ 960
+with 51 to 75 seats
+$ 1,200
+with over 75 seats
+$ 1,440
+
+(7) Bars (without restaurants)                                          $ 960
 
 
 2.
 Business Premises
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 10
 
-(1) Offices                                                                       $ 200
+(1) Offices                                                                       $ 240
 
 (2) Other than offices-
 (a) small (less than 1/4 cubic yard of garbage
 and refuse per week)
-$ 200
+$ 240
 (b) medium (1/4 to 1 cubic yard of garbage
 and refuse per week)
-$ 800
+$ 960
 (c) large (more than 1 cubic yard of garbage
 and refuse per week)
-$ 1,600
+$ 1,920
 
 3.
 Containers
 
 (1) Fees for the use of a rear loader, front loader or skiff-
 2 cubic yard
-$ 350
+$ 420
 4 cubic yard
-$ 700
+$ 840
 6 cubic yard
-$ 1,000
-8 cubic yard
 $ 1,200
+8 cubic yard
+$ 1,440
 
 (2) Emptying of containers-
 Daily
-$ 1,800
+$ 2,160
 3 days per week
-$ 900
+$ 1,080
 2 days per week
-$ 750
+$ 900
 1 day per week
-$ 300
+$ 360
 
 (3) Fees for the use of a roll-off/roll-on-
-Con. stationary - 28 cubic yards
-$ 4,200
+Container stationary - 28 cubic yards
+$ 5,040
 Open top - 20 cubic yards
-$ 3,000
+$ 3,600
 
 (4) Emptying of containers-
 Daily
-$ 6,846
+$ 8,220
 3 days per week
-$ 3,432
+$ 4,120
 2 days per week
-$ 2,300
+$ 2,760
 1 day per week
-$ 1,200
+$ 1,440
 
 4.
 Removal Of Derelict Vehicles
 
 Central George Town
-$ 50
+Free
 West Bay to George Town
-$ 50
+Free
 George Town to Bodden Town
-$ 50
+Free
 Districts east of Bodden Town
-$ 60
+Free
 5.
 Removal Of Animal Carcasses
 
 
-Public Health (Garbage and Refuse Disposal) Regulations (1995 Revision)
+Public Health (Garbage and Refuse Disposal) Regulations (1998 Revision)
 
 11
 (1) Large carcass-
 George Town
-$ 50
+Free
 West Bay
-$ 50
+Free
 Bodden Town
-$ 50
+Free
 Districts east of Bodden Town
-$ 60
+Free
 
-(2) Small carcass (dog, cat, etc.)                                     $ 25
+(2) Small carcass (dog, cat, etc.)                                     Free
 
 6.
 Portable Toilets
@@ -405,20 +400,20 @@ The fee for a hotel, restaurant, lodging house, and business premises other
 than offices, shall be paid by-
 (a) the person licensed under the Tourism Law (1995 Revision) or
 taking an annual licence in respect thereof under the Trade and
-Business Licensing Law (1995 Revision) (as the case may be); or
+Business Licensing Law (1996 Revision) (as the case may be); or
 (b) if there is no such person, then by the person having the control or
 management thereof.
 4.
 The fee for a bar shall be paid by the person who is the licensee thereof
-under the Liquor Licensing Law, 1985.
+under the Liquor Licensing Law (1996 Revision).
 
 Publication in consolidated and revised form authorised by the Governor in
-Council this 8th day of August, 1995.
+Council this 6th day of January, 1998.
 
-
-Mona N. Banks-Jackson
+Carmena H. Parsons
 Clerk of Executive Council
+
 1995 Revision
 1995 Revision
-1995 Revision
-8 of 1985
+1996 Revision
+1996 Revision
