@@ -1,7 +1,4 @@
-Property (Miscellaneous Provisions) Law (1999 Revision)
-
-
-1
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
 
 
@@ -9,16 +6,20 @@ Property (Miscellaneous Provisions) Law (1999 Revision)
 
 
 
-THE PROPERTY (MISCELLANEOUS PROVISIONS) LAW (7 of 1994)
+PROPERTY (MISCELLANEOUS PROVISIONS) LAW
 
-(1999 Revision)
-
-
+(2001 Revision)
 
 
 
 
-Revised under the authority of the Law Revision Law (19 of 1975).
+
+
+Revised under the authority of the Law Revision Law (1999 Revision).
+
+
+
+Law 7 of 1994 consolidated with Law 7 of 2000 (part).
 
 
 
@@ -27,35 +28,29 @@ Revised under the authority of the Law Revision Law (19 of 1975).
 
 
 Originally enacted-
-
-Law 7 of 1994-23rd September, 1994.
-
-
+Law 7 of 1994-23rd September, 1994
+Law 7 of 2000- 20th July, 2000.
 
 
 
 
 
 
+Consolidated and revised this 31st day of October, 2000.
 
+Note (not forming part of the Law): This revision replaces the 1999 Revision
+which should now be discarded.
 
-
-
-
-Revised this 5th day of January, 1999.
-
-Property (Miscellaneous Provisions) Law (1999 Revision)
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
 
 2
 
-Property (Miscellaneous Provisions) Law (1999 Revision)
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
-
-3
 PROPERTY (MISCELLANEOUS PROVISIONS) LAW
 
-(1999 Revision)
+(2001 Revision)
 
 ARRANGEMENT OF SECTIONS
 
@@ -80,26 +75,29 @@ under seal
 9.
 Application
 
-Property (Miscellaneous Provisions) Law (1999 Revision)
+3
+
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
 
 4
 
-Property (Miscellaneous Provisions) Law (1999 Revision)
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
-
-5
 PROPERTY (MISCELLANEOUS PROVISIONS) LAW
 
-(1999 Revision)
+(2001 Revision)
 
 1.
 This Law may be cited as the Property (Miscellaneous Provisions) Law
-(1999 Revision).
+(2001 Revision).
+Short title
 2.
 (1) A debt or thing in action may be the subject of a fixed or floating
 charge (and is not thereby extinguished, released or merged) notwithstanding that
 the chargee is the obligor.
+Charges over debts and
+other obligations
 (2) If, and for so long as, a mortgage, legal or equitable, of a debt or thing
 in action cannot take effect as such by reason that the intended mortgagee is the
 obligor, it takes effect as a charge.
@@ -108,17 +106,23 @@ A trust may be validly created of an existing debt notwithstanding that the
 debtor is the trustee of the trust, and the effect of so doing is that he has an
 equitable obligation to the beneficiaries on the same terms as the debt to make
 payment to the trust fund.
+Trusts over debts
 4.
 There is hereby abolished as respects dispositions made after 23rd
 November, 1994, any rule of law that a disposition in favour of illegitimate issue
 not in being when the disposition takes effect is void as contrary to public policy.
+Dispositions in favour of
+illegitimate issue not
+void
 5.
-(1) Subject to subsection (2), any absolute assignment by writing under
-the hand of the assignor (not purporting to be by way of charge only) of any debt
-or thing in action, of which express notice in writing has been given to the person
+(1) Subject to subsection (2), any absolute assignment by writing under the
+hand of the assignor (not purporting to be by way of charge only) of any debt or
+thing in action, of which express notice in writing has been given to the person
 from whom the assignor would have been entitled to claim such debt or thing in
 action, is effectual in law (subject to equities having priority over the right of the
 assignee) to pass and transfer from the date of such notice-
+Legal assignments of
+things in action.
 (a) the legal right to such debt or thing in action;
 (b) all legal and other remedies for the same; and
 (c) the power to give a good discharge for the same without the
@@ -130,30 +134,28 @@ claiming under him; or
 in action, he may, if he thinks fit, either call upon the person
 making claim thereto to interplead concerning the same, or pay
 the debt or other thing in action into court under the Trusts Law
-Short title
-Charges over debts and
-other obligations
-Trusts over debts
-Dispositions in favour of
-illegitimate issue not
-void
-Legal assignments of
-things in action.
 
-Property (Miscellaneous Provisions) Law (1999 Revision)
+5
 
+Property (Miscellaneous Provisions) Law (2001 Revision)
 
-6
-(1998 Revision) or any statutory modification or successor
+(2001 Revision) or any statutory modification or successor
 thereto.
+2001 Revision
+Things in action
+represented by bearer
+instruments
+2001 Revision
 6.
 Except as provided by any other law, a legal or equitable thing in action,
 other than shares in an ordinary company incorporated under the Companies Law
-(1998 Revision) or interests in land in the Islands, is capable of being evidenced
+(2001 Revision) or interests in land in the Islands, is capable of being evidenced
 or represented by a bearer instrument such that a disposition thereof may, subject
 to the terms of the instrument, be effected by delivery of the instrument; but
 unless so provided by the terms of the instrument the disponer is not relieved of
 any obligation or liability thereunder.
+Bodies corporate
+holding as joint tenants
 7.
 (1) A body corporate shall be capable of acquiring and holding any real or
 personal property in joint tenancy in the same manner as if it were an individual;
@@ -170,54 +172,71 @@ dissolution, the property shall devolve on the other joint tenant.
 (1) Subject to subsection (5), an instrument is validly executed by an
 individual as a deed or an instrument under seal if it satisfies the requirements of
 this section.
-(2) A deed or instrument under seal satisfies the requirements of this
-section if -
-(a) it is signed in accordance with subsection (3); and
-(b) it is either -
-(i)sealed; or
-(ii)expressed to be, or is expressed to be executed as, or otherwise
-makes clear on its face it is intended to be, a deed.
-(3) For the purpose of this section, a deed or instrument is signed if it is
-signed -
-(a) by the individual in the presence of a witness who attests his
-signature; or
-1998 Revision
- Things in action
-represented by bearer
-instruments
-1998 Revision
-Bodies corporate
-holding as joint tenants
 Deeds and certain other
 instruments no longer
 required to be executed
 under seal
+(2) A deed or instrument under seal satisfies the requirements of this
+section if -
+(a) it is signed in accordance with subsection (3); and
+(b) it is either -
 
-Property (Miscellaneous Provisions) Law (1999 Revision)
+(i) sealed; or
 
-
-7
+(ii) expressed to be, or is expressed to be executed as, or
+otherwise makes clear on its face it is intended to be, a deed.
+(3) For the purpose of this section, a deed or instrument is signed if it is
+signed -
+(a) by the individual in the presence of a witness who attests his
+signature; or
 (b) at the direction of the individual and in his presence and the
 presence of two witnesses who each attest the signature of the
 individual.
-(4) In subsections (2) and (3)(a)-
-“sign” in relation to the instrument, includes an individual making his mark on
-the instrument, and “signature” is to be construed accordingly.
-(5) The provisions of subsections (1) to (4) are, without prejudice to the
-validity of any instrument under seal, validly executed as such, whether before or
+
+6
+
+Property (Miscellaneous Provisions) Law (2001 Revision)
+
+(4) In this section-
+(a) a deed or instrument under seal may take the form of an
+electronic record within the definition of that expression
+contained in section 2 of the Electronic Transactions Law, 2000;
+and
+Law 7 of 2000
+(b) “sign” in relation to a deed or instrument under seal-
+
+(i) where the deed or instrument is written on a tangible
+medium, includes an individual making his mark on the
+deed or instrument, and “signature” is to be construed
+accordingly; and
+
+(ii) where the deed or instrument is in the form of an electronic
+record, “signature” means an electronic signature as
+provided by section 19 of the Electronic Transactions Law,
+2000, and “sign” shall be construed accordingly.
+(5) The provisions of subsections (1) to (4) are without prejudice to the
+validity of any instrument under seal validly executed as such whether before or
 after 23rd November, 1994, as the case may be.
 9.
 Except where expressly provided to the contrary herein, this Law applies to
 any charge, mortgage, trust, assignment, bearer instrument or joint tenancy
 created, given or executed or purportedly created, given or executed before or
 after 23rd November, 1994 and no such charge, mortgage, trust, assignment,
-bearer instrument or joint tenancy shall be invalid by reason only of the fact that
-it was created or purportedly created, given or executed or purportedly created,
+bearer instrument or joint tenancy shall be invalid by reason only of the fact that it
+was created or purportedly created, given or executed or purportedly created,
 given or executed prior to 23rd November, 1994.
-Publication in revised form authorised by the Governor in Council this 5th day of
-January, 1999.
-
-
-Carmena H. Parsons
-Clerk of Executive Council
 Application
+
+
+
+
+
+
+Publication in consolidated and revised form authorised by the Governor in
+Council this 31st day of October, 2000.
+
+Carmena Watler
+Clerk of Executive Council
+
+
+7
