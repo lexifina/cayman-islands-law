@@ -1,9948 +1,2788 @@
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
+Building Code Regulations (2006 Revision)
 
-
-
-.8
-9
-9
-1 ,ts
-u
-g
-u
-A
- ht7
-1 f
-o 7
-1 .o
-N
- ette
-z
-a
-G
- hti
-w
- d
-e
-h
-silb
-u
-p 4.o
-N
- tn
-e
-m
-elp
-p
-u
-S
+DEVELOPMENT AND PLANNING LAW
+(2005 Revision)
+BUILDING CODE REGULATIONS
+(2006 Revision)
 
 
 
 
+Revised under the authority of the Law Revision Law (1999 Revision).
 
 
 
-W
-A
-L
-
-G
-N
-I
-N
-N
-A
-L
-P
-
-D
-N
-A
-
-T
-N
-E
-M
-P
-O
-L
-E
-V
-E
-D
-
-E
-H
-T
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-S
-N
-O
-I
-T
-A
-L
-U
-G
-E
-R
-
-E
-D
-O
-C
-
-G
-N
-I
-D
-L
-I
-U
-B
-
-E
-H
-T
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
+The Building Code Regulations, 1995 made the 11th August, 1995.
 
 
 
+Consolidated with the -
+
+Building Code (Amendment) Regulations, 1996 made the 13th August, 1996
+Building Code (Amendment) Regulations, 2002 made the 5th July, 2002
+Building Code (Amendment) Regulations, 2005 made the 22nd March, 2005.
+
+
+Consolidated and revised this 30th day of May, 2006.
 
 
 
+Note ( not forming part of the Law):  This revision replaces the 2003 Revision
+which should now be discarded.
 
-.)
+Building Code Regulations (2006 Revision)
+2
+
+Building Code Regulations (2006 Revision)
+BUILDING CODE REGULATIONS
+(2006 Revision)
+ARRANGEMENT OF REGULATIONS
+
+1.
+Citation
+2.
+Definitions
+3.
+Application of Standard Building Code and other related Codes
+4.
+Electrical
+5.
+Regulations not to apply to certain buildings
+6.
+The Register
+7.
+Amendment, etc., of standards
+8.
+Identification of standards and references thereto in Code
+9.
+Evidence of Register
+10. General penalty
+11. Penalty for wilful obstruction
+12. Stop notices
+13. Offending works
+14. Right of entry
+15. Immunity
+
+Schedule
+3
+
+Building Code Regulations (2006 Revision)
+4
+
+Building Code Regulations (2006 Revision)
+BUILDING CODE REGULATIONS
+(2006 Revision)
+1.
+These regulations may be cited as the Building Code Regulations (2006
+Revision).
+Citation
+2.
+In these regulations-
+Definitions
+“Authority” means the Central Planning Authority; and
+“Director” means the Director of Planning and anyone to whom he has delegated
+all or any part of his authority, either conditionally or absolutely, under these
+regulations;
+3.
+To the extent that they are consistent with the Law and with the other laws
+of the Islands and subject to the exceptions, adaptation and modifications set out
+in the Schedule, the provisions of the following Codes, as adopted and revised by
+the Southern Building Code Congress International Inc. of Birmingham in the
+State of Alabama in the United States of America, shall apply as part of the law
+of the Islands in relation to the matters and things specified in the case of each -
+Application of Standard
+Building Code and other
+related Codes
+(a) the 1999 Edition of the Standard Building Code, as adopted by
+the
+Southern
+Building Code Congress International of
+Birmingham in the State of Alabama in the United States of
+America (hereinafter called the Standard Building Code), in
+relation to the use, occupancy, design and construction of
+buildings and the provision of plant, machinery, apparatus and
+other fittings in or in connection with buildings;
+(b) the 1997 Edition of the Standard Plumbing Code, as adopted by
+the
+Southern
+Building Code Congress International of
+Birmingham in the State of Alabama in the United States of
+America (hereinafter in this Code referred to as the Standard
+Plumbing Code), in relation to every plumbing installation,
+including the alteration, repairing or replacement thereof, and to
+plumbing
+equipment,
+appliances,
+fixtures,
+fittings
+and
+appurtenances;
+(c) the 1999 Edition of the Standard Mechanical Code, as adopted by
+the
+Southern
+Building Code Congress International of
+Birmingham in the State of Alabama in the United States of
+America (hereinafter in this Code referred to as the Standard
+Mechanical Code), in relation to the installation of mechanical
+systems including the alteration, repair and replacement thereof
+and to appliances, fixtures, fittings and appurtenances, including
 5
+
+Building Code Regulations (2006 Revision)
+ventilation, heating, cooling, air conditioning and refrigeration
+systems, incinerators and other energy related systems; and
+(d) the 1999 Edition of the Standard Gas Code, as adopted by the
+Southern Building Code Congress International of Birmingham
+in the State of Alabama in the United States of America
+(hereinafter in this Code referred to as the Standard Gas Code), in
+relation to the installation, operation, alteration, repairing and
+replacement of gas piping, gas appliances and related accessories.
+4.
+The Electricity Law (2005 Revision) and, to the extent that it is consistent
+with such law, this Code shall apply to the installation of electrical systems, and
+to the alteration, and replacement thereof, and to electrical fixtures, fittings and
+appurtenances thereto.
+Electrical
+2005 Revision
+5.
+(1) All single Family Residences shall be constructed to meet the
+structural requirements of the Standards for Hurricane Resistant Construction
+SSTD 10-99.
+Regulations not to apply
+to certain buildings
+
+(2) All other aspects of construction shall comply with the Code.
+6.
+(1) The Director of Planning shall keep a Register (hereinafter in this
+Code referred to as the Register) in the principal office of the Planning
+Department.
+The Register
+
+(2) The Register shall be open to public inspection during regular office
+hours on any normal business day.
+
+(3) The Register shall be divided into three Parts-
+Part I - Applicable Code Provisions;
+Part II - Applicable Standards; and
+Part III - Fire Prevention Code.
+
+(4) The Director shall enter in the Register-
+(a) in Part I, a copy, authenticated by the signature of the Governor,
+of-
+
+(i) the Standard Building Code;
+
+(ii) the Standard Gas Code;
+
+(iii) the Standard Mechanical Code; and
+
+(iv) the Standard Plumbing Code;
+(b) in Part II, a copy of each of the several documents (in this Code
+called “the referenced standards”) referred to in Chapter 35 of the
+Standard Building Code; and
+(c) in Part III, a copy, authenticated by the signature of the Governor,
+of the Eighth (1994) Edition of the Standard Fire Prevention
+6
+
+Building Code Regulations (2006 Revision)
+Code based on the former American Insurance Association
+National Fire Prevention Code first adopted in 1974 by the Board
+of Trustees of the Southern Building Code Congress International
+in Birmingham in the State of Alabama in the United States of
+America.
+7.
+When the Southern Building Code Congress International Inc. amends any
+of the referenced standards entered in Part III of the Register the Governor may,
+by Order, make a like amendment (with or without any other amendments
+specified in the Order) in the relevant Code in such Register, and the Director of
+Planning shall amend the Register accordingly. Any such amendment, unless the
+Governor otherwise directs in the relevant Order, shall take effect from the time
+of its being entered in the Register.
+Amendment, etc. of
+standards
+8.
+(1) The Director of Planning shall identify each of the documents in Part II
+of the Second Schedule by marking on it the letters and numbers set out it in the
+first column of that Schedule.
+Identification of
+standards and references
+thereto in Code
+
+(2) Whenever a reference is made in this Code to a group of letters and
+numbers identifying a document in Part II of the Second Schedule, such reference
+shall be deemed a reference to the respective document, as recorded in the
+Register at the relevant time and a reference in this Code to a Part, paragraph,
+section or other division of that document shall be construed accordingly.
+9.
+The Codes and every document entered in the Register under this Code and
+every duplicate thereof, or extract therefrom certified under the hand of the
+Director of Planning shall respectively, be good evidence of contents of such
+Code document or extract, as the case may be.
+Evidence of Register
+10. Whoever contravenes these regulations is guilty of an offence and liable on
+summary conviction to a fine of five thousand dollars.
+General penalty
+11. Any person who wilfully obstructs a person acting in the execution of these
+regulations or of an order made or issued under these regulations is guilty of an
+offence and liable on summary conviction to a fine of five thousand dollars.
+Penalty for wilful
+obstruction
+12. (1) Upon notice from the Authority, any work on a building to which these
+regulations apply that is being done contrary to these regulations or in a
+dangerous or unsafe manner shall immediately cease.
+Stop notices
+
+(2) Any notice given under subregulation (1) or regulation 13 shall be in
+writing and shall be given to the owner of the property, to his agent or to the
+person doing the work and shall state the conditions under which work may be
+resumed:
 7
+
+Building Code Regulations (2006 Revision)
+Provided that, where an emergency exists, the Authority shall not be
+required to give written notice prior to stopping the work.
+13. (1) If any work to which these regulations are applicable contravenes any
+of these regulations, the Authority, without prejudice to its right to take
+proceedings under any other regulation in respect of the contravention, may, by
+notice, require the owner -
+Offending works
+(a) to pull down or remove the work; or
+(b) if he so elects, to effect such alterations in it as may be necessary
+to make it comply with these regulations.
+
+(2) If a person to whom a notice has been given under subregulation (1)
+fails to comply with the notice before the expiration of twenty-eight days or such
+longer period as the Summary Court may, on his application, allow, the Authority
+may -
+(a) pull down or remove the work in question; or
+(b) effect such attention in it as they deem necessary, and may
+recover from him the expenses reasonably incurred by them in
+doing so.
+14. (1) Any person duly authorised by the Authority may, at any reasonable
+time, after having given reasonable notice to the owner of his intention so to do,
+enter any land or building for the purposes of-
+Right of entry
+(a) making any inspection in accordance with these regulations;
+(b) ascertaining whether or not there has been a breach of these
+regulations;
+(c) preventing any infringement of these regulations; or
+(d) carrying out any other powers or duties vested in him under these
+regulations requiring such entry.
+
+(2) Any such entry may be made at any time if the Authority has
+reasonable cause to believe that an immediate danger exists.
+15. Neither the Governor, any member of Cabinet, the Authority nor the
+Director shall be liable in damages for anything done or omitted in the discharge
+or purported discharge of their respective functions and these regulations, unless
+it is shown that the act or omission was in bad faith.
+Immunity
+
+
+
+8
+
+Building Code Regulations (2006 Revision)
+FIRST SCHEDULE
+(Regulation 3)
+(Division 1)
+
+Provision of the Southern Building
+Code affected
+Exceptions, adaptations and
+modifications
+
+
+CHAPTER 1
+
+
+
+Section 101.2
+Amend section 101.2 by deleting the
+word “Standard and substitute the
+words Cayman Islands”
+Sections 101.4.2 to 101.4.7 inclusive
+Delete
+
+
+Section 102
+Delete
+
+
+Sections 103.2 to 103.3 (inclusive
+Delete
+
+
+Section 103.5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Repeal section 103.5 and substitute the
+following -
+“Section 103.5 Conditions. Structures
+or existing equipment that are or
+hereafter become unsafe, insanitary or
+deficient because of inadequate means
+of egress facilities, inadequate light and
+ventilation, or which constitute a fire
+hazard, or are otherwise dangerous to
+human life or the public welfare, or
+that
+involve
+illegal
+or
+improper
+occupancy or inadequate maintenance,
+shall be deemed an unsafe condition.
+Unsafe structures shall be taken down
+and removed or made safe, as the
+building official deems necessary and
+as provided for in this section. A
+vacant structure that is not secured
+against entry shall be deemed unsafe.
+
+103.5a Record. The building official
 9
-1 f
-o 9
-1
-(
-w
-a
-L
- n
-oisiv
-e
-R
 
-w
-a
-L
- e
-ht f
-o ytir
-o
-htu
-a e
-ht re
-d
-n
-u d
-e
-siv
-e
-R
+Building Code Regulations (2006 Revision)
 
 
 
 
 
 
-u
-B
- e
-h
-T
-.5
-9
-9
-1 ,ts
-u
-g
-u
-A
- ht1
-1 e
-ht e
-d
-a
-m
- 5
-9
-9
-1 ,s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidli
 
 
 
 
 
 
- e
-ht e
-d
-a
-m
- 6
-9
-9
-1 ,s
-n
-oitalu
-g
-e
-R
- )tn
-e
-m
-d
-n
-e
-m
-A
-( e
-d
-o
-C
- g
-nidliu
-B
- e
-ht hti
-w
- d
-eta
-dilo
-s
-n
-o
-C
-.6
-9
-9
-1 ,ts
-u
-g
-u
-A
- ht3
-1
 
 
 
 
 
 
-.8
-9
-9
-1 ,ylu
-J f
-o y
-a
-d ht7 siht d
-e
-siv
-er d
-n
-a d
-eta
-dilo
-s
-n
-o
-C
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
 
 
 
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
 
 
-S
-N
-O
-I
-T
-A
-L
-U
-G
-E
-R
-
-E
-D
-O
-C
-
-G
-N
-I
-D
-L
-I
-U
-B
 
 
-isiv
-e
-R
- 8
-9
-9
-1
-(
-)
-n
-o
 
 
-S
-N
-O
-I
-T
-A
-L
-U
-G
-E
-R
-
-F
-O
-
-T
-N
-E
-M
-E
-G
-N
-A
-R
-R
-A
 
 
-.1
-n
-oitati
-C
 
-.2
-s
-n
-oitinife
-D
 
-.3
-s
-e
-d
-o
-C
- d
-etaler re
-hto d
-n
-a e
-d
-o
-C
- g
-nidliu
-B
- d
-ra
-d
-n
+
+
+
+
+2005 Revision
+shall cause a report to be filed on an
+unsafe condition. The report shall state
+the occupancy of the structure and the
+nature of the unsafe condition.
+
+103.5b Notice. If an unsafe condition
+is found, the building official shall
+serve on the owner, agent or person in
+control of the structure, a written notice
+that describes the condition deemed
+unsafe and specifies the required
+repairs or improvements to be made to
+abate the unsafe condition, or that
+requires the unsafe structure to be
+demolished within a stipulated time.
+Such notice shall require the person
+thus notified to declare immediately to
+the building official acceptance or
+rejection of the terms of the notice.
+
+103.5c Method of service. Such notice
+shall be deemed properly served if a
+copy thereof is -
+(a) delivered to the owner
+personally;
+(b) sent by certified or
+registered
+mail
+addressed to the owner
 at
-S
- f
-o n
-oita
-cilp
-p
-A
-
-.4
-la
-cirtc
-el
-E
-
-.5
-s
-g
-nidliu
-b niatre
-c ot ylp
-p
-a ot to
-n s
-n
-oitalu
-g
-e
-R
-
-.6
-retsig
-e
-R
- e
-h
-T
-
-.7
-s
-d
-ra
-d
-n
-ats f
-o ,.cte ,tn
-e
-m
-d
-n
-e
-m
-A
-
-.8
-o n
-oita
-cifitn
-e
-d
-I
-e
-d
-o
-C
- ni otere
-ht s
-e
-n
-erefer d
-n
-a s
-d
-ra
-d
-n
-ats f
-
-.9
-retsig
-e
-R
- f
-o e
-n
-e
-div
-E
-
-.0
-1
-ytla
-n
-e
-p lare
-n
-e
-G
-
-.1
-1
-n
-oitc
-u
-rts
-b
-o lu
-fli
-w
- r
-o
-f ytla
-n
-e
-P
-
-.2
-1
-s
-e
-cito
-n p
-ot
-S
-
-.3
-1
-s
-k
-r
-o
-w
- g
-nid
-n
-eff
-O
-
-.4
-1
-y
-rtn
-e f
-o th
-gi
-R
-
-.5
-1
-ytin
-u
-m
-m
-I
-
-
-elu
-d
-e
-h
-S
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-S
-N
-O
-I
-T
-A
-L
-U
-G
-E
-R
-
-E
-D
-O
-C
-
-G
-N
-I
-D
-L
-I
-U
-B
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-.1
- 8
-9
-9
-1
-(
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
- e
-ht s
-a
- d
-etic
- e
-b
- y
-a
-m
- s
-n
-oitalu
-g
-er
- e
-s
-e
-h
-T
-.)
-n
-oisiv
-e
-R
-
-.2
-s
-n
-oitalu
-g
-er e
-s
-e
-ht n
-I
--
-d
-n
-a ;ytir
-o
-htu
-A
- g
-nin
-n
-al
-P
- lartn
-e
-C
- e
-ht s
-n
-a
-e
-m
- ”
-ytir
-o
-htu
-A
-“
-
- d
-eta
-g
-ele
-d
- s
-a
-h
- e
-h
-
-m
-o
-h
-w
- ot e
-n
-o
-y
-n
-a d
-n
-a g
-nin
-n
-al
-P
- f
-o
- r
-otc
-eri
-D
- e
-ht s
-n
-a
-e
-m
- ”r
-otc
-eri
-D
-“
-lla
- e
-s
-e
-ht re
-d
-n
-u
- ,yletulo
-s
-b
-a
- r
-o
- ylla
-n
-oitid
-n
-o
- re
-htie
- ,ytir
-o
-htu
-a
- sih
- f
-o
- tra
-p
- y
-n
-a
- r
-o
-
-;s
-n
-oitalu
-g
-er
-
-.3
- f
-o s
-w
-al re
-hto e
-ht hti
-w
- d
-n
-a
-w
-a
-L
- e
-ht hti
-w
- tn
-etsis
-n
-o
-c era y
-e
-ht ta
-ht tn
-etx
-e e
-ht o
-T
-jb
-u
-s d
-n
-a s
-d
-n
-alsI e
-ht
- ni tu
-o
- te
-s s
-n
-oita
-cifid
-o
-m
- d
-n
-a n
-oitatp
-a
-d
-a ,s
-n
-oitp
-e
-x
-e e
-ht ot tc
-e
- e
-ht y
-b d
-e
-siv
-er d
-n
-a d
-etp
-o
-d
-a s
-a ,s
-e
-d
-o
-C
- g
-ni
-w
-ollo
-f e
-ht f
-o s
-n
-oisiv
-o
-r
-p e
-ht ,elu
-d
-e
-h
-S
- e
-ht
- f
-o etat
-S
- e
-ht ni
-m
-a
-h
-g
-ni
-m
-ri
-B
- f
-o .c
-n
-I la
-n
-oita
-n
-retn
-I ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- s
-etat
-S
- d
-etin
-U
- e
-ht ni a
-m
-a
-b
-al
-A
- e
-ht f
-o
-
-w
-al e
-ht f
-o
- tra
-p
- s
-a
- ylp
-p
-a
- lla
-h
-s ,a
-cire
-m
-A
- f
-o
- h
-a
-e f
-o e
-s
-a
-c e
-ht ni d
-eific
-e
-p
-s s
-g
-niht d
-n
-a sretta
-m
- e
-ht ot n
-oitaler ni s
-d
-n
-alsI
--
-)a(
- y
-b
- d
-etp
-o
-d
-a
- s
-a
- ,e
-d
-o
-C
- g
-nidliu
-B
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o
- n
-oitid
-E
- 4
-9
-9
-1
- e
-ht
- f
-o
- la
-n
-oita
-n
-retn
-I
- ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht
-a
-h
-g
-ni
-m
-ri
-B
- f
-o
- s
-etat
-S
- d
-etin
-U
- e
-ht ni
- a
-m
-a
-b
-al
-A
- f
-o
- etat
-S
- e
-ht
- ni
-
-m
- ni
- ,)e
-d
-o
-C
- g
-nidliu
-B
- d
-ra
-d
-n
-at
-S
- e
-ht
- d
-ella
- retfa
-niere
-h
-(
- a
-cire
-m
-A
- f
-o
- n
-oitc
-u
-rts
-n
-o
- d
-n
-a
- n
-gis
-e
-d
- ,y
-n
-a
-p
-u
-o
- ,e
-s
-u
- e
-ht
- ot
- n
-oitaler
- d
-n
-a
- s
-utara
-p
-p
-a
- ,y
-re
-nih
-a
-m
- ,tn
-alp
- f
-o
- n
-oisiv
-o
-r
-p
- e
-ht d
-n
-a
- s
-g
-nidliu
-b
- ni r
-o ni s
-g
-nittif re
-hto
-;s
-g
-nidliu
-b hti
-w
- n
-oitc
-e
-n
-n
-o
-
-)
-b
-(
-
- y
-b
- d
-etp
-o
-d
-a s
-a ,e
-d
-o
-C
- g
-nib
-m
-ul
-P
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o
- n
-oitid
-E
- 4
-9
-9
-1
- e
-ht
- f
-o
- la
-n
-oita
-n
-retn
-I
- ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht
- f
-o
- s
-etat
-S
- d
-etin
-U
- e
-ht ni
- a
-m
-a
-b
-al
-A
- f
-o
- etat
-S
- e
-ht
- ni
-
-m
-a
-h
-g
-ni
-m
-ri
-B
-ht s
-a
- ot d
-errefer
- e
-d
-o
-C
- siht ni retfa
-niere
-h
-(
- a
-cire
-m
-A
- d
-ra
-d
-n
-at
-S
- e
- ,n
-oitallats
-ni
- g
-nib
-m
-ulp
- y
-re
-v
-e
- ot
- n
-oitaler
- ni
- ,)e
-d
-o
-C
- g
-nib
-m
-ul
-P
- ot d
-n
-a
- ,f
-o
-ere
-ht tn
-e
-m
-e
-alp
-er r
-o
- g
-niria
-p
-er ,n
-oitaretla
- e
-ht g
-nid
-ulc
-ni
- d
-n
-a
- s
-g
-nittif
- ,s
-er
-utxif
- ,s
-e
-n
-ailp
-p
-a
- ,tn
-e
-m
-piu
-q
-e
- g
-nib
-m
-ulp
-;s
-e
-n
-a
-n
-etr
-u
-p
-p
-a
-
-)c(
- la
-cin
-a
-h
-e
-M
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o n
-oitid
-E
- 4
-9
-9
-1 e
-ht
- y
-b d
-etp
-o
-d
-a s
-a ,e
-d
-o
-C
- f
-o
- la
-n
-oita
-n
-retn
-I
- ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht
- f
-o
- s
-etat
-S
- d
-etin
-U
- e
-ht ni
- a
-m
-a
-b
-al
-A
- f
-o
- etat
-S
- e
-ht
- ni
-
-m
-a
-h
-g
-ni
-m
-ri
-B
- d
-ra
-d
-n
-at
-S
- e
-ht s
-a
- ot d
-errefer
- e
-d
-o
-C
- siht ni retfa
-niere
-h
-(
- a
-cire
-m
-A
-a
-cin
-a
-h
-e
-m
- f
-o
- n
-oitallats
-ni e
-ht ot n
-oitaler ni ,)e
-d
-o
-C
- la
-cin
-a
-h
-e
-M
- l
- f
-o
-ere
-ht tn
-e
-m
-e
-alp
-er d
-n
-a
- ria
-p
-er ,n
-oitaretla
- e
-ht g
-nid
-ulc
-ni s
-m
-ets
-y
-s
-n
-oitati
-C
-
-s
-n
-oitinife
-D
-
- d
-ra
-d
-n
-at
-S
- f
-o n
-oita
-cilp
-p
-A
- re
-hto d
-n
-a e
-d
-o
-C
- g
-nidliu
-B
-s
-e
-d
-o
-C
- d
-etaler
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
- g
-nid
-ulc
-ni ,s
-e
-n
-a
-n
-etr
-u
-p
-p
-a
- d
-n
-a
- s
-g
-nittif ,s
-er
-utxif ,s
-e
-n
-ailp
-p
-a
- ot d
-n
-a
- n
-oitare
-girfer
- d
-n
-a
- g
-nin
-oitid
-n
-o
- ria
- ,g
-nilo
-o
- ,g
-nita
-e
-h
- ,n
-oitalitn
-e
-v
- ;s
-m
-ets
-y
-s d
-etaler y
-g
-re
-n
-e re
-hto d
-n
-a sr
-otare
-nic
-ni ,s
-m
-ets
-y
-s
-d
-n
-a
-
-)
-d
-(
-
- e
-ht y
-b
- d
-etp
-o
-d
-a
- s
-a
- ,e
-d
-o
-C
- s
-a
-G
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o
- n
-oitid
-E
- 4
-9
-9
-1
- e
-ht
- ni
-m
-a
-h
-g
-ni
-m
-ri
-B
- f
-o la
-n
-oita
-n
-retn
-I ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- retfa
-niere
-h
-( a
-cire
-m
-A
- f
-o s
-etat
-S
- d
-etin
-U
- e
-ht ni a
-m
-a
-b
-al
-A
- f
-o
- etat
-S
- e
-ht
-ler ni ,)e
-d
-o
-C
- s
-a
-G
- d
-ra
-d
-n
-at
-S
- e
-ht s
-a ot d
-errefer e
-d
-o
-C
- siht ni
- ot n
-oita
- f
-o tn
-e
-m
-e
-alp
-er d
-n
-a g
-niria
-p
-er ,n
-oitaretla ,n
-oitare
-p
-o ,n
-oitallats
-ni e
-ht
- .s
-eir
-o
-ss
-e
-a d
-etaler d
-n
-a s
-e
-n
-ailp
-p
-a s
-a
-g ,g
-nipip s
-a
-g
-
-.4
- tn
-etsis
-n
-o
- si ti ta
-ht tn
-etx
-e
- e
-ht ot ,d
-n
-a
- )
-n
-oisiv
-e
-R
- 7
-9
-9
-1
-(
-w
-a
-L
- yticirtc
-el
-E
- e
-h
-T
-siht ,
-w
-al h
-u
-s hti
-w
- ot d
-n
-a ,s
-m
-ets
-y
-s la
-cirtc
-ele f
-o n
-oitallats
-ni e
-ht ot ylp
-p
-a lla
-h
-s e
-d
-o
-C
-
- d
-n
-a
- s
-g
-nittif
- ,s
-er
-utxif
- la
-cirtc
-ele
- ot d
-n
-a
- ,f
-o
-ere
-ht tn
-e
-m
-e
-alp
-er
- d
-n
-a
- ,n
-oitaretla
- e
-ht
-.otere
-ht s
-e
-n
-a
-n
-etr
-u
-p
-p
-a
-
-.5
- ot ylp
-p
-a to
-n o
-d s
-n
-oitalu
-g
-er e
-s
-e
-h
-T
- a g
-niv
-a
-h e
-s
-u
-o
-h d
-e
-h
-ate
-d yli
-m
-af elg
-nis y
-n
-a
- lli
-w
- e
-s
-e
-h
-T
- .te
-ef
- era
-u
-q
-s
- d
-er
-d
-n
-u
-h
- e
-vif
- d
-n
-a
-s
-u
-o
-ht o
-w
-t n
-a
-ht ss
-el a
-era
- r
-o
-olf
- ss
-o
-r
-g
- lartn
-e
-C
- e
-ht f
-o
- e
-citc
-ar
-p
- tn
-err
-u
- e
-ht hti
-w
- e
-n
-a
-d
-r
-o
-a
- ni hti
-w
- tla
-e
-d
- e
-b
- ot e
-u
-nitn
-o
-.ytir
-o
-htu
-A
- g
-nin
-n
-al
-P
-
-.6
-)
-1
-(
-
- f
-o r
-otc
-eri
-D
- e
-h
-T
- e
-d
-o
-C
- siht ni retfa
-niere
-h
-( retsig
-e
-R
- a p
-e
-e
-k lla
-h
-s g
-nin
-n
-al
-P
- .tn
-e
-m
-tra
-p
-e
-D
- g
-nin
-n
-al
-P
- e
-ht f
-o e
-ciff
-o la
-pic
-nir
-p e
-ht ni )retsig
-e
-R
- e
-ht s
-a ot d
-errefer
-
-)
-2
-(
-
- e
-ciff
-o
- ralu
-g
-er g
-nir
-u
-d
- n
-oitc
-e
-p
-s
-ni cilb
-u
-p
- ot n
-e
-p
-o
- e
-b
- lla
-h
-s retsig
-e
-R
- e
-h
-T
-.y
-a
-d ss
-e
-nis
-u
-b la
-m
-r
-o
-n y
-n
-a n
-o sr
-u
-o
-h
-
-)
-3
-(
-
-R
- e
-h
-T
-stra
-P
- e
-er
-ht otni d
-e
-divid e
-b lla
-h
-s retsig
-e
--
- I tra
-P
--
-;s
-n
-oisiv
-o
-r
-P
- e
-d
-o
-C
- elb
-a
-cilp
-p
-A
-
-
- II tra
-P
--
-d
-n
-a ;s
-d
-ra
-d
-n
-at
-S
- elb
-a
-cilp
-p
-A
-
-
- III tra
-P
--
-.e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- eri
-F
-
-
-)
-4
-(
-
-retsig
-e
-R
- e
-ht ni retn
-e lla
-h
-s r
-otc
-eri
-D
- e
-h
-T
--
-)a(
- e
-ht f
-o
- er
-uta
-n
-gis e
-ht y
-b
- d
-eta
-citn
-e
-htu
-a ,y
-p
-o
-c a ,I tra
-P
- ni
- ,r
-o
-n
-re
-v
-o
-G
-f
-o -
-)i(
-;e
-d
-o
-C
- g
-nidliu
-B
- d
-ra
-d
-n
-at
-S
- e
-ht
-
-)ii(
-;e
-d
-o
-C
- s
-a
-G
- d
-ra
-d
-n
-at
-S
- e
-ht
-
-)iii(
-d
-n
-a ;e
-d
-o
-C
- la
-cin
-a
-h
-e
-M
- d
-ra
-d
-n
-at
-S
- e
-ht
-
-)
-vi(
-;e
-d
-o
-C
- g
-nib
-m
-ul
-P
- d
-ra
-d
-n
-at
-S
- e
-ht
-
-)
-b
-(
-
- e
-d
-o
-C
- siht ni( stn
-e
-m
-u
-o
-d
- lare
-v
-e
-s e
-ht f
-o
- h
-a
-e f
-o
- y
-p
-o
-c a ,II tra
-P
- ni
-efer )”
-s
-d
-ra
-d
-n
-ats d
-e
-n
-erefer e
-ht“ d
-ella
- e
-ht f
-o 5
-3 retp
-a
-h
-C
- ni ot d
-err
-d
-n
-a ;e
-d
-o
-C
- g
-nidliu
-B
- d
-ra
-d
-n
-at
-S
-
-)c(
- ,r
-o
-n
-re
-v
-o
-G
- e
-ht f
-o er
-uta
-n
-gis e
-ht y
-b d
-eta
-citn
-e
-htu
-a ,y
-p
-o
-c a ,III tra
-P
- ni
- e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- eri
-F
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o n
-oitid
-E
- )
-4
-9
-9
-1
-( hth
-gi
-E
- e
-ht f
-o
-la
-cirtc
-el
-E
-
-n
-oisiv
-e
-R
- 7
-9
-9
-1
-
- ylp
-p
-a ot to
-n s
-n
-oitalu
-g
-e
-R
-s
-g
-nidliu
-b niatre
-c ot
-
-retsig
-e
-R
- e
-h
-T
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
- la
-n
-oita
-N
- n
-oitaic
-o
-ss
-A
- e
-n
-ar
-u
-s
-n
-I
- n
-a
-cire
-m
-A
- re
-m
-r
-o
-f
- e
-ht n
-o
- d
-e
-s
-a
-b
- f
-o
- d
-ra
-o
-B
- e
-ht
- y
-b
- 4
-7
-9
-1
- ni
- d
-etp
-o
-d
-a
- tsrif
- e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- eri
-F
- ni la
-n
-oita
-n
-retn
-I ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht f
-o
- s
-e
-ets
-u
-r
-T
- f
-o
- s
-etat
-S
- d
-etin
-U
- e
-ht ni
- a
-m
-a
-b
-al
-A
- f
-o
- etat
-S
- e
-ht
- ni
-
-m
-a
-h
-g
-ni
-m
-ri
-B
- .a
-cire
-m
-A
-
-.7
-e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht n
-e
-h
-W
- y
-n
-a
- s
-d
-n
-e
-m
-a
- .c
-n
-I la
-n
-oita
-n
-retn
-I ss
-er
-g
-n
-o
-C
-
- ,y
-a
-m
- r
-o
-n
-re
-v
-o
-G
- e
-ht retsig
-e
-R
- e
-ht f
-o
- III tra
-P
- ni d
-eretn
-e s
-d
-ra
-d
-n
-ats d
-e
-n
-erefer e
-ht f
-o
- stn
-e
-m
-d
-n
-e
-m
-a
- re
-hto
- y
-n
-a
- tu
-o
-hti
-w
- r
-o
- hti
-w
-(
- tn
-e
-m
-d
-n
-e
-m
-a
- e
-kil
- a
- e
-k
-a
-m
- ,re
-d
-r
-O
- y
-b
-a ,retsig
-e
-R
- h
-u
-s ni e
-d
-o
-C
- tn
-a
-v
-eler e
-ht ni )re
-d
-r
-O
- e
-ht ni d
-eific
-e
-p
-s
- f
-o
- r
-otc
-eri
-D
- e
-ht d
-n
- e
-ht ss
-eln
-u
- ,tn
-e
-m
-d
-n
-e
-m
-a h
-u
-s y
-n
-A
- .ylg
-nid
-r
-o
-a retsig
-e
-R
- e
-ht d
-n
-e
-m
-a lla
-h
-s g
-nin
-n
-al
-P
- f
-o e
-m
-it e
-ht
-m
-o
-rf tc
-effe e
-k
-at lla
-h
-s ,re
-d
-r
-O
- tn
-a
-v
-eler e
-ht ni stc
-erid e
-si
-w
-re
-hto r
-o
-n
-re
-v
-o
-G
-.retsig
-e
-R
- e
-ht ni d
-eretn
-e g
-nie
-b sti
-
-.8
-)
-1
-(
-
- II tra
-P
- ni stn
-e
-m
-u
-o
-d e
-ht f
-o h
-a
-e y
-fitn
-e
-di lla
-h
-s g
-nin
-n
-al
-P
- f
-o r
-otc
-eri
-D
- e
-h
-T
- e
-ht ni ti tu
-o
- te
-s sre
-b
-m
-u
-n
- d
-n
-a srettel e
-ht ti n
-o
- g
-nik
-ra
-m
- y
-b
- elu
-d
-e
-h
-S
- d
-n
-o
-e
-S
- e
-ht f
-o
- .elu
-d
-e
-h
-S
- ta
-ht f
-o n
-m
-ulo
-c tsrif
-
-)
-2
-(
-
-C
- siht ni e
-d
-a
-m
- si e
-n
-erefer a
- re
-v
-e
-n
-e
-h
-W
- d
-n
-a
- srettel f
-o
- p
-u
-o
-r
-g
- a
- ot e
-d
-o
- e
-n
-erefer h
-u
-s ,elu
-d
-e
-h
-S
- d
-n
-o
-e
-S
- e
-ht f
-o II tra
-P
- ni tn
-e
-m
-u
-o
-d a g
-niy
-fitn
-e
-di sre
-b
-m
-u
-n
- e
-ht
- ni
- d
-e
-d
-r
-o
-er
- s
-a
- ,tn
-e
-m
-u
-o
-d
- e
-vitc
-e
-p
-s
-er
- e
-ht
- ot
- e
-n
-erefer
- a
- d
-e
-m
-e
-e
-d
- e
-b
- lla
-h
-s
- ,tra
-P
- a
- ot e
-d
-o
-C
- siht ni e
-n
-erefer a
- d
-n
-a
- e
-m
-it tn
-a
-v
-eler e
-ht ta
- retsig
-e
-R
- ,h
-p
-ar
-g
-ara
-p
-.ylg
-nid
-r
-o
-a d
-e
-u
-rts
-n
-o
-c e
-b lla
-h
-s tn
-e
-m
-u
-o
-d ta
-ht f
-o n
-oisivid re
-hto r
-o n
-oitc
-e
-s
-
-.9
- d
-n
-a e
-d
-o
-C
- siht re
-d
-n
-u
- retsig
-e
-R
- e
-ht ni d
-eretn
-e tn
-e
-m
-u
-o
-d
- y
-re
-v
-e d
-n
-a s
-e
-d
-o
-C
- e
-h
-T
-f
-o
- d
-n
-a
-h
- e
-ht
- re
-d
-n
-u
- d
-eifitre
-
-m
-o
-rfere
-ht
- tc
-artx
-e
- r
-o
- ,f
-o
-ere
-ht
- eta
-cilp
-u
-d
- y
-re
-v
-e
- e
-ht
-
- h
-u
-s
- f
-o
- stn
-etn
-o
- f
-o
- e
-n
-e
-div
-e
- d
-o
-o
-g
- e
-b
- ,yle
-vitc
-e
-p
-s
-er
- lla
-h
-s
- g
-nin
-n
-al
-P
- f
-o
- r
-otc
-eri
-D
-.e
-b y
-a
-m
- e
-s
-a
-c e
-ht s
-a ,tc
-artx
-e r
-o tn
-e
-m
-u
-o
-d e
-d
-o
-C
-
-.0
-1
- n
-o
- elb
-ail d
-n
-a e
-n
-eff
-o
- n
-a f
-o
- ytliu
-g
- si s
-n
-oitalu
-g
-er e
-s
-e
-ht s
-e
-n
-e
-v
-artn
-o
-c re
-v
-e
-o
-h
-W
-f
-o e
-nif a ot n
-oitciv
-n
-o
-c y
-ra
-m
-m
-u
-s
-.srallo
-d d
-n
-a
-s
-u
-o
-ht e
-vif
-
-.1
-1
- e
-s
-e
-ht f
-o
- n
-oitu
-e
-x
-e e
-ht ni g
-nitc
-a n
-o
-sre
-p
- a stc
-u
-rts
-b
-o
- yllu
-fli
-w
- o
-h
-w
- n
-o
-sre
-p
- y
-n
-A
- n
-a f
-o
- ytliu
-g
- si s
-n
-oitalu
-g
-er e
-s
-e
-ht re
-d
-n
-u
- d
-e
-u
-ssi r
-o
- e
-d
-a
-m
- re
-d
-r
-o
- n
-a
- f
-o
- r
-o
- s
-n
-oitalu
-g
-er
-oitciv
-n
-o
-c y
-ra
-m
-m
-u
-s n
-o elb
-ail d
-n
-a e
-n
-eff
-o
-.srallo
-d d
-n
-a
-s
-u
-o
-ht e
-vif f
-o e
-nif a ot n
-
-.2
-1
-)
-1
-(
-
- e
-s
-e
-ht h
-cih
-w
- ot g
-nidliu
-b a n
-o k
-r
-o
-w
- y
-n
-a ,ytir
-o
-htu
-A
- e
-ht
-m
-o
-rf e
-cito
-n n
-o
-p
-U
- s
-u
-o
-re
-g
-n
-a
-d a ni r
-o s
-n
-oitalu
-g
-er e
-s
-e
-ht ot y
-rartn
-o
-c e
-n
-o
-d g
-nie
-b si ta
-ht ylp
-p
-a s
-n
-oitalu
-g
-er
- .e
-s
-a
-e
-c yletaid
-e
-m
-m
-i lla
-h
-s re
-n
-n
-a
-m
- efa
-s
-n
-u r
-o
-
-)
-2
-(
-
- ni e
-b
- lla
-h
-s 3
-1
- n
-oitalu
-g
-er r
-o
- )
-1
-( n
-oitalu
-g
-er
-b
-u
-s re
-d
-n
-u
- n
-e
-vig
- e
-cito
-n
- y
-n
-A
- e
-ht ot r
-o
- tn
-e
-g
-a
- sih
- ot ,ytre
-p
-o
-r
-p
- e
-ht f
-o
- re
-n
-w
-o
- e
-ht ot n
-e
-vig
- e
-b
- lla
-h
-s
- d
-n
-a
- g
-nitir
-w
- e
-b
- y
-a
-m
- k
-r
-o
-w
- h
-cih
-w
- re
-d
-n
-u
- s
-n
-oitid
-n
-o
- e
-ht etats lla
-h
-s d
-n
-a
- k
-r
-o
-w
- e
-ht g
-nio
-d
- n
-o
-sre
-p
-:d
-e
-m
-u
-s
-er
-
- f
-o .cte ,tn
-e
-m
-d
-n
-e
-m
-A
-s
-d
-ra
-d
-n
-ats
-
- f
-o n
-oita
-cifitn
-e
-d
-I
-n
-erefer d
-n
-a s
-d
-ra
-d
-n
-ats
- s
-e
-e
-d
-o
-C
- ni otere
-ht
-
-retsig
-e
-R
- f
-o e
-n
-e
-div
-E
-
-ytla
-n
-e
-p lare
-n
-e
-G
-
- lu
-fli
-w
- r
-o
-f ytla
-n
-e
-P
-n
-oitc
-u
-rts
-b
-o
-
-s
-e
-cito
-n p
-ot
-S
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
- ,ta
-ht d
-e
-div
-o
-r
-P
- d
-eriu
-q
-er e
-b to
-n lla
-h
-s ytir
-o
-htu
-A
- e
-ht ,stsix
-e y
-n
-e
-g
-re
-m
-e n
-a ere
-h
-w
-.k
-r
-o
-w
- e
-ht g
-nip
-p
-ots ot r
-oir
-p e
-cito
-n n
-ettir
-w
- e
-vig ot
-
-.3
-1
-)
-1
-(
-
- y
-n
-a s
-e
-n
-e
-v
-artn
-o
-c elb
-a
-cilp
-p
-a era s
-n
-oitalu
-g
-er e
-s
-e
-ht h
-cih
-w
- ot k
-r
-o
-w
- y
-n
-a fI
-er
-p
- tu
-o
-hti
-w
- ,ytir
-o
-htu
-A
- e
-ht
- ,s
-n
-oitalu
-g
-er
- e
-s
-e
-ht
- f
-o
- e
-k
-at
- ot
- th
-gir
- sti
- ot
- e
-cid
-uj
- y
-b
- ,y
-a
-m
- ,n
-oitn
-e
-v
-artn
-o
- e
-ht f
-o
- tc
-e
-p
-s
-er ni n
-oitalu
-g
-er re
-hto
- y
-n
-a
- re
-d
-n
-u
- s
-g
-nid
-e
-e
-o
-r
-p
- re
-n
-w
-o e
-ht eriu
-q
-er ,e
-cito
-n
--
-)a(
-r
-o ;k
-r
-o
-w
- e
-ht e
-v
-o
-m
-er r
-o n
-w
-o
-d llu
-p ot
-
-)
-b
-(
-
- y
-ra
-ss
-e
-e
-n
- e
-b
- y
-a
-m
- s
-a ti ni s
-n
-oitaretla h
-u
-s tc
-effe ot ,stc
-ele o
-s e
-h
- fi
-k
-a
-m
- ot
- .s
-n
-oitalu
-g
-er e
-s
-e
-ht hti
-w
- ylp
-m
-o
-c ti e
-
-)
-2
-(
-
- )
-1
-( n
-oitalu
-g
-er
-b
-u
-s re
-d
-n
-u
- n
-e
-vig
- n
-e
-e
-b
- s
-a
-h
- e
-cito
-n
- a
-
-m
-o
-h
-w
- ot n
-o
-sre
-p
- a
- fI
-ytn
-e
-w
-t f
-o
- n
-oitarip
-x
-e e
-ht er
-o
-fe
-b
- e
-cito
-n
- e
-ht hti
-w
- ylp
-m
-o
-c ot sliaf
--
- h
-u
-s r
-o
- s
-y
-a
-d
- th
-gie
-olla ,n
-oita
-cilp
-p
-a sih n
-o ,y
-a
-m
- tr
-u
-o
-C
- y
-ra
-m
-m
-u
-S
- e
-ht s
-a d
-oire
-p
- re
-g
-n
-ol
- ytir
-o
-htu
-A
- e
-ht ,
-w
- y
-a
-m
--
-)a(
-r
-o ;n
-oits
-e
-u
-q ni k
-r
-o
-w
- e
-ht e
-v
-o
-m
-er r
-o n
-w
-o
-d llu
-p
-
-)
-b
-(
-
- y
-a
-m
- d
-n
-a
- ,y
-ra
-ss
-e
-e
-n
-
-m
-e
-e
-d
- y
-e
-ht
- s
-a
- ti
- ni
- n
-oitn
-etta
- h
-u
-s
- tc
-effe
- ni
-m
-e
-ht y
-b
- d
-err
-u
-ni ylb
-a
-n
-o
-s
-a
-er s
-e
-s
-n
-e
-p
-x
-e
- e
-ht
-m
-ih
-
-m
-o
-rf re
-v
-o
-er
- .o
-s g
-nio
-d
-
-.4
-1
-)
-1
-(
-
-e
-sir
-o
-htu
-a
- ylu
-d
- n
-o
-sre
-p
- y
-n
-A
- elb
-a
-n
-o
-s
-a
-er y
-n
-a
- ta
- ,y
-a
-m
- ytir
-o
-htu
-A
- e
-ht y
-b
- d
- ,o
-d
- ot o
-s n
-oitn
-etni sih
- f
-o
- re
-n
-w
-o
- e
-ht ot e
-cito
-n
- elb
-a
-n
-o
-s
-a
-er n
-e
-vig
- g
-niv
-a
-h
- retfa ,e
-m
-it
-f
-o s
-e
-s
-o
-p
-r
-u
-p e
-ht r
-o
-f g
-nidliu
-b r
-o d
-n
-al y
-n
-a retn
-e
--
-)a(
-;s
-n
-oitalu
-g
-er e
-s
-e
-ht hti
-w
- e
-n
-a
-d
-r
-o
-a ni n
-oitc
-e
-p
-s
-ni y
-n
-a g
-nik
-a
-m
-
-)
-b
-(
-
-h
-w
- g
-niniatre
-s
-a
- e
-s
-e
-ht f
-o
- h
-a
-er
-b
- a
- n
-e
-e
-b
- s
-a
-h
- ere
-ht
- to
-n
- r
-o
- re
-hte
-;s
-n
-oitalu
-g
-er
-
-)c(
-r
-o ;s
-n
-oitalu
-g
-er e
-s
-e
-ht f
-o tn
-e
-m
-e
-g
-nirf
-ni y
-n
-a g
-nitn
-e
-v
-er
-p
-
-)
-d
-(
-
- e
-s
-e
-ht re
-d
-n
-u
-m
-ih ni d
-ets
-e
-v s
-eitu
-d r
-o
- sre
-w
-o
-p
- re
-hto
- y
-n
-a tu
-o
- g
-niy
-rra
- .y
-rtn
-e h
-u
-s g
-niriu
-q
-er s
-n
-oitalu
-g
-er
-
-)
-2
-(
-
-a
- ta
- e
-d
-a
-m
- e
-b
- y
-a
-m
- y
-rtn
-e
- h
-u
-s
- y
-n
-A
- s
-a
-h
- ytir
-o
-htu
-A
- e
-ht
- fi
- e
-m
-it
- y
-n
-.stsix
-e re
-g
-n
-a
-d etaid
-e
-m
-m
-i n
-a ta
-ht e
-v
-eile
-b ot e
-s
-u
-a
-c elb
-a
-n
-o
-s
-a
-er
-
-.5
-1
- r
-o
-n
- ytir
-o
-htu
-A
- e
-ht ,lic
-n
-u
-o
-C
- e
-vitu
-e
-x
-E
- f
-o
- re
-b
-m
-e
-M
- y
-n
-a ,r
-o
-n
-re
-v
-o
-G
- e
-ht re
-htie
-N
- e
-ht ni d
-etti
-m
-o
- r
-o
- e
-n
-o
-d
- g
-nihty
-n
-a
- r
-o
-f
- s
-e
-g
-a
-m
-a
-d
- ni elb
-ail e
-b
- lla
-h
-s
- r
-otc
-eri
-D
- e
-ht
-sid
- e
-s
-e
-ht
- d
-n
-a
- s
-n
-oitc
-n
-u
-f
- e
-vitc
-e
-p
-s
-er
- rie
-ht
- f
-o
- e
-g
-ra
-h
-sid
- d
-etr
-o
-p
-r
-u
-p
- r
-o
- e
-g
-ra
-h
-.htiaf d
-a
-b ni s
-a
-w
- n
-oissi
-m
-o r
-o tc
-a e
-ht ta
-ht n
-w
-o
-h
-s si ti ss
-eln
-u ,s
-n
-oitalu
-g
-er
-
-
-E
-L
-U
-D
-E
-H
-C
-S
-
-T
-S
-R
-I
-F
-
-)
-3
-n
-oit
-al
-u
-g
-e
-R
-(
-
-s
-k
-r
-o
-w
- g
-nid
-n
-eff
-O
-
-y
-rtn
-e f
-o th
-gi
-R
-
-ytin
-u
-m
-m
-I
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-)
-1
-n
-oisivi
-D
-(
-
-
- g
-nidliu
-B
- n
-re
-htu
-o
-S
- e
-ht f
-o n
-oisiv
-o
-r
-P
-d
-etc
-effa e
-d
-o
-C
-
-atp
-a
-d
-a ,s
-n
-oitp
-e
-x
-E
- d
-n
-a s
-n
-oit
-s
-n
-oita
-cifid
-o
-m
-
-1
-R
-E
-T
-P
-A
-H
-C
-
-
- 2.1
-0
-1 n
-oitc
-e
-S
-
-etele
-D
-
-8.4.1
-0
-1 ot 2.4.1
-0
-1 s
-n
-oitc
-e
-S
-
-etele
-D
+the
+last
+known
+address with the return
+receipt requested; or
+(c) delivered in any other
+manner as prescribed
+by the Development
+and
+Planning
+Law
+(2005 Revision).
+If the certified or registered letter is
+returned showing that the letter was not
+delivered, a copy thereof shall be
+posted in a conspicuous place in or
+about the structure affected by such
+notice. Service of such notice in the
+10
+
+Building Code Regulations (2006 Revision)
+foregoing manner upon the owner’s
+agent or upon the person responsible
+for the structure shall constitute service
+of notice upon the owner.
+
+103.5d Restoration. The structure or
+equipment determined to be unsafe by
+the building official is permitted to be
+restored to a safe condition. To the
+extent that repairs, alterations or
+additions are made or a change of
+occupancy
+occurs
+during
+the
+restoration of the structure, such
+repairs, alterations, additions or change
+of occupancy shall comply with the
+requirements of section 104.1.4 and
+Chapter 34”
+
+Section 104.1.4
+Repeal section 104.1.4 and substitute
+the following -
+
+“Section 104.1.4 Application or notice
+to the building official is not required
+for ordinary repairs to structures,
+replacement of lamps or the connection
+of
+approved
+portable
+electrical
+equipment to approved permanently
+installed receptacles. Such repairs shall
+not include the cutting away of any
+wall, partition or portion thereof, the
+removal or cutting of any structural
+beam or load-bearing support, or the
+removal or change of any required
+means of egress, or rearrangement of
+parts of a structure affecting the egress
+requirements; nor shall ordinary repairs
+include addition to, alteration of,
+replacement or relocation of any
+standpipe,
+water
+supply,
+sewer,
+drainage, drain leader, gas, soil, waste,
+vent or similar piping, electric wiring
+or mechanical or other work affecting
+11
+
+Building Code Regulations (2006 Revision)
+public health or general safety.”
+
+
+Section 104.5
+Delete and substitute the following
+new section therefor -
+
+
+
+“104.5 Contractor’s responsibilities.
+It shall be the duty of every contractor
+and person who makes a contract for
+the installation of, or repairs to, a
+building, electrical, gas, mechanical or
+plumbing system for which a permit is
+required to conform to the provisions
+of the law and Code relating to
+licensing.”
+
+
+Sections 104.6.1
+Amend section 104.6.1 as follows -
+(a) by
+repealing
+the
+words
+“within
+6
+months”
+and
+substituting
+the
+words
+“within one year”; and
+(b) by inserting after the words
+“for the permit.” the words
+“An extension of time, for a
+further period of six months,
+may be allowed for the
+permit in any case where the
+extension is necessary due
+to the occurrence of a
+national disaster.”
+Sections  104.7.1 to 104.7.4 (inclusive)
+Delete
+
+
+Section 110
+Delete
+
+CHAPTER 2
+
+Definitions
 
 2
-0
-1 n
-oitc
-e
-S
+(1) In this Code-
 
-etele
-D
+“ duplex”
+means two dwelling units one above the other or side by
+side having a common wall and being on one lot;
 
-5.3
-0
-1 ot 1.3
-0
-1 s
-n
-oitc
-e
-S
+“dwelling Unit”
+bears the meaning ascribed to that term in regulation 2 of the
+12
 
-etele
-D
+Building Code Regulations (2006 Revision)
+2006 Revision
 
-1.4
-0
-1 n
-oitc
-e
-S
+  Development and Planning Regulations (2006 Revision);
 
-etele
-D
+“Electrical
+Inspectorate”
+2005 Revision
+means the Electrical Inspectorate established under section
+5 of the Electricity Law (2005 Revision);
 
-2.4.4
-0
-1 d
-n
-a 1.4.4
-0
-1 s
-n
-oitc
-e
-S
-
-etele
-D
-
-5.4
-0
-1
-
-
-w
-e
-n g
-ni
-w
-ollo
-f e
-ht etutits
-b
-u
-s d
-n
-a etele
-D
-e
-s
- r
-o
-fere
-ht n
-oit
--
-5.4
-0
-1
-“
-
-s
-eitili
-b
-is
-n
-o
-p
-s
-e
-r s’r
-o
-tc
-a
-rt
-n
-o
-C
- -
- lla
-h
-s tI
- d
-n
-a
- r
-otc
-artn
-o
- y
-re
-v
-e
- f
-o
- ytu
-d
- e
-ht
- e
-b
- e
-ht r
-o
-f
- tc
-artn
-o
- a
- s
-e
-k
-a
-m
- o
-h
-w
- n
-o
-sre
-p
- ,g
-nidliu
-b
- a ,ot sria
-p
-er r
-o
- ,f
-o
- n
-oitallats
-ni
- g
-nib
-m
-ulp
- r
-o
- la
-cin
-a
-h
-e
-m
- ,s
-a
-g
- ,la
-cirtc
-ele
-riu
-q
-er si ti
-m
-re
-p a h
-cih
-w
- r
-o
-f
-m
-ets
-y
-s
- ot d
-e
-
-w
-al e
-ht f
-o
- s
-n
-oisiv
-o
-r
-p
- e
-ht ot
-m
-r
-o
-f
-n
-o
-.”.g
-nis
-n
-e
-cil ot g
-nitaler e
-d
-o
-C
- d
-n
-a
-
-4.7.4
-0
-1 ot 1.7.4
-0
-1 s
-n
-oitc
-e
-S
-
-etele
-D
-
-1.1.6
-0
-1 s
-n
-oitc
-e
-S
-
-etele
-D
-
-0
-1
-1 n
-oitc
-e
-S
-
-etele
-D
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
+“fire department”
+2006 Revision
+means the Fire Brigade established under the Fire Brigade
+Law (2006 Revision);
 
 
 
-2
-R
-E
-T
-P
-A
-H
-C
+
+“fire brigade
+connection”
+means a hose connection at grade or street level for use by
+the Fire Brigade only for the purposes of supplying water to
+standpipes or sprinkler systems;
+
+“Fire Official”
+
+means the person appointed under the Fire Brigade Law
+(2006 Revision;
+
+“fire prevention
+department”
+means the Fire Brigade established under the Fire Brigade
+Law (2006 Revision);
+
+“height, building”
+2006 Revision
+bears the meaning ascribed to that term in regulation 2 of
+the
+Development
+and
+Planning
+Regulations
+(2006
+Revision);
+
+“hotel”
+1995 Revision
+bears the meaning ascribed to that term in the Hotels Aid
+Law (1995 Revision);
+
+“labelled”
+in relation to devices, equipment or materials, means
+having affixed thereto a label, seal, symbol or other
+identifying mark of a testing laboratory, inspection agency
+or other organisation recognised by the building official
+and which is concerned with product evaluation, maintains
+periodic inspection of production of the thing concerned
+and by  label of which the manufacturer attests to
+compliance with the applicable generally recognised
+standards;
+
+“listed”
+in relation to equipment or materials, means included in a
+list published by a  testing laboratory, inspection agency or
+other organisation recognised  by the Building Official to
+be of a standard satisfactory to him  which is concerned
+with product evaluation and which maintains periodic
+inspection of production of  equipment or materials  if  it is
+stated in such list either that the equipment or material
+13
+
+Building Code Regulations (2006 Revision)
+meets recognised standards or has been tested and found
+suitable for use in a specified manner[The means for
+identifying listed equipment may vary for each testing
+laboratory, inspection agency, or other organisation
+concerned with product evaluation, some of which do not
+recognise equipment as listed unless it is also labelled. The
+Building Official should utilise the system employed by the
+listing organisation to identify a listed product.];
+
+“lot”
+2004 Revision
+has the meaning ascribed to that term in the Registered
+Land Law (2004 Revision);
 
 
-s
-n
-oitinife
-D
+“national disaster”
+includes hurricane, fire, flood, earthquake, outbreak of
+pestilence, outbreak of infectious disease or any other
+calamity whether similar to the foregoing or not;
 
-.2
-)
-1
-(
+“road”
+2005 Revision
+means a road as defined, from time to time, in the Roads
+Law (2005 Revision); and
 
- e
-d
-o
-C
- siht n
+“Rooming House”
+Amend “Rooming House” to “Guest House” Replace the
+word “five” with the word “six”.
+
+CHAPTER 3
+
+
+305.1.2
+Amend “Educational Occupancies 12th grade” to read
+“High School”.
+311.2
+Add new section 311.3 to read “311.3 Fire Department
+Vehicle Access. All R1 and R2 occupancies three (3) or
+more stories in height shall provide open space at least
+twenty (20) feet wide along three (3) sides of the Building
+
+
+311.2
+R1: Amend “Boarding House” to “Guest House”
+
+
+R2: Amend “Rooming House” to “Guest House”
+
+
+R3: Amend “Rooming House” to “Guest House”
+
+CHAPTER 4
+
+403.1.2.1.1.1.1
+Amend section 403.1.2.1 by repealing “5 sq. ft (0.5m2) and
+
+
+
+
+substituting “7 sq. ft (0.69m2)”
+
+14
+
+Building Code Regulations (2006 Revision)
+Table 408.3.2
+Amend Table 408.3.2 as shown on “Exhibit B”
+
+Table 411.3.1
+Amend Table 411.3.1 as shown on “Exhibit C”
+
+412.1.1
+Amend section 412.1.1Group R by repealing the words “75
+ft” and substituting “ 55 ft (16.78m)”
+
+
+
+Amend section 412.1.1 by repealing the words “Group B
+buildings shall be provided with either an approved
+automatic sprinkler system in accordance with 412.10 or
+areas of refuge (compartmentation) in accordance with
+412.9”
+
+
+
+Amend section 412.1.1Group B by repealing the words
+“12 stories and 150 ft (45.7 m)” and substituting “5 stories
+and 55 ft (16.78m)”
+
+412.7.1.2
+Repeal the Exception to 412 7.1.2 without substitution
+
+412.8.2
+
+
+Amend section 412.8.2 by repealing the word “fifth” and
+
+
+
+
+substituting “third”
+412.9
+
+
+Repeal section 412.9 and substitute the following -
+
+“Group R buildings more than 5 stories high with corridors
+exceeding 200 ft in length must be divided into a minimum
+of 2 compartments. Each compartment shall not exceed 175
+ft.”
+
+412.10.3
+
+Repeal section 412.10.3 and substitute the following -
+
+“On site supply of water equal to the hydraulic calculated
+sprinkler demand or standpipe whichever is greater shall be
+provided for a minimum duration of 45 minutes.”
+412.10.4.
+Amend section 412.10.4 by repealing the words “an
+approved automatic fire detection” and substituting “other
+approved fire suppression”
+
+412.11(6)
+Amend section 412.11(6) by repealing the words  “no
+higher than 250 ft (76.2 m)”
+
+CHAPTER 5
+
+
+
+15
+
+Building Code Regulations (2006 Revision)
+503.2
+Repeal 503.2.6 in its entirety without substitution
+
+503.3.3
+Amend 503.3.3 by repealing the words “both an
+unsprinklered building and” in the first line without
+substitution
+
+
+Amend 503.3.3 by repealing the words “either” after the
+words “added to...” and in addition, by repealing the words
+“or unsprinklered” after the words “the sprinklered” in line
+five
+
+Table 500
+Amend Table 500 as shown in “Exhibit A”
+
+505
+Repeal 505 in its entirety without substitution
+
+CHAPTER 6
+
+601.2.2
+Add the following to the end of this section.
+“Timber Trusses are not allowed on Type I and II,
+buildings above 65 ft.”
+
+CHAPTER 8
+
+Table 803.3
+Amend Table 803.3 as shown in Exhibit D
+
+CHAPTER 9
+
+903.6
+Amend 903.6 as shown in Exhibit E
+
+903.7.1
+Repeal last line. “15,000 sq. ft (1395 m sq.)” and substitute
+“12, 000 sq. ft (1116 m sq.)”
+
+903.7.2.1
+Repeal last line “15,000 sq. ft (1395 m sq.)”and substitute
+“12, 000 sq. ft (1116 m sq.)”
+
+903.7.5
+Amend 903.7.5 to read “An Approval Automatic Sprinkler
+System
+shall
+be
+provided
+throughout
+Group
+R1
+occupancies three or more stories in height or containing
+sixteen (16) or more Guest Rooms.”
+
+903.7.5
+Repeal the Exception
+
+904.3.1
+Amend section 904.3.1 by repealing the words “75ft
+16
+
+Building Code Regulations (2006 Revision)
+(22.9m)” and substituting “ 55 ft (16.78m)”
+
+04.7.2
+Amend section 904.7.2 by repealing the words “75 (22.9m)”
+and substituting “ 55.ft (16.78m)”
+
+905.1.1
+Amend section 905.1.1 as follows -
+
+(a)
+
+in Group A by amending to read “Group A, all
+group A occupancies”;
+(b)
+ in Group B by repealing”500” and substituting “250”;
+(c)
+
+ in Group F by repealing “500” and substituting
+“250”;
+(d)
+in Group R1 by repealing “15” and substituting “8”;
+and
+(e)
+in Group R2 by repealing this item and substituting the
+following -
+
+“R2 All houses more than eight units and dormitories.
+Guest Houses having more than eight sleeping
+accommodations.”
+
+
+Amend Exception 1 to section 905.1.1 by repealing the words
+“three stories or less” and substituting “ one story”
+
+CHAPTER 10
+
+
+
+1004.1.6.5
+Add section 1004.1.6.5. - “Roof Vents & Curtain Boards.
+Storage occupancies exceeding 5000 sq. ft. in area shall be
+provided with a smoke and heat venting system complying with
+Table 1004 or NFIPA 204M”
+
+1005.6
+Amend section 1005.6 by repealing the words“75 ft (22.9 m)”
+and substituting “ 55 ft (16.78 m)”
+
+1006.2.1
+Amend section 1006.2.1by repealing the words “six stories or
+75 ft (22.9 m)” and substituting “five stories or 55 ft (16.78 m)”
+
+1011.2.3
+Repeal the Exception to 1011.2.3 without substitution
+
+1011.3
+Repeal section 1011.3 without substitution.
+
+
+Table 1016
+
+Amend Table 1016 Group R2 by repealing the words “Greater
+than 100” and substituting “All except R3”
+
+
+CHAPTER 14
+
+17
+
+Building Code Regulations (2006 Revision)
+
+
+1403.9
+Rigid Vinyl
+
+
+1403.9.1
+Vinyl Siding. Vinyl siding conforming to the requirements of
+this section and complying with ASTM D 3679 shall be
+permitted on exterior walls as cladding of buildings of type V
+construction and not more than two stories in height. The siding
+shall be fastened to the wall to conform to the wind load
+requirements of Chapter 16 and must be supported with tests
+and calculations indicating compliance
+
+
+1403.9.2
+Application. The siding shall be applied over sheathing or
+materials listed in Section 2304.6. Siding shall conform to
+weather-resistant barrier requirements in section1403. Siding
+and accessories shall be installed in accordance with approved
+manufacturer’s instructions. Fasteners shall be corrosion
+resistant and spacing shall not exceed 16 inches horizontally
+and 12 inches vertically
+
+
+1403.9.3
+Re-number 1403.9.2  to 1403.9.3
+
+CHAPTER 15
+
+
+
+1507.3.8.3
+Repeal section 1507.3.8.3 without substitution
+
+CHAPTER 16
+
+
+
+1604.6.4
+Repeal section 1604.6.4
+
+1605.
+Repeal section 1605 and Figure 1605
+
+1606.
+Repeal Figure 1606 and substitute map of the Cayman Islands
+
+1606.1.1
+Amend 1606.1.1 as follows -
+(a)
+by adding after ASCE7 the words “using a fastest mile
+wind velocity of 110m.p.h. and exposure D Category”;
+and
+(b) by repealing Exception 2
+
+Table 1606.2A
+Repeal Table 1606.2A and substitute Table as shown in Exhibit
+F
+
+Figure
+Repeal Figure 1607 1.5A and Figure 1.5B and substitute map
+18
+
+Building Code Regulations (2006 Revision)
+1607.1.5A, B
+of
+the Cayman Islands
+
+1609
+Repeal the references to “Snow” from all load combinations. In
+section 1609.1
+
+1609.1
+Repeal
+(a) “Notes” and substitute “Note”;
+
+
+(b) the figure “1” in Note 1; and
+
+
+(c) Notes 2 and 3
+
+1609.2
+(a) repeal the references to “Snow” from load
+combinations in 1 and 4; and
+
+
+(b) repeal Note 1 and renumber 2 and 3 as 1 and 2
+
+1612
+Repeal section 1612 without substitution.
+
+CHAPTER 18
+
+
+
+1804
+Amend section 1804.1.3 by repealing the words “below the
+frost penetration shown in Figure 1804.1, but”
+
+
+
+Repeal Figure 1804.1
+
+
+
+Add new section-
+
+“1804.6.2.6. Foundation walls or stem walls less than three (3)
+ft in height, with or without unbalanced fill and supporting one
+(1) storey buildings may be six (6) inches in thickness.”
+
+
+Repeal section 1804.7
+
+CHAPTER 19
+
+
+
+1904.2
+Repeal section 1904.2
+
+
+Table 1904A
+Repeal Table 1904A
+
+
+Table 1904B
+In “Exposure Condition” delete item referring to “Concrete
+exposed to freezing ”
+
+Table 1904C
+Amend title by repealing the words “and/or deicer chemicals”
+
+1904
+Repeal Figure 1904
+19
+
+Building Code Regulations (2006 Revision)
+
+
+1905.6
+Amend 1905.6.1.1
+(a) by repealing the words “150 cu yd (115 m3) and
+
+substituting 50 cu yd (38 m3)”; and
+(b) by repealing the remainder of the sentence and
+substituting “Concrete test reports used to establish
+strength requirements shall be submitted to the Building
+Official”
+
+CHAPTER 31
+
+
+
+3107
+Repeal section 3107
+(Division 2)
+
+Repeal items 2 to 6 and substitute items 1 to 5 as follows -
+
+1.
+Any reference in this code to the Standard Fire Prevention Code shall be
+construed as a reference to the 1999 Edition of the Standard Fire Prevention Code
+based on the former American Insurance Association National Fire Prevention
+Code first adopted in 1974 by the Board of Trustees of the Southern Building
+Code Congress International in Birmingham in the State of Alabama in the
+United States of America and any reference to a Class of hazardous substance,
+material or device shall be construed as a reference  to a Class of any such thing
+as defined in that Code.
+2.
+Any reference in this code to a type of construction being of Type I, II, III,
+IV, V or VI shall be construed as a reference to the type of construction
+respectively described as being of that Type in sections 603 to sections 608 of
+Chapter 6 of this code.
+3.
+Any reference in this code to the use or occupancy of any building or
+structure being of Group A, B, E, F, H, I, M, R, or S, or any sub-classification of
+any such Group, shall be construed as a reference to such Group or sub-
+classification as defined in Chapter 3.
+4.
+Any reference in this code to a dry cleaning system being of Type I, II, III,
+IV or V shall be construed as a reference to a system of the type respectively
+described as being of that Type in section 202.
+20
+
+Building Code Regulations (2006 Revision)
+5.
+Any reference in this code to a standpipe as being in Class I, II, III, or
+Combined System shall be construed to be a reference to a standpipe falling
+within the respective Class as defined in section 202.
+21
+
+Building Code Regulations (2006 Revision)
+EXHIBIT A
+Table 500
+Allowable Heights and Building areas
+
+Lower case letters in table refer to notes following table
+Height for types of construction is limited to the number of stories and height in
+feet shown
+Allowable building area (determined by definition of “Area, Building”) is shown
+in thousands of square feet per floor
+
+Type construction
 I
--
-
- ta
-ht ot d
-e
-birc
-s
-a g
-nin
-a
-e
-m
- e
-ht sra
-e
-b ”tn
-e
-m
-tra
-p
-a
-“
- n
-oitalu
-g
-er ni
-m
-ret
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- g
-nin
-n
-al
-P
- d
-n
-a
- tn
-e
-m
-p
-ole
-v
-e
-D
- e
-ht f
-o
- e
-ht f
-o
- 2
-;g
-nin
-a
-e
-m
- rali
-m
-is a s
-a
-h ”
-e
-s
-u
-o
-h tn
-e
-m
-tra
-p
-a
-“ d
-n
-a ,)
-n
-oisiv
-e
-R
-
-
-;g
-nin
-n
-al
-P
- f
-o r
-otc
-eri
-D
- e
-ht y
-b d
-e
-v
-o
-r
-p
-p
-a s
-n
-a
-e
-m
- ”
-d
-e
-v
-o
-r
-p
-p
-a
-“
-
-
-italu
-g
-er ni
-m
-ret ta
-ht ot d
-e
-birc
-s
-a g
-nin
-a
-e
-m
- e
-ht sra
-e
-b
- ”tc
-etih
-cra
-“
- n
-o
-;)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- g
-nin
-n
-al
-P
- d
-n
-a tn
-e
-m
-p
-ole
-v
-e
-D
- e
-ht f
-o 2
-
-
- r
-otc
-eri
-D
- e
-ht y
-b
- d
-e
-sir
-o
-htu
-a re
-ciff
-o
- e
-ht s
-n
-a
-e
-m
- ”laiciff
-O
- g
-nidliu
-B
-“
-;s
-n
-oitalu
-g
-er e
-s
-e
-ht f
-o e
-s
-o
-p
-r
-u
-p e
-ht r
-o
-f h
-u
-s s
-a g
-nin
-n
-al
-P
- f
-o
-
-
-o
- 2
- n
-oitc
-e
-s ni
-m
-ret ta
-ht ot d
-e
-birc
-s
-a g
-nin
-a
-e
-m
- e
-ht sra
-e
-b
- ”
-x
-elp
-u
-d
-“
- f
-;)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-w
-a
-L
- g
-nin
-n
-al
-P
- d
-n
-a tn
-e
-m
-p
-ole
-v
-e
-D
- e
-ht
-
-
- laitn
-e
-dis
-er r
-o
-f yle
-vis
-ulc
-x
-e d
-eip
-u
-o
- g
-nidliu
-b
- a s
-n
-a
-e
-m
- ”
-g
-nille
-w
-d
-“
-;yli
-m
-af e
-n
-o n
-a
-ht er
-o
-m
- to
-n y
-b s
-e
-s
-o
-p
-r
-u
-p
-
-
- ni
-
-m
-ret
- ta
-ht
- ot
- d
-e
-birc
-s
-a
- g
-nin
-a
-e
-m
- e
-ht
- sra
-e
-b
- ”tin
-u
- g
-nille
-w
-d
-“
-l
-P
- d
-n
-a tn
-e
-m
-p
-ole
-v
-e
-D
- e
-ht f
-o 2 n
-oitalu
-g
-er
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- g
-nin
-n
-a
-;)
-n
-oisiv
-e
-R
-
-
- etar
-otc
-e
-p
-s
-n
-I
- la
-cirtc
-el
-E
- e
-ht
- s
-n
-a
-e
-m
- ”
-etar
-otc
-e
-p
-s
-n
-I
- la
-cirtc
-el
-E
-“
- 7
-9
-9
-1
-(
-
-w
-a
-L
- yticirtc
-el
-E
- e
-ht
- f
-o
- 5
- n
-oitc
-e
-s
- re
-d
-n
-u
- d
-e
-h
-silb
-ats
-e
-;)
-n
-oisiv
-e
-R
-
-
- n
-gis
-e
-d
- ot
- d
-eifila
-u
-q
- ylla
-cin
-h
-et
- n
-o
-sre
-p
- a
- s
-n
-a
-e
-m
- ”re
-e
-nig
-n
-e
-“
-n
-a
-h
-e
-m
- ,la
-cirtc
-ele ,s
-er
-utc
-u
-rts
- d
-n
-a s
-n
-oitallats
-ni n
-oitatin
-a
-s d
-n
-a la
-ci
-;s
-m
-ets
-y
-s
-
-
- e
-ht re
-d
-n
-u
- d
-e
-h
-silb
-ats
-e
- e
-d
-a
-gir
-B
- eri
-F
- e
-ht s
-n
-a
-e
-m
- ”tn
-e
-m
-tra
-p
-e
-d
- erif“
-;)
-n
-oisiv
-e
-R
- 5
-9
-9
-1
-(
-w
-a
-L
- e
-d
-a
-gir
-B
- eri
-F
-
-
- r
-o
- e
-d
-ar
-g
- ta
- n
-oitc
-e
-n
-n
-o
- e
-s
-o
-h
- a
- s
-n
-a
-e
-m
- ”
-n
-oitc
-e
-n
-n
-o
- e
-d
-a
-gir
-b
- erif“
- yln
-o
- e
-d
-a
-gir
-B
- eri
-F
- e
-ht y
-b
- e
-s
-u
- r
-o
-f le
-v
-el te
-erts
- f
-o
- s
-e
-s
-o
-p
-r
-u
-p
- e
-ht r
-o
-f
-;s
-m
-ets
-y
-s relk
-nir
-p
-s r
-o s
-e
-pip
-d
-n
-ats ot reta
-w
- g
-niylp
-p
-u
-s
-
-
- eri
-F
- e
-ht
- re
-d
-n
-u
- d
-etnio
-p
-p
-a
- n
-o
-sre
-p
- e
-ht
- s
-n
-a
-e
-m
- ”laiciff
-O
- eri
-F
-“
-;)
-n
-oisiv
-e
-R
- 5
-9
-9
-1
-(
-w
-a
-L
- e
-d
-a
-gir
-B
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-
- d
-e
-h
-silb
-ats
-e e
-d
-a
-gir
-B
- eri
-F
- e
-ht s
-n
-a
-e
-m
- ”tn
-e
-m
-tra
-p
-e
-d n
-oitn
-e
-v
-er
-p eri
-F
-“
-1
-(
-w
-a
-L
- e
-d
-a
-gir
-B
- eri
-F
- e
-ht re
-d
-n
-u
-;)
-n
-oisiv
-e
-R
- 5
-9
-9
-
-
- s
-a g
-nidliu
-b
- a f
-o
- th
-gie
-h
- s
-n
-a
-e
-m
- ,g
-nidliu
-b
- a ot n
-oitaler ni ,”th
-gie
-h
-“
- d
-n
-a
- tn
-e
-m
-p
-ole
-v
-e
-D
- e
-ht f
-o
- 2
- n
-oitalu
-g
-er
- ni d
-e
-nife
-d
- si
-m
-ret ta
-ht
-;)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- g
-nin
-n
-al
-P
-
-
- di
-A
- sleto
-H
- e
-ht ni
-m
-ret ta
-ht ot d
-e
-birc
-s
-a g
-nin
-a
-e
-m
- e
-ht sra
-e
-b ”leto
-h
-“
-1
-(
-w
-a
-L
-;)
-n
-oisiv
-e
-R
- 5
-9
-9
-
-
- s
-n
-a
-e
-m
- ,slaireta
-m
- r
-o
- tn
-e
-m
-piu
-q
-e ,s
-e
-civ
-e
-d
- ot n
-oitaler ni ,”
-d
-elle
-b
-al“
- g
-niy
-fitn
-e
-di re
-hto
- r
-o
- lo
-b
-m
-y
-s
- ,la
-e
-s
- ,
-w
-al a
- otere
-ht d
-e
-xiffa
- g
-niv
-a
-h
- re
-hto
- r
-o
- y
-n
-e
-g
-a
- n
-oitc
-e
-p
-s
-ni
- ,y
-r
-otar
-o
-b
-al
- g
-nits
-et
- a
- f
-o
- k
-ra
-m
-d
-n
-a
- laiciff
-O
- g
-nidliu
-B
- e
-ht y
-b
- d
-e
-sin
-g
-o
-er n
-oita
-sin
-a
-g
-r
-o
- si h
-cih
-w
-
- n
-oitc
-e
-p
-s
-ni cid
-oire
-p s
-niatnia
-m
- ,n
-oita
-ula
-v
-e tc
-u
-d
-o
-r
-p hti
-w
- d
-e
-n
-re
-n
-o
- e
-ht h
-cih
-w
- f
-o
- le
-b
-al y
-b
- d
-n
-a
- d
-e
-n
-re
-n
-o
- g
-niht e
-ht f
-o
- n
-oitc
-u
-d
-o
-r
-p
- f
-o
- yllare
-n
-e
-g
- elb
-a
-cilp
-p
-a e
-ht hti
-w
- e
-n
-ailp
-m
-o
-c ot sts
-etta rer
-utc
-af
-u
-n
-a
-m
-;s
-d
-ra
-d
-n
-ats d
-e
-sin
-g
-o
-er
-
-m
-piu
-q
-e ot n
-oitaler ni ,”
-d
-etsil“
- ni d
-e
-d
-ulc
-ni s
-n
-a
-e
-m
- ,slaireta
-m
- r
-o tn
-e
- re
-hto r
-o y
-n
-e
-g
-a n
-oitc
-e
-p
-s
-ni ,y
-r
-otar
-o
-b
-al d
-ets
-et a y
-b d
-e
-h
-silb
-u
-p tsil a
- a
- f
-o
- e
-b
- ot
- laiciff
-O
- g
-nidliu
-B
- e
-ht
- y
-b
- d
-e
-sin
-g
-o
-er
- n
-oita
-sin
-a
-g
-r
-o
- tc
-u
-d
-o
-r
-p
- hti
-w
- d
-e
-n
-re
-n
-o
- si h
-cih
-w
-
-m
-ih
- ot y
-r
-otc
-afsita
-s
- d
-ra
-d
-n
-ats
- s
-niatnia
-m
- h
-cih
-w
- d
-n
-a n
-oita
-ula
-v
-e
- n
-oitc
-u
-d
-o
-r
-p f
-o n
-oitc
-e
-p
-s
-ni cid
-oire
-p
- e
-ht ta
-ht re
-htie tsil h
-u
-s ni d
-etats si ti fi slaireta
-m
- r
-o tn
-e
-m
-piu
-q
-e f
-o
- n
-e
-e
-b
- s
-a
-h
- r
-o
- s
-d
-ra
-d
-n
-ats
- d
-e
-sin
-g
-o
-er ste
-e
-m
- laireta
-m
- r
-o
- tn
-e
-m
-piu
-q
-e
- e
-h
-T
-( .re
-n
-n
-a
-m
- d
-eific
-e
-p
-s
- a
- ni e
-s
-u
- r
-o
-f elb
-atiu
-s
- d
-n
-u
-o
-f d
-n
-a
- d
-ets
-et
-d
-etsil g
-niy
-fitn
-e
-di r
-o
-f s
-n
-a
-e
-m
- g
-nits
-et h
-a
-e r
-o
-f y
-ra
-v
- y
-a
-m
- tn
-e
-m
-piu
-q
-e
- d
-e
-n
-re
-n
-o
- n
-oita
-sin
-a
-g
-r
-o
- re
-hto
- r
-o
- ,y
-n
-e
-g
-a
- n
-oitc
-e
-p
-s
-ni ,y
-r
-otar
-o
-b
-al
- e
-sin
-g
-o
-er
- to
-n
- o
-d
- h
-cih
-w
- f
-o
- e
-m
-o
-s
- ,n
-oita
-ula
-v
-e
- tc
-u
-d
-o
-r
-p
- hti
-w
- g
-nidliu
-B
- e
-h
-T
- .d
-elle
-b
-al
- o
-sla
- si
- ti
- ss
-eln
-u
- d
-etsil
- s
-a
- tn
-e
-m
-piu
-q
-e
-lp
-m
-e
-
-m
-ets
-y
-s
- e
-ht
- e
-silitu
- dlu
-o
-h
-s
- laiciff
-O
- g
-nitsil
- e
-ht
- y
-b
- d
-e
-y
-o
-;)tc
-u
-d
-o
-r
-p d
-etsil a y
-fitn
-e
-di ot n
-oita
-sin
-a
-g
-r
-o
-
-
- d
-eretsig
-e
-R
- e
-ht ni
-m
-ret ta
-ht ot d
-e
-birc
-s
-a
- g
-nin
-a
-e
-m
- e
-ht s
-a
-h
- ”tol“
-;)
-n
-oisiv
-e
-R
- 5
-9
-9
-1
-(
-w
-a
-L
- d
-n
-a
-L
-
-
- f
-o
- r
-otc
-eri
-D
- e
-ht y
-b
- h
-u
-s s
-a d
-etnio
-p
-p
-a n
-o
-sre
-p
- y
-n
-a s
-n
-a
-e
-m
- ”re
-ciff
-o
-“
-d
-n
-a ;g
-nin
-n
-al
-P
-
-
- d
-a
-o
-r a s
-n
-a
-e
-m
- ”
-d
-a
-o
-r“
- s
-d
-a
-o
-R
- e
-ht ni ,e
-m
-it ot e
-m
-it
-m
-o
-rf ,d
-e
-nife
-d
- s
-a
- .)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-w
-a
-L
-
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-3
-R
-E
-T
-P
-A
-H
-C
-
-
-2
-0
-3
-
-”
-e
-s
-u
-o
-H
- ts
-e
-u
-G
-“ ot ”
-e
-s
-u
-o
-H
- g
-ni
-m
-o
-o
-R
-“ d
-n
-e
-m
-A
-
-
-”
-xis
-“ d
-r
-o
-w
- e
-ht hti
-w
- ”
-e
-vif“ d
-r
-o
-w
- e
-ht e
-alp
-e
-R
-
-2.1.5
-0
-3
-
-”lo
-o
-h
-S
- h
-gi
-H
-“ ot ”
-e
-d
-ar
-g ht2
-1 s
-eic
-n
-a
-p
-u
-O
- la
-n
-oita
-u
-d
-E
-“ d
-n
-e
-m
-A
-
-2.1
-1
-3
-
-e
-s
-w
-e
-n
- d
-d
-A
- elcih
-e
+II
+III
+IV 1
+Hour
+IV
+Unprot
+V 1
+Hour
 V
- tn
-e
-m
-tra
-p
-e
-D
- eri
-F
- 3.1
-1
-3
-“ d
-a
-er ot 3.1
-1
-3
- n
-oit
- ni s
-eir
-ots er
-o
-m
- r
-o
- )
-3
-( e
-er
-ht s
-eic
-n
-a
-p
-u
-o
- 2
-R
- d
-n
-a 1
-R
- ll
-A
- .ss
-e
-A
- e
-di
-w
- te
-ef )
-0
-2
-( ytn
-e
-w
-t ts
-a
-el ta
- e
-a
-p
-s
- n
-e
-p
-o
- e
-div
-o
-r
-p
- lla
-h
-s
- th
-gie
-h
-g
-nidliu
-B
- e
-ht f
-o s
-e
-dis )
-3
-( e
-er
-ht g
-n
-ola
+Unprot
+VI 1
+Hour
+VI
+Unprot
+Maximum height in feet
+100
+80
+65
+65
+55
+65
+55
+50
+40
+Occupancy
+uns spr
 
-2.1
-1
-3
+        j
+uns spr
 
-s
-e
-u
-G
-“ ot ”
-e
-s
-u
-o
-H
- g
-nid
-ra
-o
-B
-“ d
-n
-e
-m
-A
- :1
-R
-”
-e
-s
-u
-o
-H
- t
+ h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+A-1 Assembly large
+(stage requiring proscenium opening protection) a,b
+Max. no. of stories
+Area: Multi story
+
+One story only
+7     7
+UA  UA
 
 
-”
-e
-s
-u
-o
-H
- ts
-e
-u
-G
-“ ot ”
-e
-s
-u
-o
-H
- g
-ni
-m
-o
-o
-R
-“ d
-n
-e
-m
-A
- :2
-R
+UA  UA
+7     7
+UA  UA
 
 
-4
-R
-E
-T
-P
-A
-H
-C
+UA  UA
+0     0
+0      0
+0      0
+0      0
+0      0
+0      0
+0      0
+A-1 Assembly large
+(no stage requiring proscenium opening protection) a,b
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7        7
 
 
-4
-0
-4
+UA  UA
 
-e
-si
-R
- h
-gi
-H
- 1.4
-0
-4 etele
-D
+UA UA
 
-0
-1
-4
-
-2.1.0
-1
-4 etele
-D
-
-2
-1
-4
-
-2
-1
-4 etele
-D
+7          7
 
 
-5
-R
-E
-T
-P
-A
-H
-C
+UA   UA
+
+UA   UA
+
+1        1
 
 
-2.3
-0
-5
-
-.n
-oitutits
-b
-u
-s tu
-o
-hti
-w
- yteritn
-e sti ni 6.2.3
-0
-5 etele
-D
-
-0
-0
-5 elb
-a
-T
-
-A
- tibih
-x
-E
- ni n
-w
-o
-h
-s s
-a 0
-0
-5 elb
-a
-T
- d
-n
-e
-m
-A
 
 
-C
-R
-E
-T
-P
-A
-H
- 8
+12.0 36.0
 
-3.3
-0
-8 elb
-a
-T
+1        1
 
+
+
+
+12.0 36.0
+
+1        1
+
+
+
+
+8.0   24.0
+
+1           1
+
+
+
+
+12.0 36.0
+
+1           1
+
+
+
+
+8.0   24.0
+
+0     0
+
+0     0
+A-2 Assembly small (stage requiring proscenium
+opening protection) a,b
+
+
+
+
+
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7          7
+
+UA  UA
+
+
+UA UA
+
+7         7
+
+UA UA
+
+
+UA UA
+
+1          1
+
+
+
+
+10.0 30.0
+
+1       1
+
+
+
+
+10.0 30.0
+
+1       1
+
+
+
+
+6.0   18.0
+
+1       1
+
+
+
+
+10.0 30.0
+
+1       1
+
+
+
+
+6.0   18.0
+
+1     1
+
+
+
+
+2.3   6.9.
+
+1         1
+
+
+
+
+1.5     4.5
+A-2 Assembly small
+(no stage requiring
+proscenium opening
+protection) a,b
+
+
+
+
+
+
+
+
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7        7
+
+UA  UA
+
+
+UA UA
+
+7       7
+
+UA UA
+
+
+UA UA
+
+2        2
+
+12.0 24.0
+
+
+12.0 36.0
+
+2         2
+
+12.0 24.0
+
+
+12.0 36.0
+
+2       2
+
+8.0  16.0
+
+
+8.0  24.0
+
+
+2         2
+
+12.0 24.0
+
+
+12.0 36.0
+
+2         2
+
+8.0   16.0
+
+
+8.0   24.0
+
+1       1
+
+
+
+
+3.75,11.4
 .
-B
- tibih
-x
-E
- ni n
-w
-o
-h
-s s
-a elb
-a
-T
- d
-n
-e
-m
-A
+
+1         1
 
 
-9
-R
-E
-T
-P
-A
-H
-C
 
 
-6.3
-0
-9
+2.5  7.5
+B.Business a,b
 
+
+
+
+
+
+
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7        7
+
+UA  UA
+
+
+UA UA
+
+7       7
+
+UA UA
+
+
+UA UA
+
+5        5
+
+25.5 51.0
+
+
+25.5 76.5
+
+5        5
+
+25.5 51.0
+
+
+25.6 76.5
+
+2       5
+
+17.0 34.0
+
+
+17.0 51.0
+
+
+5          5
+
+21.0 42.0
+
+
+21.0 63.0
+
+2         5
+
+14.0 28.0
+
+
+14.0 42.0
+
+2         2
+
+6.75 13.5
+
+
+6.75 20.5
+
+2         2
+
+4.5   9.0
+
+
+4.5   13.5
+22
+
+Building Code Regulations (2006 Revision)
+1 ft= 0.305m;  1 sq.ft- 0.0929m²
+
+
+
+
+
+UA= Unlimited
+area
+
+23
+
+Building Code Regulations (2006 Revision)
+EXHIBIT A
+Table 500
+Allowable Heights and Building areas (Continued)
+
+Lower case letters in table refer to notes following table
+Height for types of construction is limited to the number of stories and height in
+feet shown
+Allowable building area (determined by definition of “Area, Building”) is shown
+in thousands of square feet per floor
+
+Type construction
+I
+II
+III
+IV 1
+Hour
+IV
+Unprot
+V 1
+Hour
+V
+Unprot
+VI 1
+Hour
+VI
+Unprot
+Maximum height in feet
+100
+80
+65
+65
+55
+65
+55
+50
+40
+Occupancy
+uns spr
+
+        j
+uns spr
+
+ h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+E EDUCATIONAL  a, b
+Max. no. of stories
+Area: Multi story
+
+One story only
+7     7
+UA  UA
+
+
+UA  UA
+7     7
+UA  UA
+
+
+UA  UA
+2     2
+18.0 36.0
+
+
+18.0 54.0
+2     2
+18.0 36.0
+
+
+18.0 54.0
+1       1
+
+
+
+12.0 36.0
+2     2
+18.0 36.0
+
+
+18.0 54.0
+1       1
+
+
+
+12.0 36.0
+2       2
+6.0   12.0
+
+
+6.0   18.0
+1      1
+
+
+
+4.0   12.0
+F FACTORY INDUSTRIAL a, b, g
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7          7
+
+
+UA  UA
+
+UA UA
+
+7          7
+
+
+UA   UA
+
+UA   UA
+
+3         6
+
+
+31.5 63.0
+
+31.5 94.5
+
+2       4
+
+
+31.5 63.0
+
+31.5 94.5
+
+2        4
+
+
+21.0 42.0
+
+21.0 63.0
+
+2           4
+
+
+22.5 45.0
+
+22.5,67.5
 .
-C
- tibih
-x
-E
- ni n
-w
-o
-h
-s s
-a 6.3
-0
-9 d
-n
-e
-m
-A
 
-1.7.3
-0
-9
-
-e
-nil ts
-al d
-n
-e
-m
-A
--
- tf .q
-s 0
-0
-0,2
-1
-“ ot ”).q
-s
-m
- 5
-9
-3
-1
-( tf .q
-s 0
-0
-0,5
-1
-“
-”).q
-s
-m
- 6
-1
-1,1
-(
-
-5.7.3
-0
-9
-
-d
-a
-er
- ot
- 5.7.3
-0
-9
- d
-n
-e
-m
-A
--
- cita
-m
-otu
-a
- d
-e
-v
-o
-r
-p
-p
-a
- n
-A
-“
-
- relk
-nir
-p
-s
- e
-er
-ht s
-eic
-n
-a
-p
-u
-o 1
-R
- p
-u
-o
-r
-G
- tu
-o
-h
-g
-u
-o
-r
-ht d
-e
-div
-o
-r
-p e
-b lla
-h
-s
-m
-ets
-y
-s
- er
-o
-m
- r
-o
- )
-6
-1
-(
- n
-e
-etxis
- g
-niniatn
-o
- r
-o
- th
-gie
-h
- ni s
-y
-er
-ots
- er
-o
-m
- r
-o
-”
-s
-m
-o
-o
-R
- ts
-e
-u
-G
-
-5.7.3
-0
-9
-
-n
-oitp
-e
-x
-e e
-ht etele
-D
-
-1.1.5
-0
-9
-
-d
-a
-er ot
-R
- p
-u
-o
-r
-G
- 1.1.5
-0
-9 n
-oitc
-e
-s d
-n
-e
-m
-A
--
- g
-niy
-a
-h s
-eic
-n
-a
-p
-u
-o 1
-R
-“
-a
-d
-o
-m
-m
-o
-a
- 2
-R
- .sts
-e
-u
-G
- )
-8
-( th
-gie n
-a
-ht er
-o
-m
- r
-o
-f s
-n
-oit
--
- tn
-e
-m
-tra
-p
-A
-
- s
-e
-s
-u
-o
-h
- ts
-e
-u
-G
- ;s
-eir
-oti
-m
-r
-o
-d
- d
-n
-a
- stin
-u
- )
-8
-( th
-gie
- n
-a
-ht er
-o
-m
- s
-e
-s
-u
-o
-h
-”
-s
-n
-oita
-d
-o
-m
-m
-o
-a g
-nip
-e
-els )
-8
-( th
-gie n
-a
-ht er
-o
-m
- g
-niv
-a
-h
-
-1.1.5
-0
-9
-
-d
-a
-er ot n
-oitp
-e
-x
-e
- e
-ht d
-n
-e
-m
-A
--
- a
- s
-a
-h
-
-m
-o
-o
-R
- ts
-e
-u
-G
- h
-a
-e
- ere
-h
-W
-“
-
-u
-o
- e
-ht ot tix
-e tc
-erid
- e
-n
-o
- si g
-nidliu
-B
- e
-ht d
-n
-a g
-nidliu
-B
- e
-ht f
-o
- e
-dist
-”
-y
-er
-ots )
-1
-(
+2          4
 
 
-0
-1
-R
-E
-T
-P
-A
-H
-C
+15.0 30.0
+
+15.0 45.0
+
+1           1
 
 
-.5.1.4
-0
-0
-1
-
-.5.1.4
-0
-0
-1
- n
-oitc
-e
-s d
-d
-A
--
- e
-g
-ar
-ot
-S
- .s
-d
-ra
-o
-B
- niatr
-u
-C
-
-&
- stn
-e
-V
- f
-o
-o
-R
-“
- d
-e
-div
-o
-r
-p
- e
-b
- lla
-h
-s
- a
-era
- ni .tf .q
-s
- 0
-0
-0
-5
- g
-nid
-e
-e
-x
-e
- s
-eic
-n
-a
-p
-u
-o
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
 
 
-a
-T
- hti
-w
- g
-niylp
-m
-o
-m
-ets
-y
-s g
-nitn
-e
-v ta
-e
-h d
-n
-a e
-k
-o
-m
-s hti
-w
- 4
-0
-0
-1 elb
-”.
-m
-4
-0
-2
-A
-P
+7.5   22.5
+
+1           1
+
+
+
+
+5.0   15.0
+H-1 HAZARDOUS c
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+0          1
+
+
+
+
+       15.0
+
+0          1
+
+
+
+
+       12.0
+
+0          1
+
+
+
+
+          7.5
+
+0          1
+
+
+
+
+          7.5
+
+0          1
+
+
+
+
+          5.0
+
+0          1
+
+
+
+
+          5.0
+
+0          0
+
+
+
+
+
+
+0          0
+
+
+
+
+
+
+0          0
+
+
+
+
+
+H-2 HAZARDOUS c
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+0          1
+
+
+
+
+       15.0
+
+0          1
+
+
+
+
+       12.0
+
+0          1
+
+
+
+
+          7.5
+
+0          1
+
+
+
+
+          7.5
+
+0          1
+
+
+
+
+          5.0
+
+0          1
+
+
+
+
+          5.0
+
+0          1
+
+
+
+
+       2.0
+
+0          0
+
+
+
+
+
+
+0          0
+
+
+
+
+
+H-3 HAZARDOUS c
+
+Max. no of stories
+
+Area: Multi story
+
+
+One story only
+
+0          4
+
+
+       30.0
+
+
+       30.0
+
+0          3
+
+
+       20.0
+
+
+       20.0
+
+0          2
+
+
+       10.0
+
+
+       10.0
+
+0          2
+
+
+       10.0
+
+
+       10.0
+
+0          1
+
+
+
+
+
+          7.5
+
+0          1
+
+
+          5.0
+
+
+          5.0
+
+0          1
+
+
+
+
+
+          4.5
+
+0          0
+
+
+
+
+
+
+0          0
+
+
+
+
+
+H-4 HAZARDOUS c
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+0          5
+
+
+       UA
+
+
+       UA
+
+0          6
+
+
+         UA
+
+
+         UA
+
+0          3
+
+
+       48. 0
+
+
+       72.0
+
+0          4
+
+
+       48.0
+
+
+       72.0
+
+0          4
+
+
+       32.0
+
+
+        48.0
+
+0          2
+
+
+        24.0
+
+
+        36.0
+
+0          2
+
+
+       16.0
+
+
+        24.0
+
+0          0
+
+
+
+
+
+
+0          0
+
+
+
+
+
+1 ft= 0.305m; 1 sq.ft- 0.0929m²
+
+
+
+
+UA= Unlimited area
+24
+
+Building Code Regulations (2006 Revision)
+EXHIBIT A
+Table 500
+Allowable Heights and Building areas (Continued)
+
+Lower case letters in table refer to notes following table
+Height for types of construction is limited to the number of stories and height in
+feet shown
+Allowable building area (determined by definition of “Area, Building”) is shown
+in thousands of square feet per floor
+Type construction
 I
-F
-N
- r
-o
-
-5.5
-0
-0
-1
-
- to
-n
- era
- s
-g
-nidliu
-B
- .n
-oitutits
-b
-u
-s
- tu
-o
-hti
-w
- 5.5
-0
-0
-1
- n
-oitc
-e
-s
- etele
-D
-e
-k
-o
-m
-s eriu
-q
-er ot h
-g
-u
-o
-n
-e h
-gih e
-b ot d
-e
-w
-olla
--
-s
-er
-u
-s
-olc
-n
-e f
-o
-o
-r
-p
-
-6
-1
-0
-1 elb
-a
-T
-
-C
- tibih
-x
-E
- n
-o n
-w
-o
-h
-s s
-a 6
-1
-0
-1 elb
-a
-T
- d
-n
-e
-m
-A
-
-3.2.1
-1
-0
-1
-
-tu
-o
-hti
-w
- 3.2.1
-1
-0
-1 ot n
-oitp
-e
-x
-e e
-ht etele
-D
-n
-oitutits
-b
-u
-s
-
-3.1
-1
-0
-1
-
-n
-oitutits
-b
-u
-s tu
-o
-hti
-w
- 3.1
-1
-0
-1 n
-oitc
-e
-s etele
-D
-
-
-4
-1
-R
-E
-T
-P
-A
-H
-C
-
-
-9.3
-0
-4
-1
-
- )
-6
-(
- xis
- e
-p
-yt“
- g
-nic
-alp
-er
- y
-b
- 1.9.3
-0
-4
-1
- n
-oitc
-e
-s
- d
-n
-e
-m
-A
-”
-e
-n
-e
-dis
-e
-R
- yli
-m
-a
-F
- elg
-ni
-S
-“ hti
-w
- ”
-n
-oitc
-u
-rts
-n
-o
-
-
-5
-1
-R
-E
-T
-P
-A
-H
-C
-
-
-8.9
-0
-5
-1
-
-o
-w
-t ,)
-1
-( e
-n
-o
- s
-n
-oitcirts
-er g
-nitele
-d
- y
-b
- 1.8.9
-0
-5
-1
- d
-n
-e
-m
-A
- d
-n
-a
- )
-2
-(
-e
-n
-e
-dis
-er yli
-m
-af elg
-nis .5·n
-oitcirts
-er
-w
-e
-n d
-d
-A
- .)
-3
-( e
-er
-ht
-
-
-6
-1
-R
-E
-T
-P
-A
-H
-C
-
-
-4.6.4
-0
-6
-1
-
-4.6.4
-0
-6
-1 n
-oitc
-e
-s etele
-D
-
-.5
-0
-6
-1
-
-5
-0
-6
-1 n
-oitc
-e
-s etele
-D
-
-.6
-0
-6
-1
-
-6
-0
-6
-1 er
-u
-gi
-F
- etele
-D
-
-1.1.6
-0
-6
-1
-
- ytic
-ole
-v
- d
-ni
-w
- eli
-m
- ts
-ets
-af a g
-nis
-u
-“ ,g
-nid
-d
-a y
-b
- 1.1.6
-0
-6
-1
- d
-n
-e
-m
-A
-n
-a .h.p.
-m
- 0
-1
-1 f
-o
-2 n
-oitp
-e
-x
-e etele
-D
- .y
-r
-o
-g
-eta
-C
-
-D
- er
-u
-s
-o
-p
-x
-e d
-
-A
-2.6
-0
-6
-1 elb
-a
-T
-
- tibih
-x
-E
- ni n
-w
-o
-h
-s s
-a elb
-a
-T
- etutits
-b
-u
-s d
-n
-a
-A
-2.6
-0
-6
-1 elb
-a
-T
- etele
-D
-F
- elb
-a
-T
- d
-n
-a ,
-A
-5.1.7
-0
-6
-1
-B
-B
- 1.7
-0
-6
-1 elb
-a
-T
- d
-n
-a
-A
-1.7
-0
-6
-1 elb
-a
-T
- etele
-D
-
-1.1.9
-0
-6
-1
-
-1.9
-0
-6
-1 n
-oitc
-e
-s ni s
-n
-oita
-nib
-m
-o
-c d
-a
-ol lla
-m
-o
-rf ”
-w
-o
-n
-s
-“ etele
-D
-
-1
-1.9
-0
-6
-
-)
-3
-( e
-er
-ht d
-n
-a )
-2
-( o
-w
-t eto
-n etele
-D
-
-2.9
-0
-6
-1
-
-)
-4
-( r
-u
-o
-f d
-n
-a )
-1
-( e
-n
-o ni s
-n
-oita
-nib
-m
-o
-c d
-a
-ol
-m
-o
-rf ”
-w
-o
-n
-s
-“ etele
-D
-
-2.9
-0
-6
-1
-
-)
-1
-( e
-n
-o eto
-n etele
-D
-
-
-8
-1
-R
-E
-T
-P
-A
-H
-C
-
-
-4
-0
-8
-1
-
-
-w
-ole
-b d
-n
-etx
-E
-“ s
-d
-r
-o
-w
- e
-ht g
-niv
-o
-m
-er y
-b
- 3.1.4
-0
-8
-1
- n
-oitc
-e
-s d
-n
-e
-m
-A
-8
-1 er
-u
-gi
-F
- ni n
-w
-o
-h
-s n
-oitarte
-n
-e
-p ts
-o
-rf e
-ht
-”tu
-b ,1.4
-0
-
-
-1.4
-0
-8
-1 er
-u
-gi
-F
- e
-v
-o
-m
-e
-R
-
-
-n
-oitc
-e
-s
-w
-e
-n
- d
-d
-A
--
- slla
-w
-
-m
-ets r
-o
- slla
-w
- n
-oita
-d
-n
-u
-o
-F
- .6.2.6.4
-0
-8
-1
-“
-
- llif d
-e
-n
-ala
-b
-n
-u
- tu
-o
-hti
-w
- r
-o
- hti
-w
- ,th
-gie
-h
- ni tf )
-3
-( e
-er
-ht n
-a
-ht ss
-el
- ni s
-e
-h
-ni )
-6
-( xis e
-b y
-a
-m
- s
-g
-nidliu
-b y
-er
-ots )
-1
-( e
-n
-o g
-nitr
-o
-p
-p
-u
-s d
-n
-a
-”
-ss
-e
-n
-k
-ciht
-
-
- n
-oitc
-e
-s etele
-D
-7.4
-0
-8
-1
-
-
-9
-1
-R
-E
-T
-P
-A
-H
-C
-
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-2.4
-0
-9
-1
-
-2.4
-0
-9
-1 n
-oitc
-e
-s etele
-D
-
-A
-4
-0
-9
-1 elb
-a
-T
-
-A
-4
-0
-9
-1 elb
-a
-T
- etele
-D
-
-B
-4
-0
-9
-1 elb
-a
-T
-
- ot
- d
-e
-s
-o
-p
-x
-e
- eterc
-n
-o
- ot
- g
-nirrefer
- n
-oitid
-n
-o
- er
-u
-s
-o
-p
-x
-e
- etele
-D
-g
-niz
-e
-erf
-
-C
-4
-0
-9
-1 elb
-a
-T
-
-e
-d r
-o/d
-n
-a
-“ s
-d
-r
-o
-w
- e
-ht g
-niv
-o
-m
-er y
-b eltit d
-n
-e
-m
-A
--
-”
-sla
-ci
-m
-e
-h
-c re
-ci
-
-.4
-0
-9
-1
-
-u
-gi
-F
- etele
-D
-4
-0
-9
-1 er
-
-6.5
-0
-9
-1
-
- 5
-1
-1
-( d
-y
- u
- 0
-5
-1
-“
- re
-b
-m
-u
-n
- e
-ht g
-nic
-alp
-er y
-b
- 1.1.6.5
-0
-9
-1
- d
-n
-e
-m
-A
- e
-ht f
-o
- re
-d
-nia
-m
-er e
-ht etele
-D
- .”)
-3
-m
- 8
-3
-( d
-y
- u
- 0
-5
-“
- hti
-w
- ”)
-3
-m
- ot
- d
-e
-s
-u
- str
-o
-p
-er
- ts
-et
- eterc
-n
-o
-C
-“
- hti
-w
- e
-alp
-er
- d
-n
-a
- e
-n
-etn
-e
-s
- e
-ht
- ot
- d
-etti
-m
-b
-u
-s
- e
-b
- lla
-h
-s
- stn
-e
-m
-eriu
-q
-er
- htg
-n
-erts
- h
-silb
-ats
-e
-o r
-otc
-eri
-D
-”
-g
-nin
-n
-al
-P
- f
-
-
-1
-3
-R
-E
-T
-P
-A
-H
-C
-
-
-7
-0
-1
-3
-
-7
-0
-1
-3 n
-oitc
-e
-s etele
-D
-
-
-)
-2
-n
-oisivi
-D
-(
-
-)
-2
-(
-
- lla
-h
-s e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- eri
-F
- d
-ra
-d
-n
-at
-S
- e
-ht ot e
-d
-o
-C
- siht ni e
-n
-erefer y
-n
-A
- eri
-F
- d
-ra
-d
-n
-at
-S
- e
-ht f
-o
- n
-oitid
-E
- )
-4
-9
-9
-1
-( hth
-gi
-E
- e
-ht ot e
-n
-erefer a
- s
-a
- d
-e
-u
-rts
-n
-o
- e
-b
-A
- re
-m
-r
-o
-f e
-ht n
-o
- d
-e
-s
-a
-b
- e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- la
-n
-oita
-N
- n
-oitaic
-o
-ss
-A
- e
-n
-ar
-u
-s
-n
-I n
-a
-cire
-m
- e
-ht f
-o
- s
-e
-ets
-u
-r
-T
- f
-o
- d
-ra
-o
-B
- e
-ht y
-b
- 4
-7
-9
-1
- ni d
-etp
-o
-d
-a
- tsrif
- ,e
-d
-o
-C
- n
-oitn
-e
-v
-er
-P
- eri
-F
- f
-o
- etat
-S
- e
-ht ni
-m
-a
-h
-g
-ni
-m
-ri
-B
- ni la
-n
-oita
-n
-retn
-I ss
-er
-g
-n
-o
-C
- e
-d
-o
-C
- g
-nidliu
-B
- n
-re
-htu
-o
-S
-C
- a
- ot
- e
-n
-erefer
- y
-n
-a
- d
-n
-a
- ,a
-cire
-m
-A
- f
-o
- s
-etat
-S
- d
-etin
-U
- e
-ht
- ni
- a
-m
-a
-b
-al
-A
- f
-o
- ss
-al
- a
- ot e
-n
-erefer a
- s
-a
- d
-e
-u
-rts
-n
-o
- e
-b
- lla
-h
-s
- e
-civ
-e
-d
- r
-o
- laireta
-m
- ,e
-n
-ats
-b
-u
-s
- s
-u
-o
-d
-ra
-z
-a
-h
-.e
-d
-o
-C
- ta
-ht ni d
-e
-nife
-d s
-a g
-niht h
-u
-s y
-n
-a f
-o ss
-al
-C
-
-)
-3
-(
-
- ,III ,II ,I f
-o
- g
-nie
-b
- n
-oitc
-u
-rts
-n
-o
-c f
-o
- e
-p
-yt a ot e
-d
-o
-C
- siht ni e
-n
-erefer y
-n
-A
-erefer
- a
- s
-a
- d
-e
-u
-rts
-n
-o
- e
-b
- lla
-h
-s
- I
+II
+III
+IV 1
+Hour
+IV
+Unprot
+V 1
+Hour
 V
- r
-o
+Unprot
+VI 1
+Hour
+VI
+Unprot
+Maximum height in feet
+100
+80
+65
+65
+55
+65
+55
+50
+40
+Occupancy
+uns spr
 
-V
- ,
-V
-I
- n
-oitc
-u
-rts
-n
-o
- f
-o
- e
-p
-yt
- e
-ht
- ot
- e
-n
- f
-o 6 retp
-a
-h
-C
- f
-o 8
-0
-6 ot 3
-0
-6 s
-n
-oitc
-e
-s ni e
-p
-yt ta
-ht f
-o g
-nie
-b s
-a d
-e
-birc
-s
-e
-d yle
-vitc
-e
-p
-s
-er
- .e
-d
-o
-C
- siht
+        j
+uns spr
 
- er
-utc
-u
-rts r
-o
- g
-nidliu
-b
- y
-n
-a
- f
-o
- y
-n
-a
-p
-u
-o
- r
-o
- e
-s
-u
- e
-ht ot e
-d
-o
-C
- siht ni e
-n
-erefer y
-n
+ h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+uns spr
+
+h      j
+I INSTITUTIONAL RESTRAINED  b
+Max. no. of stories
+Area: Multi story
+
+One story only
+7     7
+UA  UA
+
+
+UA  UA
+7     7
+UA  UA
+
+
+UA  UA
+0       2
+        24.0
+
+
+        36.0
+2       3
+15.0 30.0
+
+
+15.0 45.0
+0      2
+        20.0
+
+
+        30.0
+0        3
+        21.0
+
+
+        31.5
+0        2
+        14.0
+
+
+        21.0
+0      3
+         7.5
+
+
+        11.4
+0        2
+         5.0
+
+
+        7.5
+I INSTITUTIONAL UNRESTRAINED  b
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+0         7
+
+
+        UA
+
+       UA
+
+0         7
+
+
+        UA
+
+       UA
+
+0        2
+
+
+        24.0
+
+        36.0
+
+0       3
+
+
+        30.0
+
+       45.0
+
+0        1
+
+
+
+
+        30.0
+
+0        1
+
+
+
+
+        31.5
+
+0          0
+
+0          1
+
+
+
+
+        11.4
+
+0         0
+
+
+
+
+M MERCANTILE a, b            f                  f                  f                    f                  f                  f
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7          7
+
+
+15.0 UA
+
+
+15.0 UA
+
+7          7
+
+
+15.0 UA
+
+
+15.0 UA
+
+5          5
+
+
+13.5 27.0
+
+
+13.5 40.5
+
+5          5
+
+
+13.5 27.0
+
+
+13.5 40.5
+
+2          5
+
+
+9.0  18.0
+
+
+9.0   27.0
+
+5          5
+
+
+13.5 27.0
+
+
+13.5 40.5
+
+2          5
+
+
+9.0   18.0
+
+
+9.0   27.0
+
+2         2
+
+
+4.5    9.0
+
+
+4.5   13.5
+
+1          2
+
+
+          6.0
+
+
+3.0     9.0
+R RESIDENTIAL a, b ,d
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7          7
+
+
+UA  UA
+
+UA  UA
+
+7          7
+
+
+UA  UA
+
+UA  UA
+
+3         3
+
+
+18.0 36.0
+
+18.0 54.0
+
+5          5
+
+
+18.0 36.0
+
+18.0 54.0
+
+2          5
+
+
+12.0 24.0
+
+12.0 36.0
+
+5          5
+
+
+18.0 36.0
+
+18.0 54.0
+
+2          5
+
+
+12.0 24.0
+
+12.0 36.0
+
+2          3
+
+
+5.3   10.6
+
+5.3   15.9
+
+1          2
+
+
+        7.0
+
+3.5   10.5
+S STORAGE a, b, e, g
+
+Max. no of stories
+
+Area: Multi story
+
+One story only
+
+7          7
+
+
+UA  UA
+
+UA  UA
+
+6          6
+
+
+30.0 60.0
+
+30.0 90.0
+
+2          6
+
+
+24.0 48.0
+
+24.0 72.0
+
+2          4
+
+
+24.0 48.0
+
+24.0 72.0
+
+2          4
+
+
+16.0 32.0
+
+16.0 48.0
+
+2          4
+
+
+24.0 48.0
+
+24.0 72.0
+
+2          4
+
+
+16.0 32.0
+
+16.0 48.0
+
+1       1
+
+
+
+
+4.5 13.5
+
+1          1
+
+
+
+
+3.0    9.0
+1 ft= 0.305m
+1 sq.ft- 0.0929m²
+
+
+
+
+
+
+
+UA= Unlimited area
+
+25
+
+Building Code Regulations (2006 Revision)
+
+EXHIBIT A
+Notes:
+a.
+For height modifications and limitations by occupancy, see:
+1.
+Mezzanines………………………………………………………..503.2.3
+2.
+Basements…………………………………………………………503.2.4
+3.
+Assembly basements………………………………………………503.2.5
+4.
+Business …………………………………………………………..503.2.6
+5.
+Educational Basements……………………………………………503.2.5
+6.
+Mercantile…………………………………………………………503.2.6
+7.
+Residential……………………………………………………..503.2.2, 503.2.6
+
+b.
+For area modifications and limitations by occupancy, see:
+1.
+Area increase for separation (all occupancies except H)…………..503.3.2
+2.
+Assembly………………………………………………………503.4.3, 503.4.4
+ 503.4.5, 503.4.6, 503.4.8.
+3.
+Business………………………………………………………….503.4.1,
+                                                                                                               503.4.8
+4.
+Educational………………………………………………………503.4.2,
+                                                                                                                503.4.7
+5.
+Factory industrial…………………………………………………503.4.1,
+                                                                                                                   503.4.8.
+6.
+Mercantile………………………………………………………..503.4.1,
+503.4.8, 503.4.10.
+
+26
+
+Building Code Regulations (2006 Revision)
+7.
+Storage………………………………………………………….503.4.1,
+                                                                                                        503.4.8, 503.4.11
+c.
+Modifications in height and area shall not be permitted in Group H Occupancies .
+d.
+See 903.7.5 and 903.7.6 for height limitations of unsprinklered R1 and R2 occupancies. Height
+and area increases in 503.2 are not permitted for NFIPA 13R sprinkler systems installed as an option
+in 903.7.6.
+e.
+See 411.3.1 for allowable height and floor areas of Open Automobile Parking Structures.
+f.
+Total area for unsprinklered Group M occupancies after increase permitted by 503.3 shall not
+exceed 15,000 sq.ft.
+g.
+Height in feet not applicable to Group S and Group F occupancies.
+h.
+When all portions of buildings are sprinklered in accordance with the standards listed in 903.2,
+the height of the buildings listed under this column may be increased one story. A general area
+increase provided for in 503.3.2 may be applied before using footnote h.
+i.
+Automatic sprinkler protection required throughout all buildings where Use Condition 5 is used.
+See 409.2.3 and 1024.2.2.
+j.
+When all portions of buildings are sprinklered in accordance with the standards listed in 903.2,
+the allowable heights and areas of buildings shall be as listed under this column.
+
+27
+
+Building Code Regulations (2006 Revision)
+EXHIBIT B
+Table 408.3.2
+Allowable Heights and Building Areas
+For Hazardous Production Material Facilities1 2 3
+(Allowable building area is shown in thousands of square feet per floor)
+
+TYPE OF CONSTRUCTION
+
+
+
+
+
+
+
+
+
+Type
+1
+Type
+II
+Type
+III
+Type
+IV
+1-Hr. Unprot
+Type V
+1 Hr. Unprot
+TypeVI
+1.hr. Unprot
+Max.
+no of
+stories
+3
+3
+3
+3
+3
+3
+3
+1
+1
+Max.
+Height
+(feet)
+55
+55
+55
+55
+55
+55
+55
+25
+20
+Area
+Multi
+story
+UA
+UA
+63.0
+63.0
+42.0
+45.0
+30.0
+-
+-
+One
+story
+only
+UA
+UA
+94.5
+94.5
+63.0
+67.5
+45.0
+22.5
+15.0
+1 ft=0.305m
+
+
+
+
+
+
+UA= unlimited area
+1sq.ft=0.0929m²
+
+
+
+1
+The increases permitted in 503.3 shall apply.
+2
+The provisions of 503.4.1 and Table 500 shall not apply.
+3
+The area limitations are based on the building facing on one street of public
+space not less than 30ft wide.
+28
+
+Building Code Regulations (2006 Revision)
+EXHIBIT C
+Table 411.3.1
+Open Automobile Parking Garages
+Allowable Heights and Areas
+
+Construction Type
+Sq. Ft. Per Floor
+Allowable Height
+Type I
+No limit
+7 Stories
+Type II
+No limit
+7 Stories
+Type III
+30,000
+4 stories or 40 ft
+Type IV
+40,000
+5 Stories or 55 ft
+
+For SI: 1 ft= 0.305m
+1sq. ft.=0.0929m²
+
+29
+
+Building Code Regulations (2006 Revision)
+EXHIBIT D
+Table 803.3
+Minimum Interior Finish Classification
+
+Occupancy
+Unsprinklered
+Sprinklered
+
+Exits1     Exits Access   Other spaces
+Exits1     Exits Access   Other spaces
 A
-a r
-o
- ,
-S
- r
-o
-
-R
- ,
+A          A                 B
+B            B                 C
+B
+B           B                C
+C             C                C
+E
+A            B                B
+B              C                C
+F
+C             C               C
+C              C                C
+H
+Sprinklers required
+B             C                  C
+I Restrained
+A             A               C
+A             A                  C
+I Unrestrained
+Sprinklers required
+B             B                 B3
 M
- ,I ,
-H
- ,
-F
- ,
-E
- ,
-B
- ,
-A
- p
-u
-o
-r
-G
- f
-o
- g
-nie
-b
-b
-u
-s y
-n
--
- h
-u
-s y
-n
-a f
-o
- n
-oita
-cifiss
-alc
-b
-u
-s r
-o
- p
-u
-o
-r
-G
- h
-u
-s ot e
-n
-erefer a
- s
-a
- d
-e
-u
-rts
-n
-o
- e
-b
- lla
-h
-s ,p
-u
-o
-r
-G
--
- s
-a
- n
-oita
-cifiss
-alc
-.3 retp
-a
-h
-C
- ni d
-e
-nife
-d
-
-)
-5
-(
-
- ,II ,I e
-p
-y
-T
- f
-o g
-nie
-b
-m
-ets
-y
-s g
-nin
-a
-elc y
-r
-d a ot e
-d
-o
-C
- siht ni e
-n
-erefer y
-n
-A
-erefer a s
-a d
-e
-u
-rts
-n
-o
-c e
-b
- lla
-h
-s
-V
- r
-o
-
-V
-I ,III
- yle
-vitc
-e
-p
-s
-er e
-p
-yt e
-ht f
-o
-
-m
-ets
-y
-s a ot e
-n
-.2
-0
-4 n
-oitc
-e
-s ni e
-p
-yt ta
-ht f
-o g
-nie
-b s
-a d
-e
-birc
-s
-e
-d
-
-)
-6
-(
-
- r
-o
- III ,II ,I ss
-al
-C
- ni g
-nie
-b
- s
-a e
-pip
-d
-n
-ats a ot e
-d
-o
-C
- siht ni e
-n
-erefer y
-n
-A
- g
-nillaf
- e
-pip
-d
-n
-ats
- a
- ot e
-n
-erefer
- a
- e
-b
- ot d
-e
-u
-rts
-n
-o
- e
-b
- lla
-h
-s
-
-m
-ets
-y
+B             B                B
+C             C                C
+R 2 4
+A             B               C
+B              C               C
 S
- d
-e
-nib
-m
-o
-C
-er e
-ht nihti
-w
- .2
-0
-9 n
-oitc
-e
-s ni d
-e
-nife
-d s
-a ss
-al
-C
- e
-vitc
-e
-p
-s
+C             C              C
+C             C              C
 
 
-)
-n
-oisiv
-e
-R
- 8
-9
-9
 1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
+In vertical exit ways of buildings 3 stories or less in height of other than
+Group I Restrained, the interior finish may be Class B for unsprinklered buildings
+and Class C for sprinklered buildings.
+2
+ Class C interior finish materials may be used within a dwelling unit.
+3
+Rooms with 4 or less persons require Class C interior finish.
+4
+Class C interior finish materials are not permitted in Group R4 Occupancies.
+
+
+30
+
+Building Code Regulations (2006 Revision)
+EXHIBIT E
+
+903.6 Garages
+Approved automatic sprinkler system shall be provided in the following garages:
+1.
+Enclosed parking garages over 35 ft (10 m) high and exceeding 10,000 sq.
+ft (930 m2) per floor.
+2.
+Repair garages two stories or more high.
+3.
+One story repair garages exceeding 15,000 sq. ft (1395 m2).
+4.
+Basement garages or repair garages with provisions for 6 or more cars.
+5.
+Garages used for the storage of commercial trucks and having an area
+exceeding 5000 sq. ft (465 m2).
+6.
+Bus garages when used as passenger terminals for four or more buses or
+when used for bus storage or loading of four or more buses.
+7.
+Enclosed garages below other occupancies or attached to other occupancies.
+
+
+EXHIBIT F
 
 
 
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
+TABLE 1606.2A
+
+Velocity Pressure (q)1 (PSF)
+
+
+Fastest Mile Wind Speed, (V)2 in mph
+
+
+Mean Roof Height
+130 mph
+
+
+0-15
+34.5
+
+16
+35.2
+
+17
+35.8
+
+18
+36.4
+
+19
+37.0
+
+20
+37.5
+
+22
+38.5
+
+24
+39.5
+31
+
+Building Code Regulations (2006 Revision)
+
+26
+40.4
+
+28
+41.3
+
+30
+42.1
+
+35
+44.0
+
+40
+45.7
+
+45
+47.3
+
+50
+48.7
+55
+50.0
+60
+51.3
+
+
+For SI: 1mph = 0.447m/s, 1 psf = 47.8803 Pa, 1ft = 0.305 m.
+Notes:
+1.
+A single value for velocity pressure (q) is used for the entire building.
+q = 0.00256V2  (H/
+33)2/7
+2.
+V = Fastest mile wind speed in miles per hour for all areas on the Islands.
+3.
+H = Means height of the roof above ground or 15ft whichever is greater.
+Eave height may be substituted for mean roof height if roof angle “a” is not more
+than 10 degrees.”
 
 
 
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
+
+Publication in consolidated and revised form authorised by the Governor in
+Cabinet this 30th day of May, 2006.
 
 
 
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
-
-
-
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-( s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-
-
-
- s
-n
-oitalu
-g
-e
-R
- e
-d
-o
-C
- g
-nidliu
-B
-)
-n
-oisiv
-e
-R
- 8
-9
-9
-1
-(
+Carmena Watler
+Clerk of Cabinet
 
 
 
 
 
 
- ni
- r
-o
-n
-re
-v
-o
-G
- e
-ht
- y
-b
- d
-e
-sir
-o
-htu
-a
-
-m
-r
-o
-f
- d
-e
-siv
-er
- d
-n
-a
- d
-eta
-dilo
-s
-n
-o
- ni
- n
-oita
-cilb
-u
-P
-.8
-9
-9
-1 ,ylu
-J f
-o y
-a
-d ht7 siht lic
-n
-u
-o
-C
 
 
-
-
-
-s
-n
-o
-sra
-P
- .
-H
- a
-n
-e
-m
-ra
-C
-
-lic
-n
-u
-o
-C
- e
-vitu
-e
-x
-E
- f
-o k
-rel
-C
+(Price $ 6.40)
+32
