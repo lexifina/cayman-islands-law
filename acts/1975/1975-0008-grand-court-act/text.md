@@ -1,17 +1,13 @@
-Grand Court Law (1995 Revision)
--Supplement No. 4 published with Gazette No. 8 of  18th April, 1995.
+Grand Court Law (2006 Revision)
+
+GRAND COURT LAW
+(2006 Revision)
+
+Law 8 of 1975, consolidated with Laws 28 of 1977, 1 of 1981, 12 of 1985, 7 of
+1987 and 31 of 2005, and with the Grand Court Law (Amendment) Order, 1995 .
 
 
-THE GRAND COURT LAW (LAW 8 OF 1975)
-
-(1995 Revision)
-
-Consolidated with Laws 28 of 1977, 1 of 1981, 12 of 1985 and 7 of 1987 and
-with the Grand Court Law (Amendment) Order, 1995 (Gazette Extraordinary 3-
-30th January, 1995).
-
-
-Revised under the Law Revision Law (19 of 1975).
+Revised under the authority of the Law Revision Law (1999 Revision).
 
 
 
@@ -22,7 +18,7 @@ Law 28 of 1977-5th December, 1977
 Law 1 of 1981-20th February, 1981
 Law 12 of 1985-22nd May, 1985
 Law 7 of 1987-29th April, 1987
-
+Law 31 of 2005-9th November, 2005.
 
 
 Originally made-
@@ -31,34 +27,25 @@ Grand Court Law (Amendment) Order, 1995-26th January, 1995.
 
 
 
+Consolidated and revised this 30th day of May, 2006.
 
 
+Note (not forming part of the Law): This revision replaces the 1995 Revision
+which should now be discarded.
 
-
-
-Consolidated and revised this 28th day of March, 1995.
-
-1
-
-Grand Court Law (1995 Revision)
-
+Grand Court Law (2006 Revision)
 2
 
-Grand Court Law (1995 Revision)
-
-GRAND COURT LAW (LAW 8 OF 1975)
-
-(1995 Revision)
-
+Grand Court Law (2006 Revision)
+GRAND COURT LAW
+(2006 Revision)
 ARRANGEMENT OF SECTIONS
-
 1.
 Short title
 2.
 Definitions
 3.
 Grand Court to be constituted and exercise jurisdiction under the
-
 Constitution and this Law
 4.
 Style and constitution of the Court
@@ -81,7 +68,6 @@ Judicial and other officers not to act for private persons
 16. Law and equity to be administered concurrently
 17. Counterclaims and third parties
 18. Jurisdiction to be exercised in accordance with Rules, but English practice
-
 to apply where no other provision made
 19. Rules Committee and Rules of Court
 20. Orders for interim payment
@@ -94,29 +80,28 @@ to apply where no other provision made
 27. Summary powers in cases of contempt
 28. Appeals from judgments, etc., of the Court
 29. Protection of Chief Justice, Judges and officers of the Court
-
 3
 
-Grand Court Law (1995 Revision)
-
+Grand Court Law (2006 Revision)
 4
 
-Grand Court Law (1995 Revision)
-GRAND COURT LAW (LAW 8 OF 1975)
-
-(1995 Revision)
-
+Grand Court Law (2006 Revision)
+GRAND COURT LAW
+(2006 Revision)
 1.
-This Law may be cited as the Grand Court Law (1995 Revision).
+This Law may be cited as the Grand Court Law (2006 Revision).
 Short title
 2.
-In this Law, unless the context otherwise requires-
+In this Law-
 Definitions
 “bailiff” means the person appointed under section 7 and includes an assistant
 bailiff;
+“chief officer” means the chief officer of the judicial administration appointed
+under section 3 of the Public Management and Finance Law (2005 Revision)
+2005 Revision
 “Clerk of the Court” means the person appointed under section 7;
 “Constitution” means the Constitution of the Cayman Islands (as amended) set
-out in Schedule 2 to the Cayman Islands (Constitution) Orders 1972-1993;
+out in Schedule 2 to the Cayman Islands (Constitution) Orders 1972 to 2004;
 “Court” means the Grand Court and includes a Judge of that Court;
 “Judge” means a Judge of the Court; and
 “Rules” mean Rules of Court made under section 19.
@@ -152,28 +137,30 @@ qualified for appointment under subsection (2) to be the Chief Justice and the
 Appointment and
 qualifications of Chief
 Justice and Judges
-
 5
 
-Grand Court Law (1995 Revision)
-Judges.  The person appointed to be Chief Justice shall take precedence of and
+Grand Court Law (2006 Revision)
+Judges. The person appointed to be Chief Justice shall take precedence of and
 have seniority over the other Judges.
+
 (2) Any person qualified to practise as a barrister or solicitor in England or
 in an equivalent capacity in a Commonwealth country approved by the Governor
 as having comparable standards for call or admission to practise and who has so
 practised for not less than ten years shall be qualified to be appointed a Judge.
 7.
-(1) The Governor, in accordance with the Public Service Commission Law
-(Revised), after consultation with the Chief Justice, may appoint a Clerk of the
+(1) The chief officer, in accordance with the Public Service Management
+Law, 2005 after consultation with the Chief Justice, may appoint a Clerk of the
 Court, a bailiff, an assistant bailiff, a marshal and such other officers as may from
 time to time appear necessary, who, subject to this or any other law, shall perform
 such duties as the Chief Justice may direct or as may be provided by any Rules.
 Officers of the Court
-1976 Revision
-(2) Officers of the Court shall give security, in such sum as the Governor
-from time to time shall in each case order, for the fidelity in the performance of
-their several duties, and for the due accounting for the payment of all moneys
-received by them under this Law.
+Law 27 of 2005
+
+(2) Officers of the Court shall give security, in such sum as the chief
+officer shall, from time to time, in each case order, for the fidelity in the
+performance of their several duties, and for the due accounting for the payment of
+all moneys received by them under this Law.
+
 (3) A person appointed as a marshal under subsection (1) shall, in addition
 to the powers and duties conferred or to be performed by him as directed by the
 Chief Justice or as may be provided by any Rules, have-
@@ -192,20 +179,22 @@ affirmations in all matters before the Court or arising in Chambers or in the of
 of the Court or in connection with the proceedings pending before the Court.
 Duties of Clerk of the
 Court
+
 (2) The Clerk of the Court shall be responsible to the Chief Justice for the
 maintenance in minute books kept for that purpose of all records of the Court, and
 to the Financial Secretary for the keeping of accounts of all monies received by
 way of fines, fees and payment made into and out of court and on any other
 account whatsoever.
 
-6
-
-Grand Court Law (1995 Revision)
 (3) In any case in which a Judge is not present at the time and place
 appointed for the sitting of the Court, the Clerk of the Court shall have power to
+6
+
+Grand Court Law (2006 Revision)
 adjourn the Court in accordance with any directions given by such Judge in that
 behalf, or in default of any such instructions for any period not exceeding seven
 days.
+
 (4) In addition to other duties, the Clerk of the Court shall ordinarily
 attend all sittings of the Court, and at such sittings shall call jurors, arraign
 prisoners, receive and record verdicts, administer oaths to witnesses and jurors,
@@ -237,6 +226,7 @@ Court
 as constituted by the Supreme Court of Judicature (Consolidation) Act, 1925, and
 any Act of the Parliament of the United Kingdom amending or replacing that Act.
 U.K. Act
+
 (2) Without prejudice to subsection (1), the Court shall have and shall be
 deemed always to have had power to make binding declarations of right in any
 matter whether any consequential relief is or could be claimed or not.
@@ -245,15 +235,14 @@ Colonial Courts of Admiralty Act, 1890, and all proceedings in Admiralty shall
 be had and taken on the Admiralty side of the Court.
 Admiralty proceedings
 U.K. Act
-
-7
-
-Grand Court Law (1995 Revision)
 13. The Court shall continue to be the Chief Court of Bankruptcy and shall have
 and exercise all the jurisdiction and powers conferred on that Court under the
-Bankruptcy Law (Revised).
+Bankruptcy Law (1997 Revision).
 Bankruptcy jurisdiction
-1978 Revision
+1997 Revision
+7
+
+Grand Court Law (2006 Revision)
 14. The Court shall have power to appoint guardians of the persons and estates
 of persons of unsound mind or suffering from mental illness and for that purpose
 to enquire into, hear and determine by inspection of the person the subject of such
@@ -262,9 +251,11 @@ such person may be, or any other person or persons, or use such other ways and
 means by which the truth may be best discovered.
 Mental incapacity
 15. The Court shall have and exercise general jurisdiction in divorce and
-matrimonial causes and matters in accordance with the Matrimonial Causes Law.
+matrimonial causes and matters in accordance with the Matrimonial Causes Law
+(2005 Revision).
 Matrimonial jurisdiction
-Law 9 of 1976
+
+2005 Revision
 16. In every civil cause or matter law and equity shall be administered
 concurrently.  The Court in the exercise of the jurisdiction vested in it shall have
 power to grant and shall grant, either absolutely or on such reasonable conditions
@@ -296,10 +287,6 @@ with the same right in respect of his defence against such claim as if he had be
 served in the ordinary way by such defendant.
 Counterclaims and third
 parties
-
-8
-
-Grand Court Law (1995 Revision)
 18. (1) Subject to this or any other law, the jurisdiction of the Court shall be
 exercised in accordance with any Rules made under this Law.
 Jurisdiction to be
@@ -307,8 +294,12 @@ exercised in accordance
 with Rules, but English
 practice to apply where
 no other provision made
+
 (2) In any matter of practice or procedure for which no provision is made
 by this or any other law or by any Rules, the practice and procedure in similar
+8
+
+Grand Court Law (2006 Revision)
 matters in the High Court in England shall apply so far as local circumstances
 permit and subject to any directions which the Court may give in any particular
 case.
@@ -320,8 +311,10 @@ Rules of Court
 (c) two persons who are entitled to practice as legal practitioners
 before the Court, who shall be appointed by  the Chief Justice
 after consultation with the Cayman Islands Law Society.
+
 (2) At a meeting of the Rules Committee, the Chief Justice and one other
 member shall constitute a quorum.
+
 (3) The Rules Committee may, subject to this or any other law, make
 rules, to be called Rules of Court, for all or any of the following purposes-
 (a) regulating pleading, practice and procedure in respect of the
@@ -344,21 +337,23 @@ regulating the reference to arbitration of matters in dispute; and
 (j)
 generally, providing for such other matters as may be reasonably
 necessary for or incidental to the administration of this Law.
+
 (4) A rule of Court prescribed in paragraph (c) of subsection (3) shall not
-have effect until it has been approved by the Governor in Council.
+have effect until it has been approved by the Governor in Cabinet.
+
 (5) Rules made under subsection (3) may-
-
-9
-
-Grand Court Law (1995 Revision)
 (a) apply any Rules of the Supreme Court in England which regulate
 the practice and procedure in the High Court in England;
 (b) provide that any such Rules shall apply as they are from time to
 time applicable in England by reason of the repeal, amendment or
 substitution of any such Rules there; and
- (c) revoke, replace or amend any rules made or prescribed under the
-Judicature Law.
-Law 11 of 1975
+9
+
+Grand Court Law (2006 Revision)
+(c) revoke, replace or amend any rules made or prescribed under the
+Judicature Law (2004 Revision).
+2004 Revision
+
 (6) No rules of Court made under this section shall come into force until
 they have been published in the Gazette.
 20. (1) The power to make Rules under section 19 shall include power to
@@ -369,6 +364,7 @@ order, either by payment into Court or (if the order so provides) by paying it t
 another party to the proceedings.
 Orders for interim
 payment
+
 (2) Rules made under subsection (1) may include-
 (a) provision for enabling the party who, in pursuance of such order,
 has made an interim payment to recover the whole or part of the
@@ -376,8 +372,10 @@ amount thereof in such circumstances as may be determined in
 accordance with the Rules; and
 (b) such incidental, supplementary and consequential provisions as
 the Rules Committee may consider necessary or expedient.
+
 (3) Nothing in this section shall be construed as affecting the exercise of
 any power relating to costs, including any power to make Rules relating to costs.
+
 (4) In this section-
 (a) “interim payment” means a payment on account of any damages,
 debt or other sum (excluding any costs) which a party to any
@@ -388,30 +386,29 @@ other party; and
 (b) a reference to a party to any proceedings includes a reference to
 any person who for the purposes of those proceedings acts as
 next friend or guardian of a party to the proceedings.
- (5) Rules made under this section shall bind the Crown only insofar as any
+
+(5) Rules made under this section shall bind the Crown only insofar as any
 proceedings to which it is applicable can be brought by or against the Crown in
-accordance with the Crown Proceedings Law (Revised).
-1976 Revision
-
-10
-
-Grand Court Law (1995 Revision)
+accordance with the Crown Proceedings Law (1997 Revision).
+1997 Revision
 21. The Court shall hold sessions for the trial of both civil and criminal cases on
 the first Wednesday in the months of January, March, May, July, September and
 November in every year and shall continue until the business of the Court is
 completed.  In the event of the first day being a public holiday, the Court shall be
 held on the next working day.  On occasions when there is no business before the
+Sessions of the Court
+10
+
+Grand Court Law (2006 Revision)
 Court, the Court may dispense with the holding of any particular session giving
 seven days’ notice to that effect by notice published in the Gazette.
-Sessions of the Court
 22. The Court shall have and exercise jurisdiction in respect of appeals from the
-Summary Court in accordance with the Summary Jurisdiction Law and the
-Criminal Procedure Code, and shall sit for the purpose of hearing any such
-appeals once at least in every three months, and may sit for such purpose at any
-other time if the Judge deems it expedient.
+Summary Court in accordance with the Summary Jurisdiction Law (2006
+Revision) and the Criminal Procedure Code (2006 Revision), and shall sit for the
+purpose of hearing any such appeals once at least in every three months, and may
+sit for such purpose at any other time if the Judge deems it expedient.
 Appellate jurisdiction
-Law 10 of 1975
-Law 13 of 1975
+2006 Revisions
 23. Except in cases where it is otherwise expressly provided by any law, a
 Judge may sit in chambers at any time to hear and determine all matters brought
 before him on summons or motion, and may direct that any motion be heard in
@@ -442,68 +439,62 @@ prima facie evidence of the particulars of such entry and of the facts therein
 stated, and of the regularity of the proceedings referred to.
 Copies of records of the
 Court as evidence
+
 (2) Certified copies of records of the Court may be obtained by any party
 to any proceedings, or his legal representative, subject to the Rules and upon
 payment therefor of any prescribed fee.
-
-11
-
-Grand Court Law (1995 Revision)
 27. (1) Without prejudice to any powers conferred upon the Court under section
 11(1), the Court shall have jurisdiction to order the arrest of and to try summarily
 any person guilty of any contempt of the Court or any act insulting to or
 scandalising the Court or disturbing the proceedings thereof, and any person
-convicted under this section is liable to imprisonment for six months and to a fine of
-five hundred dollars.
+
+
 Summary powers in
 cases of contempt
+11
+
+Grand Court Law (2006 Revision)
+convicted under this section is liable to imprisonment for six months and to a fine of
+five hundred dollars.
+
 (2) For the purposes of this section, contempt of court shall include any
 action or inaction amounting to interference with or obstruction of, or having a
 tendency to interfere with or to obstruct, the due administration of justice.
 28. Appeals shall lie from any judgment, decree or order of the Court to the Court
-of Appeal in accordance with the Court of Appeal Law.
+of Appeal in accordance with the Court of Appeal Law (2006 Revision).
 Appeals from
 judgments, etc., of the
-Court             Law 9 of
-1975
-29. (1) Neither the Chief Justice nor any Judge nor any person acting as Chief
-Justice or Judge under section 49K of the Constitution shall be liable to be sued
-in any civil court for any act done or ordered to be done by him-
+Court
+2006 revision
 Protection of Chief
 Justice, Judges and
 officers of the Court
+29. (1) Neither the Chief Justice nor any Judge nor any person acting as Chief
+Justice or Judge under section 49K of the Constitution shall be liable to be sued
+in any civil court for any act done or ordered to be done by him-
 (a) when acting within his jurisdiction and in the discharge of his
 judicial functions; or
 (b) whether or not within the limits of his jurisdiction, provided that
 he, at the time and in good faith, believed himself to have the
 jurisdiction to do or order the act complained of, unless it is
 proved that he acted maliciously and without reasonable cause.
+
 (2) No officer of the Court or other person bound to execute the lawful
 process or order of the Court or a Judge shall be liable to be sued in any civil
 court for the execution of any process or order, whether or not it was within the
 jurisdiction of the Court or a Judge issuing the same, if he would be bound to
 execute it if it had been within such jurisdiction.
+
 (3) No action shall lie against a Judge in respect of anything done pursuant
 to a conviction, judgment, decree, declaration or order unless it has been quashed,
 set aside or rescinded.
 
-
-
-
-
-
-12
-
-Grand Court Law (1995 Revision)
-
-13
-
-
-
-
 Publication in consolidated and revised form authorised by the Governor in
-Council this 28th day of March, 1995.
+Cabinet this 30th day of May, 2006.
 
 
-Mona N. Banks-Jackson
-Clerk of Executive Council
+
+Carmena Watler
+Clerk of Cabinet
+(Price $2.40)
+12
