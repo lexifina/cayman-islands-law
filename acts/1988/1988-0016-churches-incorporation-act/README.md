@@ -1,5 +1,5 @@
 # Churches Incorporation Act
 
-Item number 1988-0016. Version: 1998 Revision. In force from 1998-02-02.
+Item number 1988-0016. Version: 2007 Revision. In force from 2007-07-09.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_1998%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0016/1988-0016_2007%20Revision.pdf
