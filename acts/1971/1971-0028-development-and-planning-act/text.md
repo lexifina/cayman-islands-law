@@ -1,14 +1,13 @@
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 DEVELOPMENT AND PLANNING LAW
-
-(2005 Revision)
+(2008 Revision)
 Law 28 of 1971 consolidated with Laws 13 of 1974, 2 of 1975, 16 of 1977, 24 of
 1977, 9 of 1981, 7 of 1983, 25 of 1984, 1 of 1989, 8 of 1989, 3 of 1990, 20 of
 1990 (part), 9 of 1991, 6 of 1993, 4 of 1995, 18 of 1996, 12 of 1997, 25 of 1997,
 29 of 1997, 11 of 2001, 33 of 2001, 10 of 2002, 11 of 2002, 19 of 2002, 7 of
-2003, 31 of 2003, 8 of 2004, 3 of 2005 and 4 of 2005 and as amended by the
-Cayman Islands (Constitution) (Amendment) Order 2003 (U.K.S.I. 2003 No.
-1515).
+2003, 31 of 2003, 8 of 2004, 3 of 2005, 4 of 2005 and 16 of 2006 and as amended
+by the Cayman Islands (Constitution) (Amendment) Order 2003 (U.K.S.I. 2003
+No. 1515).
 Revised under the authority of the Law Revision Law (1999 Revision).
 Originally enacted-
 Law 28 of 1971-20th December, 1971
@@ -36,12 +35,13 @@ Law 10 of 2002-10th July, 2002
 Law 11 of 2002-15th July, 2002
 Law 19 of 2002-5th December, 2002
 Law 7 of 2003-25th June, 2003
-
-Development and Planning Law (2005 Revision)
 Law 31 of 2003-4th December, 2003
+
+Development and Planning Law (2008 Revision)
 Law 8 of 2004-18th March, 2004
 Law 3 of 2005-11th February, 2005
-Law 4 of 2005-11th February, 2005.
+Law 4 of 2005-11th February, 2005
+Law 16 of 2006-9th June, 2006.
 
 
 Originally made-
@@ -51,7 +51,7 @@ U.K. Order, 2003-12th June, 2003.
 
 
 
-Consolidated and revised this 12th day of July; 2005.
+Consolidated and revised this 13th day of May, 2008.
 
 
 
@@ -60,14 +60,13 @@ Consolidated and revised this 12th day of July; 2005.
 
 
 
-Note (not forming part of the Law): This revision replaces the 2003 Revision
-which, subject to the contents of the notes on pages 45 and 46, may now be
-discarded.
+Note (not forming part of the Law): This revision replaces the 2005 Revision
+which should now be discarded.
 2
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 DEVELOPMENT AND PLANNING LAW
-(2005 Revision)
+(2008 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -112,7 +111,7 @@ PART III-Control of Development of Land
 29. Application of Part III to development in Cayman Brac and Little Cayman
 3
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 PART IV-Compensation for Refusal, or Conditional Grant of, Planning
 Permission
 30. Definition of “planning decision”
@@ -121,7 +120,7 @@ Permission
 33. No compensation if other development permitted
 34. General provisions as to claims for compensation
 35. Acquisition of land in lieu of compensation
-PART V-Acquisition And Disposal Of Land For Planning Purposes
+PART V-Acquisition and Disposal of Land for Planning Purposes
 36. Acquisition of land
 37. Amendment of section 21 of the Land Acquisition Law (1995 Revision) for
 the purpose of this Law
@@ -152,12 +151,12 @@ Second Schedule: Matters for which provision may be made in development
 plans
 4
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 DEVELOPMENT AND PLANNING LAW
-(2005 Revision)
+(2008 Revision)
 
 1.
-This Law may be cited as the Development and Planning Law (2005
+This Law may be cited as the Development and Planning Law (2008
 Revision).
 Short title
 2.
@@ -169,7 +168,7 @@ land as grazing land, meadow land, market gardens and nursery grounds and
 “agricultural” has a corresponding meaning;
 “Appeals Tribunal” means the Appeals Tribunal established under section 47;
 “Authority” means the Central Planning Authority established under section 3(1);
-“Board” means the Development Control Board established under  section 3(3);
+“Board” means the Development Control Board established under section 3(3);
 “building” includes any structure or erection of a permanent or semi-permanent
 nature and any part of a building as so defined, but does not include plant or
 machinery comprised in a building;
@@ -192,7 +191,7 @@ any amendment to a development plan;
 common wall and being on one lot;
 5
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 “engineering operations” includes the formation and laying out of means of
 access to highways;
 “erection”, in relation to buildings, includes extension, alteration and re-erection.
@@ -234,7 +233,7 @@ Revision);
 2005 Revision
 6
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 “special purpose development” means a development of land for a purpose which
 is unfamiliar or uncommon in the Islands including such a purpose as primary
 manufacturing;
@@ -243,8 +242,8 @@ transport, water transport, dock, harbour or pier undertakings or any undertakin
 for the supply of electricity, water, telephonic, telegraphic, sewerage or quarrying
 services and “statutory undertaking” has a corresponding meaning;
 “strata lot” means a strata lot as defined in the Strata Titles Registration Law
-(1996 Revision);
-1996 Revision
+(2005 Revision);
+2005 Revision
 “subdivision”, in relation to land, means the division of any land other than
 buildings held under one ownership whether the subdivision is by conveyance,
 transfer or partition, or for the purpose of sale, gift, lease or any other purpose and
@@ -276,7 +275,7 @@ Brac and Little Cayman consisting of a Chairman and six other members who
 shall be appointed by the Governor.
 7
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (4) An executive secretary for each body shall be appointed by the
 Governor.
 (5) Subject to this section, the constitution and procedure of the Authority
@@ -317,7 +316,7 @@ that function cannot be exercised except jointly by the Director or an Assistant
 Director (as the case may be) and that member.
 8
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (5) A delegation under subsection (3) is revocable at will and does not
 prevent the exercise by the Authority of any function so delegated.
 6.
@@ -367,7 +366,7 @@ Authority or Board, as the case may be.
 carrying out of research of any kind appearing to it to be relevant to an
 9
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 application, received by it, for permission to carry out the developments specified
 in subsection (2).
 
@@ -423,7 +422,7 @@ which the plan, or the amendment of the plan, by virtue of which the land was
 first so designated came into operation, any of that land has not been acquired by
 10
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 the Authority, any owner of an interest in the land may serve on the Authority a
 notice requiring the interest of the owner in the land to be so acquired and if
 within six months after the service of that notice, or such longer period as may be
@@ -444,7 +443,7 @@ plan of the Islands and to have been prepared and approved in accordance and
 after full and proper compliance with this Law.
 10. (1) At least once in every five years after the date on which a development
 plan for any area is approved by the Legislative Assembly the Authority shall
-carry out a  fresh survey of that area, and submit to the Legislative Assembly a
+carry out a fresh survey of that area, and submit to the Legislative Assembly a
 report of the survey, together with proposals for any alterations or additions to the
 plan that appear to them to be required having regard thereto.
 Amendment of
@@ -471,7 +470,7 @@ development plans
 Islands in two issues in each of two consecutive weeks, that the Authority has
 11
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 prepared in draft any such plan, and of the place or places in each district where
 copies of such plan or proposals may be inspected by the public.
 
@@ -525,7 +524,7 @@ Provisions for
 development
 12
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 which would result in a development at variance with a development plan and in
 particular in the case of development in Cayman Brac or Little Cayman at
 variance with the guidelines therefor contained in any such plan.
@@ -551,38 +550,35 @@ authority or statutory undertakers of any works for the purpose of
 inspecting, repairing or renewing any sewers, mains, cables or
 other apparatus, including the breaking open of any street or other
 land for that purpose;
-(d) the use of any buildings or other land within the curtilage of a
-dwelling-house for any purpose incidental to the enjoyment of the
-dwelling-house as such;
-(e) the use of any land for the purpose of agriculture (except living
+(d) the use of any land for the purpose of agriculture (except living
 accommodation, grazing, dairy farming, the breeding or keeping
 of livestock, or the farming of turtles in confinement);
-(f)
-the erection or construction of gates, fences, walls or other means
+(e) the erection or construction of gates, fences, walls or other means
 of enclosure not being with any setback adjacent to the sea, not
 exceeding three feet six inches in height and not constructed of
 sheet metal;
-(g) the enlargement, improvement or other alteration of a dwelling-
+(f)
+the enlargement, improvement or other alteration of a dwelling-
 house provided that-
 
 (i) the square footage of the enlargement does not exceed ten
 per cent of the square footage of the ground floor or the
 house;
-13
-
-Development and Planning Law (2005 Revision)
 
 (ii) the enlargement is single storey;
 
 (iii) the regulations governing the setback of buildings and
 coverage of site are upheld;
+13
+
+Development and Planning Law (2008 Revision)
 
 (iv) the enlargement is an integral part of the existing dwelling-
 house; and
 
 (v) a notice of intention to construct under this section is
 forwarded to the Authority; or
-(h) the display of advertisements or signs except those specified by
+(g) the display of advertisements or signs except those specified by
 the Authority.
 (4) The use for the display of advertisements on any external part of a
 building that is not normally used for that purpose shall be treated for the
@@ -616,11 +612,11 @@ application relates; or
 
 (ii) reside elsewhere and own any building or land (including a
 strata lot) within a radius of one thousand, five hundred feet
-14
-
-Development and Planning Law (2005 Revision)
 of the boundaries of the land to which the application
 relates.
+14
+
+Development and Planning Law (2008 Revision)
 14. (1) There is hereby conferred exclusively upon the Board in relation only
 to Cayman Brac and Little Cayman the functions and powers (which but for this
 section would be exercisable or enjoyable by the Authority) provided by sections
@@ -660,13 +656,13 @@ that the extension is necessary due to the occurrence of a national disaster.
 
 (4) Notice of application for planning permission (other than an
 application for permission having relation to a detached house, semi-detached
-house , duplex or any temporary development)-
-15
-
-Development and Planning Law (2005 Revision)
+house, duplex or any temporary development)-
 (a) shall be served not more than three working days prior to, nor
 more than three working days after, the date upon which the
 application is made, for a period of twenty-one days, upon all
+15
+
+Development and Planning Law (2008 Revision)
 adjacent owners and copies of such notices enclosed with the
 relevant application to the Authority; and
 (b) where required by this Law or the regulations, shall be published
@@ -703,12 +699,12 @@ except as may be otherwise provided by the permission, the grant of permission
 shall enure for the benefit of the land and of all persons for the time being
 interested therein, but without prejudice to this Part with respect to the revocation
 and modification of permission granted thereunder.
-16
-
-Development and Planning Law (2005 Revision)
 (5) Where permission to develop land is granted under this Part for a
 limited period only, nothing in this Part shall be construed as requiring permission
 to be obtained thereunder for the resumption, at the expiration of that period, of
+16
+
+Development and Planning Law (2008 Revision)
 the use of the land for the purpose for which it was normally used before the
 permission was granted.
 (6) In determining for the purposes of subsection (5), the purposes for
@@ -747,11 +743,11 @@ by virtue of the revocation or modification.
 preparation of plans for the purposes of any work or upon other matters
 preparatory thereto shall be deemed to be included in the expenditure incurred in
 carrying out that work, but except as aforesaid no compensation shall be paid
-17
-
-Development and Planning Law (2005 Revision)
 under this section in respect of any work carried out before the grant of the
 permission that is revoked or modified, or by reason of any other loss or damage
+17
+
+Development and Planning Law (2008 Revision)
 (other than loss or damage by way of depreciation in value of an interest in land)
 arising out of anything done before the grant of that permission.
 (6) Where the permission that is revoked or modified by an order under
@@ -791,11 +787,11 @@ then, unless the Authority, within thirty-eight days of the receipt of such noti
 notifies such prospective purchaser of any development which has been carried
 out on that land without permission granted in that behalf, then all development
 thereon at the time of the receipt of such notice by the Authority shall, for the
-18
-
-Development and Planning Law (2005 Revision)
 purposes of any enforcement notice thereafter issued, be deemed to have been
 permitted by the Authority.
+18
+
+Development and Planning Law (2008 Revision)
 (3) Any notice served under subsection (1) (in this Law called an
 “enforcement notice”) shall specify the development that is alleged to have been
 carried out without the grant of such permission as aforesaid or, as the case may
@@ -808,9 +804,9 @@ demolition or alteration of any buildings or works, the discontinuance of any us
 of the land or the carrying out on land of any building or other operations.
 (4) An enforcement notice requiring the removal, or discontinuance of the
 display, of an advertisement or sign shall have effect in respect of the whole of
-the parcel (as defined in the Registered Land Law (1995 Revision)) on which the
+the parcel (as defined in the Registered Land Law (2004 Revision)) on which the
 advertisement or sign is displayed.
-1995 Revision
+2004 Revision
 (5) Except as otherwise provided in this section, an enforcement notice
 shall take effect at the expiration of such period after the service thereof, as may
 be specified therein.
@@ -831,15 +827,15 @@ final determination or withdrawal of the appeal.
 enforcement notice requiring the removal, or discontinuance of the display, of an
 advertisement or sign, the Authority, or a person authorised by the Authority, may
 remove the advertisement or sign and dispose of it fifteen days after the removal.
-19
-
-Development and Planning Law (2005 Revision)
 19. (1) A person having an interest in the land to which an enforcement notice
 relates may, at any time before the date specified in the notice as the date on
-which it is to take effect, appeal to a court against the notice, whether or not a
-copy of it has been served on him.
 Appeal against
 enforcement notice
+19
+
+Development and Planning Law (2008 Revision)
+which it is to take effect, appeal to a court against the notice, whether or not a
+copy of it has been served on him.
 (2) An appeal may be brought on the grounds that-
 (a) the matters alleged in the enforcement notice do not constitute a
 breach of planning control;
@@ -874,12 +870,15 @@ notice, unless the court otherwise directs, shall take effect on the date of
 determination of the appeal.
 (5) The decision of the court under this section shall be final and binding
 on all parties concerned.
-20
-
-Development and Planning Law (2005 Revision)
 20. (1) If, within the period specified in a enforcement notice, or within such
 extended period as the Authority may allow, any steps required by the
 enforcement notice to be taken (other than the discontinuance of any use of land)
+Supplementary
+provisions as to
+enforcement
+20
+
+Development and Planning Law (2008 Revision)
 have not been taken, the Authority may enter on the land and take those steps and
 may recover as a simple contract debt in any court of competent jurisdiction from
 the person who is then the owner of the land any expenses reasonably incurred by
@@ -888,9 +887,6 @@ the court under section 19, has failed to make such an appeal, he shall not be
 entitled in proceedings under this subsection to dispute the validity of the action
 taken by the Authority upon any ground that could have been raised by such an
 appeal.
-Supplementary
-provisions as to
-enforcement
 (2) Any expenses incurred by the owner or occupier of any land for the
 purposes of complying with an enforcement notice served under section 18, in
 respect of any development and any sums paid by the owner of any land under
@@ -920,14 +916,14 @@ the Authority may allow, any steps required by the enforcement notice to be take
 is guilty of an offence and liable on summary conviction to a fine of five thousand
 dollars and, in the case of a continuing offence, to a further fine of one thousand
 dollars for every day after the first day during which the requirements of the
+enforcement notice (other than the discontinuance of any use of land) remain
+unfulfilled.
 Penalties for failure to
 comply with certain
 enforcement notices
 21
 
-Development and Planning Law (2005 Revision)
-enforcement notice (other than the discontinuance of any use of land) remain
-unfulfilled.
+Development and Planning Law (2008 Revision)
 (2) If a person against whom proceedings are brought under this section
 has at some time before the end of the period specified in the enforcement notice
 for compliance with the notice (or of such extended period as the Authority may
@@ -965,13 +961,13 @@ dollars.
 Stop notice
 (a) has served a copy of an enforcement notice requiring a breach of
 planning control to be remedied; but
-22
-
-Development and Planning Law (2005 Revision)
 (b) considers it expedient to prevent before the expiry of the period
 allowed for compliance with the enforcement notice the carrying
 on of any activity which is or is included in a matter alleged by
 the notice to constitute the breach, then, subject to the following
+22
+
+Development and Planning Law (2008 Revision)
 provisions of this section, the Authority may, at any time before
 the notice takes effect, serve a notice (in this Law referred to as a
 “stop notice”) referring to and having annexed to it a copy of the
@@ -1005,13 +1001,13 @@ respect of any land, the Authority may display on the land a notice (in this sec
 referred to as a “site notice”) stating that a stop notice has been served and that
 any person contravening it may be prosecuted for an offence under this section,
 giving the date when the stop notice takes effect and indicating its requirements.
-23
-
-Development and Planning Law (2005 Revision)
 (5) The Authority may, at any time, withdraw a stop notice (without
 prejudice to its power to serve another) by serving a notice to that effect on the
 persons served with the stop notice and, if a site notice was displayed in respect of
 the stop notice, by displaying a notice of the withdrawal in place of the site notice.
+23
+
+Development and Planning Law (2008 Revision)
 (6) Subject to subsection (7), whoever contravenes, causes or permits the
 contravention of a stop notice-
 (a) after a site notice has been displayed; or
@@ -1045,15 +1041,15 @@ respect of a prohibition contained in a stop notice if-
 (b) the enforcement notice is withdrawn by the Authority otherwise
 than in consequence of the grant by the Authority of planning
 permission for the development to which the notice relates or for
-24
-
-Development and Planning Law (2005 Revision)
 its retention or continuance without compliance  with a condition
 subject to which a previous planning permission was granted; or
 (c) the stop notice is withdrawn.
 (3) A claim for compensation under this section shall be made to the
 Authority within the time and in the manner prescribed by regulations made under
 this Law.
+24
+
+Development and Planning Law (2008 Revision)
 (4) The loss or damage in respect of which compensation is payable under
 this section in respect of a prohibition may include a sum payable in respect of a
 breach of contract caused by the taking of action necessary to comply with the
@@ -1090,9 +1086,6 @@ making and approval of such orders, and such regulations shall, in particular,
 make provision for securing-
 (a) that notice shall be given to the owners and occupiers of land
 affected by any such order;
-25
-
-Development and Planning Law (2005 Revision)
 (b) that objections and representations with respect to the proposed
 order duly made in accordance with the regulations shall be
 considered before the order is made by the Authority; and
@@ -1100,6 +1093,9 @@ considered before the order is made by the Authority; and
 served on the owners and occupiers of the land to which it relates.
 (3) Notwithstanding subsection (2), where it appears to the Authority that
 any tree preservation order should take effect immediately, they may make the
+25
+
+Development and Planning Law (2008 Revision)
 order provisionally without complying with the requirements of any regulations
 with respect to the consideration of objections and representations, but any order
 so made shall cease to have affect upon the expiration of two months from the
@@ -1134,17 +1130,17 @@ land, etc.
 28. (1) Without prejudice to this or any other law, whoever, without the
 express permission of the Authority, given in writing takes or removes any sand,
 gravel, pebbles, stone, coral or other filling from any area between mean high
-Taking ballast from
-shoreline an offence
-26
-
-Development and Planning Law (2005 Revision)
 water mark and five hundred feet inland thereof, or from any land covered by
 water, is guilty of an offence and liable on summary conviction to a fine of five
 hundred dollars and to imprisonment for three months in respect of each separate
 taking or removal, and whoever aids or abets any person in the commission of
 such offence shall, on summary conviction, be punishable in the same manner as
 the principal offender:
+Taking ballast from
+shoreline an offence
+26
+
+Development and Planning Law (2008 Revision)
 Provided that nothing in this subsection shall apply to the taking or removal
 from domestic purposes by any person of any of the substances hereinbefore
 referred to in a quantity not exceeding one cubic yard in any one month.
@@ -1165,7 +1161,7 @@ Permission
 Definition of “planning
 decision”
 “planning decision” means in the case of an application for permission to develop
-made under Part III, a refusal of  that permission or a grant thereof whether or not
+made under Part III, a refusal of that permission or a grant thereof whether or not
 subject to conditions.
 31. (1) If, on a claim made to the Authority in the manner prescribed by
 regulations made under this Law, it is shown that, as a result of a planning
@@ -1182,9 +1178,6 @@ therein referred to had been granted or had been granted unconditionally, it sha
 be assumed that any subsequent application for permission in respect of the land
 would be determined in the same way, except that if, on the refusal of permission
 for the development in respect of which application is made, the Authority
-27
-
-Development and Planning Law (2005 Revision)
 undertakes to grant permission for any other development of the land in the event
 of an application being made in that behalf, regard shall be had to the undertaking
 in determining the matter aforesaid.
@@ -1192,6 +1185,9 @@ in determining the matter aforesaid.
 payable-
 No compensation
 payable in certain cases
+27
+
+Development and Planning Law (2008 Revision)
 (a) in respect of the refusal of permission for any development that
 consists of or includes the making of any material change in the
 use of any buildings or other land;
@@ -1236,14 +1232,14 @@ thereunder in force immediately prior to the 17th day of January,
 1972.
 (2) For the purpose of this section, a planning decision whereby
 permission to develop land is granted subject to a condition prohibiting
-28
-
-Development and Planning Law (2005 Revision)
 development of a specified part of that land shall be treated as a decision refusing
 the permission as respects that part of the land.
 (3) For the avoidance of doubt, it is hereby declared that paragraph (a) of
 subsection (1) applies only to a building or other land which has a predominant
 existing use at the time when, or within two years before, a development plan
+28
+
+Development and Planning Law (2008 Revision)
 takes effect, including use as agricultural land, or to any land which has been
 developed after a development plan takes effect, but does not apply to land which
 has not been developed in any way.
@@ -1281,12 +1277,12 @@ planning decision to which it relates, but the Authority may in any particular c
 (either before, on or after that date on which the time for claiming would
 otherwise have expired) allow an extended or further extended period for making
 such a claim.
-29
-
-Development and Planning Law (2005 Revision)
 (3) Regulations made by the Authority under this section may-
 (a) require claims for compensation under this Part to be made in a
 form prescribed by the regulations; and
+29
+
+Development and Planning Law (2008 Revision)
 (b) require a claimant to provide the Authority with such evidence in
 support of the claim, and such information as to the interest of the
 claimant in the land to which the claim relates, and as to the
@@ -1310,15 +1306,13 @@ Acquisition of land in
 lieu of compensation
 PART V-Acquisition and Disposal of Land for Planning Purposes
 A
+ cquisition of land
 36. (1) Where any land is designated in a development plan made under Part II
 as subject to acquisition by the Authority or may otherwise be acquired by the
-Authority under this Law then the Authority  may notify the Governor of their
+Authority under this Law then the Authority may notify the Governor of their
 intention so to acquire such land and thereupon the Governor may proceed to
 acquire such land pursuant to the Land Acquisition Law (1995 Revision) as land
 needed for a public purpose.
-cquisition of land
-
-1995 Revision
 (2) Any land acquired by the Governor at the instance of the Authority
 pursuant to this section shall be held by the Governor or transferred to any other
 person, in pursuance of this Law.
@@ -1333,15 +1327,14 @@ Amendment of section
 Acquisition Law (1995
 Revision) for the
 purpose of this Law
-30
-
-Development and Planning Law (2005 Revision)
 “(a) the amount which the land might have been expected to realise if,
 in the condition in which it was at the date of notification of
 intention of appropriation, either in a development plan or
+30
+
+Development and Planning Law (2008 Revision)
 otherwise, it had been sold in the open market by a willing seller
 at a date not less than twelve months prior to that date.”.
-
 PART VI-Infrastructure Fund
 38. (1) There is established an infrastructure fund for the purpose of providing
 funds for development of roads and other infrastructure in the Islands.
@@ -1351,38 +1344,46 @@ the Financial Secretary from time to time and shall consist of moneys received
 under subsection (4).
 (3) In this section-
 (a) “Area A” means the following registration sections, blocks and
-parcels--
-Registration
-Section
+parcels-
+
+Registration Section
 Block
-(i) West Bay
-5C (parcels with water frontage only, but including any parcel
-subsequently derived from another parcel with water frontage
-existing at the 15th September, 1997), 5D, I0A, l0E, 11B, 11C,
-11D, 12C, 12D, 12E, 17A;
+
+(i)  West Bay
+5C (parcels with water frontage only, but including any
+parcel subsequently derived from another parcel with
+water frontage existing at the 15th September, 1997), 5D,
+I0A, l0E, 11B, 11C, 11D, 12C, 12D, 12E, 17A.
 
 
-(ii) George
-Town
 
-13B, 13C, 13E, 13EH (parcels with road frontage on West Bay
-Road, Eastern Avenue and North Church Street), 14BG, 14BH,
-14BJ, 14CJ, 14CF, 0PY, 18A;
+(ii)  George Town
+
+13B, 13C, 13E, 13EH (parcels with road frontage on
+West Bay Road, Eastern Avenue and North Church
+Street), 13D (parcels with road frontage on Eastern
+Avenue), 14BG, 14BH, 14BJ, 14C, 14CF, 14CJ, 14D
+(parcels with road frontage on Elgin Avenue, Huldah
+Avenue and Thomas Russell Avenue), 0PY, 19A, 19E,
+20B, 20C (parcels north of Owen Roberts International
+Airport).
+
+
+
+(iii)  Bodden Town
+28C, 28D (parcels zoned Neighbourhood Commercial).
 (b) “Area B” means the following registration sections, blocks and
 parcels-
-Registration
-Section
+Registration Section
 Block
-North Side
-and East End
-33C, 33CJ, 33D, 33M, 39E, those parcels in 57A, 61A, 65A,
-69A and 73A between the sea and the Queen’s Highway;
-
+North Side and East
+End
+33B, 33C, 33CJ, 33D, 33E, 33M, 39E, and those parcels
+in 57A, 61A, 65A, 69A and 73A between the sea and the
+Queen’s Highway.
 (c) “Area C” means the registration sections, blocks and parcels in
-Grand Cayman and Little Cayman not included in Areas A or B.
-*(4) A person to whom planning permission for development of-
-*See Notes 1 and 2 on p.
-45.
+Grand Cayman and Little Cayman not included in Area A or B.
+(4) A person to whom planning permission for development of-
 (a) an industrial building;
 (b) a commercial building;
 (c) a hotel;
@@ -1390,25 +1391,27 @@ Grand Cayman and Little Cayman not included in Areas A or B.
 (e) a strata lot;
 31
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (f)
-a house over four thousand square feet in area; or
-(g) an extension to a house which would make that house over four
-thousand square feet in area,
-is granted on or after the 25th May, 2001, at the date such person applies for
-a building permit, contribute to the infrastructure fund as follows-
+a house exceeding four thousand square feet in gross floor area;
+or
+(g) an extension to a house which would increase its gross floor area
+to more than four thousand square feet,
+is granted pursuant to an application made on or after the 1st July, 2006
+shall, at the date such person applies for a building permit, contribute to the
+infrastructure fund as follows-
 
-(i) in Area A, $1.25 per square foot of the gross floor area of
+(i) in Area A, $2.50 per square foot of the gross floor area of
 the development;
 
-(ii) in Area B, $0.75 per square foot of the gross floor area of
+(ii) in Area B, $1.50 per square foot of the gross floor area of
 the development;
 
-(iii) in Area C, $0.25 per square foot of the gross floor area of
+(iii) in Area C, $0.50 per square foot of the gross floor area of
 the development; or
 
 (iv) in any case where the Authority is of the opinion that the
-development (including a temporary development) is
+development (including any temporary development) is
 necessary for the purpose of restoration following a national
 disaster, fifty per cent of the respective amounts prescribed
 in subparagraphs (i), (ii) and (iii).
@@ -1432,11 +1435,11 @@ Part III or under any such order or regulations;
 (c) any proposal by the Authority to serve or make any notice or
 order under Part III or under any such order or regulations as
 aforesaid; or
-(d) any claim for compensation payable by the Authority under this
-Law.
 32
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
+(d) any claim for compensation payable by the Authority under this
+Law.
 (2) A person authorised under this section to enter upon any land shall, if
 so required, produce evidence of his authority before so entering, and shall not
 demand admission as of right to any land that is occupied unless twenty-four
@@ -1474,11 +1477,11 @@ person at his address as stated in the Land Register; or
 clerk of the body corporate at its registered or principal office or
 sending it in a prepaid registered letter addressed to the secretary
 or clerk of the body corporate at that office.
-(2) Where the notice or document is required or authorised to he served on
-any person as having an interest in premises and the name of that person cannot
 33
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
+(2) Where the notice or document is required or authorised to he served on
+any person as having an interest in premises and the name of that person cannot
 be ascertained after reasonable inquiry, or where the notice or document is
 required or authorised to be served on any person as an occupier of premises the
 notice shall be deemed to be duly served if-
@@ -1522,7 +1525,7 @@ thing authorised or required by this Law to be served made,
 issued or done;
 34
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (b) for any purpose for which regulations are authorised or required
 to be made under this Law and for prescribing anything that by
 this Law is required or authorised to be prescribed by regulations;
@@ -1570,7 +1573,7 @@ thereof has been laid before the Legislative Assembly and a resolution approving
 the draft has been passed by the Legislative Assembly.
 35
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (4) Any regulation made under this Law may provide for the imposition of
 a fine of five thousand dollars and imprisonment for six months for any
 contravention of, or failure to comply with, such regulation.
@@ -1601,12 +1604,12 @@ January, 1972 for authorising or regulating any development of the land.
 Application to land
 regulated by special
 enactments
-U nfinished buildings
 45. (1) Subject to this section, where any works for the erection or alteration
 of a building have been begun but not completed before the appointed day, then if
 any permission required under the former Law for the carrying out of these works
 has been granted, planning permission shall by virtue of this section be deemed to
 have been granted under Part III in respect of the completion of those works.
+Unfinished buildings
 Law 2 of 1969
 (2) The permission deemed to have been granted by virtue of this section
 shall be deemed to have been so granted subject to any conditions imposed by the
@@ -1615,7 +1618,7 @@ building when erected or altered for the purpose for which the building, or the
 building as altered, is designed.
 36
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 46. (1) For the purposes of this Law there is established an Appeals Tribunal
 which shall consist of-
 Appeals Tribunal
@@ -1661,7 +1664,7 @@ feet of the boundaries of the land to which the application
 relates,
 37
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 and who is aggrieved by a decision of the Authority may, within fourteen days
 after receipt of notification of such decision (or within such longer period as the
 Tribunal may in any particular case allow for good cause), appeal by way of
@@ -1703,7 +1706,7 @@ or
 a strata lot) within a radius of one thousand, five hundred
 38
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 feet of the boundaries of the land to which the application
 relates,
 and who is aggrieved by a decision of the Board may, within fourteen days after
@@ -1736,8 +1739,8 @@ Saving of existing laws
 (f)
 Mining Law (1997 Revision);
 1997 Revision
-(g) Mosquito (Research and Control) Law (1998 Revision);
-1998 Revision
+(g) Mosquito (Research and Control) Law (2007 Revision);
+2007 Revision
 (h) Petroleum Law (1998 Revision);
 1998 Revision
 (i)
@@ -1760,7 +1763,7 @@ Financial provision
 Application
 39
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 54. Whoever contravenes any provision of this Law for which no penalty is
 elsewhere prescribed is guilty of an offence and liable on summary conviction to
 a fine of five thousand dollars and to imprisonment for one year.
@@ -1800,7 +1803,7 @@ amended by Laws 11 of 2001 and 33 of 2001.
 
 40
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 FIRST SCHEDULE
 CONSTITUTION AND PROCEDURE OF AUTHORITY AND BOARD
 section 3 (5)
@@ -1844,7 +1847,7 @@ affected by any vacancy amongst the members thereof or by any defect in the
 appointment of a member thereof.
 41
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 12. The Authority and Board shall have the power to co-opt any person whom it
 considers able to assist it in its deliberations and, in that event, any person so co-
 opted shall be deemed to be a member for so long as he is co-opted save that such
@@ -1874,7 +1877,7 @@ works incidental to the making or improvement of any road, including the
 erection of bridges, culverts, gullies, fencing, barriers, shelters, the provision of
 artificial lighting, and seats and the planting or protecting of grass, trees and
 shrubs on or adjoining such road.
-PART II-Buildings And Other Structures
+PART II-Buildings and Other Structures
 1.
 Regulating and controlling, either generally or in particular areas-
 (a) the size and height and bulk of buildings;
@@ -1883,7 +1886,7 @@ site parking;
 (c) the objects which may be affixed to buildings;
 42
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (d) the purposes for and the manner in which buildings may be used
 or occupied including in the case of dwelling-houses, the letting
 thereof in separate tenements; and
@@ -1929,7 +1932,7 @@ archaeological or historical interest.
 Preservation or protection of woods, trees, shrubs, plants and flowers.
 43
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 6.
 Prohibiting, restricting and controlling, either generally or in particular
 places, the exhibition, whether on the ground, or any building or any temporary
@@ -1972,7 +1975,7 @@ Providing for subdivision of land and in particular-
 and form of plots;
 44
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 (b) requiring the allocation of land for any of the public services
 referred to in Part V of this Schedule or for any other purposes
 referred to in this Schedule for which land may be allocated; and
@@ -1995,47 +1998,74 @@ purposes aforesaid.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 12th day of July, 2005.
+Cabinet this 13th day of May, 2008.
+
 
 Carmena Watler
 Clerk of Cabinet
 
 
-Notes:
 
-(1) By virtue of section 1 (2) of the Development and Planning (Amendment)
-(Temporary Provisions) Law, 2004 (Law 8 of 2004), the provisions of
-section 38(4) of this Revision were deemed to have come into operation
-on the 13th January, 2004 and, shall cease to have effect on such date as
-may be appointed by Order of the Governor in Cabinet and published in
-the Gazette.
-(2) By virtue of section 1(4) of the said Law, once such provisions cease to
-have effect, the provisions of section 38(4) as contained in the 2003
-Revision shall again operate.
+
+
+
+
+
+
+
+
+
 45
 
-Development and Planning Law (2005 Revision)
-(3) For certain savings and transitional provisions regarding matters
-commenced or partly dealt with by the Tribunal or the Appeals Tribunal
-as at the 4th April, 2005 regard should be had to the provisions of
-section 6 of Law 3 of 2005 published as Supplement 4 with Gazette No. 7
-of 2005 on the 4th April, 2005.
-(4) For certain savings and transitional provisions regarding applications
-for planning permission or permission to develop land made to the
-Authority before the 4th April, 2005 or partly dealt with by the Authority
-as at that date, and for certain other savings and transitional provisions
-regarding appeals to the Grand Court or Court of Appeal, regard should
-be had to the provisions of section 6 of Law 4 of 2005 published as
-Supplement 5 with Gazette No. 7 of 2005 on the 4th April, 2005.
-
-
-
+Development and Planning Law (2008 Revision)
 46
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 47
 
-Development and Planning Law (2005 Revision)
+Development and Planning Law (2008 Revision)
 
 
 
