@@ -1,13 +1,12 @@
-Mutual Funds Law (2007 Revision)
-
+Mutual Funds Law (2009 Revision)
 
 MUTUAL FUNDS LAW
-(2007 Revision)
+(2009 Revision)
 
 
 
 Law 13 of 1993 consolidated with Laws 18 of 1993, 16 of 1996 (part), 9 of 1998,
-4 of 2001, 36 of 2002 and 29 of 2006.
+4 of 2001, 36 of 2002, 29 of 2006 and 12 of 2008.
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -18,21 +17,22 @@ Law 16 of 1996-20th September, 1996
 Law 9 of 1998-17th June, 1998
 Law 4 of  2001- 20th April, 2001
 Law 36 of 2002-19th December, 2002
-Law 29 of 2006-28th September, 2006.
+Law 29 of 2006-28th September, 2006
+Law 12 of 2008-30th June, 2008.
 
 
-Consolidated and revised this 19th day of June, 2007.
+Consolidated and revised this 16th day of June, 2009.
 
 
-Note (not forming part of the Law): This revision replaces the 2003 Revision
+Note (not forming part of the Law): This revision replaces the 2007 Revision
 which should now be discarded.
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 2
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 MUTUAL FUNDS LAW
-(2007 Revision)
+(2009 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -75,7 +75,7 @@ fund administrator
 
 3
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 PART IV - Supervision and Enforcement
 Division 1 - Regulated Mutual Funds
 23. Special audits of regulated mutual funds
@@ -104,12 +104,12 @@ Revision)
 41. Savings and transitional provisions
 4
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 MUTUAL FUNDS LAW
-(2003 Revision)
+(2009 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Mutual Funds Law (2007 Revision).
+This Law may be cited as the Mutual Funds Law (2009 Revision).
 Short title
 2.
 In this Law-
@@ -122,9 +122,9 @@ current member in good standing of one of those institutes;
 “auditor” means an accountant or a person with some other accounting
 qualification approved by the Authority;
 “Authority” means the Cayman Islands Monetary Authority established under
-section 3(1) of the Monetary Authority Law (2004 Revision) and includes any
+section 3(1) of the Monetary Authority Law (2008 Revision) and includes any
 employee of the Authority acting under the Authority’s authorisation;
-2004 Revision
+2008 Revision
 “company” means a body corporate constituted under the laws of the Islands or of
 any other jurisdiction;
 “debt” means an obligation of  a company, unit trust or partnership to repay
@@ -148,8 +148,10 @@ unit trust or partnership,
 2007 Revision
 5
 
-Mutual Funds Law (2007 Revision)
-but does not include debt;
+Mutual Funds Law (2009 Revision)
+but does not include debt, or alternative financial instruments as prescribed under
+the Banks and Trust Companies Law (2009 Revision);
+2009 Revision
 “general partner” means-
 (a) in respect of a limited partnership registered under the Partnership
 Law (2002 Revision), a general partner as defined in that law;
@@ -183,11 +185,11 @@ interests, the purpose or effect of which is the pooling of investor funds with 
 aim of spreading investment risks and enabling investors in the mutual fund to
 receive profits or gains from the acquisition, holding, management or disposal of
 investments but does not include a person licensed under the Banks and Trust
-Companies Law (2007 Revision) or the Insurance Law (2007 Revision), or a
-person registered under  the Building Societies Law (2001 Revision) or the
+Companies Law (2009 Revision) or the Insurance Law (2008 Revision), or a
+person registered under the Building Societies Law (2001 Revision) or the
 Friendly Societies Law (1998 Revision);
-1998, 2001 and 2007
-Revisions
+1998, 2001, 2008 and
+2009 Revisions
 “mutual fund administration”, in respect of a mutual fund, means to manage
 (including to control all or substantially all the assets of the mutual fund) or to
 administer the mutual fund, to provide the principal office of the mutual fund in
@@ -196,16 +198,17 @@ the Islands or to provide an operator to the mutual fund, but does not include-
 usual corporate secretarial and related services are provided;
 (b) in relation to a mutual fund, the maintenance of any register of
 equity interests or the filing and payment of fees under the
-Companies Law (2007 Revision), the Partnership Law (2002
-2002 and 2007
-Revisions
 6
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
+Companies Law (2007 Revision), the Partnership Law (2002
 Revision), the Exempted Limited Partnership Law (2007
 Revision), the Trusts Law (2007 Revision) or this Law; or
+2002 and 2007
+Revisions
 (c) the activities of a general partner of a partnership which is a
 mutual fund;
+
 “mutual fund administrator” means a person who conducts mutual fund
 administration in or from the Islands and includes-
 (a) a company formed under the Companies Law (2007 Revision)
@@ -238,15 +241,16 @@ an offering document containing the information prescribed by section 4(6);
 partnership; or
 (c) where the mutual fund is a company, a director of that company;
 “overseas regulatory authority” has the meaning assigned to that expression in the
-Monetary Authority Law (2004 Revision);
+Monetary Authority Law (2008 Revision);
+2008 Revision
 “partnership” means a limited partnership registered under the Partnership Law
 (2002 Revision), an exempted limited partnership registered under the Exempted
 Limited Partnership Law (2007 Revision) or a partnership constituted under the
 laws of a jurisdiction other than the Islands;
-“professional adviser” means an attorney-at-law or an accountant;
 7
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
+“professional adviser” means an attorney-at-law or an accountant;
 “promoter”, in respect of a mutual fund or proposed mutual fund, means any
 person whether within or without the Islands who causes the preparation or
 distribution of an offering document in respect of the mutual fund or proposed
@@ -266,9 +270,9 @@ director or officer of the same acting in such capacity; or
 2007 Revision
 2007 Revision
 (e) the trustee of any trust registered or capable of registration under
-section 74 of the Trusts Law (2007 Revision) acting in such
+section 74 of the Trusts Law (2009 Revision) acting in such
 capacity;
-2007 Revision
+2009 Revision
 “record” means any means by which information may be stored;
 “registered office” means-
 (a) in respect of a company formed under the Companies Law (2007
@@ -280,14 +284,14 @@ Companies Law (2007 Revision), the person or persons
 authorised on behalf of the company in accordance with section
 204(1)(c) of that law;
 (c) in the case of an exempted limited partnership registered under
-the Exempted Limited Partnership Law (2003 Revision), the
+the Exempted Limited Partnership Law (2007 Revision), the
 registered office of that partnership for the purposes of that law;
 or
-2003 Revision
-(d) in the case of an exempted trust registered under the Trusts Law
-(2007 Revision), the place shown in the file maintained by the
-Registrar of Trusts as the address of the trustees of the trust;
 2007 Revision
+(d) in the case of an exempted trust registered under the Trusts Law
+(2009 Revision), the place shown in the file maintained by the
+Registrar of Trusts as the address of the trustees of the trust;
+2009 Revision
 “regulated mutual fund” means a mutual fund that is carrying on or attempting to
 carry on a business in or from the Islands and is doing so in compliance with
 section 4(1) or (3);
@@ -295,7 +299,7 @@ section 4(1) or (3);
 Administrators Licence that contains the restriction referred to in section 11(2);
 8
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 “share”, in the case of a company limited by guarantee, includes an interest of a
 member of the company;
 “trust unit” means a unit of participation in a unit trust; and
@@ -322,8 +326,8 @@ Regulated mutual funds
 (i) a registered office in the Islands; or
 
 (ii) if a unit trust, a trust company licensed under the Banks and
-Trust Companies Law (2007 Revision) as its trustee; or
-2007 Revision
+Trust Companies Law (2009 Revision) as its trustee; or
+2009 Revision
 (b) a licensed mutual fund administrator is providing its principal
 office in the Islands,
 and, unless an exemption from this requirement has been granted by the
@@ -344,7 +348,7 @@ prospective investor in the fund is eighty thousand dollars
 (or its equivalent in any other currency); or
 9
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 (ii) the equity interests are listed on a stock exchange (including
 an over-the-counter market) specified by the Authority by
@@ -396,7 +400,7 @@ equity interests.
 common law or any other law.
 10
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 (8) A mutual fund does not, for the purpose of compliance with subsection
 (1) or (3)(b), have filed with the Authority a current offering document or the
@@ -446,7 +450,7 @@ case may be, managers or officers in their respective
 positions; and
 11
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 (c) the business of the mutual fund and any offer of equity interests
 in it will be carried out in a proper way.
 
@@ -496,7 +500,7 @@ would have refused by virtue of subsection (1), the Authority may direct the
 mutual fund to change its name to a name approved by the Authority.
 12
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 (3) The operator of a mutual fund shall ensure that the fund complies with
 a direction given to it in accordance with subsection (2), and whoever contravenes
@@ -549,7 +553,7 @@ annual fee and any additional fee imposed by virtue of this subsection remains
 unpaid.
 13
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 (4) The Authority may, for good cause, waive any additional fee imposed
 by virtue of subsection (3).
@@ -599,7 +603,7 @@ until it has been satisfied by the applicant-
 funds;
 14
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 (b) that his business as a mutual fund administrator will be
 administered by persons who are fit and proper persons to be
 directors or, as the case may be, managers or officers in their
@@ -647,7 +651,7 @@ provision is guilty of an offence and liable on conviction to a fine of one hund
 thousand dollars.
 15
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 13. (1) Where a licensed mutual fund administrator is a company, the
 company shall not issue shares or a person owning or having an interest in shares
 in the company shall not transfer or otherwise dispose of or deal in those shares or
@@ -703,7 +707,7 @@ or acting as principal
 office of mutual fund
 16
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 (2) A licensed mutual fund administrator shall, on or before the 15th
 January in each year after the date when it started to provide the principal office
@@ -746,7 +750,7 @@ etc.
 (2) A licensed mutual fund administrator shall comply with a direction
 given under subsection (1), and whoever contravenes this provision is guilty of an
 offence and liable on conviction to a fine of twenty thousand dollars.
-16. A licensed mutual fund administrator shall not provide mutual fund
+16. (1) A licensed mutual fund administrator shall not provide mutual fund
 administration to a mutual fund unless it has satisfied itself that-
 Licensed mutual fund
 administrators to be
@@ -758,12 +762,14 @@ persons who have sufficient expertise to administer the mutual
 fund and are of sound reputation;
 17
 
-Mutual Funds Law (2007 Revision)
-(c) the business of the mutual fund and any offer of equity interest in
-it will be carried out in a proper way,
+Mutual Funds Law (2009 Revision)
+(c) in the case of a mutual fund to which section 4(1)(b) applies, the
+business of the mutual fund and any offer of equity interest in it
+will be carried out in a proper way,
 (d) the mutual fund, if it is not incorporated or established in the
 Islands, is incorporated or established in a country or territory
-approved by the Authority for the purposes of this subsection.
+approved by the Authority for the purposes of this subsection, or
+is otherwise regulated by the Authority.
 
 (2) Subsection (1) shall be deemed to be a condition of every Mutual Fund
 Administrators Licence for the purposes of this Law.
@@ -804,11 +810,11 @@ Crown.
 Authority finds that the licensed mutual fund administrator is authorised to carry
 on business as a mutual fund administrator in or from the Islands in a name
 which, in the Authority’s opinion, it would have refused by virtue of subsection
-(1), the Authority may direct the licensed mutual fund administrator to change
-that name to a name approved by the Authority.
 18
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
+(1), the Authority may direct the licensed mutual fund administrator to change
+that name to a name approved by the Authority.
 
 (3) A licensed mutual fund administrator shall comply with a direction
 given to it in accordance with subsection (2), and whoever contravenes this
@@ -854,6 +860,11 @@ offence and liable on conviction to a fine of twenty thousand dollars.
 Certain licensed mutual
 fund administrators to
 have two directors
+
+
+19
+
+Mutual Funds Law (2009 Revision)
 PART IV - Supervision and Enforcement
 Division 1 - Regulated Mutual Funds
 23. (1) The Authority may, at any time, instruct a regulated mutual fund to
@@ -861,9 +872,6 @@ have its accounts audited and to submit them to the Authority within such time a
 the Authority specifies.
 Special audits of
 regulated mutual funds
-19
-
-Mutual Funds Law (2007 Revision)
 
 (2) The operator of a regulated mutual fund shall ensure that an instruction
 given to the mutual fund in accordance with subsection (1) is complied with
@@ -909,21 +917,21 @@ administrators
 
 (2) A licensed mutual fund administrator shall comply with an instruction
 given to it under subsection (1), and whoever contravenes this provision is guilty
+20
+
+Mutual Funds Law (2009 Revision)
 of an offence and liable on conviction to a fine of ten thousand dollars plus five
 hundred dollars in respect of each day after the specified time during which the
 mutual fund administrator failed to comply with the instruction.
 27. (1) If the Authority has reasonable grounds for believing a person is acting
 or carrying on business as a mutual fund administrator in contravention of section
 10, the Authority may instruct that person to give to the Authority such
+information or explanation as the Authority may reasonably require to enable the
+Authority to carry out its duty under this Law.
 Authority may require
 information in respect of
 alleged breach of section
 10
-20
-
-Mutual Funds Law (2007 Revision)
-information or explanation as the Authority may reasonably require to enable the
-Authority to carry out its duty under this Law.
 
 (2) Whoever fails to comply with an instruction given to him under
 subsection (1) is guilty of an offence and liable on conviction to a fine of one
@@ -960,6 +968,9 @@ sections 11 and 12;
 requirements and applications under section 31(10) and (11).
 
 (2) The Authority shall-
+21
+
+Mutual Funds Law (2009 Revision)
 (a) maintain a general review of mutual fund business in the Islands
 and submit an annual report thereon to the Governor;
 (b) be responsible for supervision and enforcement in respect of
@@ -968,16 +979,13 @@ persons where the Authority reasonably believes that they are or
 have been in breach of section 4(2), 7, 10 or 19; and
 (c) whenever the Authority considers it necessary, examine, by way
 of scrutiny of prescribed regular returns, on-site inspections or
-21
-
-Mutual Funds Law (2007 Revision)
 auditors’ reports, or in such other manner as the Authority may
 determine, the affairs or business of any regulated mutual fund or
 licensee for the purpose of a general review under paragraph (a)
-or for the purpose of satisfying itself that this Law and of any
-regulations made hereunder Law or the Proceeds of Criminal
-Conduct Law (2005 Revision) are being complied with.
-2005 Revision
+or for the purpose of satisfying itself that this Law and any
+regulations made under this Law or under the Proceeds of Crime
+Law, 2008 are being complied with.
+Law 10 of 2008
 
 (3) The Authority may in writing authorise any other person to assist it in
 the exercise and performance of its powers and functions under this Law.
@@ -1010,6 +1018,9 @@ under section 6(2);
 (b) to have its accounts audited in accordance with section 8(1) or to
 send its audited accounts to the Authority in accordance with
 section 8(2);
+22
+
+Mutual Funds Law (2009 Revision)
 (c) to pay its prescribed annual licence or registration fee in
 accordance with section 9; or
 (d) to have its accounts audited or to submit the audited accounts to
@@ -1017,9 +1028,6 @@ the Authority when instructed to do so under section 23(1).
 
 (3) For the purposes of subsection (1), the actions the Authority may take
 in respect of a regulated mutual fund are to-
-22
-
-Mutual Funds Law (2007 Revision)
 (a) cancel any Mutual Fund Licence, or any registration under
 section 4(1)(b) or 4(3), in force in respect of the mutual fund;
 (b) impose conditions or further conditions on any Mutual Fund
@@ -1056,6 +1064,9 @@ the business of the mutual fund.
 
 (9) A person appointed in respect of a mutual fund under subsection (3)(d)
 or (e) shall-
+23
+
+Mutual Funds Law (2009 Revision)
 (a) when requested to do so by the Authority, supply the Authority
 with such information in respect of the mutual fund as is specified
 by the Authority;
@@ -1064,9 +1075,6 @@ period as the Authority may specify, prepare and supply to the
 Authority a report on the affairs of the mutual fund making,
 where appropriate, recommendations in respect of the mutual
 fund; and
-23
-
-Mutual Funds Law (2007 Revision)
 (c) if his appointment is not terminated after supplying the report
 referred to in paragraph (b), subsequently supply to the Authority
 such other information, reports and recommendations as the
@@ -1103,6 +1111,9 @@ other action provided for in that subsection or subsection (3).
 
 (13) Where a regulated mutual fund is a partnership formed under the laws
 of the Islands and the Authority revokes any Mutual Fund Licence of the mutual
+24
+
+Mutual Funds Law (2009 Revision)
 fund in accordance with subsection (3)(a) the partnership is to be taken to have
 been dissolved.
 
@@ -1110,9 +1121,6 @@ been dissolved.
 may at any time cancel a Mutual Fund Administrators Licence, if the Authority is
 satisfied that the mutual fund administrator has ceased to carry on or to attempt to
 carry on business or has been placed in voluntary winding-up or is dissolved.
-24
-
-Mutual Funds Law (2007 Revision)
 
 (15) Where the Grand Court makes an order on an application made in
 accordance with subsection (11)(c), the Court may grant the trustee such
@@ -1153,6 +1161,9 @@ proper person to hold the respective position; or
 (f)
 a person acquiring control or ownership of a licensed mutual fund
 administration business in the circumstances set out in section
+25
+
+Mutual Funds Law (2009 Revision)
 13(2)(a) is not a fit and proper person to have such control or
 ownership.
 
@@ -1163,9 +1174,6 @@ immediately enquire into and ascertain the reason for-
 
 (i) to give the Authority notice that it has started to provide the
 principal office of a regulated mutual fund in accordance
-25
-
-Mutual Funds Law (2007 Revision)
 with section 14(1), to pay the prescribed annual fee in
 respect of a regulated mutual fund in accordance with
 section 14(2) or to pay its prescribed fee in accordance with
@@ -1207,6 +1215,9 @@ in respect of a licensed mutual fund administrator are to-
 administrator holds;
 (b) impose conditions or further conditions on its Mutual Fund
 Administrators Licence and to amend or revoke those conditions;
+26
+
+Mutual Funds Law (2009 Revision)
 (c) require the substitution of any director or similar senior officer or
 a general partner of the administrator;
 (d) appoint a person to advise the administrator on the proper conduct
@@ -1216,9 +1227,6 @@ administrator relating to mutual fund administration.
 
 (4) If the Authority takes action under subsection (3), the Authority may
 apply to the Grand Court for an order to take such other action as it considers
-26
-
-Mutual Funds Law (2007 Revision)
 necessary to protect the interests of investors in the funds administered by the
 administrator and its creditors and the creditors of any such fund.
 
@@ -1253,6 +1261,9 @@ Authority specifies.
 
 (9) If a person appointed under subsection (3)(d)or (e)-
 (a) fails to comply with an obligation under subsection (8); or
+27
+
+Mutual Funds Law (2009 Revision)
 (b) in the Authority’s opinion, is not carrying out his obligations in
 respect of the mutual fund administrator satisfactorily,
 the Authority may revoke the appointment and appoint some other person in his
@@ -1262,9 +1273,6 @@ place.
 respect of a licensed mutual fund administrator, the Authority may-
 (a) require the administrator to reorganise its affairs in a manner
 specified by the Authority; or
-27
-
-Mutual Funds Law (2007 Revision)
 (b) if the administrator is a company, apply to the Grand Court in
 accordance with section 96 of the Companies Law (2003
 Revision) for the company to be wound up by the Court in
@@ -1300,6 +1308,9 @@ administrator,
 is presented by a person other than the Authority, the Authority shall be served by
 the petitioner with a copy of the petition and may appear at the hearing of the
 petition and the provisions of subsections (2) and (3) shall apply.
+28
+
+Mutual Funds Law (2009 Revision)
 
 (2) A document which relates to a petition for winding-up and which is
 required to be sent to any person specified in subsection (1)(a), (b), (c) or (d), or
@@ -1310,9 +1321,6 @@ to any of their respective creditors, shall also be sent to the Authority.
 (1)(a), (b), (c) or (d);
 (b) attend a meeting of a committee established to discuss a
 compromise or arrangement; and
-28
-
-Mutual Funds Law (2007 Revision)
 (c) make representations as to any matter for decision at any such
 meeting.
 33. (1) If a magistrate is satisfied on an application made by the Authority or a
@@ -1356,6 +1364,9 @@ copies and abstracts of it at any reasonable time.
 
 (4) If a person has a lien on a record, nothing done under this section in
 relation to the record prejudices the lien.
+29
+
+Mutual Funds Law (2009 Revision)
 
 (5) Nothing in this section authorises a person to search a person of the
 opposite sex.
@@ -1365,9 +1376,6 @@ opposite sex.
 (a) land, whether or not covered by buildings;
 (b) any structure, whether or not attached to land; and
 (c) a means of transport.
-29
-
-Mutual Funds Law (2007 Revision)
 34. No person shall hinder the Authority in the exercise of any of its powers
 under this Law, and whoever contravenes this provision is guilty of an offence
 and liable on conviction to a fine of two hundred thousand dollars.
@@ -1392,11 +1400,10 @@ compliance with-
 
 (i)  this Law or any regulations made hereunder;
 
-(ii)  the Monetary Authority Law (2004 Revision);
-2004 Revision
-2006 Revision
+(ii)  the Monetary Authority Law (2008 Revision);
+2008 Revisions
 
-(iii)  the Money Laundering Regulations (2006 Revision); or
+(iii)  the Money Laundering Regulations (2008 Revision); or
 (iv)
 a condition of the licence,
 the auditor shall immediately give the Authority written notice of his information
@@ -1407,6 +1414,9 @@ licensed mutual fund administrator, obtains information or suspects that the
 mutual fund administrator is-
 (a) unable or likely to become unable to meet its obligations as they
 fall due;
+30
+
+Mutual Funds Law (2009 Revision)
 (b) carrying on or attempting to carry on business or winding-up its
 mutual fund administration business voluntarily in a manner that
 is prejudicial to investors in any mutual fund it is administrating
@@ -1418,17 +1428,13 @@ properly audited;
 criminal manner; or
 (e) carrying on or attempting to carry on business otherwise than in
 compliance with-
-30
-
-Mutual Funds Law (2007 Revision)
 
 (i)  this Law or any regulations made hereunder;
-2004 Revision
 
-(ii)  the Monetary Authority Law (2004 Revision);
+(ii)  the Monetary Authority Law (2008 Revision);
+2008 Revisions
 
-(iii)  the Money Laundering Regulations (2006 Revision); or
-2006 Revision
+(iii)  the Money Laundering Regulations (2008 Revision); or
 
 (iv)  a condition of the licence,
 the auditor shall immediately give the Authority written notice of his information
@@ -1460,6 +1466,9 @@ omission concerned was in bad faith.
 (7) A reference in this section to an auditor carrying out an audit of the
 accounts of a regulated mutual fund or a licensed mutual fund administrator
 includes a reference to an auditor who was engaged to carry out such an audit or
+31
+
+Mutual Funds Law (2009 Revision)
 who was in the course of carrying out such an audit but resigned before carrying
 out or completing the audit or whose contract to carry out or complete the audit
 was otherwise terminated.
@@ -1469,9 +1478,6 @@ an audit of the accounts of a regulated mutual fund or a licensed mutual fund
 administrator an obligation to do anything that he would not otherwise be
 required to do in accordance with generally accepted auditing standards, other
 than the obligation to provide notice and reasons to the Authority.
-31
-
-Mutual Funds Law (2007 Revision)
 
 (8) Whoever contravenes subsection (1) or (2) is guilty of an offence and
 liable on summary conviction to a fine of twenty thousand dollars.
@@ -1506,6 +1512,9 @@ the Grand Court may direct.
 case, state all the grounds of appeal on which he intends to rely and shall not,
 unless by leave of the Grand Court, go into any matters not raised by such
 statements.
+32
+
+Mutual Funds Law (2009 Revision)
 
 (8) The Grand Court may adjourn the hearing of an appeal and may, upon
 the hearing thereof, confirm, reverse, vary or modify the decision of the Authority
@@ -1516,12 +1525,9 @@ of suspending the execution of such decision.
 37. Neither the Authority nor any person carrying out or charged with the
 carrying out of any duty, obligation or function under this Law is liable for
 anything done or omitted to be done in respect of the discharge, purported
-Indemnity
-32
-
-Mutual Funds Law (2007 Revision)
 discharge or non-discharge of that duty or function unless it is shown that the act
 or omission was in bad faith.
+Indemnity
 38. No rule of law to the contrary renders invalid a transfer of title by delivery
 of a trust unit represented by a bearer instrument or a restriction or prohibition on
 the transfer of a share, trust unit or partnership interest.
@@ -1558,6 +1564,9 @@ Law (2003 Revision) continues to apply to such mutual fund administrator.
 
 (3) A power conferred on the Authority by section 30(3) may be exercised
 in respect of a matter arising before, on or after the 14th November, 2006.
+33
+
+Mutual Funds Law (2009 Revision)
 
 (4) Section 32 does not apply in respect of a winding-up petition presented
 before the 14th November, 2006.
@@ -1567,59 +1576,22 @@ before the 14th November, 2006.
 
 
 
-33
-
-Mutual Funds Law (2007 Revision)
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
+Cabinet this 16th day of June, 2009.
 
 
 
 Carmena Watler
 Clerk of Cabinet
 
-Note:  The following savings provisions were contained in the Mutual Funds Law
-(2003 Revision) and are set out here on the basis that they may not all be totally
-spent-
-“40. (1) Every application for the grant of a Mutual Fund Administrators
-Licence made before the 17th March, 2003 and wholly or partly heard by the
-Governor in Council on the 17th March, 2003, is to be continued and dealt with in
-all respects as if the Mutual Funds Law (2001 Revision) were still in force.
 
-(2) A Mutual Fund Administrators Licence granted as a result of an
-application determined under subsection (1) is to be granted on the same terms
-and conditions that would have applied if the Mutual Funds Law (2001 Revision)
-were still in force.
-
-(3) Every application for the grant of a Mutual Fund Administrators
-Licence made before the 17th March, 2003 and not wholly or partly heard by the
-Governor in Council by that date, is to be taken to be an application made on or
-after the 17th March, 2003 and the provisions of the Law as contained in this
-Revision are to apply accordingly.
-
-(4) Any Mutual Fund Administrators Licence granted before the 17th
-March, 2003 and in force immediately before that date-
-(a) shall have effect from that date, as if granted under the Law as
-contained in this Revision; and
-(b) in the case of a Mutual Fund Administrators Licence for a
-specified period, shall remain in force, subject to the provisions of
-the  Law as contained in this Revision, for so much of that period
-as falls after that date.
-
-(5) On and after the 17th March, 2003, neither the Crown nor any person
-carrying out or charged with the carrying out of any duty, obligation or function
-under the Law as contained in the 2001 Revision is liable for anything done or
-omitted to be done in respect of the discharge, purported discharge or non-
-discharge of that duty or function, unless it is shown that the act or omission was
-in bad faith.”.
 
 34
 
-Mutual Funds Law (2007 Revision)
-
+Mutual Funds Law (2009 Revision)
 35
 
-Mutual Funds Law (2007 Revision)
+Mutual Funds Law (2009 Revision)
 
 
 
