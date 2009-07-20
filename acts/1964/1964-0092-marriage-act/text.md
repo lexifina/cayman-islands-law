@@ -1,9 +1,10 @@
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 MARRIAGE LAW
-(2007 Revision)
+(2009 Revision)
 
 Cap. 92 of the 1963 Revised Edition of the Laws consolidated with Laws 27 of
-1977 (part), 9 of 1978, 10 of 1983, 23 of 1991 (part), 15 of 1994 and 18 of 2006.
+1977 (part), 9 of 1978, 10 of 1983, 23 of 1991 (part), 15 of 1994, 18 of 2006 and
+15 of 2008.
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -17,28 +18,47 @@ Law 9 of 1978-22nd June, 1978
 Law 10 of 1983-13th May, 1983
 Law 23 of 1991-12th December, 1991
 Law 15 of 1994-16th November, 1994
-Law 18 of 2006-9th June, 2006.
+Law 18 of 2006-9th June, 2006
+Law 15 of 2008-8th September, 2008.
 
 
 
 
-Consolidated and revised this 19th day of June, 2007.
+Consolidated and revised this 16th day of June, 2009.
 
-Notes (not forming part of the Revision):
+Notes (not forming part of the Law):
 1.
-This revision replaces the 1995 Revision which should now be discarded.
+This revision replaces the 2007 Revision which should now be discarded.
 2.
 Section 24 has been amended by Part I of the Tenth Schedule to the
 Children Law, 2003 (Law 4 of 2003) which latter law was not, at the time of
 publication of this Revision, yet in force.
 
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 2
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 MARRIAGE LAW
-(2007 Revision)
+(2009 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -87,7 +107,7 @@ MarriageOfficers to be reported
 35. Alteration of register of marriage
 3
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 36. Certified copies of registers exempt from stamp duty
 37. As to marriage in articulo mortis
 38. Rules under this Law, how and by whom made, altered or revoked
@@ -117,11 +137,11 @@ entries of bigamous marriages
 Schedules
 4
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 MARRIAGE LAW
-(2007 Revision)
+(2009 Revision)
 1.
-This Law may be cited as the Marriage Law (2007 Revision).
+This Law may be cited as the Marriage Law (2009 Revision).
 Short title
 2.
 In this Law-
@@ -130,6 +150,7 @@ Definitions
 Marriages and Marriage Officer under this Law;
 “General Register Office” means the place appointed by the Governor for
 keeping a register of all births, marriages and deaths in the Islands; and
+“marriage” means the union between a man and a woman as husband and wife;
 “Registrar-General” means the officer for the time being performing the duties of
 Governor.
 3.
@@ -166,7 +187,7 @@ Civil Registrars and
 Marriage Officers
 5
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 (2) Appointments and removals of, and any resignation or vacation of
 office by Civil Registrars and Marriage Officers shall be gazetted, and shall take
@@ -229,7 +250,7 @@ Marriage Officer
 the local superintendence of several congregations, who applies to be appointed a
 6
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 Marriage Officer, shall state in his application the name or other description of
 the place of public worship in which he so acts, or of the places of public worship
 of the congregations over which he has such local superintendence.
@@ -279,7 +300,7 @@ shall, for the time during which he is appointed to act, have all the rights and
 powers, and be subject to all the obligations of a Marriage Officer.
 7
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 14. Where the Governor in Cabinet is satisfied that any Marriage Officer has
 ceased to act for a congregation or to have the local superintendence of several
 congregations, or has left the Islands without notifying the Registrar-General and
@@ -330,7 +351,7 @@ the Marriage Notice Book, and shall on the same day put up in a conspicuous and
 accessible place on the door or outer wall of his office, a public notice of the
 8
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 intended marriage in the form as nearly as may be set forth in Schedule B, and
 shall keep the same so put up for seven consecutive days thereafter.
 
@@ -376,7 +397,7 @@ Saturday, in the face of the congregation, and shall be in the words as nearly a
 may be in Schedule E, and shall be made during the morning service if there is
 9
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 service in the morning, or if there is no morning service then during the evening
 service:
 Provided that, in addition to such publication of banns during divine service,
@@ -422,7 +443,7 @@ and shall be dealt with as a notice under section 17.
 section, shall be deemed to be and shall be dealt with as a notice under section 18.
 10
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 (4) Every Civil Registrar of Marriages and every minister (being a
 Marriage Officer) shall, on the notice having  been published as provided, in the
@@ -471,7 +492,7 @@ addresses;
 Civil Registrar or a Marriage Officer, and if by a Marriage
 11
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 Officer, the place where and the Marriage Officer by whom the
 marriage is to be solemnised;
 (c) whether they or either of them have or has been previously
@@ -523,7 +544,7 @@ Islands.
 mentis, or unreasonably withholds consent to the marriage of any person, either
 12
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 party to the intended marriage may refer the matter to a Judge of the Grand Court
 who shall decide upon the same in a summary way, and if the proposed marriage
 appears upon examination to be proper, the Judge shall certify the same, and his
@@ -571,7 +592,7 @@ person whose consent is required to such marriage, the Civil
 Registrar or Marriage Officer shall refer the matter to a Judge of
 13
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 the Grand Court (who shall decide upon the same in as summary
 a way and as expeditiously as the circumstances of the case will
 permit), and shall suspend the issue of his certificate until he
@@ -617,7 +638,7 @@ I do solemnly declare that I know not of any lawful impediment why I, A.B.
 may not be joined in matrimony to C.D.
 14
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 And each of the parties shall say to the other-
 I call upon these persons here present to witness that I, A.B., do take (or
 have now taken) thee, C.D., to be my lawful wife (or husband):
@@ -667,7 +688,7 @@ duties immediately after
 registration
 15
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 33. The duplicate register transmitted by the Marriage Officer to the Registrar-
 General shall be filed and safely preserved by him in the General Register Office.
 Registering marriage in
@@ -724,7 +745,7 @@ articulo mortis
 signify their consent thereto in the presence of two witnesses.
 16
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 (3) No such marriage shall be solemnised where either of the parties is
 under eighteen years of age not being a widower or widow, unless the person
@@ -780,7 +801,7 @@ Register Office an Index of the Registers of Marriage filed in the office.
 Index to register book
 17
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 44. The Registrar-General shall allow all persons, within hours to be prescribed
 by rules, to search the Index of Marriage Registers in the General Register Office.
 Index  may be searched
@@ -829,7 +850,7 @@ Register Office under this Law shall be accounted for and paid by him into the
 Treasury.
 18
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 51. The expenses of carrying this Law into execution shall, where not otherwise
 provided for, be paid out of General Revenue.
 Expenses of carrying out
@@ -890,7 +911,7 @@ convicted went through the form of bigamous marriage in the Islands, cancel or
 cause to be cancelled every Original Register and Duplicate Original Register of
 19
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 such marriage and shall cancel or cause to be cancelled every Record of Registers
 relating to such marriage kept in the General Register Office, and thereupon
 section 52 shall, in respect only of such Original Register, Duplicate Original
@@ -949,7 +970,7 @@ believe the statements contained in this Notice to be true.
 Witness.
 20
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 Witness.
 ______________________________________
@@ -1012,7 +1033,7 @@ ____________________________________
 
 21
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 
 
@@ -1060,7 +1081,7 @@ objections lodged with me).
 
 22
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 Certified by me the said                                            ,this                           day
 of                                           , 20   .
 
@@ -1107,7 +1128,7 @@ place
 
 23
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 
 
@@ -1164,7 +1185,7 @@ In witness whereof we have hereunto set and subscribed our hands this
 day of , 20  .
 24
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 ---------------------------------------------------------
 ---------------------------------------------------------
 
@@ -1204,7 +1225,7 @@ of                           , in the district of                               
 Marriage Officer of the Cayman Islands.
 25
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 MARRIAGE OFFICER’S CERTIFICATE
 Form No. 2 (Applicable to the case of parties belonging to the same
@@ -1244,7 +1265,7 @@ This licence or special licence will be void if the marriage is not solemnised
 within three months from the date hereof.
 26
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 SCHEDULE-H
 FORM OF DECLARATION
 
@@ -1266,7 +1287,7 @@ _________________________________________
 SCHEDULE-I
 FORM OF DECLARATION. (For Governor’s Licence or Special Licence)
 
-Prescribed under the Marriage Law, (2007 Revision), section 21 or 22 appointed
+Prescribed under the Marriage Law (2009 Revision), section 21 or 22 appointed
 to be made before a Justice of the Peace
 
 Name in full
@@ -1297,7 +1318,7 @@ that (i)                                                     the Father of the s
 the said Minor has no Guardian and (k)                 said Mother is now unmarried.]
 27
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 (l)[And I further declare that the said Minor has no Father, lawful Guardian or
 unmarried Mother resident in the Islands.]
 Declared before me at                              this day of                         20   .
@@ -1381,7 +1402,7 @@ _________________________________________
 notice.
 28
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 SCHEDULE-L
 MARRIAGE REGISTER
 
@@ -1435,7 +1456,7 @@ between us--------------------------------       of us            --------------
 
 29
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 
 
 MARRIAGE (DUPLICATE) REGISTER
@@ -1538,7 +1559,7 @@ by (or before) me                                , a Marriage Officer of the Cay
 This Marriage     ---------------------       in the        --------------------------------------
 30
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
  was solemnised                                 presence
 between us         ----------------------        of us         -------------------------------------
 I hereby certify that immediately before the solemnisation of this Marriage, the
@@ -1601,7 +1622,7 @@ Marriage Officer
 
 31
 
-Marriage Law (2007 Revision)
+Marriage Law (2009 Revision)
 SCHEDULE-N
 MARRIAGE FEES AND REGISTER FEES
 section 50
@@ -1696,8 +1717,9 @@ $25.00
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
-
+Cabinet this 16th day of June, 2009.
+Carmena Watler
 Clerk of Cabinet
+
 (Price $6.40)
 32
