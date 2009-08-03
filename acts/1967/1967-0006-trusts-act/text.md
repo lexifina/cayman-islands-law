@@ -1,13 +1,13 @@
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 TRUSTS LAW
-(2007 Revision)
+(2009 Revision)
 
 Law 6 of 1967 consolidated with Laws 39 of 1967, 10 of 1971, 27 of 1977 (part),
-8 of 1979 (part), 18 of 1986, 23 of 1991 (part), 7 of 1995 (part), 5 of 1998 and 20
-of 2006 and with the Trustees Law (Cap. 175), the Trustees (Charitable Purposes)
-Vesting Law (Cap. 176), the Trusts (Foreign Element) Law, 1987 (17 of 1987) as
-amended by Law 6 of 1995 and the Special Trusts (Alternative Regime) Law,
-1997 (18 of 1997).
+8 of 1979 (part), 18 of 1986, 23 of 1991 (part), 7 of 1995 (part), 5 of 1998, 20 of
+2006 and 9 of 2008 and with the Trustees Law (Cap. 175), the Trustees
+(Charitable Purposes) Vesting Law (Cap. 176), the Trusts (Foreign Element)
+Law, 1987 (17 of 1987) as amended by Law 6 of 1995 and the Special Trusts
+(Alternative Regime) Law, 1997 (18 of 1997).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -27,20 +27,21 @@ Cap. 176-1st January 1964
 Law 17 of 1987-29th April, 1987
 Law 6 of 1995-21st June, 1995
 Law 18 of 1997-3rd September, 1997
+Law 9 of 2008-30th June, 2008.
 
-Consolidated and revised this 19th day of June, 2007.
+Consolidated and revised this 16th day of June, 2009.
 
-Note (not forming part of the Law): This revision replaces the 2001 Revision
+Note (not forming part of the Law): This revision replaces the 2007 Revision
 which should now be discarded.
 
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 2
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 TRUSTS LAW
-(2007 Revision)
+(2009 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -84,7 +85,7 @@ General Powers of Trustees
 25. Power to insure
 3
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 26. Application of insurance money where policy kept up under any trust,
 
 power or obligation
@@ -126,7 +127,7 @@ Powers of the Court to Make Vesting and other Orders
 57. Vesting orders as to stock and things in action
 4
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 58. Vesting orders of charity property
 59. Vesting orders in relation to infant’s beneficial interests
 60. Orders made upon certain allegations to be conclusive evidence
@@ -163,7 +164,7 @@ PART VI - Exempted Trusts
 86. Definitions in this Part
 5
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 PART VII - Trusts-Foreign Element
 87. Definitions in this Part
 88. Application of this Part
@@ -197,12 +198,12 @@ Schedule: Form of appointment of new Trustees
 
 6
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 TRUSTS LAW
-(2007 Revision)
+(2009 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Trusts Law (2007 Revision).
+This Law may be cited as the Trusts Law (2009 Revision).
 Short title
 2.
 In this Law -
@@ -237,7 +238,7 @@ and relate to every estate and interest regarded in equity as merely a security 
 money, and every person deriving title under the original mortgagee;
 7
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 “new trustee” includes an additional trustee;
 “pay” and “payment”, as applied in relation to stocks and securities and in
 connection with the expression “into court”, include the deposit or transfer of the
@@ -274,12 +275,12 @@ representative;
 Law (2007 Revision) with a registered office in the Islands or a body corporate
 registered as a foreign company under Part IX of the Companies Law (2007
 Revision) and in both cases holding a licence to carry on trust business granted
-pursuant to the Banks and Trust Companies Law (2007 Revision);
+under the Banks and Trust Companies Law (2009 Revision);
 2007 Revision
-2007 Revision
+2009 Revision
 8
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 “trust for sale”, in relation to land, means an immediate binding trust for sale,
 whether or not exercisable at the request or with the consent of any person, and
 with or without power at discretion to postpone the sale; and
@@ -328,7 +329,7 @@ time being, or the personal representatives of the last surviving or
 continuing trustee,
 9
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 may, by deed, appoint one or more other persons (whether or not being the
 persons exercising the power) to be a trustee or trustees in the place of the trustee
 so deceased, remaining out of the Islands, desiring to be discharged, refusing or
@@ -373,7 +374,7 @@ all the trust property becomes by law, assurance or otherwise, vested in him, sh
 have the same powers, authorities and discretions, and may in all respects act as if
 10
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 he had been originally appointed a trustee by the instrument, if any, creating the
 trust.
 
@@ -431,13 +432,11 @@ On the appointment of a trustee for the whole or any part of trust property-
 Supplemental provisions
 as to appointment of
 trustees
+(a) the number of trustees may, subject to the restrictions imposed by
+this Law on the number of trustees, be increased;
 11
 
-Trusts Law (2007 Revision)
-(a) the number of trustees may, subject to the restrictions
-
-imposed by this Law on the number of trustees, be
-increased;
+Trusts Law (2009 Revision)
 (b) a separate set of trustees, not exceeding four, may be appointed
 for any part of the trust property held on trusts distinct from those
 relating to any other part or parts of the trust property,
@@ -481,14 +480,14 @@ by deed, declares that he is desirous of being discharged from the trust, and if
 co-trustees and such other person, if any, as is empowered to appoint trustees, by
 deed, consent to the discharge of the trustee, and to the vesting in the co-trustees
 alone of the trust property, the trustee desirous of being discharged shall be
+deemed to have retired from the trust, and shall, by the deed, be discharged
+therefrom under this Law without any new trustee being appointed in his place.
 Retirement of trustee
 without new
 appointment
 12
 
-Trusts Law (2007 Revision)
-deemed to have retired from the trust, and shall, by the deed, be discharged
-therefrom under this Law without any new trustee being appointed in his place.
+Trusts Law (2009 Revision)
 
 (2) Any assurance or thing requisite for vesting the trust property in the
 continuing trustees alone shall be executed or done.
@@ -534,11 +533,11 @@ vested is not expressly referred to, and provided that the other statutory
 requirements were or are complied with, operate and be deemed always to have
 operated (but without prejudice to any express provisions to the contrary
 contained in the deed of appointment or discharge) to vest in the persons referred
-13
-
-Trusts Law (2007 Revision)
 to in subsections (1) and (2), as the case may require, such estates, interest and
 rights as are capable of being and ought to be vested in those persons.
+13
+
+Trusts Law (2009 Revision)
 
 (4) This section does not extend-
 (a) to land conveyed by way of mortgage for securing money subject
@@ -582,15 +581,15 @@ jointly with another person, the Court may authorise the corporation to charge
 such remuneration for its services as trustee as the Court may think fit.
 Power to authorise
 remuneration
-14
-
-Trusts Law (2007 Revision)
 12. Every trustee appointed by the Court shall, as well before as after the trust
 property becomes by law, assurance or otherwise, vested in him, have the same
-powers, authorities and discretions, and may in all respects act as if he had been
-originally appointed a trustee by the instrument, if any, creating the trust.
 Powers of new trustee
 appointed by the Court
+14
+
+Trusts Law (2009 Revision)
+powers, authorities and discretions, and may in all respects act as if he had been
+originally appointed a trustee by the instrument, if any, creating the trust.
 PART III - Presumption of Lifetime Effect and Reserved Powers
 13. (1) In construing the terms of any instrument stipulating the trusts and
 powers in and over the property, if the instrument is not expressed to be a will,
@@ -631,11 +630,11 @@ with the purchase, holding or sale of the trust property;
 (f)
 a power to appoint, add or remove any trustee, protector or
 beneficiary;
-15
-
-Trusts Law (2007 Revision)
 (g) a power to change the governing law and the forum for
 administration of the trust; or
+15
+
+Trusts Law (2009 Revision)
 (h) a power to restrict the exercise of any powers or discretions of the
 trustee by requiring that they shall only be exercisable with the
 consent of the settlor or any other person specified in the trust
@@ -679,7 +678,7 @@ postponement of a sale.
 before, on or after the commencement date.
 16
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (4) Where a disposition or settlement coming into operation after the
 commencement date contains a trust either to retain or sell land the same shall be
@@ -732,7 +731,7 @@ receipts
 instrument, if any, creating the trust.
 17
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 21. A personal representative, or two or more trustees acting together, may-
 Power to compound
 liabilities
@@ -786,7 +785,7 @@ trustees or trustee for the time being of the trust.
 (3) In subsection (2)-
 18
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 “personal representative” does not include an executor who has renounced or has
 not proved.
 25. (1) A trustee may insure, against loss or damage by fire, any building or
@@ -835,7 +834,7 @@ required by the instrument, if any, creating the trust to the investment of mone
 subject to the trust.
 19
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (5) Nothing contained in this section shall prejudice or affect the right of
 any person to require any such money or any part thereof to be applied in
@@ -882,7 +881,7 @@ property or any of them or any part thereof are for the time being,
 or had at any time been, vested,
 20
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 unless and until required in writing so to do by some person, or the guardian of
 some person, beneficially interested under the trust, and unless also due provision
 is made to their satisfaction for payment of the costs of any proceedings required
@@ -927,7 +926,7 @@ such ancillary powers, and with and subject to such provisions and restrictions 
 they may think fit, including a power to appoint substitutes, and shall not, by
 21
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 reason only of their having made such appointment, be responsible for any loss
 arising thereby.
 
@@ -973,7 +972,7 @@ Power to concur with
 others
 22
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 that any one or more of the trustees or personal representatives may be entitled to
 or interested in any such other share, either in his or their own right or in a
 fiduciary capacity.
@@ -1025,7 +1024,7 @@ property is, during a minority, to be paid or applied for the purposes aforesaid
 the trustees shall have regard to the age of the infant and his requirements and
 23
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 generally to the circumstances of the case, and in particular to what other income,
 if any, is applicable for the same purposes; and where trustees have notice that the
 income of more than one fund is applicable for this purpose, then so far as
@@ -1073,7 +1072,7 @@ subject to any rules of court to the contrary) be five per cent per annum.
 were the income of property held by trustees in trust to pay the income thereof to
 24
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 the annuitant for the same period for which the annuity is payable, save that, in
 any case, accumulations made during the infancy of the annuitant shall be held in
 trust for the annuitant or his personal representatives absolutely.
@@ -1118,7 +1117,7 @@ until he, whether before or after the termination of any prior
 interest, does or attempts to do or suffers any act or thing, or until
 25
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 any event happens, other than an advance under any statutory or
 express power, whereby, if the said income were payable during
 the trust period to the principal beneficiary absolutely during that
@@ -1164,7 +1163,7 @@ law in force in the Islands;
 thereon; or
 26
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 (d) on first mortgage of leasehold property in the Islands held for an
 unexpired term of not less than sixty years at a peppercorn rent,
 and may also, from time to time, vary such investment.
@@ -1215,7 +1214,7 @@ value of the property as stated in the report; and
 expressed in the report.
 27
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (2) A trustee shall not be chargeable with breach of trust only upon the
 ground that in effecting the purchase, or in lending money upon the security, of
@@ -1265,7 +1264,7 @@ may concur in any scheme or arrangement-
 (a) for the reconstruction of the company;
 28
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 (b) for the sale of all or any part of the property and undertaking of
 the company to another company;
 (c) for the amalgamation of the company with another company; and
@@ -1310,7 +1309,7 @@ calls on any shares subject to the same trust.
 
 29
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 Protection and Indemnity of Trustees
 43. (1) Where a personal representative or trustee liable as such for-
 Protection against
@@ -1359,7 +1358,7 @@ instrument giving any such indemnity as aforesaid or varying the liabilities und
 the grant;
 30
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 “lease” includes an underlease and an agreement for a lease or underlease and any
 instrument giving any such indemnity as aforesaid or varying the liabilities under
 the lease; and
@@ -1409,7 +1408,7 @@ in respect of certain
 powers of attorney
 31
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 Provided that-
 (a) nothing in this section shall affect the right of any person entitled
 to the money against the person to whom the payment is made;
@@ -1455,7 +1454,7 @@ Form of application
 
 32
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 Powers of the Court to make Vesting and other Orders
 50. Where-
 Vesting orders of land
@@ -1503,7 +1502,7 @@ estate as the Court may direct in the persons who on the
 appointment are the trustees; and
 33
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (ii) where the order relates to a trustee entitled or formerly
 entitled jointly with another person and such trustee is under
@@ -1560,7 +1559,7 @@ are the interests of persons who, on coming into existence, would
 be trustees within the meaning of this Law,
 34
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 and thereupon the Court may make a vesting order relating to the rights of those
 persons, born and unborn, as if they had been trustees.
 55. A vesting order under sections 50 to 54 shall, in the case of a vesting order
@@ -1613,7 +1612,7 @@ has been made to him by the person so entitled; or
 or income thereof, or to sue for or recover a thing in action
 35
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 for twenty-eight days next after an order of the Court for
 that purpose has been served on him;
 (c) it is uncertain whether a trustee entitled alone or jointly with
@@ -1659,12 +1658,11 @@ registered under the Acts of Parliament or other law relating to merchant shippi
 as if they were stock.
 36
 
-Trusts Law (2007 Revision)
-
-58. The powers conferred as to vesting orders may be exercised for vesting
-any interest in land, stock or thing in action in any trustee of a charity or society
-over which the Court would have jurisdiction upon action duly instituted, whether
-the appointment of the trustees was made by instrument under a power or by the
+Trusts Law (2009 Revision)
+58. The powers conferred as to vesting orders may be exercised for vesting any
+interest in land, stock or thing in action in any trustee of a charity or society over
+which the Court would have jurisdiction upon action duly instituted, whether the
+appointment of the trustees was made by instrument under a power or by the
 Court under its general or statutory jurisdiction.
 Vesting orders of charity
 property
@@ -1706,28 +1704,25 @@ the fact that the order has been so made shall be conclusive evidence of the mat
 so alleged in any court upon any question as to the validity of the order; but this
 section does not prevent the Court from directing a reconveyance or surrender or
 the payment of costs occasioned by any such order if improperly obtained.
-
-61. In all cases where the Court shall, under this Law, make a vesting
-order, or any order having the effect of a conveyance or assignment of any land
-or interest therein, or having the effect of release or disposition of the contingent
-right of an unborn person, or class of unborn persons, in any land an office copy
+61. In all cases where the Court shall, under this Law, make a vesting order, or
+any order having the effect of a conveyance or assignment of any land or interest
+therein, or having the effect of release or disposition of the contingent right of an
+unborn person, or class of unborn persons, in any land an office copy of such
 Orders of Court to be
 registered
 37
 
-Trusts Law (2007 Revision)
-of such order shall be registered in the office of the Registrar of Lands, and such
-order shall take effect upon and from the time of the registration of such office
-copy.
+Trusts Law (2009 Revision)
+order shall be registered in the office of the Registrar of Lands, and such order
+shall take effect upon and from the time of the registration of such office copy.
+62. (1) Where the court in England has made a vesting order under the Trustee
+Act, 1925 of the United Kingdom in respect of land or personal estate in the
+Islands, and the vesting order so made is produced to the Registrar of Lands for
+registration, such vesting order shall, on payment of a fee of two dollars, be
+registered in the office of the Registrar of Lands.
 Registration of vesting
 order made by court in
 England
-
-62. (1) Where the court in England has made a vesting order under the
-Trustee Act, 1925 of the United Kingdom in respect of land or personal estate in
-the Islands, and the vesting order so made is produced to the Registrar of Lands
-for registration, such vesting order shall, on payment of a fee of two dollars, be
-registered in the office of the Registrar of Lands.
 
 (2) For the purposes of this section, a duplicate of a vesting order sealed
 with the seal of the court making the same or a copy thereof certified as correct
@@ -1765,12 +1760,12 @@ thing in action, whether under disability or not, or on the application of any
 person duly appointed trustee thereof.
 Persons entitled to apply
 for orders
-38
-
-Trusts Law (2007 Revision)
 
 (2) An order under this Law concerning any interest in land, stock or thing
 in action subject to a mortgage may be made on the application of any person
+38
+
+Trusts Law (2009 Revision)
 beneficially interested in the equity of redemption, whether under disability or
 not, or of any person interested in the money secured by the mortgage.
 65. Where in any action the Court is satisfied that diligent search has been made
@@ -1815,13 +1810,13 @@ after the commencement date.
 Payment into Court
 69. (1) Trustees, or the majority of trustees, having in their hands or under
 their control money or securities belonging to a trust, may pay the same into
+Court; and the same shall, subject to rules of court, be dealt with according to the
+order of the Court.
 Payment into Court by
 trustees
 39
 
-Trusts Law (2007 Revision)
-Court; and the same shall, subject to rules of court, be dealt with according to the
-order of the Court.
+Trusts Law (2009 Revision)
 
 (2) The receipt or certificate of the proper officer shall be a sufficient
 discharge to trustees for the money or securities so paid into court.
@@ -1868,12 +1863,12 @@ as a college, academy or seminary and grounds; or
 as a hall or rooms for the meeting or transaction of the business
 of such congregation or society, or for the furtherance of its
 objects,
-40
-
-Trusts Law (2007 Revision)
 and whenever the transfer, conveyance, assignment or other assurance of such
 property has been or may be taken to or in favour of a trustee or trustees, to be
 from time to time appointed, or of any party or parties named in such transfer,
+40
+
+Trusts Law (2009 Revision)
 conveyance, assignment or other assurance, or subject to any trust for the
 congregation or society, or of the individuals composing the same, such transfer,
 conveyance, assignment or other assurance shall not only vest the freehold,
@@ -1912,15 +1907,14 @@ therein contained; and the same may be proved, recorded or registered in like
 manner as other deeds and instruments and such record shall enjoy all the
 privileges by law attached to the other instruments registerable or recordable in
 the Land Register under the Registered Land Law (2004 Revision).
-41
-
-Trusts Law
-2004 Revision  (2007 Revision)
-42
+2004 Revision
+Charitable purposes
 71. A trust shall not fail to qualify as a trust for charitable purposes only
 because those purposes may in part benefit the public or a section of the public
 outside the Islands.
-Charitable purposes
+41
+
+Trusts Law (2009 Revision)
 PART V - Variation of Trusts
 72. (1) Where property, whether real or personal, is held on trusts whensoever
 arising, under any will, settlement or other disposition, the Court may if it thinks
@@ -1957,10 +1951,12 @@ paragraph (a) of section 34(1);
 “protective trusts” mean an interest specified in paragraphs (a) and (b) of section
 34(1) or any like trusts.
 
-Trusts Law (2007 Revision)
-
 (3) Nothing in this section shall apply to trusts affecting property settled
 by any law of the Islands.
+
+42
+
+Trusts Law (2009 Revision)
 PART VI - Exempted Trusts
 73. The Governor shall appoint such person as he may, from time to time, think
 fit to be the Registrar of Trusts for the purpose of registering, controlling and
@@ -2004,14 +2000,14 @@ Documents to be lodged
 (2) The Registrar shall retain in each case every such document and shall
 (if such be the case) certify that the copy is a true copy thereof and shall return
 the certified copy to the trustees.
-43
-
-Trusts Law (2007 Revision)
 77. (1) The trustees shall, from time to time, furnish the Registrar of Trusts
 with such accounts, minutes and information relating to the trust as the Registrar
 may, from time to time, require.
 Accounts, minutes and
 information
+43
+
+Trusts Law (2009 Revision)
 
 (2) The Registrar of Trusts shall keep and maintain a file containing every
 document lodged under section 76 together with all accounts, minutes and letters
@@ -2054,9 +2050,6 @@ of any such property or income.
 Power to give
 undertaking as to tax
 liability
-44
-
-Trusts Law (2007 Revision)
 
 (2) Any such undertaking under subsection (1) may be for any period not
 exceeding fifty years from the date of the creation of the exempted trust and may
@@ -2064,6 +2057,9 @@ be in such form as the Governor in Cabinet shall determine.
 
 (3) Notwithstanding subsections (1) and (2) and anything contained in any
 such undertaking, a beneficiary who is at any time resident or domiciled in the
+44
+
+Trusts Law (2009 Revision)
 Islands shall be liable in and in respect of such time to all and any tax and duty as
 if such undertaking had never been given and nothing in this section shall be
 construed as exempting any other person resident or domiciled in the Islands
@@ -2104,14 +2100,14 @@ recovered by the Registrar of Trusts shall be paid to the trustees of the trust 
 the Registrar of Trusts in relation to the exercise of the said rights and remedies
 and the payments of sums recovered pursuant thereto shall be answerable to the
 Governor in Cabinet as parens patriae and to no other person.
-45
-
-Trusts Law (2007 Revision)
 
 (3) No beneficiary shall, in relation to the trust fund or any income
 thereof, at any time have any right or remedy at law or in equity against the
 Crown, the Governor, the Registrar of Trusts or the trustees or any servant or
 agent of any of them and in particular-
+45
+
+Trusts Law (2009 Revision)
 (a) no beneficiary shall be entitled to require any money or property
 subject to the trust or any income or capital of the trust fund to be
 paid, transferred, appropriated, applied or appointed in any way
@@ -2155,11 +2151,11 @@ trusts powers or provisions thereof he shall so certify whereupon this Part shal
 cease to apply to such trust or any former trustees thereof and the file relating to
 such trust and its contents shall be destroyed.
 Termination of trust
-46
-
-Trusts Law (2007 Revision)
 86. (1) In this Part-
 Definitions in this Part
+46
+
+Trusts Law (2009 Revision)
 “beneficiary” means any person interested under a trust (whether or not he is the
 principal beneficiary and notwithstanding that his interest is liable to be affected
 or defeated by any exercise of any power vested in any person) and a person is
@@ -2200,7 +2196,7 @@ dispositions of like form concerning property of like nature, without regard to-
 (d) any other particular circumstances,
 47
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 but include any special formalities required by reason that the party effecting the
 disposition is not of full age, is subject to a mental or bodily infirmity or is a
 corporation.
@@ -2245,7 +2241,7 @@ particular aspect of the trust or that the Islands or the courts of the Islands 
 forum for the administration of the trust or any like provision is conclusive
 48
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 evidence, subject to any contrary term of the trust, that the parties intended the
 laws of the Islands to be the governing law of the trust and is valid and effective
 accordingly.
@@ -2292,7 +2288,7 @@ power;
 or disposition;
 49
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (iii) does not, as regards the capacity of a corporation, affect the
 recognition of the laws of its place of incorporation;
@@ -2341,7 +2337,7 @@ Foreign judgments
 Application of this Part
 50
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (2) Sections 91, 92 and 93 apply to every trust and every disposition of
 property in trust made before, on or after the 7th August, 1995, whether such
@@ -2382,7 +2378,7 @@ be intended to apply; and for the purpose of subsection (1) the instrument shall
 deemed to contain a declaration to that effect.
 51
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (3) A trust or power which does not meet the requirements of subsection
 (1), and is not deemed to do so by virtue of subsection (2), is an ordinary trust or
@@ -2433,7 +2429,7 @@ to do so; or
 (c) if there is no enforcer who is of full capacity and who-
 52
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (i) is a beneficiary; or
 
@@ -2485,7 +2481,7 @@ to make applications to the court for an opinion, advice or
 direction or for relief from personal liability; and
 53
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 (c) in the event of a breach of trust an enforcer has, on behalf of the
 trust, the same personal and proprietary remedies against the
 trustee and against third parties as a beneficiary of an ordinary
@@ -2535,7 +2531,7 @@ pursuant to this section-
 Trust corporation
 54
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 (a) the trustee of a special trust shall be, or include, a trust
 corporation; and
 (b) the trustee shall keep in the Islands at the office of the trust
@@ -2555,9 +2551,9 @@ its accounting years; and
 
 (2) In this section-
 “trust corporation” means a body corporate licensed to conduct trust business,
-with or without restriction, under the Banks and Trust Companies Law (2007
-Revision).
-2007 Revision
+with or without restriction, under the Banks and Trust Companies Law (2009
+Revision) or registered as a private trust company under that Law.
+2009 Revision
 
 (3) The court may authorise non-compliance with subsection (1) on such
 terms as it thinks fit if it is satisfied that the execution of the trust will not be
@@ -2570,7 +2566,7 @@ trust while there is a breach of paragraph (a) of subsection (1), apart from-
 (b) actions intended to preserve the trust property pending
 compliance with paragraph (a) of subsection (1)
 is guilty of an offence and liable on summary conviction to a fine of ten thousand
-dollars and  to imprisonment for one year, and on conviction on indictment, to a
+dollars and to imprisonment for one year, and on conviction on indictment, to a
 fine of one hundred thousand dollars and to imprisonment for five years.
 
 (5) A trustee who knowingly fails to comply with paragraph (b) of
@@ -2585,7 +2581,7 @@ special trust, even though the power is held in trust.
 if the governing law of the trust has been changed from the law of the Islands.
 55
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (8) The Governor in Cabinet may make regulations subject to affirmative
 resolution restricting the application of subsection (1).
@@ -2634,7 +2630,7 @@ expressed in the instrument, if any, creating the trust, and have effect subject
 the terms of that instrument.
 56
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 (3) This Law does not affect the legality or validity of any thing done
 before the commencement date except as otherwise hereinbefore expressly
@@ -2651,7 +2647,7 @@ Court by which the order was made had jurisdiction to make it.
 Indemnity
 57
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 SCHEDULE
 Form of Appointment of New Trustees
 
@@ -2696,16 +2692,16 @@ E.F.
 
 58
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
+Cabinet this 16th day of June, 2009.
 
 Carmena Watler
 Clerk of Cabinet
 59
 
-Trusts Law (2007 Revision)
+Trusts Law (2009 Revision)
 
 
 
