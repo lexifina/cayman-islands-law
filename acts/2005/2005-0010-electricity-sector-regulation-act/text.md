@@ -1,32 +1,34 @@
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 
 
 ELECTRICITY REGULATORY AUTHORITY LAW
-(2008 Revision)
+(2010 Revision)
 
 
 
-Law 10 of 2005 consolidated with Law 1 of 2008.
+Law 10 of 2005 consolidated with Law 1 of 2008, Cayman Islands Constitution
+Order 2009 (U.K.S.I. 2009 No. 1379) and 15 of 2009.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted -
 Law 10 of 2005-2nd March, 2005
-Law 1 of 2008-23rd January, 2008.
+Law 1 of 2008-23rd January, 2008
+Law 15 of 2009-22nd July, 2009.
 
+Originally enacted-U.K. Order-7th July, 2009.
 
-
-Consolidated and revised this 13th day of May, 2008.
-Note (not forming part of the Law):  This revision replaces the 2005 Revision
+Consolidated and revised this 12th day of October, 2010.
+Note (not forming part of the Law):  This revision replaces the 2008 Revision
 which should now be discarded.
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 2
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 ELECTRICITY REGULATORY AUTHORITY LAW
-(2008 Revision)
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 
@@ -72,7 +74,7 @@ Authority
 28. Modification of licence
 3
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 29. Licence and regulatory fees
 30. Suspension or revocation of licence
 31. Power to take possession of electricity infrastructure in certain cases
@@ -112,7 +114,7 @@ PART VIII - Interconnection and Electricity Infrastructure Sharing
 60. Interconnection generally
 4
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 61. Terms for back up connection to a transmission and distribution system.
 62. Charges for interconnection to a transmission and distribution system by a
 generator
@@ -153,7 +155,7 @@ PART XII - General
 92. Conflict with other laws
 5
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 93. Transitional provisions
 
 First Schedule: Procedure of Board
@@ -161,12 +163,12 @@ First Schedule: Procedure of Board
 Second Schedule: General Regulatory Principles
 6
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 ELECTRICITY REGULATORY AUTHORITY LAW
-(2008 Revision)
+(2010 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Electricity Regulatory Authority Law (2008
+This Law may be cited as the Electricity Regulatory Authority Law (2010
 Revision).
 Short title
 2.
@@ -200,7 +202,7 @@ in the Electronic Transactions Law (2003 Revision);
 2003 Revision
 7
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 “electric line” means a line which is used either solely or primarily for the
 transport of electricity for any purpose and includes -
 (a) a support for such line, that is to say, the structure, pole, or other
@@ -223,7 +225,8 @@ to the general public;
 electromagnetic, or similar capabilities, whether digital, analogue or otherwise;
 “fee” means the fee from time to time prescribed by and payable to the Authority
 for any application or purpose other than for a licence;
-“Financial Secretary” means the third official member of the Cabinet;
+“Financial Secretary” means the principal adviser to the Minister responsible for
+finance;
 “functions” includes powers and duties;
 “General Regulatory Principles” means the overall guidelines relating to the
 regulation of the electricity industry in the Islands set out in the Second Schedule;
@@ -237,12 +240,12 @@ specified point of interconnection with the T&D system of a T&D licensee;
 things -
 (a) to generate electricity for sale to a T&D licensee for further
 transmission and distribution to consumers; and
+8
+
+Electricity Regulatory Authority Law (2010 Revision)
 (b) to construct, reconstruct, replace or modify a generating station or
 any generating unit therein for the purpose of generating
 electricity for sale to a T&D licensee;
-8
-
-Electricity Regulatory Authority Law (2008 Revision)
 “generating station” means a station for the generation of electricity;
 “generation solicitation process” means the process by which the Authority
 solicits for additional electricity generation in accordance with the procedures set
@@ -254,9 +257,9 @@ electricity to a T&D licensee;
 (b) in section 22(4), means the person for the time being holding the
 office of Governor of the Islands, and includes any person for the
 time being lawfully performing the functions of that office under
-section 1 of the Second Schedule to the Constitution, and to the
-extent to which a Deputy appointed under section 4 of the Second
-Schedule to the Constitution is authorised to act, that Deputy;
+section 31 of Schedule 2 to the Constitution, and to the extent to
+which a Deputy appointed under section 34 of Schedule 2 to the
+Constitution is authorised to act, that Deputy;
 “interconnection” means the electrical connection of a generating station of a
 Generator, or of a generating unit sued for self supply to the T&D licensee;
 “Judge” means a judge of the Grand Court;
@@ -269,7 +272,7 @@ from time to time by, and payable to, the Authority by a licensee;
 under section 6;
 “Minister” means the member of Cabinet for the time being charged with
 responsibility for electricity generation, transmission and distribution in
-accordance with section 9 of the Constitution;
+accordance with section 54 of the Constitution;
 “person” includes any individual, body corporate (either aggregate or sole),
 partnership, entity or association, undertaking, club, society or other body of one
 or more persons;
@@ -277,12 +280,12 @@ or more persons;
 conditions agreed between a Generator and a T&D licensee approved by the
 Authority whereby the T&D licensee contracts to purchase or acquire electricity
 generated by a Generator as specified in the agreement or terms and conditions;
-“premises” means one or more buildings or structures, occupied or used by a
-person;
 9
 
-Electricity Regulatory Authority Law (2008 Revision)
-“public officer” has the meaning assigned to it by section 50(1) of the
+Electricity Regulatory Authority Law (2010 Revision)
+“premises” means one or more buildings or structures, occupied or used by a
+person;
+“public officer” has the meaning assigned to it by section 124(1) of the
 Constitution;
 “publish”, in relation to any regulation, rule, direction, decision, accounts or
 notice required to be given or promulgated under this Law, means causing the
@@ -318,11 +321,11 @@ technical aspects including safety, relating to interconnection and connection t
 and operation of the transmission and distribution system operated by the T&D
 licensee, including the dispatch of generating units to serve the load and reserve
 requirements of that T&D licensee;
-“T&D licence” means a licence which permits the licensee, inter alia, to
-purchase, transmit and distribute electricity for delivery to consumers for reward,
 10
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
+“T&D licence” means a licence which permits the licensee, inter alia, to
+purchase, transmit and distribute electricity for delivery to consumers for reward,
 and includes a licence to construct, reconstruct, replace or modify transmission
 and distribution facilities for those purposes;
 “T&D system” means the T&D network of a T&D licensee for the transport of
@@ -361,16 +364,16 @@ or any other agent either generally or in a particular case to execute or sign o
 behalf of the Authority any agreement or other instrument not under seal in
 relation to any matter coming within the function of the Authority.
 4.
-(1) The Authority shall have a Board consisting of a chairman and not less
-than four and not more than six other directors.
+(1) The Authority shall have a Board consisting of a chairman and not
+fewer than eight and not more than ten other directors.
 Board of directors
+11
+
+Electricity Regulatory Authority Law (2010 Revision)
 
 (2) The Board shall be responsible for the governance of the Authority,
 including the policy and general administration of the affairs and business of the
 Authority in accordance with the provisions of this or any other Law.
-11
-
-Electricity Regulatory Authority Law (2008 Revision)
 5.
 (1) The directors referred to in section 4 shall be appointed by the
 Governor on such terms and conditions as the Governor may specify in their
@@ -390,20 +393,7 @@ Governor may require a person he proposes to appoint to give
 such declaration as the Governor considers necessary to establish
 that no conflict of interests exists.
 
-(3) When appointing directors, the Governor shall ensure that, between
-them, the directors have substantial knowledge, experience and understanding of
-one or more of the following areas -
-(a) electricity transmission and distribution;
-(b) electricity generation;
-(c) finance and accounting;
-(d) economics;
-(e) law;
-(f)
-electrical engineering; and
-(g) other related fields,
-and at least one of the directors shall be a person of recognised standing and
-experience in electricity generation and at least one shall be a person of
-recognised standing and experience in electricity transmission and distribution.
+(3) Repealed by section 3(a) of Law 15 of 2009.
 
 (4) A member of the Legislative Assembly shall not be a director.
 
@@ -411,7 +401,8 @@ recognised standing and experience in electricity transmission and distribution.
 shall hold and vacate office in accordance with the terms of their appointment.
 
 (6) Directors shall serve for a term of three years and are eligible for re-
-appointment by the Governor.
+appointment by the Governor; but directors shall hold office at the pleasure of the
+Governor.
 
 (7) A director may resign at any time by giving a signed notice of
 resignation to the Governor.
@@ -419,15 +410,15 @@ resignation to the Governor.
 (8) A director, unless he sooner resigns or is removed from office, shall
 continue in office until a successor comes into office notwithstanding that his
 term may have expired.
-12
-
-Electricity Regulatory Authority Law (2008 Revision)
 
 (9) Where a director appointed under subsection (1) dies, resigns or
 otherwise vacates his office before the expiry of the term for which he has been
 appointed, another person may be appointed by the Governor for the unexpired
 period of the term of office of the director in whose place that person is
-appointed, and subsections (2), (3) and (4) shall apply to such appointment.
+appointed, and subsections (2) and (4) shall apply to such appointment.
+12
+
+Electricity Regulatory Authority Law (2010 Revision)
 
 (10) Directors shall, at the discretion of the Governor, be paid such
 remuneration and such reasonable allowances in respect of expenses properly
@@ -438,14 +429,17 @@ shall be an expense of the Authority.
 (11)  Subsections (6) and (10) shall not apply to a director appointed as
 managing director under section 6.
 
-(12) Whoever makes a declaration under subsection (2)(b) containing
+(12) A person who makes a declaration under subsection (2)(b) containing
 particulars which he knows, or ought to know, are false is guilty of an offence and
 liable on summary conviction to a fine of twenty thousand dollars.
 6.
-(1) The Governor shall appoint one of the directors appointed under
-section 5 to be the managing director.
+(1) The Governor shall appoint any individual to be the managing director;
+but, if a managing director is appointed from among individuals other than the
+directors appointed under section 5, he shall by virtue of his office be deemed to
+be a director appointed under section 5.
 Managing director of
 Authority
+
 (2) The managing director shall be an employee of the Authority
 appointed on such terms and conditions as the Governor may decide.
 
@@ -466,17 +460,17 @@ the Governor may appoint a director upon such terms as thought fit to discharge
 the managing director’s duties during the period of the latter’s absence or
 inability.
 7.
-The Governor shall terminate the appointment of a director who resigns his
-office, and may terminate the appointment of a director who -
+(1) The Governor shall terminate the appointment of a director who
+resigns his office, and may terminate the appointment of a director who-
 Resignation of directors
 and termination of office
-13
-
-Electricity Regulatory Authority Law (2008 Revision)
-(a)  by reason of physical or mental illness, is incapable of carrying
+(a) by reason of physical or mental illness, is incapable of carrying
 out the duties of a director;
 (b) is declared bankrupt, suspends payment to, or compounds with
 creditors;
+13
+
+Electricity Regulatory Authority Law (2010 Revision)
 (c) is convicted in any jurisdiction of an indictable offence or any
 offence involving dishonesty or fraud;
 (d) is guilty of serious misconduct in relation to the duties as a
@@ -492,6 +486,11 @@ to affect prejudicially the exercise of his functions as director; or
 to discharge the duties of a director competently under this Law
 or any other applicable law of the Islands, or is otherwise
 unsuitable to continue as a director.
+(2)Without prejudice to the provisions of subsection (1), the Governor acting in
+his discretion may terminate the appointment of any director, whether the director
+was appointed before, on or after the date of commencement of the Electricity
+Regulatory Authority (Amendment) Law, 2009.
+Law 15 of 2009
 8.
 The First Schedule has effect with respect to procedure of the Board.
 Procedure of Board
@@ -521,7 +520,7 @@ standards regarding the granting of licences;
 generation solicitation process;
 14
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (ii) where the Authority is satisfied that it is economic to extend
 the life of the generating unit or units of a Generator held
@@ -578,7 +577,7 @@ Revision) and regulations made thereunder.
 may be necessary or desirable to  give effect to such directions;
 15
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (b) engage in a public consultation process on the procedures to be
 adopted by the Authority to implement the processes and
 arrangements developed under paragraph (a);
@@ -626,7 +625,7 @@ by licensees and consumers;
 consumption and use of electricity by consumers;
 16
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (h) the needs of rural customers, the disadvantaged and the elderly;
 and
 (i)
@@ -634,7 +633,7 @@ the need to permit and promote the use of renewable or
 alternative forms of energy by consumers so as to reduce the load
 on any T&D system.
 (6) Without prejudice to subsection (5), the Authority shall have the power
-to establish environmental standards and to ensure that licensees -
+to establish environmental standards and to ensure that licensees-
 (a) comply with planning standards; and
 (b) take effective measures to comply with safety and environmental
 standards.
@@ -678,7 +677,7 @@ heads of receipt-
 Financial procedure
 17
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) fees received by virtue of this Law, other than licence fees which
 shall be paid into the general revenue of the Islands within two
 business days after receipt by the Authority;
@@ -726,7 +725,7 @@ the approval of the Governor as to the amount, sources of the borrowing and
 terms on which the borrowing may be effected, and an approval given in any
 18
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 respect for the purpose of this subsection may be either general or limited to a
 particular borrowing or otherwise, and may be either unconditional or subject to
 conditions.
@@ -772,7 +771,7 @@ credit thereof or the application thereof, notwithstanding that the direction ma
 of a specific character.
 19
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 19. The Authority shall exercise and perform its functions so as to ensure that its
 revenues are sufficient to meet all sums properly chargeable to its revenue
 account.
@@ -785,14 +784,14 @@ body as may be set up in its place.
 Audit
 
 (2) The accounts of all transactions of the Authority shall be audited
-annually by the Auditor-General who shall have such powers in relation to the
+annually by the Auditor General who shall have such powers in relation to the
 Authority, its directors, and the property, securities and accounts of the Authority
 as he has in relation to other public money and public officers by virtue of the
-Public Management and Finance Law (2005 Revision).
-2005 Revision
+Public Management and Finance Law (2010 Revision).
+2010 Revision
 
 (3) On completion of the audit of the Authority’s accounts under
-subsection (2), the Auditor-General shall prepare a report thereon within three
+subsection (2), the Auditor General shall prepare a report thereon within three
 months of the close of the financial year to which the audited accounts relate.
 21. (1) The Authority shall submit annually to the Governor, not later than six
 months following the end of the financial year, a report on its activities and
@@ -824,7 +823,7 @@ the terms of which shall be approved by the Governor.
 for that purpose and shall be maintained at a sufficient level according to accepted
 20
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 actuarial principles to enable pensions to be paid to all employees of the Authority
 in accordance with the approved scheme.
 
@@ -873,7 +872,7 @@ for the limitation of emissions to the atmosphere, water or
 land;
 21
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (iv) whether any site or sites proposed for a generating station or
 T&D system and any associated land use is appropriate in
@@ -923,13 +922,13 @@ preference to such person.
 (8) Upon the grant of any licence the licence fee in respect thereof shall be
 payable quarterly in arrears to the Authority by the licensee.
 
-(9) Subject to section 75(1), whoever performs any of the activities
+(9) Subject to section 75(1), a person who performs any of the activities
 requiring a licence otherwise than for their own use or consumption, without
 being in possession of a valid licence issued by the Authority to do so, is guilty of
 an offence and liable-
 22
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) on summary conviction to a fine of ten thousand dollars; or
 (b) on conviction on indictment to a fine of twenty thousand dollars,
 for each day the offence continues after the date it first occurred.
@@ -983,7 +982,7 @@ persons of shares which results or would result in a total
 shareholding by that person or group of persons of more
 23
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 than ten per cent of the issued share capital or total voting
 rights of the parent company of the licensee;
 (b) a condition that the licensee shall, as soon as reasonably
@@ -1032,7 +1031,7 @@ management and operations of the licensee.
 (8) Where a licensee-
 24
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) fails or refuses to obtain the consent of the Authority in
 accordance with this section or proceeds to deal with shares
 where the Authority has refused to consent to such dealing; or
@@ -1080,7 +1079,7 @@ years from its date of commencement.
 generation under the generation solicitation process, its existing licence shall be
 25
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 cancelled and a new licence issued to the licensee for a term not exceeding
 twenty-five years, to correspond with the period required for construction,
 reconstruction, replacement or modification of a generating station or any
@@ -1125,17 +1124,17 @@ be subject to such conditions as the Authority may, in its discretion, deem
 appropriate.
 26
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (6) A licence may be renewed upon application by the licensee, or
 otherwise modified, suspended or revoked in accordance with this Law.
 
 (7) Generation licences shall not be exclusive.
-
 27. (1) Where a T&D licensee applies for renewal of a T&D licence, the
 Authority may refuse to renew that T&D licence for reasonable cause including
 whether the licensee is or has engaged in conduct that contravenes this Law or is
 or has been otherwise in fundamental or persistent breach of that T&D licence.
+Renewal of licence
 
 (2) Where the Authority has reasonable cause for refusing to renew a T&D
 licence under subsection (1), it shall inform the T&D licensee by written notice to
@@ -1143,8 +1142,8 @@ be served upon the T&D licensee as soon as practicable, of the Authority’s
 intention not to renew the T&D licence and specify the reasonable cause upon
 which the Authority relies for refusing to renew the T&D licence.
 
-(3) A T&D licence shall be automatically renewed for further periods
-of up to twenty years unless abandoned or surrendered by the T&D licensee or
+(3) A T&D licence shall be automatically renewed for further periods of
+up to twenty years unless abandoned or surrendered by the T&D licensee or
 unless written notice of non-renewal for reasonable cause by the Authority is
 given under subsection (2) at least five years prior to the expiry of the T&D
 licence, and if, within two years of service of the said notice given by the
@@ -1174,7 +1173,7 @@ provide written reasons for its decision within two months of the receipt of the
 said submissions.
 27
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 28. (1) Without prejudice to subsection (2) or (3), a licence may be modified
 where the Authority and the licensee each consent in writing to modify the licence
 subject to any special conditions concerning modification in the relevant licence.
@@ -1224,7 +1223,7 @@ Suspension or
 revocation of licence
 28
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) is in fundamental breach of the licence;
 (b) persistently breaches any condition attached to the licence or
 repeatedly contravenes this Law;
@@ -1278,7 +1277,7 @@ infrastructure in certain
 cases
 29
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) to enter upon and take possession of the generation assets or T&D
 assets (as the case may be) of the licensee; and
 (b) permit another licensee or person whom the Authority is satisfied
@@ -1321,15 +1320,15 @@ done.
 
 (2) Nothing in this section shall permit the Authority to give directives to a
 licensee demanding compliance with-
-(a) the National Pensions Law (2000 Revision);
-2000 Revision
+(a) the National Pensions Law (2010 Revision);
+2010 Revision
 2005 Revision
 1996 Revision
 (b) the Health Insurance Law (2005 Revision);
 (c) the Workmen’s Compensation Law (1996 Revision);
 30
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (d) the health and safety provisions of the Labour Law (2007
 Revision); or
 2007 Revision
@@ -1380,7 +1379,7 @@ Compliance with
 directive
 31
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 complied with the notice to do all necessary things to comply with such notice or
 to refrain from practices as specified in the notice.
 36. The Court may confirm, revoke or vary a directive made by the Authority
@@ -1428,7 +1427,7 @@ competitive disadvantage; or
 other parties of supplementary obligations which, by their nature
 32
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 or according to commercial usage, have no connection with the
 subject of such contracts.
 
@@ -1479,7 +1478,7 @@ not indispensable to the attainment of those objectives; or
 harming a competitor.
 33
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 41. (1) Where the Authority has reasonable grounds for believing that there
 has been a material change of circumstance since it granted an exemption, it  may
 by notice in writing-
@@ -1528,7 +1527,7 @@ other parties, thereby placing the parties or any one of them at a
 competitive disadvantage;
 34
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (d) making the conclusion of contracts subject to acceptance by the
 other parties of supplementary requirements which, by their
 nature or according to commercial usage, have no connection
@@ -1576,7 +1575,7 @@ document includes a power-
 (i) to take copies of it or extracts from it; or
 35
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (ii) to require that person or any person who is a present or past
 officer or employee of that person, to provide an explanation
@@ -1630,7 +1629,7 @@ purpose mentioned in paragraph (c)(i);
 appearing to be of the relevant kind or to verify by affidavit, or
 36
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 state on oath, where to the best of that person’s knowledge,
 information and belief the document is or may be found; and
 (f)
@@ -1679,7 +1678,7 @@ to execute such a warrant, the named officer shall, before executing the warrant
 inform the occupier of the intended entry; and
 37
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (b) if the occupier is informed, afford him or his legal or other
 representative a reasonable opportunity to be present when the
 warrant is executed.
@@ -1723,7 +1722,7 @@ to show cause why the Authority ought not to make such a
 decision.
 38
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 49. (1) Where the Authority has made a decision that an agreement,
 arrangement or practice infringes the section 38 prohibition, it may give to such
 person as it considers appropriate such written directives as it considers necessary
@@ -1773,7 +1772,7 @@ category of person; or
 (b) protecting the public interest or security interests of the Islands,
 39
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 it may give such directives as it considers necessary for that purpose without first
 giving notice to the person to whom the directive is issued.
 
@@ -1820,7 +1819,7 @@ section 38 prohibition or section 42 prohibition, the Authority-
 the infringement; and
 40
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (b) may suspend or revoke any licence issued to the licensee.
 
 (4) The Authority may impose a penalty on a licensee or person or
@@ -1866,7 +1865,7 @@ any infringement of the section 38 prohibition after notification but before the
 Authority determines whether an exemption shall be granted.
 41
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (3) Where the Authority determines not to grant an exemption with respect
 to the intended or completed agreement, subsection (2) ceases to apply from the
@@ -1914,7 +1913,7 @@ Application for
 enforcement
 42
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) failed to comply with a term, condition or requirement of a
 licence;
 (b) failed to comply with an order made under section 56; or
@@ -1959,7 +1958,7 @@ Authority’s investigation and the Authority’s findings upon
 investigation under subsection (1).
 43
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (2) A licensee notified in accordance with subsection (1) shall, within
 fourteen days of the date of the notice, provide to the Authority a written response
@@ -2008,7 +2007,7 @@ notify the licensee in writing of its findings, determinations and reasons there
 and any fine, directive or warning and following the period provided for an appeal
 44
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 as specified in subsection (10), may cause its findings and any warning and the
 quantum of any fine imposed to be published in its discretion.
 
@@ -2054,7 +2053,7 @@ subsection (2) shall respond in writing to the request within a period of twenty
 eight days from the date on which the request is made and, subject to subsection
 45
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (4), shall provide the interconnection service on the date required by the applicant
 unless formally extended by the Authority in writing for cause being shown.
 
@@ -2104,7 +2103,7 @@ connection to the T&D licensee’s T&D system.
 subsection (1) where -
 46
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (a) it has demonstrated to the satisfaction of the Authority that it is
 not in the public interest to provide additional electricity
 generation to meet the requirements to be imposed by that
@@ -2160,7 +2159,7 @@ Approval of statement of
 charges by Authority
 47
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (2) The Authority shall consult with, and have regard to any submission
 made by, the T&D licensee, the applicant under section 60 or 61 or a Generator to
@@ -2211,7 +2210,7 @@ complete the Plan, with specification of all major items on a
 project-by-project basis for review and approval by the Authority.
 48
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (3) A T&D licensee may, from time to time, revise the information set out
 in each statement prior to submission of the next annual statement and may, with
@@ -2257,7 +2256,7 @@ administration and resolution of complaints, without limitation, including
 requirements for and the determinations relating to the payment of the costs of
 49
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 proceedings and procedures for the resolution of complaints and the payment of
 compensation to a complainant, which shall be binding upon licensees.
 67. Licensees may, subject to the rules and procedures established under section
@@ -2306,7 +2305,7 @@ exemption applies;
 (c) the purpose for which the equipment may be used; and
 50
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (d) the period of time for which the equipment may be used.
 
 (5) No licensee shall incur any liability for any exemption granted to
@@ -2336,8 +2335,8 @@ or damage resulting from disclosure of consumer information made under
 subsection (2).
 
 (4) In this section-
-“consumer information” means any data that relates to a consumer’s (or any
-group of consumers’) identity, billing address, service address, consumption of
+“consumer information” means any data that relate to a consumer’s (or any group
+of consumers’) identity, billing address, service address, consumption of
 electricity, patterns of electricity consumption, credit history, payment history,
 references, applications or other service related forms completed by or on behalf
 of a consumer and information contained therein.
@@ -2356,7 +2355,7 @@ Confidential information
 current or proposed business plans,
 51
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 the recipient licensee shall treat such information in confidence and may only
 share it amongst such of its employees who need the information in order to
 provide services to the licensee providing the information.
@@ -2411,7 +2410,7 @@ reconsideration relates.
 made a decision under Part V; or
 52
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (d) a person in respect of whose conduct the Authority has made a
 decision under Part V,
 is aggrieved by a decision specified in subsection (1) (hereinafter called “the
@@ -2459,7 +2458,7 @@ decision;
 (b) the licensee is not affected by the original decision; or
 53
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 (c) it has other reasons to justify its decision,
 it shall notify the applicant of its decision in that regard.
 
@@ -2510,7 +2509,7 @@ leave to appeal, transmit to the Court a copy of the reconsideration and all pap
 relating to the appeal but the Authority may seek an order from the Court
 54
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 directing the Authority to file under seal any information if it is considered that
 the public interest would suffer by disclosure of such information.
 
@@ -2533,11 +2532,11 @@ Court so orders.
 PART XI - Offences
 74. (1) All installations, equipment, apparatus, electricity infrastructure,
 facilities, plant, lines, generating or other stations used in connection with a
-license issued or applied for under this Law shall be subject to inspection by an
+licence issued or applied for under this Law shall be subject to inspection by an
 authorised officer.
 Inspections
 
-(2) Whoever-
+(2) A person who-
 (a) intentionally impedes or interferes with the inspection referred to
 in this section;
 (b) does not give information requested in the course of such
@@ -2552,15 +2551,16 @@ to imprisonment for one year; or
 
 (ii) on conviction on indictment to a fine of twenty thousand
 dollars and to imprisonment for two years.
-75. (1) Whoever is guilty of an offence under section 23(7), in addition to any
-fine imposed thereby, is also liable on conviction to imprisonment for five years.
+55
+
+Electricity Regulatory Authority Law (2010 Revision)
+75. (1) A person who is guilty of an offence under section 23(7), in addition to
+any fine imposed thereby, is also liable on conviction to imprisonment for five
+years.
 Engaging in licensed
 activities for reward
 without a licence -
 further penalties
-55
-
-Electricity Regulatory Authority Law (2008 Revision)
 
 (2) On application by the Authority, the Court may-
 (a) make an order for forfeiture of the equipment used for the
@@ -2573,21 +2573,22 @@ of electricity except in accordance with this Law.
 Malicious damage to
 apparatus
 
-(2) Whoever contravenes subsection (1) is guilty of an offence and liable-
+(2) A person who contravenes subsection (1) is guilty of an offence and
+liable-
 (a) on summary conviction to a fine of one hundred thousand dollars;
 or
 (b) on conviction on indictment to a fine of two hundred thousand
 dollars and to imprisonment for five years.
-77. Whoever, in any manner, impedes, prevents or obstructs an investigation
-being carried out by the Authority under this Law is guilty of an offence and
-liable-
+77. A person who, in any manner, impedes, prevents or obstructs an
+investigation being carried out by the Authority under this Law is guilty of an
+offence and liable-
 Obstruction of
 investigation by
 Authority
 (a) on summary conviction to a fine of ten thousand dollars; or
 (b) on conviction on indictment to a fine of twenty thousand dollars
 and to imprisonment for two years.
-78. Whoever, without reasonable excuse-
+78. A person who, without reasonable excuse-
 Refusal to produce
 documents, etc.
 (a) refuses to produce a document, record, thing or information
@@ -2601,20 +2602,20 @@ is guilty of an offence and liable-
 
 (ii) on conviction on indictment to a fine of twenty thousand
 dollars and to imprisonment for two years.
-79. Whoever knowingly gives false or misleading information to the Authority
-is guilty of an offence and liable-
+79. A person who knowingly gives false or misleading information to the
+Authority is guilty of an offence and liable-
 Giving false information
 (a) on summary conviction to a fine of ten thousand dollars; or
+56
+
+Electricity Regulatory Authority Law (2010 Revision)
 (b) on conviction on indictment to a fine of twenty thousand dollars
 and to imprisonment for two years.
-80. Whoever, without reasonable excuse-
+80. A person who, without reasonable excuse-
 Failure to attend to give
 evidence
 (a) refuses or fails to appear before the Authority after having been
 required to do so; or
-56
-
-Electricity Regulatory Authority Law (2008 Revision)
 (b) refuses to take an oath or make an affirmation having appeared
 before the Authority as a witness,
 is guilty of an offence and liable on summary conviction to a fine of ten thousand
@@ -2628,7 +2629,8 @@ in relation to the generation or transmission and distribution of electricity wh
 such performance or failure of performance is dangerous to the security of the
 Islands or contrary to the public interest or public order.
 
-(2) Whoever contravenes subsection (1) is guilty of an offence and liable-
+(2) A person who contravenes subsection (1) is guilty of an offence and
+liable-
 (a) on summary conviction to a fine of one hundred thousand dollars;
 or
 (b) on conviction on indictment to a fine of two hundred thousand
@@ -2652,6 +2654,9 @@ following questions are immaterial to the accused’s guilt namely-
 
 (3) On a charge of incitement to commit an offence under this Law, the
 question where the incitement took place is immaterial to the accused’s guilt.
+57
+
+Electricity Regulatory Authority Law (2010 Revision)
 83. (1) Where an offence under this Law has been committed by a body
 corporate and is proved to have been committed with the consent or connivance
 of, or to be attributable to any neglect on the part of, a director, manager,
@@ -2661,16 +2666,13 @@ guilty of that offence and liable to be proceeded against and punished
 accordingly.
 Offences by bodies
 corporate
-57
-
-Electricity Regulatory Authority Law (2008 Revision)
 
 (2) Where the affairs of a body corporate are managed by its members,
 subsection (1) shall apply in relation to the acts and defaults of a member in
 connection with the functions of management as if that member was a director of
 the body corporate.
-84. (1) Whoever fails to comply with a requirement imposed on him under
-section 44 or 45 is guilty of an offence.
+84. (1) A person who fails to comply with a requirement imposed on him
+under section 44 or 45 is guilty of an offence.
 Offences under Part V
 
 (2) Where a person is charged with an offence under subsection (1) in
@@ -2692,14 +2694,17 @@ comply with the requirement.
 an offence if the person imposing the requirement has failed to act in accordance
 with that section.
 
-(5) Whoever is guilty of an offence under subsection (1) is liable-
+(5) A person who is guilty of an offence under subsection (1) is liable-
 (a) on summary conviction, to a fine of ten thousand dollars; or
 (b) on conviction on indictment to imprisonment for two years and to
 a fine of twenty thousand dollars.
 
-(6) Whoever intentionally obstructs an officer in the exercise of his powers
-under a warrant issued under section 45 is guilty of an offence and liable-
+(6) A person who intentionally obstructs an officer in the exercise of his
+powers under a warrant issued under section 45 is guilty of an offence and liable-
 (a) on summary conviction to a fine of ten thousand dollars ; or
+58
+
+Electricity Regulatory Authority Law (2010 Revision)
 (b) on conviction on indictment to imprisonment for two years and to
 a fine of twenty thousand dollars.
 85. (1) A person is guilty of an offence where, having been required to produce
@@ -2708,13 +2713,10 @@ Destroying or falsifying
 documents
 (a) he intentionally or recklessly destroys or otherwise disposes of,
 falsifies or conceals the document; or
-58
-
-Electricity Regulatory Authority Law (2008 Revision)
 (b) he causes or permits the destruction, disposal, falsification or
 concealment of the document.
 
-(2) Whoever is guilty of an offence under subsection (1) is liable-
+(2) A person who is guilty of an offence under subsection (1) is liable-
 (a) on summary conviction to a fine of ten thousand dollars; or
 (b) on conviction on indictment to imprisonment for two years and to
 a fine of twenty thousand dollars.
@@ -2727,7 +2729,7 @@ information
 (b) he knows that it is false or misleading in a material particular or is
 reckless as to whether it is.
 
-(2) Whoever -
+(2) A person who -
 (a) provides information to another person, knowing the information
 to be false or misleading in a material particular; or
 (b) recklessly provides information to another person which
@@ -2736,7 +2738,7 @@ knowing that the information is to be used for the purpose of providing
 information to the Authority in connection with its functions under Part V, is
 guilty of an offence.
 
-(3) Whoever is guilty of an offence under this section is liable-
+(3) A person who is guilty of an offence under this section is liable-
 (a) on summary conviction to a fine of ten thousand dollars; or
 (b) on conviction on indictment to imprisonment for two years and to
 a fine of twenty thousand dollars.
@@ -2749,6 +2751,9 @@ compensation
 (2) A claim by a person for damages sustained by reason of the offence
 shall be deemed to have been satisfied to the extent of any amount which has been
 paid to him under an order for compensation, but the order shall not prejudice any
+59
+
+Electricity Regulatory Authority Law (2010 Revision)
 right to a civil remedy for the recovery of damages from the person convicted of
 the offence beyond the amount of compensation paid under the order.
 88. All licences, PPAs, regulations, directives, acts, functions, decisions,
@@ -2758,9 +2763,6 @@ Principles.
 Compliance with
 General Regulatory
 Principles
-59
-
-Electricity Regulatory Authority Law (2008 Revision)
 PART XII - General
 89. (1) Without derogating from the powers to make regulations conferred
 elsewhere in this Law, the Governor may make regulations-
@@ -2804,6 +2806,9 @@ procedures,
 performance
 specifications, reliability requirements, safety standards and
 customer service standards;
+60
+
+Electricity Regulatory Authority Law (2010 Revision)
 (e) forecasts of load growth and generation supply requirements;
 (f)
 additional electricity generation requirements and criteria;
@@ -2816,9 +2821,6 @@ operations;
 (j)
 licensees’ rights to installations on the land or property of other
 persons or authorities and ancillary rights;
-60
-
-Electricity Regulatory Authority Law (2008 Revision)
 (k) service standards; and
 (l)
 financial reports to be submitted by licensees,
@@ -2853,6 +2855,9 @@ three issues for two consecutive weeks in a local newspaper.
 92. Where there is any inconsistency between this Law and any other law, this
 Law shall, to the extent of such inconsistency, prevail.
 Conflict with other laws
+61
+
+Electricity Regulatory Authority Law (2010 Revision)
 93. (1) A licence or other enabling instrument issued to a person to provide
 any aspect of generation or transmission and distribution of electricity in the
 Islands granted by the Governor and valid and in force immediately prior to the
@@ -2863,9 +2868,6 @@ attaching to such licence as if the terms, conditions and exemptions had been
 imposed or granted under this Law but shall otherwise be subject to the provisions
 of this Law.
 Transitional provisions
-61
-
-Electricity Regulatory Authority Law (2008 Revision)
 
 (2) Where a person who possesses such a licence or enabling instrument as
 described in subsection (1) –
@@ -2884,7 +2886,7 @@ considers necessary to assist in carrying out such functions as are deemed
 reasonably necessary to effect the issuance of such licences.
 62
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 FIRST SCHEDULE
 PROCEDURE OF BOARD
 1.
@@ -2907,10 +2909,10 @@ that purpose addressed to him in writing and signed by two directors.
 In the absence of the chairman, the directors present shall elect from their
 number a director to act as chairman at that meeting of the Board.
 6.
-(1) At every meeting of the Board, a quorum shall consist of three
-directors, and decisions shall be adopted by a simple majority of the votes of the
-directors present and voting except that in the case of an equality of votes the
-chairman shall in addition have a casting vote.
+(1) At every meeting of the Board, a quorum shall consist of a majority of
+the appointed directors, and decisions shall be adopted by a simple majority of the
+votes of the directors present and voting except that in the case of an equality of
+votes the chairman shall in addition have a casting vote.
 
 (2) Members of the Board or a sub-committee of the Board may
 participate in a meeting of the Board or of the sub-committee by means of a
@@ -2928,7 +2930,7 @@ except that where the Board sets up a sub-committee which consists of members
 other than directors, officers or servants of the Authority, it may only act or
 63
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 delegate its duties or powers to such sub-committee with the approval of the
 Governor.
 8.
@@ -2950,7 +2952,7 @@ before the Authority in which his private capacity conflicts with his duties as 
 director and which matter is a subject of consideration by the Board, the director
 shall as soon as practicable after becoming aware of the interest in the matter,
 disclose his interest to the chairman.
-12. Whoever fails to comply with paragraph 11 is guilty of an offence and
+12. A person who fails to comply with paragraph 11 is guilty of an offence and
 liable-
 (a) on summary conviction to a fine of twenty thousand dollars and
 imprisonment for two years; or
@@ -2969,7 +2971,7 @@ contract, licence or other matter under consideration;
 the contract was made or is proposed to be made, or who has a
 64
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 direct or indirect pecuniary interest in the contract, proposed
 contract, licence or other matter under consideration; or
 (c) he or his partner is a professional adviser to a person who has a
@@ -3014,7 +3016,7 @@ part in the consideration of the matter he shall not vote on the matter.
 
 65
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 SECOND SCHEDULE
 GENERAL REGULATORY PRINCIPLES
 1.
@@ -3065,7 +3067,7 @@ that arise due to changes in the standard for service.
 operations and any necessary capital expenditure, so that there is a reasonable
 66
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 expectation that they can continue to operate while meeting the needs of
 consumers and other Stakeholders.
 4.
@@ -3115,7 +3117,7 @@ Performance Standards, their respective licences and the Regulatory Framework.
 fees to consumers but shall not be entitled to pass on any fines or penalties
 67
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 imposed pursuant to this or any other law, or any costs awarded against them by
 any court.
 
@@ -3166,7 +3168,7 @@ Promotion of cost
 effectiveness
 68
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 (2) The Authority shall discharge its responsibilities in an economically
 efficient manner.
@@ -3189,9 +3191,9 @@ where located, and shall not require licensing by the Authority.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 13th day of May, 2008.
+Cabinet this 12th day of October, 2010.
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
 
@@ -3211,7 +3213,7 @@ Clerk of Cabinet
 
 69
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 
 
 
@@ -3219,10 +3221,11 @@ Electricity Regulatory Authority Law (2008 Revision)
 
 70
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
 71
 
-Electricity Regulatory Authority Law (2008 Revision)
+Electricity Regulatory Authority Law (2010 Revision)
+72
 
 
 
@@ -3267,4 +3270,3 @@ Electricity Regulatory Authority Law (2008 Revision)
 
 
 (Price $ 14.40)
-72
