@@ -1,15 +1,17 @@
-Criminal Justice (International Cooperation) Law (2004 Revision)
-
+Criminal Justice (International Cooperation) Law (2010 Revision)
 
 
 CRIMINAL JUSTICE (INTERNATIONAL COOPERATION) LAW
-(2004 Revision)
+(2010 Revision)
+
+
 
 (originally enacted as the Misuse of Drugs (International Cooperation) Law)
 
 
-Law 16 of 1997 consolidated with Law 29 of 2003, and the Misuse of Drugs
-(International Cooperation) Order, 1998.
+Law 16 of 1997 consolidated with Law 29 of 2003, Law 1 of 2010 and the
+Misuse of Drugs (International Cooperation) Order, 1998.
+
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -18,6 +20,7 @@ Revised under the authority of the Law Revision Law (1999 Revision).
 Originally enacted-
 Law 16 of 1997-19th June, 1997
 Law 29 of 2003-3rd December, 2003
+Law 1 of 2010-24th February, 2010.
 
 Originally made-
 Order, 1998-10th February, 1998.
@@ -25,23 +28,19 @@ Order, 1998-10th February, 1998.
 
 
 
-
-Consolidated and revised this 6th day of July, 2004.
-
+Consolidated and revised this 12th day of October, 2010.
 
 
-Note (not forming part of the Law): This revision replaces the 2000 Revision
+
+Note (not forming part of the Law): This revision replaces the 2004 Revision
 which should now be discarded.
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
+Criminal Justice (International Cooperation) Law (2010 Revision)
 2
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-3
+Criminal Justice (International Cooperation) Law (2010 Revision)
 CRIMINAL JUSTICE (INTERNATIONAL COOPERATION) LAW
-
-(2004 Revision)
-
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 
 1.
@@ -79,26 +78,29 @@ Postponement of assistance
 24. Application of certain provisions of the Proceeds of Criminal Conduct Law
 (2004 Revision)
 25. Amendment of First Schedule
+
 First Schedule: Parties to whom mutual legal assistance may be given by the
 Authority
-Second Schedule:  The United Nations Convention against Illicit Traffic in
+
+Second Schedule: The United Nations Convention against Illicit Traffic in
 Narcotic Drugs and Psychotropic Substances
 
+3
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
+Criminal Justice (International Cooperation) Law (2010 Revision)
 4
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-5
-CRIMINAL JUSTICE (INTERNATIONAL CO-OPERATION) LAW
-
-(2004 Revision)
-
+Criminal Justice (International Cooperation) Law (2010 Revision)
+CRIMINAL JUSTICE (INTERNATIONAL COOPERATION) LAW
+(2010 Revision)
 1.
 This Law may be cited as the Criminal Justice (International Cooperation)
-Law (2004 Revision).
+Law (2010 Revision).
+Short title
 2.
 (1) In this Law -
+Definitions and
+interpretation
 “Article ” means an article of the Convention;
 “Authority” means the Central Authority designated under section 4;
 “Convention” means the 1988 United Nations Convention Against Illicit Traffic
@@ -110,11 +112,12 @@ which assistance of the kind sought under this Law could be similarly obtained;
 “Party” -
 (a) other than in the Convention, means a country or territory specified in
 the First Schedule; and
-(b) in the Convention, means a party  to the Convention;
+(b) in the Convention, means a party to the Convention;
 “request” means a request for mutual legal assistance made by one Party to
 another Party in accordance with section 5; and
 “requesting Party” means a Party who makes a request to the Authority for
 assistance under this Law.
+
 (2) In this Law, references to an offence to which this Law applies are
 references to -
 (a) any offence under the laws of the Islands; and
@@ -122,35 +125,37 @@ references to -
 the Islands.
 3.
 Mutual legal assistance in offences to which this Law applies may be
-requested for any of the following purposes-
+requested for any of the following purposes -
+Purposes of mutual legal
+assistance
 (a) taking evidence or statements from persons;
 (b) effecting service of judicial documents;
 (c) executing searches and seizures;
-Short title
-Definitions and
-interpretation
-Purposes of mutual legal
-assistance
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-6
 (d) examining objects and sites;
 (e) providing information and items of evidence;
+5
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (f)
 providing originals or certified copies of relevant documents and
 records, including bank, financial, corporate or business records;
 (g) identifying or tracing proceeds, property, instruments or such
 other things for the purposes of evidence;
-(h) immobilising criminally obtained assets; and
+(h) immobilising criminally obtained assets;
 (i)
-assisting in proceedings related to forfeiture and restitution.
+assisting in proceedings related to forfeiture and restitution; and
+(j)
+facilitating the voluntary transfer of witnesses.
 4.
 For the purposes of Article 7(8) and this Law, the Central Authority shall be
-the Attorney-General who shall exercise his functions under the Convention and
+the Attorney General who shall exercise his functions under the Convention and
 this Law.
+Central Authority
 5.
 (1) The Authority shall make or accept requests in writing.
-(2) A request shall contain-
+Contents of request
+
+(2) A request shall contain -
 (a) the identity of the Party making the request;
 (b) the subject matter and nature of the investigation, prosecution or
 proceeding to which the request relates;
@@ -166,7 +171,8 @@ where possible, the identity, location and nationality of any
 person concerned; and
 (g) the purpose for which the evidence, information or action is
 sought.
-(3) To the extent necessary and possible, a request shall also include-
+
+(3) To the extent necessary and possible, a request shall also include -
 (a) the identity and location of a person to be served, that person’s
 relationship to the proceedings and the manner in which service
 is to be made;
@@ -177,24 +183,28 @@ is to be taken and recorded;
 (d) a list of questions to be posed to a witness;
 (e) a description of any particular procedure to be followed in
 executing the request;
-Central Authority
-Contents of request
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-7
 (f)
 information as to the allowances and expenses to which a person
 asked to appear in the territory of a Party will be entitled; and
+6
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (g) any other information which may be brought to the attention of
 the Authority to facilitate its execution of the request.
+
 (4) The Authority may request such additional information from the
 requesting Party as may be necessary to assist the Authority in complying with
 the request and in conforming with any law in the Islands.
+
 (5) The Authority shall only accept requests made in English.
 6.
 (1) The requesting Party shall not, without the prior written consent of the
 Authority, transmit or use information or evidence provided by the Authority for
 investigations, prosecutions or proceedings other than those stated in the request.
+Use of requested
+information by
+Authority
+
 (2) Before the Authority gives consent under subsection (1), it shall apply
 to the court which ordered the production of the information or evidence for
 directions.
@@ -203,8 +213,12 @@ Where a requesting Party requires the Authority to keep confidential the fact
 and substance of a request made to the Authority and the Authority cannot legally
 comply with such requirement for confidentiality, it shall so inform the requesting
 Party.
+Confidentiality of
+Authority
 8.
 (1) The Authority may refuse to comply with a request-
+Refusal of mutual legal
+assistance
 (a) if the request is not made in conformity with section 5;
 (b) if the request does not establish that there are reasonable grounds
 for believing-
@@ -226,16 +240,10 @@ assistance in the circumstances to which a request relates; or
 if the Authority is of the opinion that the requesting Party would
 not render assistance to the Authority in accordance with the
 Convention or under a law corresponding to this Law.
-Use of requested
-information by
-Authority
-Confidentiality of
-Authority
-Refusal of mutual legal
-assistance
+7
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-8
+Criminal Justice (International Cooperation) Law (2010 Revision)
+
 (2) Where the Authority refuses to comply with a request on any of the
 grounds specified in subsection (1) it shall so inform the requesting Party in
 writing and state the grounds for the refusal.
@@ -243,47 +251,54 @@ writing and state the grounds for the refusal.
 (1) The Authority may postpone giving assistance pursuant to a request
 where such assistance would interfere in an investigation, prosecution or other
 proceeding in the Islands.
+Postponement of
+assistance
+
 (2) Where the Authority postpones assistance in accordance with
 subsection (1), it shall consult with the requesting Party to determine if the
 requesting Party will accept assistance subject to such terms and conditions as the
 Authority deems necessary.
 10. (1) Subject to sections 8 and 9 -
+Powers ancillary to the
+execution of a request
 (a) upon receipt of a request relating to the Convention, the
 Authority shall execute the request in accordance with Article 7;
 and
 (b) upon receipt of any other request, the Authority may execute the
 request in accordance with this Law.
+
 (2) Where the execution of a request would require a person to testify
 before a court, the Authority shall apply to the court to receive such testimony to
 which the request relates as appears to the court to be appropriate for the purpose
 of giving effect to the request.
+
 (3) A court may, in pursuance of an application made under subsection
 (2), issue a subpoena and take evidence on oath.
+
 (4) A person shall not be compelled in any proceedings under this section
 to give evidence which he could not be compelled to give in criminal proceedings
 in the Islands.
 11. (1) Where, pursuant to a request, the Authority considers it necessary to
 obtain material from any person he shall direct a constable to apply to the Grand
 Court for an order to produce such material.
+Production of material
+relevant to a request
+
 (2) If, on an application under subsection (1), the court is satisfied that the
 conditions in subsection (4) are fulfilled, it may make an order that the person
 who appears to it to be in possession of the material to which the application
 relates shall-
 (a) produce it to the constable to take away; or
 (b) give a constable access to it,
-Postponement of
-assistance
-Powers ancillary to the
-execution of a request
-Production of material
-relevant to a  request
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-9
 within such period as the order may specify.
+8
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
+
 (3) The period to be specified in an order under subsection (2) shall be
 seven days, unless it appears to the court that a longer or shorter period would be
 appropriate in the particular circumstances of the application.
+
 (4) The conditions referred to in subsection (2) are that there are
 reasonable grounds for -
 (a) suspecting that a specified person has carried on or has benefited
@@ -305,70 +320,79 @@ obtained; and
 the material holds it,
 that the material should be produced or that access to it should be
 given.
+
 (5) Where the court makes an order under paragraph (b) of subsection (2)
 in relation to material on any premises it may, on the application of a constable,
 order any person who appears to it to be entitled to grant entry to the premises to
 allow a constable to enter the premises to obtain access to the material.
+
 (6) The Rules Committee of the court may make rules governing the
 procedure in relation to-
 (a) applications for the grant, discharge and variation of orders under
 this Law; and
 (b) proceedings relating to such orders.
+
 (7) Where the material to which an application under this section relates
 consists of information contained in a computer-
 (a) an order under paragraph (a) of subsection (2) shall have effect as
 an order to produce the material in a form in which it can be
 taken away and in which it is visible and legible; and
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-10
 (b) an order under paragraph (b) of subsection (2) shall have effect as
 an order to give access to the material in a form in which it is
 visible and legible.
+
 (8) An order under subsection (2)-
+9
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (a) shall not confer any right to production of, or access to, items
 subject to legal privilege; and
 (b) shall have effect notwithstanding any obligation as to secrecy or
 other restriction upon the disclosure of information whether
 imposed by the Confidential Relationships (Preservation) Law
-(1995 Revision), any other law or the common law.
+(2009 Revision), any other law or the common law.
+2009 Revision
+
 (9) Where, pursuant to a request, an order under subsection (2) has been
 made or has been applied for, and has not been refused, or a warrant under
-section 12 has been issued, whoever, knowing or suspecting that a request has
-been made, or that an investigation into any matter to which a request is made is
-taking place, makes any disclosure which is likely to prejudice the request or the
-investigation to which the request may relate, is guilty of an offence and liable on
-conviction on indictment to a fine and to imprisonment for five years.
+section 12 has been issued, a person who, knowing or suspecting that a request
+has been made, or that an investigation into any matter to which a request is made
+is taking place, makes any disclosure which is likely to prejudice the request or
+the investigation to which the request may relate, is guilty of an offence and liable
+on conviction on indictment to a fine and to imprisonment for five years.
+
 (10) In proceedings against a person for an offence under this section, it is a
 defence to prove-
 (a) that he did not know or believe that the disclosure was likely to
 prejudice the investigation; or
 (b) that he had lawful authority or reasonable excuse for making the
 disclosure.
+
 (11) Any documents or other written information seized under an order by
 virtue of this section shall be brought immediately to the Authority to be dealt
 with according to the Law or the Convention.
 12. (1) Where, pursuant to a request, the Authority considers it necessary to
 enter and search any premises, he shall direct a constable to apply to the Grand
 Court for a warrant in relation to specified premises.
+Authority for a search
+pursuant to a request
+
 (2) On an application made under subsection (1), the court may issue a
 warrant authorising a constable to enter and search premises if it is satisfied that-
 (a) an order made under section 11(2) in relation to material on the
 premises has not been complied with;
 (b) the conditions in subsection (3) are fulfilled; or
 (c) the conditions in subsection (4) are fulfilled.
-(3) The conditions referred to in paragraph (b) of subsection (2) are that-
-1995 Revision
-Authority for a search
-pursuant to a request
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-11
+(3) The conditions referred to in paragraph (b) of subsection (2) are that-
 (a) there are reasonable grounds for suspecting that a specified
 person has carried on or has benefited from an offence to which
 this Law applies;
 (b) the conditions in paragraphs (a) and (b) of section 11(4) are
 fulfilled in relation to any material on the premises; and
+10
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (c) it would not be appropriate to make an order under section 11 in
 relation to the material because-
 
@@ -382,6 +406,7 @@ the premises on which the material is situated; or
 (iii) the investigation for the purposes of which the application is
 made might be seriously prejudiced unless a constable could
 secure immediate access to the material.
+
 (4) The conditions referred to in paragraph (c) of subsection (2) are that
 there are reasonable grounds for suspecting that -
 (a) a specific person has carried on or has benefited from an offence
@@ -402,80 +427,90 @@ produced; or
 (iii) the request for the purpose of which the application is made
 might be seriously prejudiced unless a constable arriving at
 the premises could secure immediate entry to them.
+
 (5) Where a constable has entered premises in the execution of a warrant
 under this section, he may seize and retain any material, other than items subject
 to legal privilege, which is likely to be of substantial value (whether by itself or
 together with other material) to the investigation for the purposes of which the
 warrant was issued.
+
 (6) Any documents or other written information seized under an order by
 virtue of this section shall be brought immediately to the Authority to be dealt
 with according to the Law or the Convention.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-12
 13. The Authority or any person designated by him in writing may authenticate
 any official documents or records of the Islands which are required in accordance
 with this Law.
+Authentication of
+official documents
+11
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 14. (1) Any person who enters the Islands in response to a request made by
 the Authority for the appearance of that person in accordance with Article 7(18)
 or under a law corresponding to this Law shall not be subject, while in the
 Islands, to service of any process or subjected to any restriction of his personal
 liberty by reason of any act or conviction in the Islands prior to his departure
 from the territory of the requested Party.
+Protection of persons
+appearing in response to
+a request
+
 (2) Subsection (1) shall cease to apply ten days after that person has been
 notified in writing by the Authority that his presence is no longer required in the
 Islands or, if he has earlier left the Islands, that he is not required by the Authority
 to return for the purposes of a request.
+
 (3) For the purposes of subsection (2), notification in writing shall be
 deemed to have been given to a person three days after the dispatch by post to
 him of such notification to his last known address.
 15. (1) A person who divulges any confidential information or gives any
 testimony in conformity with a request shall not be considered to commit an
-offence under the Confidential Relationships (Preservation) Law (1995 Revision)
+offence under the Confidential Relationships (Preservation) Law (2009 Revision)
 by reason only of such disclosure or the giving of such testimony.
+Protection of persons
+disclosing confidential
+information
+2009 Revision
+
 (2) Any disclosure or testimony to which subsection (1) refers shall be
 deemed not to be a breach of any confidential relationship between that person
 and any other person, and no civil claim or action shall lie against the person
 making such disclosure or giving such testimony or against such person’s
 principal or employer by reason of such disclosure or testimony.
-16. Section 4 of the Confidential Relationships (Preservation) Law (1995
+16. Section 4 of the Confidential Relationships (Preservation) Law (2009
 Revision) shall not apply to confidential information given by any person on the
 directions of the court given in pursuance of a request.
+Restriction of
+application of laws
 17. (1) A person who is in lawful custody in the Islands may be transferred to
 the territory of any Party in response to a request by that Party for his presence as
 a witness if that person and the Authority consent to such a transfer.
-(2) A person transferred under subsection (1) shall be considered to be in
-lawful custody during such transfer and during the period in which he is in the
-territory of the requesting Party and such time shall count as if he had been in
-custody in the Islands.
-Authentication of
-official documents
-Protection of persons
-appearing in response to
-a request
-Protection of persons
-disclosing confidential
-information
-1995 Revision
-Restriction of
-application of laws
 Transfer of persons in
 custody to or from the
 territory of the other
 Party
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-13
+(2) A person transferred under subsection (1) shall be considered to be in
+lawful custody during such transfer and during the period in which he is in the
+territory of the requesting Party and such time shall count as if he had been in
+custody in the Islands.
+
 (3) A person who is in lawful custody in a territory of any Party and who
-is transferred to the Islands upon a request by the Authority shall be considered
-to be in lawful custody during such transfer and during the period in which he is
-in the Islands.
+is transferred to the Islands upon a request by the Authority shall be considered to
+be in lawful custody during such transfer and during the period in which he is in
+the Islands.
+12
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
+
 (4) Any person who is transferred under this section may be released from
 custody upon such conditions as to bail or otherwise as may be agreed in writing
 between the Parties and may be released no later than the date on which he would
 have been released if he had not been so transferred.
 18. (1) Where a request and a court order issued pursuant to that request
 specify that the request be kept confidential, no person who is-
+Confidentiality with
+regard to a request
 (a) notified of a request; or
 (b) required to take any action, produce any documents or supply any
 information in response to or in relation to any matters to which a
@@ -485,42 +520,47 @@ or documents produced pursuant to the request except to that person’s attorney
 at-law and such other persons as the Authority may authorise, for a period of
 ninety days from the date of the receipt of the request or such further period
 determined by the Authority.
+
 (2) This section shall be binding on the attorney-at-law of any person to
 whom subsection (1) applies.
 19. The Authority may, where it has assisted a requesting Party, enter into an
 arrangement with the requesting Party respecting the sharing of confiscated or
 forfeited assets between the Government of the Islands and the requesting Party.
+Forfeiture or
+confiscation of
+criminally acquired
+assets
 20. For the purposes of this Law and subject to section 14(3), the service of any
 document shall be sufficient if delivered by hand or posted by registered post to
 the registered or other office of the addressee and an affidavit testimony of
 delivery of the notice or document by hand or supporting the registration
 certificate shall be deemed sufficient proof of such service.
-21. Whoever, contrary to section 18, informs any person other than his attorney-
-at-law, of the fact of the issue of a request or of any communication relevant to
-the matter to which the request relates, is guilty of an offence and liable on
-summary conviction to a fine of one thousand dollars and to imprisonment for six
-months.
-Confidentiality with
-regard to a request
-Forfeiture or
-confiscation of
-criminally acquired
-assets
 Service of notices and
 documents
+21. A person who, contrary to section 18, informs any person other than his
+attorney-at-law, of the fact of the issue of a request or of any communication
+relevant to the matter to which the request relates, is guilty of an offence and
+liable on summary conviction to a fine of one thousand dollars and to
+imprisonment for six months.
 Enforcement
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-14
 22. The requesting Party shall return any documents or articles furnished to it in
 the execution of a request under this Law as soon as reasonably practicable unless
 the Authority waives the return of the documents and articles.
+Return of documents
+and articles
 23. (1) This Law does not derogate from the provisions of -
-(a) the Confidential Relationships (Preservation) Law (1995
+Conflict of laws
+(a) the Confidential Relationships (Preservation) Law (2009
 Revision);
+2009 Revision
+13
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (b) the Mutual Legal Assistance (United States of America) Law
 (1999 Revision);
-(c) the Proceeds of Criminal Conduct Law (2004 Revision);
+1999 Revision
+(c) the Proceeds of Crime Law (2008 Revision);
+2008 Revision
 (d) the Evidence (Proceedings in Other Jurisdictions) (Cayman
 Islands) Order 1978; or
 (e) any other law enabling international cooperation in criminal
@@ -529,18 +569,26 @@ matters.
 (2) This Law does not apply to a request for the exchange of information
 made pursuant to a law or an agreement which has legal effect in the Islands and
 which enables international cooperation in taxation matters.
+
 (3) Where there is any inconsistency between this Law and the
 Convention, this Law shall prevail to the extent of the inconsistency.
+
 (4) In subsection (2) -
 “taxation matters” means matters relating to the collection, calculation or
 assessment of a tax or matters incidental thereto.
 24. (1) Where a request has been made for the purpose of-
+Application of certain
+provisions of the
+Proceeds of Criminal
+Conduct Law (2004
+Revision)
 (a) identifying or tracing proceeds, property, instruments or such
 other things for the purposes of evidence;
 (b) immobilising criminally obtained assets; or
 (c) assisting in proceedings related to forfeiture and restitution,
-the provisions of sections 32 to 38, and the Schedule, of the Proceeds of Criminal
-Conduct Law (2004 Revision) shall mutatis mutandis apply, except that –
+the provisions of sections 32 to 38, and the Schedule to
+the Proceeds of Criminal Conduct Law (2004 Revision) shall mutatis mutandis
+apply, except that -
 
 (i) any reference in those provisions to a designated country
 shall be construed as a reference to a country or territory
@@ -550,35 +598,18 @@ specified in the First Schedule of this Law; and
 proceedings shall be disregarded.
 
 (2) For the purposes of this Law, the powers of the Grand Court under
-paragraphs 6(1) and 7(1) of the Schedule of the Proceeds of Criminal Conduct
+paragraphs 6(1) and 7(1) of the Schedule to the Proceeds of Criminal Conduct
 Law (2004 Revision) are exercisable where either an external confiscation order
-Return of documents
-and articles
-Conflict of laws
-1995 Revision
-1999 Revision
-2004 Revision
-Application of certain
-provisions of the
-Proceeds of Criminal
-Conduct Law (2004
-Revision)
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-15
 has been made or it appears to the Grand Court that there are reasonable grounds
 for thinking that such an order may be made.
 25. The Governor in Cabinet may, by order, amend the First Schedule.
 Amendment of First
 Schedule
+14
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-16
-
+Criminal Justice (International Cooperation) Law (2010 Revision)
 FIRST SCHEDULE
-
 Section 2
-
 COUNTRIES OR TERRITORIES TO WHICH MUTUAL LEGAL
 ASSISTANCE MAY BE GIVEN BY THE AUTHORITY
 
@@ -806,9 +837,9 @@ Germany
 
 
 Ghana
+15
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-17
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Greece
 
 
@@ -1085,9 +1116,9 @@ Romania
 
 Russian Federation
 
+16
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-18
+Criminal Justice (International Cooperation) Law (2010 Revision)
 St. Kitts and Nevis
 
 
@@ -1309,11 +1340,10 @@ Zaire
 
 Zambia
 Zimbabwe
+17
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-19
+Criminal Justice (International Cooperation) Law (2010 Revision)
 SECOND SCHEDULE
-
 UNITED NATIONS CONVENTION AGAINST ILLICIT TRAFFIC IN
 NARCOTIC DRUGS AND PSYCHOTROPIC SUBSTANCES
 Adopted in Vienna, on 19 December 1988
@@ -1344,11 +1374,11 @@ and psychotropic substances, including the illicit demand for such drugs and
 substances and the enormous profits derived from illicit traffic,
 Considering that measures are necessary to monitor certain substances, including
 precursors, chemicals and solvents, which are used in the manufacture of narcotic
+18
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 drugs and psychotropic substances, the ready availability of which has led to an
 increase in the clandestine manufacture of such drugs and substances,
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-20
 Determined to improve international co-operation in the suppression of illicit
 traffic by sea,
 Recognising that eradication of illicit traffic is a collective responsibility of all
@@ -1375,16 +1405,13 @@ envisaged in the existing treaties in the field of narcotic drugs and psychotrop
 substances,
 Hereby agrees as follows:
 
-
-
 Article 1
-
 DEFINITIONS
 Except where otherwise expressly indicated or where the context otherwise
 requires, the following definitions shall apply throughout this Convention:
+19
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-21
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (a) “Board” means the International Narcotics Control Board established by the
 Single Convention on Narcotic Drugs, 1961, and that Convention as amended by
 the 1972 Protocol Amending the Single Convention on Narcotic Drugs, 1961;
@@ -1422,9 +1449,9 @@ custody or control of property on the basis of an order issued by a court or a
 competent authority;
 (m) “Illicit traffic” means the offences set forth in article 3, paragraphs 1 and 2
 of this Convention;
+20
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-22
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (n) “Narcotic drug” means any of the substances, natural or synthetic, in
 Schedules I and II of the Single Convention on Narcotic Drugs, 1961, and that
 Convention as amended by the 1972 Protocol Amending the Single Convention
@@ -1463,9 +1490,9 @@ legislative systems.
 2.
 The Parties shall carry out their obligations under this Convention in a
 manner consistent with the principles of sovereign equality and territorial
+21
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-23
+Criminal Justice (International Cooperation) Law (2010 Revision)
 integrity of States and that of non-intervention in the domestic affairs of other
 States.
 3.
@@ -1507,11 +1534,11 @@ concealing or disguising the illicit origin of the property or of
 assisting any person who is involved in the commission of such
 an offence or offences to evade the legal consequences of his
 actions;
+22
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (ii) The concealment or disguise of the true nature, source, location,
 disposition, movement, rights with respect to, or ownership of
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-24
 property, knowing that such property is derived from an offence
 or offences established in accordance with subparagraph (a) of
 this paragraph or from an act of participation in such an offence
@@ -1553,11 +1580,11 @@ account the grave nature of these offences, such as imprisonment or other forms
 of deprivation of liberty, pecuniary sanctions and confiscation.
 (b) The Parties may provide, in addition to conviction or punishment, for
 an offence established in accordance with paragraph 1 of this article, that the
+23
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 offender shall undergo measures such as treatment, education, aftercare,
 rehabilitation or social reintegration.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-25
 (c) Notwithstanding the preceding subparagraphs, in appropriate cases of
 a minor nature, the Parties may provide, as alternatives to conviction or
 punishment, measures such as education, rehabilitation or social reintegration, as
@@ -1588,13 +1615,13 @@ other places to which school children and students resort for educational, sport
 and social activities;
 (h) Prior conviction, particularly for similar offences, whether foreign or
 domestic, to the extent permitted under the domestic law of a Party.
+24
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 6.
 The Parties shall endeavour to ensure that any discretionary legal powers
 under their domestic law relating to the prosecution of persons for offences
 established in accordance with this article are exercised to maximise the
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-26
 effectiveness of law enforcement measures in respect of those offences and with
 due regard to the need to deter the commission of such offences;
 7.
@@ -1630,14 +1657,14 @@ Each Party:
 (a) Shall take such measures as may be necessary to establish its
 jurisdiction over the offences it has established in accordance with article 3,
 paragraph 1, when:
+25
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (i)
 The offence is committed in its territory;
 (ii) The offence is committed on board a vessel flying its flag or an
 aircraft which is registered under its law at the time the offence is
 committed;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-27
 (b) May take measures as may be necessary to establish its jurisdiction
 over the offences it has established in accordance with article 3, paragraph 1,
 when:
@@ -1671,6 +1698,11 @@ extradite him to another Party.
 3.
 This Convention does not exclude the exercise of any criminal jurisdiction
 established by a Party in accordance with its domestic law.
+
+
+26
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 5
 CONFISCATION
 1.
@@ -1679,9 +1711,6 @@ confiscation of:
 (a) Proceeds derived from offences established in accordance with article
 3, paragraph 1, or property the value of which corresponds to that of such
 proceeds;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-28
 (b) Narcotic drugs and psychotropic substances, materials and equipment
 or other instrumentalities used in or intended for use in a manner in offences
 established in accordance with article 3, paragraph 1.
@@ -1710,10 +1739,13 @@ requesting Party in accordance with paragraph 1 of this article, in
 so far as it relates to proceeds, property, instrumentalities or any
 other things referred to in paragraph 1 situated in the territory of
 the requested Party.
- (b) Following a request made pursuant to this article by another Party
+(b) Following a request made pursuant to this article by another Party
 having jurisdiction over an offence established in accordance with article 3,
 paragraph 1, the requested Party shall take such measures to identify, trace and
 seize proceeds, property, instrumentalities or any other things referred to in
+27
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 paragraph 1 of this article for the purpose of eventual confiscation to be ordered
 either by the requesting Party or, pursuant to a request under subparagraph (a) of
 this paragraph, by the requested Party.
@@ -1722,9 +1754,6 @@ this paragraph shall be taken by the requested Party, in accordance with and
 subject to the provisions of its domestic law and its procedural rules or any
 bilateral or multilateral treaty, agreement or arrangement to which it may be
 bound in relation to the requesting Party.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-29
 (d) The provisions of article 7, paragraphs 6 to 19 are applicable mutatis
 mutandis. In addition to the information specified in article 7, paragraph 10,
 requests made pursuant to this article shall contain the following:
@@ -1757,6 +1786,9 @@ operation pursuant to this article.
 (a) Proceeds or property confiscated by a Party pursuant to paragraph 1 or
 paragraph 4 of this article shall be disposed of by that Party according to its
 domestic law and administrative procedures.
+28
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (b) When acting on the request of another Party in accordance with this
 article, a Party may give special consideration to concluding agreements on:
 (i)
@@ -1765,9 +1797,6 @@ derived from the sale of such proceeds or property, or a
 substantial part thereof, to intergovernmental bodies specialising
 in the fight against illicit traffic in and abuse of narcotic drugs
 and psychotropic substances;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-30
 (ii) Sharing with other Parties, on a regular or case-by-case basis,
 such proceeds or property, or funds derived from the sale of such
 proceeds or property, in accordance with its domestic law,
@@ -1801,6 +1830,9 @@ of bona fide third parties.
 Nothing contained in this article shall affect the principle that the measures
 to which it refers shall be defined and implemented in accordance with and
 subject to the provisions of the domestic law of a Party.
+29
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 6
 EXTRADITION
 1.
@@ -1809,9 +1841,6 @@ accordance with article 3, paragraph 1.
 2.
 Each of the offences to which this article applies shall be deemed to be
 included as an extractable offence in any extradition treaty existing between the
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-31
 Parties. The Parties undertake to include such offences as extraditable offences in
 every extradition treaty to be concluded between them.
 3.
@@ -1846,6 +1875,9 @@ requested Party may, upon being satisfied that the circumstances so warrant and
 are urgent, and at the request of the requesting Party, take a person whose
 extradition is sought and who is present in its territory into custody or take other
 appropriates measures to ensure his presence at extradition proceedings.
+30
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 9.
 Without prejudice to the exercise of any criminal jurisdiction established in
 accordance with its domestic law, a Party in whose territory an alleged offender is
@@ -1854,9 +1886,6 @@ found shall:
 accordance with article 3, paragraph 1, on the grounds set forth in article 4,
 paragraph 2, subparagraph (a), submit the case to its competent authorities for the
 purpose of prosecution, unless otherwise agreed with the requesting Party;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-32
 (b) If it does not extradite him in respect of such an offence and has
 established its jurisdiction in relation to that offence with article 4, paragraph 2,
 subparagraph (b), submit the case to its competent authorities for the purpose of
@@ -1886,6 +1915,9 @@ Mutual legal assistance to be afforded in accordance with this article may be
 requested for any of the following purposes:
 (a) Taking evidence or statements from persons;
 (b) Effecting service of judicial documents;
+31
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (c) Executing searches and seizures;
 (d) Examining objects and sites;
 (e) Providing information and evidentiary items;
@@ -1897,9 +1929,6 @@ other thing for evidentiary purpose.
 3.
 The Parties may afford one another any other forms of mutual legal
 assistance allowed by the domestic law of the requested Party.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-33
 4.
 Upon request, the Parties shall facilitate or encourage, to the extent
 consistent with their domestic law and .practice, the presence or availability of
@@ -1933,6 +1962,9 @@ possible.
 9.
 Requests shall be made in writing in a language acceptable to the requested
 Party. The language or languages acceptable to each Party shall be notified to the
+32
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Secretary-General. In urgent circumstances, and where agreed by the Parties,
 requests may be made orally, but shall be confirmed in writing forthwith.
 10. A request for mutual legal assistance shall contain:
@@ -1943,9 +1975,6 @@ functions of the authority conducting such investigation,
 prosecution or proceeding;
 (c) A summary of the relevant facts, except that in respect of
 requests for the purpose of service of judicial documents;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-34
 (d) A description of the assistance sought and details of any
 particular procedure the requesting Party wishes to be followed;
 (e) Where possible, the identity, location and nationality of any
@@ -1974,6 +2003,9 @@ this article;
 (b) If the requested Party considers that execution of the request is
 likely to prejudice its sovereignty, security, public order or other
 essential interest;
+33
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (c) If the authorities of the requested Party would be prohibited by its
 domestic law from carrying out the action requested with regard
 to any similar offence, had it been subject to investigation,
@@ -1984,9 +2016,6 @@ relating to mutual legal assistance for the request to be granted.
 17. Mutual legal assistance may be postponed by the requested Party on the
 ground that it interferes with an ongoing investigation, prosecution or proceeding.
 In such a case, the requested Party shall consult with the requesting Party to
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-35
 determine if the assistance can still be given subject to such terms and conditions
 as the requested Party deems necessary.
 18. A witness, expert or other person who consents to give evidence in a
@@ -2012,6 +2041,9 @@ Article 8
 TRANSFER OF PROCEEDINGS
 The Parties shall give consideration to the possibility of transferring to one
 another proceedings for criminal prosecution of offences established in
+34
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 accordance with article 3, paragraph 1, in cases where such transfer is considered
 to be in the interests of a proper administration of justice.
 Article 9
@@ -2022,9 +2054,6 @@ respective domestic legal and administrative systems, with a view to enhancing
 the effectiveness of law enforcement action to suppress the commission of
 offences established in accordance with article 3, paragraph 1. They shall, in
 particular, on the basis of bilateral or multilateral agreements or arrangements:
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-36
 (a) Establish and maintain channels of communication between their
 competent agencies and services to facilitate the secure and rapid exchange of
 information concerning all aspects of offences established in accordance with
@@ -2053,6 +2082,9 @@ Parties involved shall ensure that the sovereignty of the Party on whose territo
 the operation is to take place is fully respected;
 (d) Provide, when appropriate, necessary quantities of substances for
 analytical or investigative purposes;
+35
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (e) Facilitate effective co-ordination between their competent agencies and
 services and promote the exchange of personnel and other experts, including the
 posting of liaison officers.
@@ -2064,9 +2096,6 @@ accordance with article 3, paragraph 1. Such programmes shall deal, in particula
 with the following:
 (a) Methods used in the detection and suppression of offences established
 in accordance with article 3, paragraph 1;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-37
 (b) Routes and techniques used by persons suspected of being involved in
 offences established in accordance with article 3, paragraph 1, particularly in
 transit States, and appropriate countermeasures;
@@ -2089,9 +2118,13 @@ paragraph 2 of this article and, to this end, shall also, when appropriate, use
 regional and international conferences and seminars to promote co-operation and
 stimulate discussion on problems of mutual concern, including the special
 problems and needs of transit States.
+
+36
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 10
-INTERNATIONAL CO-OPERATION AND ASSISTANCE FOR
-TRANSIT STATES
+INTERNATIONAL CO-OPERATION AND ASSISTANCE FOR TRANSIT
+STATES
 1.
 The Parties shall co-operate, directly or through competent international or
 regional organisation, to assist and support transit States and, in particular,
@@ -2103,9 +2136,6 @@ The Parties may undertake, directly or through competent international or
 regional organisations, to provide financial assistance to such transit States for the
 purpose of augmenting and strengthening the infrastructure needed for effective
 control and prevention of illicit traffic.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-38
 3.
 The Parties may conclude bilateral or multilateral agreements or
 arrangements to enhance the effectiveness of international co-operation pursuant
@@ -2130,6 +2160,10 @@ Illicit consignments whose control delivery is agreed to may, with the
 consent of the Parties concerned, be intercepted and allowed to continue with the
 narcotic drugs or psychotropic substances intact or removed or replaced in whole
 or in part.
+
+37
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 12
 SUBSTANCES FREQUENTLY USED IN THE ILLICIT MANUFACTURE
 OF NARCOTIC DRUGS OR PSYCHOTROPIC SUBSTANCES
@@ -2145,9 +2179,6 @@ General and furnish him with the information in support of that notification.  T
 procedure described in paragraphs 2 to 7 of this article shall also apply when a
 Party or the Board has information justifying the deletion of a substance from
 Table I or Table II, or the transfer of a substance from one Table to the other.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-39
 3.
 The Secretary-General shall transmit such notification, and any information
 which he considers relevant, to the Parties, to the Commission and, where
@@ -2170,6 +2201,9 @@ including the likely effect of adding the substance to either Table I or Table I
 both licit use and illicit manufacture, together with recommendations of
 monitoring measures, if any, that would be appropriate in the light of its
 assessment.
+38
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 5.
 The Commission, taking into account the comments submitted by the Parties
 and the comments and recommendations of the Board, whose assessment shall be
@@ -2178,7 +2212,7 @@ other relevant factors, may decide by a two-thirds majority of its members to
 place a substance in Table I or Table II.
 6.
 Any decision of the Commission taken pursuant to this article shall be
-communicated by  the Secretary-General to all States and other entities which are,
+communicated by the Secretary-General to all States and other entities which are,
 or which are entitled to become, Parties to this Convention, and to the Board.
 Such decision shall become fully effective with respect to each Party one hundred
 and eighty days after the date of such communication.
@@ -2188,9 +2222,6 @@ subject to review by the Council upon the request of any Party filed within one
 hundred and eighty days after the date of notification of the decision.  The request
 for review shall be sent to the Secretary-General, together with all relevant
 information upon which the request for review is based.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-40
 (b) The Secretary-General shall transmit copies of the request for review
 and the relevant information to the Commission, to the Board and to all the
 Parties, inviting them to submit their comments within ninety days. All comments
@@ -2215,6 +2246,9 @@ such manufacture or distribution may take place;
 aforesaid operations;
 (iv) Prevent the accumulation of such substances in the possession of
 manufacturers and distributors, in excess of the quantities
+39
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 required for the normal conduct of business and the prevailing
 market conditions.
 9.
@@ -2230,9 +2264,6 @@ is sufficient evidence that it is for use in the illicit manufacture of a narcot
 or psychotropic substance.
 (c) Notify, as soon as possible, the competent authorities and services of
 the Parties concerned if there is reason to believe that the import or transit of a
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-41
 substance in Table I or Table II is destined for the illicit manufacture of narcotic
 drugs or psychotropic substances, including in particular information about the
 means of payment and any other essential elements which led to that belief.
@@ -2256,6 +2287,9 @@ available, the consignee;
 (ii) Name of the substance in Table I;
 (iii) Quantity of the substance to be exported;
 (iv) Expected point of entry and expected date of dispatch;
+40
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (v) Any other information which is mutually agreed upon by the
 Parties.
 (b) A Party may adopt more strict or severe measures of control than those
@@ -2269,9 +2303,6 @@ commercial or professional secret or trade process,
 provided for by it and on forms made available by it, information on:
 (a) The amounts seized of substances in Table I and Table II and, when
 known, their origin;
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-42
 (b) Any substance not included in Table I or Table II which is identified as
 having been used in illicit manufacture of narcotic drugs or psychotropic
 substances, and which is deemed by the party to be sufficiently significant to be
@@ -2289,16 +2320,20 @@ MATERIALS AND EQUIPMENT
 The Parties shall take such measures as they deem appropriate to prevent trade in
 and the diversion of materials and equipment for illicit production or manufacture
 of narcotic drugs and psychotropic substances and shall co-operate to this end.
+
+41
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 14
 MEASURES TO ERADICATE ILLICIT CULTIVATION OF NARCOTIC
 PLANTS AND TO ELIMINATE ILLICIT DEMAND FOR NARCOTIC
 DRUGS AND PSYCHOTROPIC SUBSTANCES
 1.
 Any measures taken pursuant to this Convention by Parties shall not be less
-stringent than  the provisions applicable to the eradication of illicit cultivation of
+stringent than the provisions applicable to the eradication of illicit cultivation of
 plants containing narcotic and psychotropic substances and to the elimination of
 illicit demand for narcotic drugs and psychotropic substances under the
-provisions of the 1971 Convention, the 1961 Convention as  amended and the
+provisions of the 1971 Convention, the 1961 Convention as amended and the
 1971 Convention.
 2.
 Each Party shall take appropriate measures to prevent illicit cultivation of
@@ -2307,9 +2342,6 @@ opium poppy, coca bush and cannabis plants, cultivated illicitly in its territor
 The measures adopted shall respect fundamental human rights and shall take due
 account of traditional licit uses, where there is historic evidence of such use, as
 well as the protection of the environment.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-43
 3.
 (a) The Parties may co-operate to increase the effectiveness of eradication
 efforts.  Such co-operation may, inter alia, include support, when appropriate, for
@@ -2332,13 +2364,16 @@ Health Organisation, and other competent international organisations, and on the
 Comprehensive Multidisciplinary Outline adopted by the International
 Conference on Drug Abuse and Illicit Trafficking, held in 1987, as it pertains to
 governmental and non-governmental agencies and private efforts in the fields of
+42
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 prevention, treatment and rehabilitation. The Parties may enter into bilateral or
 multilateral agreements or arrangements aimed at eliminating or reducing illicit
 demand for narcotic drugs and psychotropic substances.
 5.
 The Parties may also take necessary measures for early destruction or lawful
 disposal of the narcotic drugs, psychotropic substances and substances in Table I
-and Table II which have been  seized or confiscated and for the admissibility as
+and Table II which have been seized or confiscated and for the admissibility as
 evidence of duly certified necessary quantities of such substances.
 Article 15
 COMMERCIAL CARRIERS
@@ -2350,9 +2385,6 @@ special arrangements with commercial carriers.
 2.
 Each Party shall require commercial carriers to take reasonable precautions
 to prevent the use of their means of transport for the commission of offences
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-44
 established in accordance with article 3, paragraph 1. Such precautions may
 include:
 (a) If the principal place of business of a commercial carrier is within the
@@ -2375,6 +2407,9 @@ Each Party shall seek to ensure that commercial carriers and the appropriate
 authorities at points of entry and exit and other customs control areas co-operate,
 with a view to preventing unauthorised access to means of transport and cargo
 and to implementing appropriate security measures.
+43
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 16
 COMMERCIAL DOCUMENTS AND LABELLING OF EXPORTS
 1.
@@ -2393,9 +2428,6 @@ Each Party shall require that consignments of narcotic drugs and
 psychotropic substances being exported be not mislabelled.
 Article 17
 ILLICIT TRAFFIC BY SEA
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-45
 1.
 The Parties shall co-operate to the fullest extent possible to suppress illicit
 traffic by sea, in conformity with the international law of the sea.
@@ -2417,6 +2449,9 @@ In accordance with paragraph 3 or in accordance with treaties in force
 between them or in accordance with any agreement or arrangement otherwise
 reached between those Parties, the flag State may authorise the requesting State
 to, inter alia:
+44
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (a) Board the vessel;
 (b) Search the vessel;
 (c) If evidence of involvement in illicit traffic is found, take appropriate
@@ -2438,9 +2473,6 @@ to paragraph 3. At the time of becoming a Party to this Convention, each Party
 shall designate an authority or, when necessary, authorities to receive and respond
 to such requests. Such designation shall be notified through the Secretary-General
 to all other Parties within one month of the designation.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-46
 8.
 A Party which has taken any action in accordance with this article shall
 promptly inform the flag State concerned of the results of that action.
@@ -2455,6 +2487,11 @@ identifiable as being on government service and authorised to that effect.
 the need not to interfere with or affect the rights and obligations and the exercise
 of jurisdiction of coastal States in accordance with the international law of the
 sea.
+
+
+45
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 18
 FREE TRADE ZONES AND FREE PORTS
 1.
@@ -2476,9 +2513,6 @@ and Table II passing into or out of free trade zones and free ports;
 areas and at airports and border control points in free trade zones and free ports.
 Article 19
 THE USE OF THE MAILS
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-47
 1.
 In conformity with their obligations under the Conventions of the Universal
 Postal Unions and in accordance with the basic principles of their domestic legal
@@ -2493,6 +2527,9 @@ of the mails for illicit traffic;
 personnel of investigative and control techniques designed to detect illicit
 consignments of narcotic drugs, psychotropic substances and substances in
 Table I and Table II in the mails;
+46
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (c) Legislative measures to enable the use of appropriate means to
 secure evidence required for judicial proceedings.
 Article 20
@@ -2514,9 +2551,6 @@ Article 21
 FUNCTIONS OF THE COMMISSION
 The Commission is authorised to consider all matters pertaining to the aims of
 this Convention and, in particular:
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-48
 (a) The Commission shall, on the basis of the information submitted by
 the Parties in accordance with Article 20, review the operation of this
 Convention;
@@ -2526,6 +2560,9 @@ based on the examination of the information received from the Parties;
 which may be relevant to the functions of the Board;
 (d) The Commission shall, on any matter referred to it by the Board under
 article 22, paragraph 1(b), take such action as it deems appropriate;
+47
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 (e) The Commission may, in conformity with the procedures laid down in
 article 12, amend Table I and Table II;
 (f)
@@ -2553,10 +2590,7 @@ under the circumstances to be necessary for the execution of the
 provisions of articles 12, 13 and 16:
 (ii) Prior to taking action under (iii) below, the Board shall treat as
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-49
-
-confidential its communications with the Party concerned  under
+confidential its communications with the Party concerned under
 the preceding subparagraphs:
 (iii) If the Board finds that the Party concerned has not taken remedial
 measures which it has been called upon to take under this
@@ -2570,6 +2604,9 @@ which a question of direct interest to it is to be considered under this article
 3.
 If in any case a decision of the Board which is adopted under this article is
 not unanimous, the views of the minority shall be stated.
+48
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 4.
 Decisions of the Board under this article shall be taken by a two-thirds
 majority of the whole number of the Board.
@@ -2598,15 +2635,17 @@ comments as it sees fit.
 The reports of the Board shall be communicated to the Parties and
 subsequently published by the Secretary-General.  The Parties shall permit their
 unrestricted distribution.
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-50
 Article 24
 APPLICATION OF STRICTER MEASURES THAN THOSE REQUIRED
 BY THIS CONVENTION
 A Party may adopt more strict or severe measures than those provided by this
 Convention if, in its opinion, such measures are desirable or necessary for the
 prevention of suppression of illicit traffic.
+
+
+49
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 25
 NON-DEROGATION FROM EARLIER TREATY RIGHTS AND
 OBLIGATIONS
@@ -2626,22 +2665,22 @@ agreements in matters covered by this Convention, references under the
 Convention to Parties, States or national services being applicable to these
 organisations within the limits of their competence.
 Article 27
-RATIFICATION, ACCEPTANCE, APPROVAL OR ACT OF
-FORMAL CONFIRMATION
+RATIFICATION, ACCEPTANCE, APPROVAL OR ACT OF FORMAL
+CONFIRMATION
 1.
 This Convention is subject to ratification, acceptance or approval by States
 and by Namibia, represented by the United Nations Council for Namibia, and to
 acts of formal confirmation by regional economic integration organisations
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-51
 referred to in article 26, subparagraph (c). The instruments of ratification,
 acceptance or approval and those relating to acts of formal confirmation shall be
 deposited with the Secretary-General.
 2.
 In their instruments of formal confirmation, regional economic integration
 organisations shall declare the extent of their competence with respect to the
-matters governed by this Convention.  These organisations shall also inform the
+matters governed by this Convention. These organisations shall also inform the
+50
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Secretary-General of any modification in the extent of their competence with
 respect of the matters governed by the Convention.
 Article 28
@@ -2676,11 +2715,12 @@ of its instrument of ratification, acceptance, approval or accession.
 For each regional economic integration organisation referred to in article 26,
 subparagraph (c) depositing an instrument relating to an act or formal
 confirmation or an instrument of accession, this Convention shall enter into force
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-52
 on the ninetieth day after such deposit, or at the date the Convention enters into
 force pursuant to paragraph 1 of this article, whichever is later.
+
+51
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Article 30
 DENUNCIATION
 1.
@@ -2694,11 +2734,11 @@ AMENDMENTS
 1.
 Any Party may propose an amendment to this Convention. The text of any
 such amendment and the reasons therefor shall be communicated by that Party to
-the  Secretary-General, who shall communicate it to the other Parties and shall
-ask them whether they accept the proposed amendment. If a proposed amendment
-so circulated has not been rejected by any Party within twenty-four months after
-it has been circulated, it shall be deemed to have been accepted and shall enter
-into force in respect of a Party ninety days after that Party has deposited with the
+the Secretary-General, who shall communicate it to the other Parties and shall ask
+them whether they accept the proposed amendment. If a proposed amendment so
+circulated has not been rejected by any Party within twenty-four months after it
+has been circulated, it shall be deemed to have been accepted and shall enter into
+force in respect of a Party ninety days after that Party has deposited with the
 Secretary-General an instrument expressing its consent to be bound by that
 amendment.
 2.
@@ -2718,9 +2758,9 @@ interpretation or application of this Convention, the Parties shall consult toge
 with a view to the settlement of the dispute by negotiation, enquiry, mediation,
 conciliation, arbitration, recourse to regional bodies, judicial process or other
 peaceful means of their own choice.
+52
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
-53
+Criminal Justice (International Cooperation) Law (2010 Revision)
 2.
 Any such dispute which cannot be settled in the manner prescribed in
 paragraph 1 of this article shall be referred, at the request of any one of the States
@@ -2749,7 +2789,7 @@ The Arabic, Chinese, English, Russian and Spanish texts of this Convention are
 equally authentic.
 Article 34
 DEPOSITORY
-The Secretary-General shall be the depository of  this Convention.
+The Secretary-General shall be the depository of this Convention.
 ANNEX
 
 
@@ -2761,7 +2801,6 @@ Table I
 
 
 Table II
-
 
 Ephedrine
 
@@ -2781,6 +2820,9 @@ Ergotamine
 
 
 Anthranilic acid
+53
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
 Lysergic acid
 
 
@@ -2791,16 +2833,13 @@ Ethyl ether
 
 
 Phenylacetic acid
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-54
 Pseudoephedrine
 
 
 
 Piperidine
 
-The salts of  the
+The salts of the
 
 
 
@@ -2836,24 +2875,13 @@ possible
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 6th day of July, 2004.
+Cabinet this 12th day of October, 2010.
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
 
 
-Note: By virtue of section 10 of Law No. 29 of 2003 -
-
-(1) Every request for mutual legal assistance made under the Misuse of
-Drugs (International Cooperation) Law (2000 Revision) and wholly or partly
-dealt with at the 27th January, 2004, is to be continued and dealt with in all
-respects under that Law.
-
-(2) Every request for mutual legal assistance made under the Misuse of
-Drugs (International Cooperation) Law (2000 Revision) and not wholly or partly
-dealt with at the 27th January, 2004, is to be taken to be an application made
-under this Law and the provisions of this Law are to apply accordingly.
 
 
 
@@ -2863,60 +2891,45 @@ under this Law and the provisions of this Law are to apply accordingly.
 
 
 
-Criminal Justice (International Cooperation) Law (2004 Revision)
+
+
+
+
+54
+
+Criminal Justice (International Cooperation) Law (2010 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 55
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
+Criminal Justice (International Cooperation) Law (2010 Revision)
 56
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Criminal Justice (International Cooperation) Law (2004 Revision)
-57
 
 
 
