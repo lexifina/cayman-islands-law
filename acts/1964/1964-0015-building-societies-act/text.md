@@ -1,15 +1,15 @@
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 
 
 
 BUILDING SOCIETIES LAW
 
-(2001 Revision)
+(2010 Revision)
 
 
 
 Cap. 15 of the 1963 Revised Edition of the Laws of the Cayman Islands consolidated with Laws 9 of
-1973, 27 of 1977 and 15 of 2000.
+1973, 27 of 1977, 15 of 2000 and 30 of 2009.
 
 
 
@@ -22,22 +22,22 @@ Originally enacted-
 Cap. 15-1st January, 1964
 Law 9 of 1973-2nd August, 1973
 Law 27 of 1977-5 December, 1977
-Law 15 of 2000-18th September, 2000.
+Law 15 of 2000-18th September, 2000
+Law 30 of 2009-29th October, 2009.
 
 
-Consolidated and revised this 17th day of April, 2001.
+Consolidated and revised this 12th day of October, 2010.
 
 
-Note (not forming part of the Law): This revision replaces the 1997 Revision which should now be
+Note (not forming part of the Law): This revision replaces the 2001 Revision which should now be
 discarded.
 
+Building Societies Law (2010 Revision)
+2
 
-Building Societies Law (2001 Revision)
- 2
-
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 BUILDING SOCIETIES LAW
-(2001 Revision)
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 Introductory
 1.
@@ -55,7 +55,7 @@ Maximum interest and fines
 6.
 Trusts upon which mortgages are to be taken
 7.
-Rules and alterations to be submitted to Attorney-General
+Rules and alterations to be submitted to Attorney General
 8.
 Incorporation and annual fees
 Amalgamation of Societies
@@ -76,7 +76,7 @@ Advances to Members
 
 3
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 Limitation of Liability of Members
 18. Limitation of liability of members
 Power of Society to Borrow Money
@@ -112,7 +112,7 @@ Appointment by Court or Society of Inspector to Examine into Affairs of Society
 40. Power to order enquiry into affairs of society
 4
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 41. Costs on refusal of appointment, etc.
 42. Powers of Inspectors
 43. Report of Inspectors, filing and payment of costs thereof
@@ -150,15 +150,15 @@ Fourth Schedule: Certificate of Dissolution
 
 5
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 6
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 BUILDING SOCIETIES LAW
-(2001 Revision)
+(2010 Revision)
 Introductory
 1.
-This Law may be cited as the Building Societies Law (2001 Revision).
+This Law may be cited as the Building Societies Law (2010 Revision).
 Short title
 2.
 In this Law-
@@ -167,19 +167,19 @@ Definitions
 as such for the purpose of carrying out external audits and investigations under
 this Law;
 “Authority” means the Cayman Islands Monetary Authority established under
-section 3(1) of the Monetary Authority Law (2001 Revision) and includes any
+section 3(1) of the Monetary Authority Law (2010 Revision) and includes any
 employee of the Cayman Islands Monetary Authority acting under the Authority’s
 authorisation;
-2001 Revision
+2010 Revision
 “book” includes a card or other device for the purpose of recording business
 transactions;
 “Court” means the Grand Court and includes a Judge of the Court;
-“Governor” means the Governor in Council;
+“Governor” means the Governor in Cabinet;
 “Inspector” means an inspector appointed under section 35;
 “Judge” means a Judge of the Court;
 “Registrar” means the Registrar of Companies appointed under section 3 of the
-Companies Law (2000 Second Revision); and
-2000 Second Revision
+Companies Law (2010 Revision); and
+2010 Revision
 “society” means a society incorporated under section 3.
 Incorporation of Building Societies
 3.
@@ -198,7 +198,7 @@ and consents to such registration.
 copy of the rules, with a copy of the certificate of incorporation appended thereto,
 7
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 and shall be entitled to charge for every such printed copy a sum not exceeding
 one dollar.
 Rules and Certification
@@ -246,7 +246,7 @@ provision for the custody of the mortgage deeds and other
 securities belonging to the society;
 8
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 (j)
 the powers and duties of the board of directors or committee of
 management and other officers;
@@ -258,11 +258,11 @@ be raised;
 (n) the terms upon which unadvanced subscription shares are to be
 issued, the manner in which contributions are to be paid to the
 society and withdrawn by the members, with tables, where
-applicable in the opinion of the Attorney-General, showing the
+applicable in the opinion of the Attorney General, showing the
 amount due by the society for principal and interest respectively;
 (o) the terms upon which paid-up shares, if any, are to be issued and
 withdrawn, with tables, where applicable in the opinion of the
-Attorney-General, showing the amount due by the society for
+Attorney General, showing the amount due by the society for
 principal and interest respectively;
 (p) whether preferential shares are to be issued, and if so, within what
 limits;
@@ -271,7 +271,7 @@ deductions, if any, for fire or life insurance premiums, and the
 conditions upon which a borrower can redeem the amount due
 from him before the expiration of the period for which the
 advance was made, with tables, where applicable in the opinion
-of the Attorney-General, showing the amount due from the
+of the Attorney General, showing the amount due from the
 borrower, after each stipulated payment;
 (r)
 the manner in which losses are to be ascertained and provided for;
@@ -300,7 +300,7 @@ subsection (1), and so much of the rules of any society as provide for or permit
 the charging of interest or the imposition of fines or penalties in excess of the said
 9
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 rates shall be deemed to have been amended so that the maximum interest, fines
 or penalties, which may be charged or imposed shall be the maximum interest,
 fines or penalties, set out in subsection (1).
@@ -324,18 +324,18 @@ taken
 (1) Two transcripts of all rules made by any society under this Law, and of
 all alterations, amendments, rescissions and annullings thereof, signed by three
 directors and countersigned by the clerk or secretary of the society, shall be
-submitted, within one month from the making, to the Attorney-General, for the
+submitted, within one month from the making, to the Attorney General, for the
 purpose of advising and certifying that such rules, amendments, alterations,
 rescissions and annullings are calculated to carry into effect the intention and
 purposes for which the society was formed, and are in conformity to law and this
 Law, and advising and certifying what parts of the same are repugnant thereto.
 When such transcripts have been so certified, one shall be returned to the society
 and kept by such society or the proper officer thereof for the time being, and the
-other transcript forthwith transmitted by the Attorney-General to the Registrar, to
+other transcript forthwith transmitted by the Attorney General to the Registrar, to
 be filed and preserved in the office of the Registrar.
 Rules and alterations to
-be submitted to
-Attorney-General
+be submitted to Attorney
+General
 
 (2) The receipt of such certified transcript shall be an authority to the
 Registrar to register such society by entering its name in the register book
@@ -349,28 +349,32 @@ persons having interest therein, on their representatives and on all persons
 claiming on account of a member or under the rules, all of whom shall be deemed
 to have full notice thereof.
 
-(3) If the Attorney-General refuses to certify any rules, alterations or
+(3) If the Attorney General refuses to certify any rules, alterations or
 amendments, it shall then be lawful for the persons or society desirous of having
 10
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 the same certified to submit the same to a Judge together with the reasons in
-writing of the Attorney-General for his refusal (which reasons the Attorney-
+writing of the Attorney General for his refusal (which reasons the Attorney
 General is required on demand to give); and thereupon such Judge may, if he
 thinks fit, confirm and allow the said rules, alterations or amendments,
-notwithstanding the refusal of the Attorney-General to certify the same; and
+notwithstanding the refusal of the Attorney General to certify the same; and
 thereupon the Judge shall cause one transcript of the said rules, alterations or
 amendments to be sent to the Registrar and the other to the society, and on such
 rules, alterations or amendments being confirmed and allowed by the Judge, the
-same consequences shall ensue as if the same had been certified by the Attorney-
+same consequences shall ensue as if the same had been certified by the Attorney
 General.
 8.
-There shall be paid to the Registrar for the public revenue one hundred
+(1) There shall be paid to the Registrar for the public revenue one hundred
 dollars in respect of the incorporation of every society under this Law and every
 society shall pay an annual fee of one hundred dollars upon each anniversary of
 its incorporation.
 Incorporation and annual
 fees
+
+(2) In addition to fees payable under subsection (1), a society shall, on or
+before 15 January in each year, pay to the Registrar a regulatory fee of seven
+thousand dollars.
 Amalgamation of Societies
 9.
 (1) Two or more building societies may unite and become one society,
@@ -397,13 +401,14 @@ whatsoever:
 Provided always, that such union or transfer of engagements shall not affect
 the rights of any creditor of either or any society uniting or transferring its
 engagements.
+
+11
+
+Building Societies Law (2010 Revision)
 Change of Name or Office and Purchase of Buildings for Business
 10. (1) A society may change its name by resolution of seventy-five per cent
 of the members present at a meeting called for the purpose:
 Change of name
-11
-
-Building Societies Law (2001 Revision)
 
 Provided always, that such union or transfer of engagements shall not affect
 the right of any creditor of either or any society uniting or transferring its
@@ -443,16 +448,16 @@ the Second Schedule, or give the security of a guarantee society or such other
 security as the society directs, in such sum as the society requires, conditioned for
 rendering a just and true account of all moneys received and paid by him on
 account of the society, and for payment of all sums of money due from him to the
+Officers to give security
+12
+
+Building Societies Law (2010 Revision)
 society, and at such times as its rules appoint or as the society requires him to do
 so.
-Officers to give security
 
 (2) Every such officer, his executors or administrators, shall, upon demand
 made or notice in writing given or left at his last or usual place of residence, give
 in his account as may be required by the board of directors or committee of
-12
-
-Building Societies Law (2001 Revision)
 management of the society, to be examined and allowed or disallowed by them,
 and shall, on the like demand or notice, pay over all the moneys remaining in his
 hands and deliver all securities and effects, books, papers and property of the
@@ -491,11 +496,6 @@ uncharged shares, and the money paid thereon in accordance with the rules of the
 said society which shall provide that such loans shall not exceed eighty per cent
 of the amount actually paid in by such members on account of such shares, and
 that when the amount so lent as aforesaid and interest and other moneys due
-thereon shall equal the amount standing to the credit of the share or shares of such
-member or members in the books of the said society his, her or their share or
-shares shall be cancelled to meet the indebtedness aforesaid to the society, and
-such borrower or borrowers shall cease to be a member or members of the society
-in respect of such share or shares.
 Building society may
 make advances to
 members on security
@@ -503,7 +503,12 @@ only of their uncharged
 shares
 13
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+thereon shall equal the amount standing to the credit of the share or shares of such
+member or members in the books of the said society his, her or their share or
+shares shall be cancelled to meet the indebtedness aforesaid to the society, and
+such borrower or borrowers shall cease to be a member or members of the society
+in respect of such share or shares.
 Limitation of Liability of Members
 18. The liability of any member of any society incorporated under this Law in
 respect of any share upon which no advance has been made shall be limited to the
@@ -544,6 +549,13 @@ prepare an account of all the receipts and expenditure of the society since the
 preceding statement, and a general statement of its funds and effects, liabilities
 and assets, showing the amounts due to the holders of the various classes of
 shares respectively to depositors and creditors for loans, and also the balances due
+Societies shall make
+annual audits and
+statements of the funds
+to the members
+14
+
+Building Societies Law (2010 Revision)
 or outstanding on their mortgage securities (not including prospective interest)
 and the amount invested otherwise than in loans to members under sections 16
 and 17; and every such account and statement shall be attested by the auditors to
@@ -551,13 +563,6 @@ whom the mortgage deeds and other securities belonging to the society shall be
 produced, and such account and statement shall be countersigned by the secretary
 or manager; and every member, depositor and creditor for loans is entitled to
 receive from the society a copy of such account and statement, and a copy thereof
-Societies shall make
-annual audits and
-statements of the funds
-to the members
-14
-
-Building Societies Law (2001 Revision)
 shall be sent to the Authority within fourteen days after the annual or other
 general meeting at which it is presented, which shall see that such statement
 conforms to the requirements of this section, and another copy thereof shall be
@@ -601,14 +606,14 @@ shown by the appropriate form in the Third Schedule.
 either certify that it is correct, duly vouched and in accordance with law, or
 specially report to the society in what respect he finds it incorrect, unvouched or
 not in accordance with law, and shall also certify that he has, at that audit,
+15
+
+Building Societies Law (2010 Revision)
 actually inspected the mortgage deeds and other securities belonging to the
 society, and shall state the number of properties with respect to which deeds have
 been produced to and actually inspected by him.
 
 (3) In this section-
-15
-
-Building Societies Law (2001 Revision)
 “official year” means such period of twelve calendar months as may, from time to
 time, be determined upon by any such society, terminating on the date up to
 which its annual account and statement are made up.
@@ -645,17 +650,17 @@ document other than the rules of the society, and shall not prevent any society,
 any member thereof or any person claiming through or under him from obtaining
 in the ordinary course of law any remedy in respect of any such mortgage or other
 contract to which he or the society would otherwise be by law entitled.
-24. The Court may hear and determine a dispute -
+24. The Court may hear and determine a dispute-
 Determination of
 disputes by Court
+16
+
+Building Societies Law (2010 Revision)
 (a) if it appears to the Court, upon the petition of any person
 concerned, that application has been made by either party to the
 dispute to the other party, for the purpose of having the dispute
 settled by arbitration under the rules of the society and that such
 application has not within forty days been complied with, or that
-16
-
-Building Societies Law (2001 Revision)
 the arbitrators have refused or for a period of twenty-one days
 have neglected to make any award; or
 (b) where the rules of the society direct disputes to be referred to the
@@ -697,13 +702,13 @@ dollars, but not otherwise.
 (2) Every instrument of dissolution under paragraph (c) of subsection (1)
 shall state-
 (a) the liabilities and assets of the society in detail;
+17
+
+Building Societies Law (2010 Revision)
 (b) the number of members, and the amount standing to their credit in
 the books of the society;
 (c) the claims of depositors and other creditors, and the provision to
 be made for their payment;
-17
-
-Building Societies Law (2001 Revision)
 (d) the intended appropriation or division of the funds and property
 of the society; and
 (e) the names of one or more persons to be appointed trustees for the
@@ -747,14 +752,14 @@ the office of Registrar
 
 (2) Such register shall always be open to public inspection on payment of
 such fee as may be fixed by any enactment authorising the fixing of such fee.
+18
+
+Building Societies Law (2010 Revision)
 30. The Registrar shall enter on such register the name and place of business of
 every society incorporated under this Law, and if such society is dissolved the
 Registrar shall strike the name of such society off the register.
 Particulars to be entered
 on such register
-18
-
-Building Societies Law (2001 Revision)
 31. (1) The production of a copy of the rules of any society certified as herein
 provided, or a certificate under the hand of the Registrar that any such society is
 registered under this Law, shall be conclusive evidence that such society was at
@@ -791,18 +796,18 @@ Authority
 (a) to maintain a general review of building society  practice in the
 Islands;
 (b) whenever the Authority thinks fit, to examine the affairs or
-business of any society carrying on the  business of a building
+business of any society carrying on the business of a building
 society in the Islands for the purpose of satisfying itself that this
 Law has been or is being complied with, and that the society is in
 a sound financial position and is carrying on its business in a
 satisfactory manner;
 (c) to assist in the investigation of any offence against the laws of the
 Islands which the Authority has reasonable grounds to believe has
-or may have been committed by a society or by any of its
-directors or officers in their capacity as such; and
 19
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+or may have been committed by a society or by any of its
+directors or officers in their capacity as such; and
 (d) to examine annual accounts and statements prepared under
 section 21, and report on them to the Governor whenever the
 Authority thinks fit.
@@ -811,9 +816,9 @@ Authority thinks fit.
 necessary action to ensure the proper and just implementation of this Law.
 
 (3) In the performance of its functions under this Law and subject to the
-Monetary Authority Law (2001 Revision), the Authority is entitled at all
+Monetary Authority Law (2010 Revision), the Authority is entitled at all
 reasonable times-
-2001 Revision
+2010 Revision
 (a) to have access to such books, records, vouchers, documents, cash
 and securities of any society;
 (b) to request such information, matter or thing from any person who
@@ -823,7 +828,7 @@ business in contravention of this Law; and
 of the society or any officer designated by the committee or
 board, for such information or explanation,
 as the Authority may reasonably require for the purpose of enabling it to perform
-its functions under  this Law; and information requested under paragraph (b) shall
+its functions under this Law; and information requested under paragraph (b) shall
 be provided in such form as the Authority may reasonably require.
 
 (4) If it appears to the Authority that there are reasonable grounds for
@@ -832,9 +837,9 @@ society, the Authority may take such action as it considers necessary, in the
 interest of the members or creditors of the society, to preserve any assets held by
 the society.
 
-(5) Whoever fails to comply with any requirement under subsection (3) by
-the Authority is guilty of an offence and liable on summary conviction to a fine of
-five thousand dollars and to imprisonment for six months.
+(5) A person who fails to comply with any requirement under subsection
+(3) by the Authority is guilty of an offence and liable on summary conviction to a
+fine of five thousand dollars and to imprisonment for six months.
 34. (1) Whenever the Authority is of the opinion that a society -
 Powers of Authority in
 respect of building
@@ -847,15 +852,15 @@ interest or the interest of its members or creditors; or
 the Authority may forthwith do any of the following-
 (i)
 require the substitution of any director or officer of the society;
-(ii) at the expense of the society, appoint a person to advise the
-society on the proper conduct of its affairs and to report to the
 20
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+(ii) at the expense of the society, appoint a person to advise the
+society on the proper conduct of its affairs and to report to the
 Authority thereon within three months of the date of his
 appointment;
 (iii) at the expense of the society, appoint a person to assume control
-of the society’s  affairs who shall, with any necessary changes,
+of the society’s affairs who shall, with any necessary changes,
 have all the powers of a person appointed, under section 18 of the
 Bankruptcy Law (1997 Revision), as a receiver or manager of a
 business; and
@@ -882,9 +887,9 @@ society to reorganise its affairs in a manner approved by the
 Authority; or
 (d) apply to the Court for an order that the society be forthwith
 wound up by that Court in which case the provisions of the
-Companies Law (2001 Revision) relating to the winding up of a
+Companies Law (2010 Revision) relating to the winding up of a
 company by that Court shall, with any necessary changes, apply.
-2001 Revision
+2010 Revision
 35. (1) If a magistrate or justice of the peace is satisfied by information on
 oath given by the Authority that-
 Power of search
@@ -895,12 +900,12 @@ specified in the information, or in any vehicle, vessel or aircraft
 so specified; or
 (b) any books, records, vouchers, documents, cash or securities
 which ought to have been produced under section 33(3) and have
+21
+
+Building Societies Law (2010 Revision)
 not been produced are to be found at any such premises or in any
 such vehicle, vessel or aircraft,
 he may grant a search warrant authorising the Authority or any constable of the
-21
-
-Building Societies Law (2001 Revision)
 rank of Inspector or above, together with any other person named in the warrant
 and any other constables to enter the premises specified in the information or, as
 the case may be, any premises upon which the vehicle, vessel or aircraft so
@@ -923,10 +928,10 @@ be searched except by a female.
 premises, he may use such force as is reasonably necessary for the purpose of
 exercising that power.
 
-(5) Whoever obstructs the Authority, or any other person in the exercise of
-any powers conferred under this section, is guilty of an offence and liable on
-summary conviction to a fine of five thousand dollars and to imprisonment for six
-months.
+(5) A person who obstructs the Authority, or any other person in the
+exercise of any powers conferred under this section, is guilty of an offence and
+liable on summary conviction to a fine of five thousand dollars and to
+imprisonment for six months.
 36. (1) An appeal lies to the Court from any decision of the Authority.
 Appeals
 
@@ -942,12 +947,12 @@ to the Authority, apply to the Court for leave to extend the time within which t
 notice of appeal prescribed by this section may be served, and the Court, upon the
 hearing of such application, may extend the time prescribed by this section as it
 considers fit.
+22
+
+Building Societies Law (2010 Revision)
 
 (5) The Authority shall, upon receiving the notice of appeal, transmit to
 the Clerk of the Court without delay a copy of the decision and all papers relating
-22
-
-Building Societies Law (2001 Revision)
 to the appeal, but the Authority is not compelled to disclose any information if it
 is considered that the public interest would suffer by such disclosure.
 
@@ -990,14 +995,14 @@ former members or officers of the society or any one or more of them.
 (3) A person appointed under this section shall have power to make copies
 of any books of the society, and to take extracts therefrom at all reasonable hours,
 at the registered office of the society or at any place where the books are kept.
+23
+
+Building Societies Law (2010 Revision)
 
 (4) The Court shall communicate the results of any such inspection to the
 applicants and to the society.
-23
-
-Building Societies Law (2001 Revision)
-39. Whoever obstructs any accountant or actuary appointed under section 38, in
-the execution of his duty, is guilty of an offence and liable on summary
+39. A person who obstructs any accountant or actuary appointed under section
+38, in the execution of his duty, is guilty of an offence and liable on summary
 conviction to a fine of one hundred dollars.
 Penalty for obstructing
 accountant or actuary
@@ -1036,17 +1041,17 @@ twenty-one members, no such application shall be made except by not less than
 thirty-three point three recurring per cent of the number of shareholders or
 members, or by any number of shareholders or members possessing twenty per
 cent of the shares or funds.
+24
+
+Building Societies Law (2010 Revision)
 41. In the event of the Court refusing an appointment under section 40, costs
 shall be granted to the directors as between attorney-at-law and client, and in the
 event of the Court finding from the report of the Inspectors that the society is
 insolvent, or that by its management the property and funds of its shareholders are
-Costs on refusal of
-appointment, etc.
-24
-
-Building Societies Law (2001 Revision)
 in danger, the Judge may call on the said society to show cause why a winding-up
 order should not be made against it.
+Costs on refusal of
+appointment, etc.
 42. All officers and agents of the society shall produce, for the examination of
 the Inspectors, all books and documents in their custody or power; any Inspector
 may examine upon oath the officers and agents of the society in relation to its
@@ -1088,28 +1093,28 @@ admissible as evidence
 46. A Judge may make an order under section 40 on the application of any
 member of any building or benefit building society carrying on business in the
 Islands, who has been a member for not less than twelve months, and who
-satisfies the said Judge by affidavit that he has a bona fide interest in the society,
-and that the society has, for two months after notice, failed to prepare any account
-or statement required by this Law.
 Power of Judge to make
 order under section 40
 25
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+satisfies the said Judge by affidavit that he has a bona fide interest in the society,
+and that the society has, for two months after notice, failed to prepare any account
+or statement required by this Law.
 Offences and Penalties
-47. (1) Whoever, by false representation or imposition, obtains possession of
-any moneys, securities, books, papers or other effects of a society, or, having the
-same in his possession, withholds or misapplies the same, or wilfully applies any
-part thereof to purposes other than those expressed or directed in the rules of the
-society and authorised by law, is guilty of an offence and liable on summary
-conviction to a fine of one hundred dollars, with costs not exceeding twenty
-dollars, and to be ordered to deliver up to the society all such moneys, and
-securities, books, papers or other effects of the society, and to repay the amount of
-money applied improperly, and in default of such delivery of effects, or
-repayment of such amount of money, or payment of such penalty and costs
-aforesaid, to imprisonment for three months; but nothing herein contained shall
-prevent any such person from being proceeded against by way of indictment if a
-conviction has not been previously obtained against him for the same offence
+47. (1) A person who, by false representation or imposition, obtains
+possession of any moneys, securities, books, papers or other effects of a society,
+or, having the same in his possession, withholds or misapplies the same, or
+wilfully applies any part thereof to purposes other than those expressed or
+directed in the rules of the society and authorised by law, is guilty of an offence
+and liable on summary conviction to a fine of one hundred dollars, with costs not
+exceeding twenty dollars, and to be ordered to deliver up to the society all such
+moneys, and securities, books, papers or other effects of the society, and to repay
+the amount of money applied improperly, and in default of such delivery of
+effects, or repayment of such amount of money, or payment of such penalty and
+costs aforesaid, to imprisonment for three months; but nothing herein contained
+shall prevent any such person from being proceeded against by way of indictment
+if a conviction has not been previously obtained against him for the same offence
 under this Law:
 Punishment of fraud in
 withholding money, etc.
@@ -1120,10 +1125,10 @@ any party.
 (2) Proceedings under subsection (1) may be taken by or at the instance of-
 (a) the society;
 (b) any member authorised by the society, the board of directors, the
-Authority, the Registrar or the Attorney-General;
+Authority, the Registrar or the Attorney General;
 (c) the Authority;
 (d) the Registrar; or
-(e) the Attorney-General.
+(e) the Attorney General.
 48. (1) If any society hereafter formed or any persons representing themselves
 to be a building society commence business without first obtaining a certificate of
 incorporation under this Law, the person, or persons, by whom business shall
@@ -1136,27 +1141,28 @@ Penalties
 prescribed by this Law, the directors or committee of management of such society
 receiving such loans or deposits on its behalf shall be personally liable for the
 amount so received in excess.
+26
+
+Building Societies Law (2010 Revision)
 49. No director, secretary, surveyor, attorney-at-law or other officer of a society
 shall, in addition to the remuneration prescribed or authorised by the rules of the
 society, receive from any other person any gift, bonus, commission or benefit for
-or in connection with any loan made by the society, and whoever pays or accepts
+or in connection with any loan made by the society, and a person who pays or
+accepts any such gift, bonus, commission or benefit is guilty of an offence and
+liable on summary conviction to a fine of four hundred dollars, and in default of
+payment to imprisonment for six months; and a person who accepts any such gift,
+bonus, commission or benefit, shall, as and when directed by the Court by whom
+he is convicted, pay over to the society the amount or value of such gift, bonus,
+commission or benefit, and in default of such payment is guilty of an offence and
+liable to imprisonment for six months.
 Penalty on officer
 receiving commissions,
 etc., on a loan
-26
-
-Building Societies Law (2001 Revision)
-any such gift, bonus, commission or benefit is guilty of an offence and liable on
-summary conviction to a fine of four hundred dollars, and in default of payment
-to imprisonment for six months; and whoever accepts any such gift, bonus,
-commission or benefit, shall, as and when directed by the Court by whom he is
-convicted, pay over to the society the amount or value of such gift, bonus,
-commission or benefit, and in default of such payment is guilty of an offence and
-liable to imprisonment for six months.
-50. Whoever wilfully makes, orders or allows to be made any false statement in
-any document required by this Law to be sent to the Authority or the Registrar, or
-by erasure, omission or otherwise, wilfully falsifies any such document, is guilty
-of an offence and liable on summary conviction to a fine of four hundred dollars.
+50. A person who wilfully makes, orders or allows to be made any false
+statement in any document required by this Law to be sent to the Authority or the
+Registrar, or by erasure, omission or otherwise, wilfully falsifies any such
+document, is guilty of an offence and liable on summary conviction to a fine of
+four hundred dollars.
 Falsifying document
 required to be sent to
 Registrar
@@ -1184,14 +1190,14 @@ Miscellaneous
 estimated ultimate value of five hundred dollars each and may provide for the
 payment of the amounts payable in respect of such shares by the shareholders by
 payments in full, or from time to time on account or by monthly or other
-periodical payments and every person making a payment on account of any share
-shall be deemed and entered as a shareholder, and be subject to and bound by the
-rules of such society for the time being.
 Capital to be raised by
 shares
 27
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+periodical payments and every person making a payment on account of any share
+shall be deemed and entered as a shareholder, and be subject to and bound by the
+rules of such society for the time being.
 
 (2) Subject to the rules for the time being of each such society, fresh
 shareholders may be admitted and enrolled from time to time.
@@ -1238,11 +1244,11 @@ repealed, or adopted, and all alterations proposed to be made therein, which
 requisition shall be publicly exhibited at the rooms or office of such society at
 least one month before any meeting to consider the same shall be called; nor
 unless a general meeting shall be thereupon duly convened to consider the same;
-nor unless upon a vote of at least seventy-five per cent in number of the
-shareholders of such society present at such general meeting, and also upon the
 28
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+nor unless upon a vote of at least seventy-five per cent in number of the
+shareholders of such society present at such general meeting, and also upon the
 vote of shareholders holding at least seventy-five per cent of the number of shares
 held by the shareholders so present at such general meeting.
 
@@ -1287,10 +1293,10 @@ book belonging to the society, and liable to inspection by all or any of the
 members of such society at all reasonable times, and shall be subject and liable to
 the review, allowance, disallowance and control of such society, or of the
 directors thereof for the time being, in such manner and form as by the rules of
-such society shall be provided.
 29
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+such society shall be provided.
 60. Any society may receive donations and bequests from any person or persons
 for the purposes of such society or any of them, and all such sums shall be
 applicable to the general purposes of such society, or to the special purpose for
@@ -1322,16 +1328,16 @@ Regulations
 for the better administration of this Law.
 30
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 
 FIRST SCHEDULE
 Forms of Certificates
 Form A
-(section 3)
+section 3
 Certificate of Incorporation
 The Registrar hereby certifies that the.....................................Building Society,
 established at.........................................in................................, is incorporated
-under the Building Societies Law (2001 Revision) this……….............. day
+under the Building Societies Law (2010 Revision) this……….............. day
 of……………......., 20........
 The incorporation does not imply any approval by the Registrar of its rules or
 tables, or any guarantee of the management or stability of the society.
@@ -1339,7 +1345,7 @@ tables, or any guarantee of the management or stability of the society.
 Registrar.
 
 Form B
-(section 10)
+section 10
 Certificate of Registration of Change of Name
 
 The
@@ -1360,7 +1366,7 @@ Registrar.
 
 
 Form C
-(section 11)
+section 11
 Certificate of Alteration of Chief Office
 
 The
@@ -1381,14 +1387,14 @@ This................................. day of..................... , 20..........
 Registrar.
 31
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 
 Form D
-(section 31(1))
+section 31(1)
 Certificate of Registration of Alteration of Rules
 The Registrar hereby certifies that the foregoing alteration of (or addition to) the
 rules of the................................................................Building Society established
-at............................................is recorded under the Building Societies Law (2001
+at............................................is recorded under the Building Societies Law (2010
 Revision) this.................. day of................................, 20.................
 This certificate does not imply any approval by the Registrar of the rules or
 alterations, or any guarantee of the management or stability of the society.
@@ -1399,10 +1405,9 @@ Registrar.
 
 32
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 
 SECOND SCHEDULE
-(section 13(1))
 Form of Bond
 Know all men by these presents, that we, A.B., of .........................................one of
 the
@@ -1433,12 +1438,11 @@ then the above written bond shall be void and of no effect, otherwise shall be a
 remain in full force and virtue.
 33
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
 
 THIRD SCHEDULE
-
 Mortgage Particulars Forms
-(section 22(1)(b))
+section 22(1)(b)
 Form A
 Particulars to be set forth in the case of a mortgage. where the repayments are not
 upwards of twelve months in arrears, and the property has not been upwards of
@@ -1492,7 +1496,8 @@ Total
 
 
 
-  Form B                             (section 22 (1)(b))
+section 22 (1)(b)
+Form B
 Particulars to be set forth in the case of property of which the Society has been
 upwards of twelve months in possession.
 1.
@@ -1567,8 +1572,9 @@ Total
 
 34
 
-Building Societies Law (2001 Revision)
-Form C                           (section 22 (1)(b))
+Building Societies Law (2010 Revision)
+section 22 (1)(b)
+Form C
 Particulars to be set forth in the case of a mortgage where the repayments are
 upwards of twelve months in arrears, and the property has not been upwards of
 twelve months in possession of the Society.
@@ -1625,7 +1631,7 @@ Total
 
 
 FOURTH SCHEDULE
-(section 26)
+section 26
 Certificate of Dissolution
 The Registrar hereby certifies that an instrument of dissolution of
 the...............................................................
@@ -1634,7 +1640,7 @@ Society,
 established
 at
 ...............................................................is recorded the......................................day
-of.................................., 20......, under the Building Societies Law (2001
+of.................................., 20......, under the Building Societies Law (2010
 Revision).
 Dated the............................. day of............................, 20........
 
@@ -1644,13 +1650,15 @@ Registrar.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Council this 17th day of April, 2001.
+Cabinet this 12th day of October, 2010.
 
-Carmena Watler
-Clerk of Executive Council
+Kim Bullings
+Clerk of Cabinet
 35
 
-Building Societies Law (2001 Revision)
+Building Societies Law (2010 Revision)
+36
+
 
 
 
@@ -1694,4 +1702,3 @@ Building Societies Law (2001 Revision)
 
 
 (Price $7.20)
-36
