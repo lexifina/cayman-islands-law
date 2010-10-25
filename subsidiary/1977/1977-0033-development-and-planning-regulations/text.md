@@ -1,12 +1,12 @@
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 DEVELOPMENT AND PLANNING LAW
 
-(2005 Revision)
+(2008 Revision)
 
 DEVELOPMENT AND PLANNING REGULATIONS
 
-(2006 Revision)
+(2010 Revision)
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -37,7 +37,7 @@ October, 1992
 Development and Planning (Amendment) Regulations, 1993 made the 21st
 December, 1993
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 Development and Planning (Amendment) Regulations, 1994 made the 15th
 March, 1994
 Building Code Regulations, 1995 (part) made the 11th August, 1995
@@ -49,31 +49,32 @@ Development and Planning (Amendment) (No. 3) Regulations, 1997 made the
 11th November, 1997
 Development and Planning (Amendment) (Temporary Provisions) Regulations,
 2001 made the 20th November, 2001
-Development and Planning  (Amendment) (Heights of Buildings) Regulations,
+Development and Planning (Amendment) (Heights of Buildings) Regulations,
 2002 made the 16th April, 2002
 Development and Planning (Amendment) (Heights of Buildings) (No.2)
 Regulations, 2002 made the 23rd July, 2002
 Development and Planning (Amendment) Regulations, 2005 made the 22nd
 March, 2005
 Development and Planning (Amendment) (No. 2) Regulations, 2005 made the
-29th March, 2005.
+29th March, 2005
+Development and Planning (Amendment) Regulations, 2006 made the 8th
+August, 2006
+Development and Planning (Amendment) Regulations, 2010 made the 25th May,
+2010.
+
+
+Consolidated and revised this 12th day of October, 2010.
 
 
 
-Consolidated and revised this 30th day of May, 2006.
 
-
-
-
-Note (not forming part of the Regulations): This revision replaces the 2005
-Revision which, subject to the contents of the notes on page 41, may now be
-discarded.
+Note (not forming part of the Regulations): This revision replaces the 2006
+Revision which should now be discarded.
 2
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 DEVELOPMENT AND PLANNING REGULATIONS
-
-(2006 Revision)
+(2010 Revision)
 ARRANGEMENT OF REGULATIONS
 1.
 Citation
@@ -124,7 +125,7 @@ Beach Resort/Residential zones
 35. Cayman Brac and Little Cayman
 3
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 36. No expectation of subsequent planning permission
 37. Fees
 38. Penalties
@@ -136,17 +137,19 @@ Second Schedule: Areas
 Third Schedule: General Commercial Zone GC1 and GC2
 
 Fourth Schedule: Hotel/Tourism Zone 1
+
+Fifth Schedule: Miscellaneous Fees
 4
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 DEVELOPMENT AND PLANNING REGULATIONS
-(2006 Revision)
+(2010 Revision)
 1.
 These regulations may be cited as the Development and Planning
-Regulations (2006 Revision).
+Regulations (2010 Revision).
 Citation
 2.
-In these regulations-
+In these regulations -
 Definitions
 “agricultural/residential” means land, the primary use of which is both
 agricultural and residential;
@@ -178,7 +181,7 @@ on a commercial basis for providing living accommodation for six or more paying
 guests, the character of which is that of a group of cottages;
 5
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 “detached house” means a dwelling unit on its own exclusive lot;
 “duplex” means two dwelling units one above the other or side by side having a
 common wall and being on one lot;
@@ -218,13 +221,13 @@ height shall be measured from the surrounding ground;
 the Fourth Schedule;
 6
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 “Industrial zone” includes a Heavy Industrial zone and a Light Industrial zone;
 “industry” means the use of land for the carrying on of any industry or industrial
 process;
 “Institutional zone” means a zone designated as such on the map;
-“Law” means the Development and Planning Law (2005 Revision);
-2005 Revision
+“Law” means the Development and Planning Law (2008 Revision);
+2008 Revision
 “Light Industrial zone” means a zone designated as such on the map;
 “light industry” means an industry which is carried on in a special building and in
 which the process carried on or the machinery used is such as if carried on or
@@ -234,7 +237,7 @@ interference, smoke, soot, ash, dust or grit;
 “lot” has the meaning ascribed to the word “parcel” in the Registered Land Law
 (2004 Revision);
 2004 Revision
-“low water mark” means, in relation to any place,  the average height of all low
+“low water mark” means, in relation to any place, the average height of all low
 waters of the sea at that place throughout any one calendar year;
 “map” means the zoning map of Grand Cayman which is annexed to the
 development plan and “plan” has a similar meaning;
@@ -258,7 +261,7 @@ office, church and public hall;
 “Public Open Space zone” means a zone designated as such on the map;
 7
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 “public utility building” means any building which is essential to the proper
 provision
 of
@@ -304,7 +307,7 @@ other than goods held for sale by retail;
 “water lens” means an underground source of fresh water; and
 8
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 “workshop” means any building where work of a light industrial nature is carried
 out and includes motor repair shops, carpenters’ shops and any ancillary building
 used for the repair of goods or equipment.
@@ -355,11 +358,11 @@ shown on the drawings.
 construct or change a building without a building permit.
 9
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (b) Prior to commencing the construction of, or the change to, a
-building, a person shall apply to the Director for a building
-permit which shall be accompanied by the fees set out in the
-Second Schedule.
+building, a person shall lodge with the Director an application for
+a building permit, which shall be accompanied by the fees set out
+in the Second Schedule.
 (c) Notwithstanding regulation 35(3), this subregulation applies to
 Little Cayman.
 
@@ -409,7 +412,7 @@ industrial and domestic buildings developed prior to the 6th May,
 2002; and
 10
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 b)
 on individual lots for public, commercial, industrial and domestic
 buildings developed on or after that date,
@@ -462,7 +465,7 @@ zone, low density Residential zone or a Beach Resort/Residential
 zone, is thirty-three feet or three storeys, whichever is the less;
 11
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 and, where the height of a building is three storeys, the building
 shall be so designed that no continuous vertical facade or
 elevation exceeds twenty-five feet or two storeys in height;
@@ -508,7 +511,7 @@ and in all other cases the requirements of these regulations apply.
 2005 Revision
 12
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 (6) Maximum and minimum setbacks for underground facilities and
 structures shall be at the discretion of the Authority.
@@ -557,7 +560,7 @@ minimum of seventy-five feet from the high water mark;
 related zones), all structures and buildings, including ancillary
 13
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 buildings, walls and structures, shall be setback a minimum of
 fifty feet from the high water mark;
 (d) in areas where the shoreline is a canal or inland waterway, all
@@ -566,8 +569,8 @@ structures, shall be setback a minimum of twenty feet from the
 high water mark;
 (e) in a Hotel/Tourism zone, all structures and buildings up to three
 storeys, including ancillary buildings, walls and structures, shall
-be setback a minimum of one hundred and  thirty feet from the
-high water mark, with an additional  fifteen foot setback for each
+be setback a minimum of one hundred and thirty feet from the
+high water mark, with an additional fifteen foot setback for each
 additional storey;
 (f)
 in a Beach Resort/Residential zone, all structures and buildings,
@@ -604,7 +607,7 @@ development;
 (e) the location of adjacent development; and
 14
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (f)
 any other material consideration which the Authority considers
 will affect the proposal.
@@ -662,7 +665,7 @@ may be permitted, provided that the applicant has advertised details of his
 application (other than an application having relation to any temporary
 15
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 development) twice in a newspaper published and circulating in the Islands, with
 a period of not less than seven days or more than ten days between each
 publication of the notice, and there are no objections which the Central Planning
@@ -710,7 +713,7 @@ houses and duplexes and 100 feet for guest houses and
 apartments;
 16
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (g) the maximum site coverage for each detached and semi-detached
 house, duplex, guest house and apartment is forty per cent of the
 lot size;
@@ -753,14 +756,14 @@ and 15 feet or fifty per cent of the height of the building,
 whichever is the greater, for a building of more than one storey;
 and;
 (k) no building shall be more than 3 storeys in height and shall,
-where it is 3 storeys in height, be so designed that no  continuous
+where it is 3 storeys in height, be so designed that no continuous
 vertical facade or elevation exceeds 2 storeys or 25 feet in height.
 
 (8) In low density areas, detached and semi-detached houses and, in
 suitable locations, guest houses and apartments are permissible provided-
 17
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (a) the maximum density is three detached or semi-detached houses
 or two three-bedroom duplexes per acre;
 (b) the maximum density for guest houses is sixteen bedrooms per
@@ -810,7 +813,7 @@ the maximum density is 4 two-bedroom or 6 one-bedroom
 duplexes per acre; and
 18
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (g) in all other respects, the requirements of subregulation (6) apply.
 10. (1) Hotels, cottage colony developments and apartments are permitted in
 Hotel/Tourism development zones if they comply with the following
@@ -859,14 +862,14 @@ certain regulations in
 case of certain strata title
 development
 (a) such building forms part of a development of strata titles under
-the Strata Titles Registration Law (1996 Revision), on a larger
+the Strata Titles Registration Law (2005 Revision), on a larger
 parcel of land of which such lot forms a part and such
 development as a whole complies with the said provisions by the
 Authority;
-1996 Revision
+2005 Revision
 19
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (b) that on the completion of all stages of the development such lot
 will be combined with such larger parcel; and
 (c) a restriction under Division 3 of the Registered Land Law (2004
@@ -914,7 +917,7 @@ and related activities may alternatively be located conveniently to
 the activity with which it is associated;
 20
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (c) light industry linked to the needs of local communities may
 alternatively be located conveniently within a residential area;
 and
@@ -970,7 +973,7 @@ miniature golf links, bowling alleys, dance halls and
 amusement arcades;
 21
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (b) Neighbourhood Commercial zones are zones in which the
 primary use is a less intense form of development of that
 permitted in a General Commercial zone and which cater
@@ -1023,7 +1026,7 @@ the greater; and
 zone shall be forty feet or three storeys, whichever is the greater.
 22
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 (8) In a General Commercial zone, residential use may only be permitted
 in a five storey building and only on one upper storey.
@@ -1070,7 +1073,7 @@ the amenities of adjoining owners.
 (6) Parking facilities in an Institutional zone shall be as follows-
 23
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 Form of development
 Number of car parking spaces
 
@@ -1134,7 +1137,7 @@ one half of an acre;
 edge or lot boundary, as the case may be, except for
 24
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 buildings over one storey for which the rear setbacks shall
 be twenty-five feet minimum; and
 
@@ -1182,7 +1185,7 @@ Public Open Space
 zones
 25
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 (2) It is the duty of the Authority to preserve Public Open Space zones.
 
@@ -1228,7 +1231,7 @@ Authority that the ecological role of the peripheral mangroves will not be
 substantially adversely affected by the proposed development.
 26
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 (3) The width of any Mangrove Buffer zone in any area shall be shown on
 the zoning maps.
@@ -1246,7 +1249,7 @@ not exceed one hundred feet;
 responsible authority; and
 (e) all requisite approvals, licences and permissions for any work
 relating to the sea bed have already been granted by the Governor
-in Council and other responsible authorities.
+in Cabinet and other responsible authorities.
 
 (5) All development permitted within an area abutting a Mangrove Buffer
 zone shall be setback a minimum distance of fifteen feet from the inland
@@ -1277,7 +1280,7 @@ that the quantity of water used will not deplete the lens to the disadvantage of
 existing users.
 27
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 20. It is the duty of the Authority to ensure that the open character of scenic
 shoreline land is preserved, in particular that of the beaches, and also to safeguard
 the public’s right to use the beaches and to gain access to them through public
@@ -1328,7 +1331,7 @@ it.
 (5) The plans shall show -
 28
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (a) the location of site (shown as an inset with the site bordered red
 together with the block and parcel numbers of adjoining lots);
 (b) the road layout including road widths and access;
@@ -1373,7 +1376,7 @@ than 70 degrees;
 development shall be provided;
 29
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 (e) the points of access onto a throughway from a subdivision shall
 be kept to the minimum practicable and not less than 1/4 mile
 apart, unless the Authority otherwise permits;
@@ -1420,37 +1423,69 @@ supply as the Authority shall determine to be satisfactory after inspection of t
 lot on which such discharge is to take place and the lots adjoining such lot, and
 30
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 septic tanks shall be so located that the house drainage may eventually be
 connected to a main sewer and shall comply with setbacks.
-28. (1) According to the size of a subdivision the Authority may require the
-applicant to set aside land for public purposes including children’s playgrounds,
-sport fields, parks, churches and public rights of way and to reserve, without
-charge, adequate lots, not exceeding five per cent of the land being developed for
-public use.
+28. (1) According to the size of a subdivision, the Authority may require the
+applicant to set aside land not exceeding five percent of the gross area of the land
+being developed, for public purposes, including active and passive recreation and
+public rights of way.
 Land for public
 purposes
 
-(2) The Authority may permit an applicant, in lieu of setting aside land in
-a subdivision under subregulation (1), to pay a sum of money  not exceeding five
-per cent of the improved value of the land, if the Authority is satisfied that -
+(2) The Authority may permit an applicant to pay, in lieu of setting aside
+land in a proposed subdivision under subregulation (1), a sum of money not less
+than five percent of the improved value of the gross area of land to be developed,
+if the Authority is satisfied that -
 (a) the subdivision has sufficient land set aside for public purposes;
-and
+or
 (b) greater public benefit would be derived from the payment.
 
-(3) Permission under subregulation (2) may be granted subject to such
-conditions as the Authority considers fit.
+(3) The Authority may permit an applicant to pay, in lieu of setting aside
+land for public purposes in a subdivision that was registered prior to the relevant
+date, a sum of money not less than the improved value of the land for public
+purposes, if the Authority is satisfied -
+(a) that -
 
-(4) Money paid pursuant to subregulation (2) shall be applied to -
+(i) the subdivision has sufficient land set aside for public
+purposes; or
+
+(ii) greater public benefit would be derived from the payment;
+and
+(b) that the majority of landowners within the subdivision have given
+their written consent to the proposed payment of cash in lieu of
+the land for public purposes.
+
+(4) Permission under subregulation (2) or (3) may be granted subject to
+such conditions as the Authority considers fit.
+
+(5) Money paid pursuant to subregulation (2) or (3) shall be applied to -
 (a) the acquisition of private land for public purposes; and
 (b) the improvement of land used for public purposes, including
-children’s playgrounds, sport fields, parks, churches, community
-centres and recreation centres.
-29. Reclaimed land for development and public areas must comply with the
-minimum soil levels and other requirements prescribed from time to time by the
-Mosquito (Research and Control) Law (1998 Revision).
+recreation centres, transportation routes and public rights of way.
+
+(6) In this regulation -
+“improved value” -
+(a) in relation to a subdivision the application for which is approved
+after the relevant date, means the value of the gross area of the
+land being developed on the date that the request to pay cash in
+31
+
+Development and Planning Regulations (2010 Revision)
+lieu is made to the Authority, plus an additional amount of forty
+percent of that value; and
+(b) in relation to land for public purposes that existed prior to the
+relevant date, means the value of that land on the date that the
+request to pay cash in lieu is made to the Authority, plus an
+additional amount of forty percent of that value; and
+“the relevant date” means the date of commencement of the Development and
+Planning (Amendment) Regulations, 2010.
+29. Reclaimed land for development and public areas must
+comply with the minimum soil levels and other requirements
+prescribed from time to time by the Mosquito (Research and
+Control) Law (2007 Revision).
 Flooding
-1998 Revision
+2007 Revision
 30. In subdivisions, provision shall be made for-
 Provision for schools
 (a) one primary school for every 400 families-the site reserved for a
@@ -1466,15 +1501,12 @@ where practicable, be left to provide windbreaks until replaced by suitable
 reafforestation.
 32. In Hotel/Tourism zones, the Authority, when granting planning permission
 in relation to land which has a shoreline of two hundred feet or more in a
-Public rights of way in
-Hotel/Tourism zones
-31
-
-Development And Planning Regulations (2006 Revision)
 development other than private single dwelling units, shall require the owner to
 set aside and dedicate to the public a right of way of not less than six feet in width
 from the public road to the sea. Such right of way may be within the area set aside
 for setbacks under these regulations.
+Public rights of way in
+Hotel/Tourism zones
 33. Canals shall not be straight and, at the point of entrance from the sea, so
 designed as to provide adequate protection from storm surges and, wherever
 possible, to meander through the area with an inlet to provide circulation of
@@ -1484,9 +1516,12 @@ Canals
 before any new buildings are occupied. The Authority may grant special
 permission for occupation of part of a building prior to completion but, in the
 case of an owner/occupier who possesses Caymanian Status no special
+Final certificate
+32
+
+Development and Planning Regulations (2010 Revision)
 permission for the occupation of part of an uncompleted building is required if
 such part complies with the approved plans.
-Final certificate
 35. (1) The control of development in Cayman Brac shall be in accordance
 with Appendix 1 of the Planning Statement for the Cayman Islands 1977.
 Cayman Brac and Little
@@ -1518,9 +1553,6 @@ permission
 refuse an application for such further planning permission without any right
 arising to the applicant concerned to appeal against such refusal either to the
 Appeals Tribunal or the Grand Court on the grounds that the previous outline
-32
-
-Development And Planning Regulations (2006 Revision)
 planning or permission to develop, or subsequent permission or permission to
 amend or modify, give rise to any right, or expectation of any right, to further
 planning permission either in respect of the land the subject of the original
@@ -1529,23 +1561,29 @@ permission or any other land whatsoever.
 (3) In this regulation-
 “land” includes the sea bed and any area within the territorial waters of the
 Islands.
-37. An application fee is payable to the Authority and must accompany the
+37. (1) An application fee is payable to the Authority and must accompany the
 application for planning permission in accordance with the First Schedule. Fees
 are not refundable, irrespective of the Authority’s decision, but additional fees
 will not be charged for re-submission of amended plans required by the
 Authority.
 Fees
-38. Whoever contravenes these regulations is guilty of an offence and liable on
-summary conviction to a fine of five thousand dollars.
-Penalties
 33
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
+
+(2) The fees prescribed in the Fifth Schedule shall be charged for the
+provision of the items and services specified in relation thereto.
+38. A person who contravenes these regulations is guilty of an offence and
+liable on summary conviction to a fine of five thousand dollars.
+Penalties
+34
+
+Development and Planning Regulations (2010 Revision)
 FIRST SCHEDULE
 
 APPLICATION FEES FOR PLANNING PERMISSION
 
-PART I-Application for Planning Permission and Development
+PART I - Application for Planning Permission and Development
 
 Item
 Type of development
@@ -1555,17 +1593,29 @@ Fee
 
 1.
 Permission to subdivide
-A fee calculated at the rate of $60 in
+A fee calculated at the rate of $100 in
 respect of each lot in the proposed
 subdivision
 
 2.
 Construction of or extension
-to a single family residence,
-duplex or apartment
-A fee calculated at the rate of 15 cents in
-respect of each square foot of the
-proposed development
+to -
+A fee calculated at the rate of -
+
+
+(a) a house
+25 cents in respect of each square foot of
+the proposed development
+
+(b) a duplex
+30 cents in respect of each square foot of
+the proposed development
+
+(c) an apartment
+40 cents in respect of each square foot of
+the proposed development
+
+
 
 3.
 Carrying out of commercial
@@ -1576,7 +1626,7 @@ or
 agricultural
 development)
 
-A fee calculated at the rate of 20 cents in
+A fee calculated at the rate of 50 cents in
 respect of each square foot of the
 proposed development
 4.
@@ -1585,7 +1635,7 @@ out
 of
 hotel
 development
-A fee calculated at the rate of 15 cents in
+A fee calculated at the rate of 40 cents in
 respect of each square foot of the
 proposed development
 
@@ -1595,79 +1645,105 @@ out
 of
 petrol
 station development
-A fee calculated at the rate of $1 in
+A fee calculated at the rate of $1.50 in
 respect of each square foot of the
 proposed development
 
 6.
 Carrying out of agricultural
 development
-A fee calculated at the rate of 2 cents in
+A fee calculated at the rate of 10 cents in
 respect of each square foot of the
 proposed development
 
 7.
 Construction of a social
 club or place of assembly
-A fee calculated at the rate of 10 cents in
+A fee calculated at the rate of 25 cents in
 respect of each square foot of the
 proposed development
 
-8.
-Construction of a church
+35
 
-Free
+Development and Planning Regulations (2010 Revision)
+8.
+Construction of a church or
+church hall
+
+A fee calculated at the rate of 25 cents in
+respect of each square foot of the
+proposed development
+
 9.
 Construction of a swimming
-pool
+pool relating to -
 
+
+(a) a house
+$100
+
+(b) a duplex or an
+apartment
+$150
+
+10.
+Erection of a sign that is -
+
+
+(a) 30 square feet or
+less
 $75
 
-
-
-34
-
-Development And Planning Regulations (2006 Revision)
-10.
-Erection of a sign
-$50
+(b) more
+than
+30
+square feet
+$500
 
 
 
 11.
-Construction   of   a    fence:
-    residential
-    other
-
+(a) Construction of a
+fence that is 4
+feet high or less,
+relating
+to
+a
+detached house
 $100
+
+
+(b) Construction of a
+fence that is more
+than 4 feet high,
+relating
+to
+a
+detached house
 $250
 
-
-
+(c) Construction of a
+fence
+of
+any
+height, relating to
+any use of land
+other than use as
+a detached house
+$400
 12.
 Modification
 of
 the
 shoreline or the construction
 of dock
+$500
 
 
-$250
 
 
 
 13.
-The
-carrying
-out
-of
-dredging
-
-$750
-
-
-
-14.
 Rezoning of land (if not
 included
 as
@@ -1677,71 +1753,179 @@ a
 development plan review)
 
 
-$1,000
 
 
+(a) for
+residential
+purposes
+$2,000
 
-15.
+(b) for any purpose
+other
+than
+a
+residential
+$5,000
+36
+
+Development and Planning Regulations (2010 Revision)
+purpose
+14.
 Carrying
 out
 of
 an
-excavation or dredging
-An
-application
-fee
-of
-$1,000
-for
-excavation or dredging in Grand Cayman
+excavation
+(a) in Grand Cayman -
 
-An application fee of $100 for excavation
-or dredging in Cayman Brac or Little
-Cayman
+(i) in respect of an
+excavation
+where
+the fill is to be
+removed from the
+site, an application
+fee of $10,000; and
 
-
-
-If planning permission is granted -
-(a) a fee calculated at the rate
-of 15 cents in respect of
-each cubic yard to be
-excavated or dredged; or
-(b) $1,500
-plus
-a
-fee
-calculated at the rate of
-10 cents in respect of
-each cubic yard to be
-excavated or dredged,
-whichever amount is the lesser
+(ii) in any case where
+the fill is to remain
+on
+site,
+an
+application fee of
+$2,000;
 
 
+(b) in Cayman Brac or Little
+Cayman -
 
-16.
+(i) in respect of an
+excavation
+where
+the fill is to be
+removed from the
+site, an application
+fee of $5,000; and
+
+(ii) in any case where
+the fill is to remain
+on
+site,
+an
+application fee of
+$1,000; and
+
+
+(c) if planning permission is
+granted, a fee calculated
+at the rate of 25 cents in
+respect of each cubic yard
+to be excavated
+
+
+
+15.
 Permission for a change of
 use of land (car parks, etc.)
 The fee that would have been payable
-under this Schedule if the applications
+under this Schedule if the application
 were an application for development for
 the proposed new use
 
 
 
-35
+16.
+Clearing
+of
+land
+by
+mechanical means
 
-Development And Planning Regulations (2006 Revision)
-Part II-Application for Outline Planning Permission
+$100 per acre or part thereof
+17.
+Erection
+of
+a
+telecommunication tower or
+similar structure
+$1,000
+
+37
+
+Development and Planning Regulations (2010 Revision)
+18.
+Construction of a tennis
+court
+
+$200
+19.
+Construction
+of
+a
+golf
+course
+
+$2,500
+20.
+Modifications to planning
+permission
+A fee calculated at the rate of -
+(a) $100
+in
+respect
+of
+each
+amendment or deletion of a
+condition
+of
+planning
+permission;
+(b) $25
+in
+respect
+of
+each
+amendment of a house plan; and
+(c) $100 in respect of any other
+proposed modification
+
+21.
+Construction
+of
+a
+fuel
+liquefied
+petroleum
+gas
+storage tank or generator -
+
+
+(a) relating
+to
+a
+house or duplex
+$100
+
+(b) for any use other
+than in relation to
+a house or duplex
+$250
+
+
+Part II - Application for Outline Planning Permission
 The application fee for outline planning permission for development is fifty per
 cent of the fee that would be payable under Part I in respect of an application for
 planning permission for the development.
-Part III -Application for Planning Permission for Development Made After
-the Development Has Been Started or Has Been Completed
+Part III - Application for Planning Permission for
+Development Made After the Development Has Been Started
+or Has Been Completed
 The application fee for planning permission for development made after the
-development has been started or has been completed is double the fee that would
-be payable under Part I in respect of an application for planning permission for
-the development.
-Part IV – Application for Planning Permission for Development following a
+development has been started or has been completed is ten times the fee that
+would be payable under Part I in respect of an application for planning
+permission for the development.
+38
+
+Development and Planning Regulations (2010 Revision)
+Part IV - Application for Planning Permission for Development following a
 National Disaster
 1.
 The application fee for planning permission for temporary development is
@@ -1750,202 +1934,460 @@ application for planning permission for the development.
 2.
 No application fee is payable for planning permission for the restoration or
 the re-building of a building following a national disaster.
+Part V - Administrative Filing Fee
+Where an application is withdrawn prior to a decision being made by the
+Authority in respect of the application, an administrative filing fee is payable at
+the rate of -
+(a) fifty per cent of the fee that would be payable under Part I in
+respect of the application; or
+(b) $50,
+whichever is greater.
 SECOND SCHEDULE
-*1. For the purposes of the Law-
-*See note on p. 40.
+1.
+For the purposes of the Law -
 “Area A” means the following registration sections, blocks and parcels-
 Registration Section
 Block
 (a) West Bay
-Block 5C, (parcels with water frontage only, but
+Block 5C (parcels with water frontage only, but
 including any parcel subsequently derived from another
 parcel with water frontage existing at the 8th December,
-1997), SD, I0A, 10E, 11B, 11C, 11D, 12C, 12D, 12E,
+1997), 5D, 10A, 10E, 11B, 11C, 11D, 12C, 12D, 12E,
 17A.
 (b) George Town
-13B, 13C, 13E, 13EH (parcels with road frontage on
-West Bay Road, Eastern Avenue and North Church
-Street), 13D (parcels with road frontage on Eastern
-Avenue), 14BG, 14BH, 14BJ, 14C, OPY, 18A.
-(c) North Side and
-33C, 33CJ, 33D, 33E, 33M, 39E, 57A, 61A, 65A, 69A,
-36
+13B,  13C,  13E,  13EH  (parcels with road frontage on
+West  Bay  Road,  Eastern  Avenue  and  North  Church
+Street),
+13D  (parcels  with  road  frontage  on  Eastern
+Avenue), 14BG, 14BH, 14BJ, 14C, 14D (parcels with
+road frontage on Elgin Avenue, Huldah Avenue and
+Thomas Russell Avenue), OPY, 18A, 19A, 19E, 20B,
+20C (parcels  north  of  Owen  Roberts  International
+Airport).
+39
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
+(c) Bodden Town
+28C, 28D (those parcels zoned Neighbourhood
+Commercial)
+(d) North Side and
 East End
+33C, 33CJ, 33D, 33E, 33M, 39E, 57A, 61A, 65A, 69A,
 73A.
 “Area B” means all other registration sections, blocks and parcels in Grand
 Cayman and Little Cayman not included in Area A.
 2.
 The following building permit fees are payable in Area A:
 
+Description
 Fee
-For a house less than 1,200 square feet
-Nil
-For an apartment less than 600 square feet
-Nil
-For an apartment 600 square feet but not exceeding
-800 square feet
-25 cents per square foot
 
-For an apartment over 800 square feet
-75 cents per square foot
-For a house 1,200 square feet but not exceeding
-1,500 square feet
-5 cents per square foot
-For a house over 1,500 square feet but not exceeding
-2,000 square feet
-8 cents per square foot
-For a house over 2,000 square feet but not exceeding
-2,500 square feet
-10 cents per square foot
-For a house over 2,500 square feet but not exceeding
-4,000 square feet
-25 cents per square foot
-For a house over 4,000 square feet
-75 cents per square foot
-For an addition to a house over 2,500 square feet
-50 cents per square foot
-For a duplex
-50 cents per square foot
-For a condominium
-75 cents per square foot
-For a restaurant or bar
+
+For an apartment
+$2.50 per square foot
+For a house not exceeding 1,200 square feet
+$100
+For a house exceeding 1,200 square feet but not
+exceeding 1,500 square feet
+$0.50 per square foot
+For a house exceeding 1,500 square feet but not
+exceeding 2,000 square feet
+$0.75 per square foot
+For a house exceeding 2,000 square feet but not
+exceeding 2,500 square feet
 $1 per square foot
-For an office, shop or other commercial building
-75 cents per square foot
-For a hotel
-$1 per square foot
-For a gas station
+For a house exceeding 2,500 square feet but not
+exceeding 4,000 square feet
+$l.50 per square foot
+For a house exceeding 4,000 square feet
 $2 per square foot
-For a residential swimming pool
-$200 flat fee
-For a commercial swimming pool
-$600 flat fee
-For an illuminated sign
-$10 per square foot
+For an addition to a house exceeding 2,500 square
+feet
+$l.50 per square foot
+For a duplex
+$2 per square foot
+For a restaurant or bar
+$3.50 per square foot
+For an office, shop or other commercial building
+$3 per square foot
+For a hotel
+$3 per square foot
+For a gas station
+$5 per square foot
+For a swimming pool related to -
+(a) any
+single
+family
+residential
+development
+
+$500
+(b) any development other than a single
+family residential development
+$2,000
+For an illuminated sign -
+
+(a) 30 square feet or less
+$100
+(b) more than 30 square feet
+$200
 For an industrial building
-50 cents per square foot
+$l.50 per square foot
+Renovations to any development other than a house
+Fifty per cent of the fee
+that is payable for new
+40
 
+Development and Planning Regulations (2010 Revision)
+construction
+of
+the
+development
+for
+the
+area being renovated
+For an addition to any building, in any case where
+the addition does not change the classification of the
+building
+The fee rate for new
+construction applied to
+the square footage of
+the addition
+For each subsequent review of an application after
+the first two reviews, for each discipline in the
+building trade, in respect of an application relating
+to -
 
+(a) a house or duplex under 4,000 square feet
+$125 per review
+(b) any development (other than a house or
+duplex under 4,000 square feet)
+$250 per review
+For each inspection after the first re- inspection of
+failed workmanship
+$100
+Administrative filing fee
+Where an application is
+withdrawn prior to the
+issuance of a building
+permit,
+an
+administrative filing fee
+is payable at the rate
+of -
+
+(a) fifty per cent
+of
+the
+fee
+payable
+under Part I
+in respect of
+the
+application;
+or
+
+(b) $50,
+
+whichever is greater.
+For a modification to an existing electrical service or
+the installation of a stand-alone permanent electrical
+service related to -
+
+(a) a house or duplex
+$200
+(b) any development other than a house
+or duplex
+$400
+For an electrical reconnection (not related to a
+natural disaster) in respect of -
+
+(a) a house or duplex
+$50 per meter
+(b) any other type of development
+$100 per meter
+41
+
+Development and Planning Regulations (2010 Revision)
+For modifications to approved plans in respect of
+each amendment submission relating to -
+
+(a) a house or duplex
+$25
+(b) any other type of development
+$100
+For an Elevator Certification Permit
+$400 per elevator unit
+For an Elevator Certification Renewal
+$200 per elevator unit
+For alterations to an existing elevator
+$150 per elevator unit
+An administrative filing fee in respect of a request
+for the issuance of a Foundation Permit or for special
+permission to occupy
+
+$100
 3.
 The following building permit fees are payable in Area B:
+Development
 Fee
-For a house less than 1,200 square feet
-Nil
-For an apartment less than 600 square feet
-Nil
-For an apartment 600 square feet but not exceeding
-800 square feet
-13 cents per square foot
-For an apartment over 800 square feet
-38 cents per square foot
-For a house 1,200 square feet but not exceeding
-3 cents per square foot
-37
-
-Development And Planning Regulations (2006 Revision)
-1,500 square feet
-For a house over 1,500 square feet but not exceeding
-2,000 square feet
-4 cents per square foot
-For a house over 2,000 square feet but not exceeding
-2,500 square feet
-5 cents per square foot
-For a house over 2,500 square feet but not exceeding
-4,000 square feet
-13 cents per square foot
-For a house over 4,000 square feet
-38 cents per square foot
-For an addition to a house over 2,500 square feet
-25 cents per square foot
-For a duplex
-25 cents per square foot
-For a condominium
-38 cents per square foot
-For a restaurant or bar
-50 cents per square foot
-For an office, shop or other commercial building
-38 cents per square foot
-For a hotel
-50 cents per square foot
-For a gas station
+For an apartment
+$1.75 per square foot
+For a house not exceeding 1,200 square feet
+$50
+For a house exceeding 1,200 square feet but not
+exceeding 1,500 square feet
+$0.25 per square foot
+For a house exceeding 1,500 square feet but not
+exceeding 2,000 square feet
+$0.40 per square foot
+For a house exceeding 2,000 square feet but not
+exceeding 2,500 square feet
+$0.50 per square foot
+For a house exceeding 2,500 square feet but not
+exceeding 4,000 square feet
+$0.75 per square foot
+For a house exceeding 4,000 square feet
 $1 per square foot
-For a residential swimming pool
-$100 flat fee
-For a commercial swimming pool
-$300 flat fee
-For an illuminated sign
-$5 per square foot
+For an addition to a house exceeding 2,500 square
+feet
+$1 per square foot
+For a duplex
+$1 per square foot
+For a restaurant or bar
+$2 per square foot
+For an office, shop or other commercial building
+$1.50 per square foot
+For a hotel
+$l.75 per square foot
+For a gas station
+$3.50 per square foot
+For a swimming pool related to -
+(a) any
+single
+family
+residential
+development
+
+$400
+(b) any development other than a single
+family residential development
+$1,000
+For an illuminated sign -
+
+(a) 30 square feet or less
+$50
+(b) more than 30 square feet
+$100
 For an industrial building
-25 cents per square foot
+$1.25 per square foot
+Renovations to any development other than a house
+Fifty per cent of the fee
+that is payable for new
+42
+
+Development and Planning Regulations (2010 Revision)
+construction
+of
+the
+development
+for
+the
+area being renovated
+For an addition to any building, in any case where
+the addition does not change the classification of the
+building
+The fee rate for new
+construction applied to
+the square footage of
+the addition
+For each subsequent review of an application after
+the first two reviews, for each discipline in the
+building trade, in respect of an application relating
+to -
+
+(a) a house or duplex under 4,000
+square feet
+$125 per review
+(b) any development (other than a house
+or duplex under 4,000 square feet)
+$250 per review
+For each inspection after the first re- inspection of
+failed workmanship
+$100
+Administrative filing fee
+Where an application is
+withdrawn prior to the
+issuance of a building
+permit,
+an
+administrative filing fee
+is payable at the rate of-
+
+(a) fifty per cent
+of
+the
+fee
+payable
+under Part I
+in respect of
+the
+application;
+or
+
+(b) $50,
+
+whichever is greater.
+For a modification to an existing electrical service or
+the installation of a stand-alone permanent electrical
+service related to -
+
+(a) a house or duplex
+$200
+(b) any development other than a house
+or duplex
+$400
+For an electrical reconnection (not related to a
+natural disaster) in respect of -
+
+(a) a house or duplex
+$50 per meter
+(b) any other type of development
+$100 per meter
+43
+
+Development and Planning Regulations (2010 Revision)
+For modifications to approved plans in respect of
+each amendment submission relating to -
+
+(a) a house or duplex
+$25
+(b) any other type of development
+$100
+For an Elevator Certification Permit
+$400 per elevator unit
+For an Elevator Certification Renewal
+$200 per elevator unit
+For alterations to an existing elevator
+$150 per elevator unit
+An administrative filing fee in respect of a request
+for the issuance of a Foundation Permit or for special
+permission to occupy
+$100
 
 4.
 The building permit fee payable for temporary development is fifty per cent
 of the fee that would be payable under paragraph 2 or 3, as the case may be.
-38
+44
 
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
+
+
+
+
 
 
 THIRD SCHEDULE
 
 
-39
+45
 
-Development And Planning Regulations (2006 Revision)
-Development And Planning Regulations (2006 Revision)
-40
-
-40
-
-Development And Planning Regulations (2006 Revision)
+Development and Planning Regulations (2010 Revision)
 
 
 
+
+46
+
+Development and Planning Regulations (2010 Revision)
+47
+FIFTH SCHEDULE
+regulation 37(2)
+MISCELLANEOUS FEES
+
+Item or Service Provided
+Fee
+Photocopy of the Minutes of the Central Planning Authority or
+the Development Control Board
+$0.50 per
+page
+Development plan -
+
+
+Planning statement, together with 11” x 17” map
+$25
+
+Map (24” x 36”) accompanying a development plan
+$50
+
+Map (36” x 60”) accompanying a development plan
+$100
+Land Development Guide (containing the procedures and
+guidelines of the Central Planning Authority or the
+Development Control Board)
+
+
+colour edition
+$50
+
+black and white edition
+$35
+Electronic transaction -
+
+
+Customised maps
+$100 per hour
+
+Customised
+reports,
+statistics
+and
+analyses,
+and
+
+customised information on land use and other matters
+$100 per hour
+List of applicants that have received planning permission
+$50
+Catalogue containing reports, statistics, analyses, information
+on land use, information on available maps, and other material
+$50
+Photocopies of application forms, letters and other documents
+$1 per copy
+Letter or other document specifying whether or not there is
+compliance with the Development and Planning Law (2008
+Revision) and any regulations made thereunder (“Due
+Diligence Letter”)
+$100 per
+parcel of land
+Letter or other document certifying or describing a zone
+designated as such on the zoning map of Grand Cayman
+$25
+Retrieving a departmental file for the purpose of locating plans
+and answering questions from a member of the public
+$25 per file
+Duplicate building permit
+$25 per
+duplicate
+Letter or other document certifying whether or not planning
+$25 per letter
+
+Development and Planning Regulations (2010 Revision)
+48
+permission is required for the carrying on of a trade or business
+under the Trade and Business Licensing Law (2007 Revision)
+or document
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 30th day of May, 2006
+Cabinet this 12th day of October, 2010.
 
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
 
 
 
-Note (1) By virtue of section 1 (3) of the Development and Planning (Amendment)
-(Temporary Provisions) Law, 2004 (Law 8 of 2004) the provisions of the Second
-Schedule of this Revision were deemed to have come into operation on the 22nd
-January, 2004 and shall cease to have effect on such date as may be appointed by
-Order of the Governor in Cabinet and published in the Gazette.
-
-(2) By virtue of section 1(5) of the said Law, once such provisions cease to
-have effect the provisions of the Second Schedule as contained in the 2003
-Revision shall again operate.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-41
-
-Development And Planning Regulations (2006 Revision)
-42
-
-Development And Planning Regulations (2006 Revision)
-43
-
-Development And Planning Regulations (2006 Revision)
 
 
 
@@ -1972,21 +2414,4 @@ Development And Planning Regulations (2006 Revision)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(Price $ 8.80)
-44
+(Price $ 9.60)
