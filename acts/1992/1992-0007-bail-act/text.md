@@ -1,21 +1,19 @@
-Bail Law (2007 Revision)
+Bail Law (2010 Revision)
 
 
 
 
 
 BAIL LAW
-(2007 Revision)
+(2010 Revision)
 
 
 
 
 
-
-Law 7 of 1992 consolidated with Laws 18 of 2005 and 27 of 2006.
+Law 7 of 1992 consolidated with Laws 18 of 2005, 27 of 2006 and 10 of 2010.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
 
 
 
@@ -24,25 +22,25 @@ Revised under the authority of the Law Revision Law (1999 Revision).
 Originally enacted -
 Law 7 of 1992-13th July, 1992
 Law 18 of 2005-14th October, 2005
-Law 27 of 2006-14th September, 2006.
+Law 27 of 2006-14th September, 2006
+Law 10 of 2010-1st March, 2010.
 
 
 
 
 
+Consolidated and revised this 12th day of October, 2010.
 
-Consolidated and revised this 19th day of June, 2007.
-
-Note (not forming part of the Law):  This revision replaces the 2006 Revision
+Note (not forming part of the Law):  This revision replaces the 2007 Revision
 which should now be discarded.
 
-Bail Law (2007 Revision)
+Bail Law (2010 Revision)
 
 2
 
-Bail Law (2007 Revision)
+Bail Law (2010 Revision)
 BAIL LAW
-(2007 Revision)
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -79,15 +77,15 @@ PART IV - Rules of Court
 20. Rules of court
 3
 
-Bail Law (2007 Revision)
+Bail Law (2010 Revision)
 4
 
-Bail Law (2007 Revision)
+Bail Law (2010 Revision)
 BAIL LAW
-(2007 Revision)
+(2010 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Bail Law (2007 Revision).
+This Law may be cited as the Bail Law (2010 Revision).
 Short title
 2.
 In this Law -
@@ -99,7 +97,14 @@ to a person who is accused or convicted of the offence; or
 (b) bail grantable in connection with an offence to a person who is
 under arrest for the offence or whose arrest for the offence a
 warrant (endorsed for bail) is being issued;
-“court” includes a judge, a magistrate and a justice of the peace; and
+“court” includes a judge, a magistrate and a justice of the peace;
+“ electronic monitoring” means surveillance utilizing an electronic device
+attached to a person, usually by means of an ankle bracelet, allowing the person’s
+location to be monitored and his position and the electronic device’s current
+status to be reported back to a central location;
+“police officer” means a police officer within the meaning of the Police Law
+(2006 Revision) being of the rank of sergeant and above; and
+2006 Revision
 “surrender to custody”, in relation to a person released on bail, means
 surrendering to custody in accordance with the requirements of the grant of bail.
 PART II - Grant of Bail in Criminal Proceedings
@@ -118,6 +123,9 @@ provided on his behalf, before release on bail, recognisance or security for his
 surrender to custody.
 Recognisance or
 security may be required
+5
+
+Bail Law (2010 Revision)
 5.
 (1) A court or police officer may require a person before release on bail in
 criminal proceedings to provide a surety or sureties to secure his surrender to
@@ -128,9 +136,6 @@ be required
 (2) A court or police officer when considering a person’s suitability to be
 a surety may have regard, among other matters, to his -
 (a) financial resources;
-5
-
-Bail Law (2007 Revision)
 (b) character and any previous convictions; and
 (c) proximity (of kinship, place of residence or otherwise) to the
 person for whom he is to be surety.
@@ -144,9 +149,9 @@ grant of bail.
 (a) surrenders to custody;
 (b) does not interfere with witnesses or otherwise obstruct the course
 of justice, whether in relation to himself or another person; or
-(c) in the case of a person referred to in section 17(b), makes himself
-available to enable inquiries or a report to be made to assist the
-court to deal with him for the offence.
+(c) in the case of a person referred to in section 17(1)(b), makes
+himself available to enable inquiries or a report to be made to
+assist the court to deal with him for the offence.
 7.
 (1) A court or police officer shall not grant a person bail in criminal
 proceedings subject to conditions except such conditions as appear to the court or
@@ -156,18 +161,23 @@ Conditions of bail
 (b) does not commit any offence while on bail;
 (c) does not interfere with witnesses or otherwise obstruct the course
 of justice, whether in relation to himself or another person; or
-(d) in the case of a person referred to in section 17(b), makes himself
-available to enable inquiries or a report to be made to assist the
-court to deal with him for the offence.
+(d) in the case of a person referred to in section 17(1)(b), makes
+himself available to enable inquiries or a report to be made to
+assist the court to deal with him for the offence.
 
-(2) Where a court imposes a curfew as a condition, the court, in addition,
-may include requirements for securing the electronic monitoring of the person’s
-whereabouts during the curfew periods specified in the condition.
+(2) Where a court or police officer imposes a curfew as a condition, the
+court or police officer, in addition, may include requirements for securing the
+electronic monitoring of the person’s whereabouts during the curfew periods
+specified in the condition.
 
-(3) A court may not impose a curfew condition which includes the
-requirements specified in subsection (2) unless the court -
+(3) A court or police officer may not impose a curfew condition which
+includes the requirements specified in subsection (2) unless the court or police
+officer -
 (a) has been notified by the Ministry or Portfolio responsible for
 electronic monitoring arrangements that such arrangements are
+6
+
+Bail Law (2010 Revision)
 available in the area in which the place or places proposed to be
 specified in the condition is situated; and
 (b) is satisfied that the necessary provision can be made under those
@@ -177,13 +187,10 @@ arrangements.
 responsible for such arrangements may include entering into contracts with other
 persons for the electronic monitoring by them of the whereabouts of persons on
 bail.
-6
 
-Bail Law (2007 Revision)
-
-(5) Whoever damages, destroys or tampers with any device used for or to
-facilitate his or any other person’s electronic monitoring is guilty of an offence
-and liable on summary conviction to a fine of five hundred dollars and to
+(5) A person who damages, destroys or tampers with any device used for
+or to facilitate his or any other person’s electronic monitoring is guilty of an
+offence and liable on summary conviction to a fine of five hundred dollars and to
 imprisonment for one year.
 
 (6) Any document or information in relation to a person provided under
@@ -217,6 +224,9 @@ inform the person of any other right the person may have to apply for bail in
 those proceedings.
 Person to be advised of
 any other right to bail
+7
+
+Bail Law (2010 Revision)
 10. (1) A court may order the forfeiture of the whole or any part of any
 recognisance or security given by or on behalf of a person under section 4 or 5 if
 it is satisfied that the person failed to surrender to custody unless it appears to the
@@ -229,9 +239,6 @@ made unless previously revoked.
 
 (3) A court that has made an order under subsection (1) may revoke the
 order if, on application by or on behalf of the person who gave the recognisance
-7
-
-Bail Law (2007 Revision)
 or surety, it is satisfied that a reasonable excuse did exist for the person to fail to
 surrender to custody.
 
@@ -243,8 +250,8 @@ notice of his intention to make the application.
 (5) An order under subsection (1) shall specify the way in which the
 forfeiture is to be enforced.
 11. (1) A person who has been released on bail in criminal proceedings shall
-not fail without reasonable cause to surrender to custody, and whoever fails so to
-do is guilty of an offence and liable on conviction to a fine of five thousand
+not fail without reasonable cause to surrender to custody, and a person who fails
+so to do is guilty of an offence and liable on conviction to a fine of five thousand
 dollars and to imprisonment for twelve months.
 Offence of not
 surrendering to custody
@@ -254,8 +261,8 @@ surrendering to custody
 (b) having a reasonable cause for doing so has failed to surrender to
 custody,
 shall surrender to custody at the appointed place as soon after the appointed time
-as is reasonably practicable, and whoever fails so to do is guilty of an offence and
-liable on conviction to a fine of five thousand dollars and to imprisonment for
+as is reasonably practicable, and person who fails so to do is guilty of an offence
+and liable on conviction to a fine of five thousand dollars and to imprisonment for
 twelve months.
 
 (3) In subsections (1) and (2) it is for the accused to prove that he had
@@ -264,6 +271,9 @@ reasonable cause for failing to surrender to custody.
 (4) A failure by a court or police officer to give a copy of a record to a
 person when requested to do so in accordance with section 8(4) does not
 constitute a reasonable cause for that person’s failure to surrender to custody.
+8
+
+Bail Law (2010 Revision)
 
 (5) In proceedings for an offence under subsection (1) or (2), a document
 that -
@@ -279,9 +289,6 @@ specified in the record to surrender to custody; and
 
 (i) in the case of bail granted by a police officer, by that police
 officer; or
-8
-
-Bail Law (2007 Revision)
 
 (ii) in the case of bail granted by a court, by the Clerk of the
 Grand Court,
@@ -317,6 +324,9 @@ the officer that granted him bail, as the case may be.
 (3) A court or police officer before whom a person is brought under
 subsection (2) shall remand the person in custody if the court or officer is of the
 opinion that the person -
+9
+
+Bail Law (2010 Revision)
 (a) is not likely to surrender to custody; or
 (b) is likely to break or has broken a condition of his bail,
 but if not of that opinion shall release him on bail subject to the same conditions,
@@ -327,9 +337,6 @@ indemnify surety, etc.
 (a) agree to indemnify a person from any liability he may incur as
 surety to secure the surrender to custody of a person granted bail
 in criminal proceedings; or
-9
-
-Bail Law (2007 Revision)
 (b) agree to act as a surety to secure the surrender to custody of a
 person granted bail in criminal proceedings on condition that he
 is indemnified from any liability he may thereby occur,
@@ -343,7 +350,7 @@ indemnified becomes a surety; or
 worth.
 
 (3) Proceedings for an offence under subsection (1) may only be instituted
-by or with the consent of the Attorney-General.
+by or with the consent of the Attorney General.
 15. (1) If a court has refused to grant a person bail in criminal proceedings it
 shall consider at each subsequent hearing while the person is eligible for bail in
 those proceedings whether the person ought to be granted bail.
@@ -365,14 +372,13 @@ criminal proceedings after it has granted such bail; or
 in criminal proceedings,
 on the application of the person to whom bail was granted, the prosecutor or a
 police officer.
+10
+
+Bail Law (2010 Revision)
 
 (2) Section 8 applies in respect of any decision made by a court, other than
 the Grand Court, under subsection (1).
-
 PART III - Right of Accused Persons and Others to Bail
-10
-
-Bail Law (2007 Revision)
 17. (1) Subject to subsection (2), a person is entitled to bail under this Part if
 he has been -
 Persons entitled to bail
@@ -380,10 +386,10 @@ Persons entitled to bail
 (b) convicted of an offence and the case has been adjourned by the
 court to enable inquiries or a report to be made to assist the court
 to deal with him for the offence; or
-(c) convicted of an offence under the Misuse of Drugs Law (2000
+(c) convicted of an offence under the Misuse of Drugs Law (2010
 Revision) and is appearing or has been brought before a court
-under section 54 or 57 of that law.
-2000 Revision
+under section 54 or 57 of that Law.
+2010 Revision
 
 (2) A person accused or convicted of any of the following offences is not
 entitled to bail -
@@ -406,30 +412,31 @@ kidnapping;
 wrongful confinement;
 (m) bomb hoax;
 (n) aiding a prisoner to escape;
-2006 Revision
-(o) any offence against the Firearms Law (2006 Revision) punishable
+2008 Revision
+(o) any offence against the Firearms Law (2008 Revision) punishable
 by imprisonment for four years or more;
-(p) any offence against the Misuse of Drugs Law (2000 Revision)
+(p) any offence against the Misuse of Drugs Law (2010 Revision)
 (other than the offence of consuming), punishable by
 imprisonment for four years or more;
-2000 Revision
-Law 14 of 2003
-(q) any offence against the Terrorism Law, 2003 punishable by
-imprisonment for four years or more;
+2010 Revision
+(q) any offence against the Terrorism Law (2009 Revision)
+punishable by imprisonment for four years or more;
+2009 Revision
 (r)
 conspiracy to commit any of the offences listed in paragraphs (a)
 to (q); and
 (s)
 any attempt to commit any of the offences listed in paragraphs (a)
 to (q).
+11
+
+Bail Law (2010 Revision)
+12
 18. A court or police officer shall grant bail to a person who is entitled to bail
 under this Part unless -
 General right to bail
 (a) the court or police officer is satisfied the person, if released on
 bail, would -
-11
-
-Bail Law (2007 Revision)
 
 (i) fail to surrender to custody;
 
@@ -439,9 +446,10 @@ Bail Law (2007 Revision)
 justice, whether in relation to himself or another person;
 (b) the court or police officer is satisfied the person should remain in
 custody for his protection or welfare; or
-(c) in the case of a person referred to in section 17(b), it appears to
-the court that it would be impracticable to complete the inquiries
-or make the report without keeping the person in custody.
+(c) in the case of a person referred to in section 17(1)(b), it appears
+to the court that it would be impracticable to complete the
+inquiries or make the report without keeping the person in
+custody.
 19. A court or police officer, in order to come to a conclusion for the purpose of
 section 18, may take into consideration (amongst other things) -
 Matters that may be
@@ -453,22 +461,19 @@ defendant or offender;
 (c) the defendant’s or offender’s record as respect the fulfilment of
 his obligations under previous grants of bail (whether granted
 under this Law or otherwise); and
-(d) in the case of a person referred to in section 17(a), the strength of
-the evidence of the defendant having committed the offence.
+(d) in the case of a person referred to in section 17(1)(a), the strength
+of the evidence of the defendant having committed the offence.
 PART IV - Rules of Court
 20. (1) A rule making authority in respect of a court may make such rules of
 court in respect of that court as it considers necessary or convenient for the
 purposes of this Law.
 Rules of court
+
 (2) Subsection (1) is without prejudice to any other power to make rules
 the rule making authority has.
 
-
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
-
-
-Carmena Watler
+Cabinet this 12th day of October, 2010.
+Kim Bullings
 Clerk of Cabinet
 (Price $ 2.40)
-12
