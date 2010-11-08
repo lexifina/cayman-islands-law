@@ -1,15 +1,15 @@
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 MONETARY AUTHORITY LAW
-(2008 Revision)
-
+(2010 Revision)
 Law 16 of 1996 consolidated with Laws 14 of 1997, 7 of 1998, 6 of 2000, 12 of
-2000, 22 of 2001, 34 of 2002, 35 of 2003 and 20 of 2007.
+2000, 22 of 2001, 34 of 2002, 35 of 2003, 20 of 2007 and 32 of 2009.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted-
-Law 16 of 1996-20th September, 1996
+Law 16 of 1996-
+20th September, 1996
 Law 14 of 1997-10th June, 1997
 Law 7 of 1998-16th March, 1998
 Law 6 of 2000-14th July, 2000
@@ -17,22 +17,23 @@ Law 12 of 2000-18th September, 2000
 Law 22 of 2001-26th July, 2001
 Law 34 of 2002-19th December, 2002
 Law 35 of 2003-16th December, 2003
-Law 20 of 2007-10th December, 2007.
+Law 20 of 2007-10th December, 2007
+Law 32 of 2009-2nd December, 2009.
 
 
 
-Consolidated and revised this 13th day of May, 2008.
+Consolidated and revised this 19th day of October, 2010.
 
 
-Note (not forming part of the Law): This revision replaces the 2004 Revision
+Note (not forming part of the Law): This revision replaces the 2008 Revision
 which should now be discarded.
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 2
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 MONETARY AUTHORITY LAW
-(2008 Revision)
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -77,7 +78,8 @@ PART III - Currency
 29. Calling-in of currency
 3
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+4
 30. Mutilated, etc., currency
 31. Defacing, etc., of notes or coins
 PART IV - Currency Reserve
@@ -91,7 +93,7 @@ PART V - Operations
 PART VI - Accounts and Statements
 38. Funds and resources of the Authority
 39. Financial year
-40. Application of the Public Management and Finance Law (2005 Revision)
+40. Application of the Public Management and Finance Law
 41. Independent review of Authority’s performance
 42. Surplus
 PART VII - General
@@ -115,17 +117,16 @@ Third Schedule: Private Sector Associations
 
 
 
-4
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 MONETARY AUTHORITY LAW
-(2008 Revision)
+(2010 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Monetary Authority Law (2008 Revision).
+This Law may be cited as the Monetary Authority Law (2010 Revision).
 Short title
 2.
-In this Law-
+In this Law -
 Definitions
 “advisory functions” means the functions of the Authority specified in section
 6(1) (d);
@@ -135,19 +136,19 @@ Definitions
 Islands or elsewhere;
 “board” means the board of directors established under section 11;
 “building society” means a society incorporated under the Building Societies Law
-(2001 Revision);
-2001 Revision
+(2010 Revision);
+2010 Revision
 “civil and administrative investigations and proceedings” mean proceedings in
 any court of law in the jurisdiction of an overseas regulatory authority and
 investigations undertaken by the overseas regulatory authority preliminary to
 bringing such proceedings;
 “Class “A” bank” means a bank which is the holder of a licence under section
-6(5)(a) of the Banks and Trust Companies Law (2007 Revision);
-2007 Revision
+6(5)(a) of the Banks and Trust Companies Law (2009 Revision);
+2009 Revision
 co-operative functions” means the functions of the Authority specified in section
 6(1)(c);
 “credit union” means a cooperative society registered under the Cooperative
-Societies Law (2001 Revision) and having as its objects-
+Societies Law (2001 Revision) and having as its objects -
 2001 Revision
 (a) the promotion of thrift among the members of the society by the
 accumulation of their savings;
@@ -160,11 +161,11 @@ money and in the management of their financial affairs;
 
 5
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 “currency notes” and “coins” mean, respectively, the currency notes and coins
 issued under this Law;
 “Currency Reserve” means the reserve established under section 32;
-“demand liabilities” means the total value of-
+“demand liabilities” means the total value of -
 (a) amounts standing to the credit of any accounts opened for any
 local banks or for the Government of the Islands; and
 (b)  (i) currency notes in circulation; and
@@ -194,16 +195,17 @@ under section 13;
 “monetary functions” means the functions of the Authority specified in section
 6(1)(a);
 “money laundering” has the meaning given by section 37(7) of the Proceeds of
-Criminal Conduct Law (2007 Revision);
-2007 Revision
+Crime Law (2008 Revision);
+
+2008 Revision
 “money laundering regulations” means regulations made under section 21 of the
-Proceeds of Criminal Conduct Law (2007 Revision);
+Proceeds of Criminal Conduct Law (2008 Revision);
 6
 
-Monetary Authority Law (2008 Revision)
-“money services business” means-
+Monetary Authority Law (2010 Revision)
+“money services business” means -
 (a) the business of providing (as a principal business) any or all of
-the following services-
+the following services -
 
 (i) money transmission;
 
@@ -221,7 +223,7 @@ business mentioned in paragraph (a),
 and any question as to whether the provision of a service is the principal business
 of any person shall be determined by the Authority;
 “overseas regulatory authority” means an authority which, in a country or
-territory outside the Islands, exercises functions corresponding to-
+territory outside the Islands, exercises functions corresponding to -
 (a) any of the regulatory functions of the Authority; or
 (b) any additional functions as may be specified in regulations
 including the conduct of civil and administrative investigations
@@ -235,29 +237,32 @@ Constitution;
 to the functions of the Authority, specified in section 6(1)(b);
 “regulatory handbook” means the handbook issued by the board under section 48;
 “regulatory laws” means any one or more of the -
-(a) Banks and Trust Companies Law (2007 Revision);
-2007 Revision
-(b) Building Societies Law (2001 Revision);
-2001 Revision
+
+(a) Banks and Trust Companies Law (2009 Revision);
+2009 Revision
+2010 Revision
+
 2003 Revision
 2001 Revision
+
 2008 Revision
-2003 Revision
-2007 Revision
+2010 Revision
+2009 Revision
+(b) Building Societies Law (2010 Revision);
 (c) Companies Management Law (2003 Revision);
 (d) Cooperative Societies Law (2001 Revision);
 (e) Insurance Law (2008 Revision);
 (f)
-Money Services Law (2003 Revision);
-(g) Mutual Funds Law (2007 Revision),
+Money Services Law (2010 Revision);
+(g) Mutual Funds Law (2009 Revision),
 and any other laws that may be prescribed by the Governor by regulations made
 under section 46; and
 7
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 “relevant financial business” has the meaning given by regulation 4 of the Money
-Laundering Regulations (2006 Revision).
-2006 Revision
+Laundering Regulations (2010 Revision).
+2010 Revision
 3.
 In determining for the purposes of this Law whether a person is a fit and
 proper person, regard shall be had to all circumstances, including that person’s -
@@ -268,11 +273,11 @@ and propriety
 (c) financial soundness.
 4.
 (1) When this Law requires private sector consultation in relation to a
-proposed measure –
+proposed measure -
 Private sector
 consultation
 (a) the Authority shall give to each private sector association a draft
-of the proposed measure, together with –
+of the proposed measure, together with -
 
 (i) an explanation of the purpose of the proposed measure;
 
@@ -298,7 +303,7 @@ associations, and shall give a written response, which shall be
 copied to all the private sector associations.
 
 (2) When this Law requires the approval of the Governor in relation to a
-proposed measure –
+proposed measure -
 (a) a copy of the representations made by the private sector
 associations (or, if not in writing, the Authority’s account of
 them); and
@@ -311,7 +316,8 @@ Governor, specify a period less than thirty days under subsection (1)(a)(v), or
 postpone private sector consultation until after the measure has been adopted.
 8
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+
 (4) The Governor may by Order amend the Third Schedule.
 PART II - Establishment, Capital and Administration of Authority
 5.
@@ -365,7 +371,7 @@ may be imposed on the Authority by any other law;
 regulatory authorities in accordance with this Law; and
 9
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (d) advisory functions, namely, to advise the Government on the
 matters set out in paragraphs (a) to (c) and, in particular, with
 regard to -
@@ -420,7 +426,7 @@ which are expected to result from the imposition of that burden or
 restriction;
 10
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (e) recognise the desirability of facilitating innovation in financial
 services business; and
 (f)
@@ -442,11 +448,16 @@ capital, as the Governor may decide, shall be subscribed and paid-up by
 Government, and shall be held on behalf of Government by the person nominated
 by Order by the Governor.
 
-(3) The paid-up portion of the authorised capital may be increased, from
-time to time, by such amount as the Governor may approve.
+(3) The paid-up portion of the authorised capital may be varied, from time
+to time, by such amount as the Governor may approve.
 
-(4) The payment of such increase in the paid-up capital referred to in
+(4) The payment of any increase in the paid-up capital referred to in
 subsection (3) may be made by way of transfers from the General Reserve.
+
+(5) Where a variation of the paid-up portion of the authorised capital is
+approved by the Governor pursuant to subsection (3), and results in the paid up
+capital being reduced, any excess capital shall be transferred by the Authority to
+the general revenue of the Islands.
 8.
 (1) There shall be a General Reserve of the Authority to which shall be
 allocated any amounts that may become available under section 10.
@@ -464,14 +475,14 @@ determined by the Authority after meeting or providing for all expenditure for t
 year and making such provisions for contingencies and the establishment of such
 additional reserves as it may consider desirable.
 Calculated profits
+11
+
+Monetary Authority Law (2010 Revision)
 10. (1) The net profits of the Authority for each financial year shall be
-calculated in accordance with section 9 and shall be distributed as follows-
+calculated in accordance with section 9 and shall be distributed as follows -
 Allocation of profits
 (a) firstly, such amount from the net profits of the Authority as the
 board may determine to be consistent with the prudent
-11
-
-Monetary Authority Law (2008 Revision)
 management of the Authority, shall be allocated to the Currency
 Reserve so that the Currency Reserve shall, subject to section
 32(7), be maintained at a level of at least one hundred per cent of
@@ -512,14 +523,14 @@ Appointment of
 directors
 
 (2) The directors so appointed -
+12
+
+Monetary Authority Law (2010 Revision)
 (a) shall not act as delegates on the board from any commercial,
 financial, agricultural, industrial or other interests with which
 they may be connected;
 (b) shall hold office for a term of three years and shall be eligible for
 re-appointment; and
-12
-
-Monetary Authority Law (2008 Revision)
 (c) may be paid by the Authority out of the funds of the Authority
 such remuneration and allowances as may be determined by the
 Governor.
@@ -532,7 +543,7 @@ otherwise vacates his office before the expiry of the term for which he has been
 appointed, another person may be appointed by the Governor for the unexpired
 period of the term of office of the director in whose place he is appointed.
 13. (1) The Governor, after consultation with the board, shall appoint a fit and
-proper person  to be the managing director.
+proper person to be the managing director.
 Appointment of
 managing director
 
@@ -562,13 +573,13 @@ Disqualification of
 directors
 
 (2) The Governor shall terminate the appointment of any director who -
+13
+
+Monetary Authority Law (2010 Revision)
 (a) resigns his office;
 (b) becomes of unsound mind or incapable of carrying out his duties;
 (c) becomes bankrupt, suspends payment to or compounds with his
 creditors;
-13
-
-Monetary Authority Law (2008 Revision)
 (d) is convicted in the Islands or in any other jurisdiction of an
 offence involving dishonesty, fraud or any indictable offence;
 (e) is guilty of serious misconduct in relation to his duties;
@@ -595,7 +606,7 @@ and decisions shall be adopted by a simple majority of the votes of the director
 present and voting except that, in the case of an equality of votes, the chairman of
 the meeting shall, in addition, have a casting vote.
 
-(3) The board may act notwithstanding that a vacancy exists among the
+(4) The board may act notwithstanding that a vacancy exists among the
 members or in the office of chairman or deputy chairman, and shall have power
 to-
 (a) act by sub-committee; and
@@ -603,24 +614,24 @@ to-
 sub-committees and to any of their own number and to the
 officers, servants and agents of the Authority,
 
-(4) The board shall have power to delegate from time to time -
+(5) The board shall have power to delegate from time to time -
 (a) any of its duties and powers (other than a duty or power expressly
 imposed or conferred on the board by this Law), to the
 Management Committee; and
 (b) any of its duties and powers (other than a licensing or supervisory
 power or duty), to a committee appointed by the board under
 section 17,
-and a decision of the Management Committee or a committee so appointed shall
-be deemed to be a decision of the board.
 14
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+and a decision of the Management Committee or a committee so appointed shall
+be deemed to be a decision of the board.
 
-(5) A delegation under paragraph (a) or (b) of subsection (4) is revocable
+(6) A delegation under paragraph (a) or (b) of subsection (4) is revocable
 at will and does not prevent the exercise by the board of any duties or powers so
 delegated.
 
-(6) For the purposes of this Law, a director shall be deemed to be present
+(7) For the purposes of this Law, a director shall be deemed to be present
 at a meeting of the board if he gains access to the meeting by conference
 telephone or by some other conference facility.
 16. (1) Without prejudice to section 17, there is established a committee to be
@@ -656,11 +667,11 @@ committee may determine.
 
 (3) The board may, by instrument in writing, delegate to a committee
 appointed by the board under subsection (1), such powers and duties (other than
-licensing or supervisory powers or duties) as the board sees fit; and the committee
-shall exercise and carry out the powers and duties so delegated by the board.
 15
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+licensing or supervisory powers or duties) as the board sees fit; and the committee
+shall exercise and carry out the powers and duties so delegated by the board.
 18. (1) If a director, a member of the Management Committee or a member of
 a committee appointed under section 17, has any pecuniary interest, direct or
 indirect, in any contract, proposed contract, licence or other matter and is present
@@ -675,8 +686,8 @@ Pecuniary interest of
 director or committee
 member.
 
-(2) Whoever fails to comply with subsection (1) is guilty of an offence and
-liable -
+(2) A person who fails to comply with subsection (1) is guilty of an
+offence and liable -
 (a) on summary conviction, to a fine of twenty thousand dollars and
 to imprisonment for two years; or
 (b) on conviction on indictment to, a fine of fifty thousand dollars
@@ -706,11 +717,11 @@ or which has a direct pecuniary interest in the licence or other
 matter under consideration;
 (b) he is a partner, or is in the employment of a person with whom
 the contract was made or is proposed to be made, or who has a
-direct pecuniary interest in the licence or other matter under
-consideration; or
 16
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+direct pecuniary interest in the licence or other matter under
+consideration; or
 (c) he or any partner of his is a professional adviser to a person who
 has a direct or indirect pecuniary interest in a contract, proposed
 contract, licence or other matter.
@@ -757,7 +768,7 @@ Power to employ staff,
 etc.
 17
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 (2) The Authority shall create and maintain or subscribe to a fund for the
 payment of pensions to employees of the Authority in accordance with a scheme,
@@ -805,7 +816,7 @@ Contracts, etc., to be
 made in currency
 18
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 24. (1) The Authority, on behalf of the Government, shall have the sole right
 of issuing legal tender notes and coins in the Islands, and no person other than the
 Authority shall, in the Islands, issue currency notes, bank notes or coins or any
@@ -818,7 +829,7 @@ issue
 issued by the Authority shall be legal tender in the Islands.
 25. (1) The Authority shall, on demand at its head office, issue and redeem
 Cayman dollars against the currency of the United States of America provided
-that-
+that -
 Obligation to deal in
 United States dollars
 (a) the Authority shall not be required to issue and redeem Cayman
@@ -838,7 +849,7 @@ United States of America with the public.
 (3) Notwithstanding subsection (2), the Authority may, at its discretion,
 deal against the currency of the United States of America with local banks at rates
 different from its published rates.
-26. The Authority shall-
+26. The Authority shall -
 Provisions relating to
 issue of currency
 (a) arrange for the printing of currency notes and the minting of coins
@@ -858,9 +869,9 @@ forms of currency
 form and design, made of such metal or metals and made or issued by such mint
 19
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 or mints as may, from time to time, be recommended by the Authority and
-approved by the Governor .
+approved by the Governor.
 28. (1) Currency notes shall continue to be legal tender, in the Islands at their
 face value for the payment of any amount.
 Legal tender
@@ -899,25 +910,25 @@ been illegally dealt with. The circumstances and conditions under which such
 value may be refunded as an act of grace shall be within the absolute discretion of
 the Authority.
 Mutilated, etc., currency
-31. Whoever, without lawful authority or excuse (the proof whereof shall be on
-the person accused), defaces, mutilates or perforates any currency note or coin
-which, under this Law, is made legal tender in the Islands is guilty of an offence
+31. A person who, without lawful authority or excuse (the proof whereof shall
+be on the person accused), defaces, mutilates or perforates any currency note or
+coin which, under this Law, is made legal tender in the Islands is guilty of an
 Defacing, etc., of notes
 or coins
 20
 
-Monetary Authority Law (2008 Revision)
-and liable on summary conviction to a fine of one thousand dollars and to
+Monetary Authority Law (2010 Revision)
+offence and liable on summary conviction to a fine of one thousand dollars and to
 imprisonment for three months.
 PART IV - Currency Reserve
 32. (1) The Authority shall, at all times, maintain a Currency Reserve which
 shall consist of external assets and local assets.
 Currency Reserve
 
-(2) The external assets referred to in subsection (1)-
+(2) The external assets referred to in subsection (1) -
 (a) shall be in value not less than an amount equivalent to ninety per
 cent of the demand liabilities of the Authority; and
-(b) shall consist of all or any of  -
+(b) shall consist of all or any of -
 
 (i) gold coin or bullion;
 
@@ -967,7 +978,7 @@ the value of external assets specified in subsection (2).
 Class “A” banks as may be approved by the board.
 21
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 (6) The total of the value of the local assets referred to in subsection (5)
 shall not, at any time, exceed ten per cent of the demand liabilities of the
@@ -1006,7 +1017,7 @@ shall conduct private sector consultation with respect to such recommendations.
    (3) In its relations with the Governor, the Authority shall direct its
 communication in writing through the Financial Secretary.
 34. (1) After private sector consultation and with the approval of the
-Governor, the Authority may-
+Governor, the Authority may -
 Relations with banks
 and other financial
 institutions
@@ -1015,7 +1026,7 @@ concerning the conduct of licensees and their officers and
 employees;
 22
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (b) issue or amend statements of guidance concerning the
 requirements of the money laundering regulations; and
 (c) issue or amend rules or statements of principle or guidance to
@@ -1034,7 +1045,7 @@ regulations or directions made or given thereunder.
 Prevention and Detection of Money Laundering in the Cayman Islands” issued on
 the 26th April, 2001, shall be deemed to have been issued under subsection (1).
 
- (5) The Authority shall, without delay, publish in the Gazette notice of-
+(5) The Authority shall, without delay, publish in the Gazette notice of -
 (a) the issue or amendment of rules or statements of principle or
 guidance under subsection (1); and
 (b) any approval of the Governor under subsection (2).
@@ -1044,17 +1055,17 @@ under subsection (1) shall not constitute an offence, or of itself give rise to 
 right of action by persons affected, or affect the validity of any transaction.
 
 (7) Rules made under subsection (1) may provide for the imposition by the
-Authority of penalties for breach of such rules, but-
-(a)  no penalty shall exceed one thousand dollars; and
-(b)  the rules shall establish the procedure and policy for  imposing
-the penalty.
+Authority of penalties for breach of such rules, but -
+(a) no penalty shall exceed one thousand dollars; and
+(b) the rules shall establish the procedure and policy for imposing the
+penalty.
 
-(8) The Authority may at all reasonable times, by notice in writing given-
+(8) The Authority may at all reasonable times, by notice in writing given -
 (a) to a person regulated under the regulatory laws;
 (b) to a connected person; or
 (c) to a person reasonably believed to have information relevant to an
 enquiry by the Authority,
-require him-
+require him -
 
 (i) to provide specified information or information of a
 specified description; or
@@ -1063,20 +1074,20 @@ specified description; or
 description,
 23
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 as it may reasonably require in connection with the exercise by the Authority of
 its regulatory functions.
 
 (9) Where, in accordance with section 50, the Authority is satisfied that
 assistance should be provided in response to a request by an overseas regulatory
-authority it may in writing direct-
+authority it may in writing direct -
 (a) a person regulated under the regulatory laws;
 (b) a connected person;
 (c) a person that is engaging in an activity that is subject to regulation
 under the regulatory laws; or
 (d) a person reasonably believed to have information relevant to
 enquiries to which the request relates,
-within a stated time, to-
+within a stated time, to -
 
 (i) provide the Authority with specified information or
 information of a specified description with respect to any
@@ -1112,14 +1123,14 @@ information or to produce a document which he would be entitled to refuse to
 disclose or to produce on the grounds of legal professional privilege in court
 24
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 proceedings except that an attorney-at-law may be required to provide the name
 and address of his client or principal.
 
 (15) Where a person claims a lien on a document, its production under this
 section is without prejudice to his lien.
 
-(16) (a) In this section-
+(16) (a) In this section -
 “document” includes information recorded in any form and,
 in relation to information recorded otherwise than in legible
 form, the power to require its production includes power to
@@ -1127,7 +1138,7 @@ require the production of a copy of it in legible and
 intelligible form.
 (b) For the purposes of this section, any information or other matter
 comes to a professional legal adviser in privileged circumstances
-if it is communicated or given to him-
+if it is communicated or given to him -
 
 (i) by, or by a representative of, a client of his in connection
 with the giving by the adviser of legal advice to the client;
@@ -1135,7 +1146,7 @@ with the giving by the adviser of legal advice to the client;
 (ii) by, or by a representative of, a person seeking legal advice
 from the adviser; or
 
-(iii) by any person-
+(iii) by any person -
 (A) in contemplation of, or in connection with, legal
 proceedings; and
 (B) for the purpose of those proceedings.
@@ -1145,7 +1156,7 @@ communicated or given with a view to furthering any criminal
 purpose.
 (d) For the purposes of subsections (8) and (9), a person is connected
 with a person regulated under the regulatory laws (“A”) if he is or
-has at any relevant time been-
+has at any relevant time been -
 
 (i) a member of A’s group;
 
@@ -1156,7 +1167,7 @@ or
 
 (iv) a member, officer, manager, employee or agent of A.
 
-(17) Whoever, without reasonable cause-
+(17) A person who, without reasonable cause -
 (a) fails to comply with a requirement of the Authority under
 subsection (8) or a direction of the Authority under subsection
 (9);
@@ -1164,7 +1175,7 @@ subsection (8) or a direction of the Authority under subsection
 destroys, mutilates, defaces, hides or removes a document; or
 25
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (c) wilfully obstructs an inquiry by the Authority, made in
 accordance with  subsection (8) or (9),
 is guilty of an offence and liable on summary conviction to a fine of ten thousand
@@ -1212,7 +1223,7 @@ being a person who, or a subject matter which, is the subject of the inquiries b
 carried out by or on behalf of an overseas regulatory authority.
 26
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 (3) No person shall be bound to comply with a requirement imposed by a
 person exercising powers by virtue of an authority granted under this section
@@ -1252,7 +1263,7 @@ without prejudice to section 37, do any thing which is calculated
 to facilitate, is incidental to or consequential upon the exercise of
 the powers of the Authority or the discharge of its duties under
 this Law.
-37. Except as expressly authorised by this Law, the Authority may not-
+37. Except as expressly authorised by this Law, the Authority may not -
 Prohibited activities
 (a) engage in trade or otherwise have a direct interest in any
 commercial, agricultural, industrial or other undertaking except
@@ -1262,7 +1273,7 @@ of the Authority to dispose of any such interest so acquired at the
 earliest suitable opportunity;
 27
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (b) purchase shares of any company including the shares of any
 banking company or public corporation;
 (c) make loans to any person; or
@@ -1272,33 +1283,34 @@ provision of business premises for the Authority or of any other
 requirement incidental to the performance of its functions under
 this Law.
 PART VI - Accounts and Statements
-38. The funds and resources of the Authority shall comprise –
+38. The funds and resources of the Authority shall comprise -
 Funds and resources of
 the Authority
 (a) such monies as may be appropriated by law for the purposes of
 the Authority;
 (b) monies paid and property provided to the Authority by way of
-grants,  rent, interest and other income derived from the
+grants, rent, interest and other income derived from the
 investment of the Authority’s funds;
 (c) monies derived from the disposal of or dealing with real or
 personal property held by the Authority;
 (d) monies borrowed by the Authority in accordance with this Law;
 and
- (e) any property lawfully received or made available to the
+(e) any property lawfully received or made available to the
 Authority.
 39. The financial year of the Authority shall end on the 30th June.
 Financial year
-40. The Authority is a statutory authority as defined in section 3 of the Public
-Management and Finance Law (2005 Revision) and accordingly that law applies,
+40. The Authority is a statutory authority as defined in section 2 of the Public
+Management and Finance Law (2010 Revision) and accordingly that law applies,
 among other things, to -
 Application of the
 Public Management and
-Finance Law (2005
-Revision)
+Finance Law
+
+2010 Revision
 (a) the Authority’s expenditure budget for each financial year; and
 (b) the preparation, maintenance, auditing and publication of the
 Authority’s accounts.
-41. (1) The Governor may, at any time, appoint an independent person to-
+41. (1) The Governor may, at any time, appoint an independent person to -
 Independent review of
 Authority’s performance
 (a) review the Authority’s performance of any of its functions,
@@ -1306,13 +1318,14 @@ including its observance of its general duties under section 6 and
 the regulatory handbook established under section 48; or
 (b) enquire into any action or inaction of the Authority which appears
 to raise questions of importance to the public interest,
-and such appointment may include directions  concerning the scope and conduct
+and such appointment may include directions concerning the scope and conduct
 of the review or enquiry and the making of interim reports.
 28
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+
 (2) The person appointed under subsection (1) (“the appointed person”)
-may, subject to any directions given in his appointment-
+may, subject to any directions given in his appointment -
 (a) obtain such information from such persons and in such manner as
 he thinks fit;
 (b) review or enquire into such matters as he thinks fit; and
@@ -1326,21 +1339,24 @@ and for this purpose the appointed person shall have the same powers as the
 Grand Court in respect of the attendance and examination of witnesses (including
 the examination of witnesses abroad) and in respect of the production of
 documents.
+
 (4) Where a person fails to comply with a requirement imposed on him
 under subsection (3), the appointed person may refer the matter to the Grand
-Court which may enquire into the matter and, if satisfied after hearing –
+Court which may enquire into the matter and, if satisfied after hearing -
 (a) any witness who may be produced against or on behalf of the
 person who fails to comply; and
-(c) any statement made by or on behalf of such person,
+(b) any statement made by or on behalf of such person,
 that such person would have been in contempt of court if the review or enquiry
 had been proceedings before the court, such person may be dealt with by the court
 in the same manner as if he were in contempt of court.
+
 (5) The appointed person shall, upon the completion of the review or
 enquiry, make a written report to the Financial Secretary setting out the result of
 the review or enquiry and making such recommendations (if any) as he considers
 appropriate.
+
 (6) The report under subsection (5) shall be laid before the Legislative
-Assembly, subject to the removal of any material-
+Assembly, subject to the removal of any material -
 (a) which the Financial Secretary considers to relate to the affairs of
 a particular person whose interests would be seriously and
 unfairly prejudiced by the publication; or
@@ -1352,7 +1368,7 @@ obligation of the Islands.
 be paid out of the revenue of the Islands.
 29
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 42. Where there is a surplus on the budget approved for the Authority’s
 expenditure for any financial year, such surplus shall be paid into the General
 Reserve unless otherwise agreed upon with the Governor.
@@ -1370,9 +1386,9 @@ except claims, damages, costs, charges or expenses caused by the bad faith of th
 director.
 Indemnity
 45. The functions of the Authority shall be deemed not to be banking business
-for the purposes of the Banks and Trust Companies Law (2007 Revision).
+for the purposes of the Banks and Trust Companies Law (2009 Revision).
 Exemption
-2007 Revision
+2009 Revision
 46. The Governor may make regulations providing for such matters as may be
 contemplated by, or necessary for giving full effect to, this Law and for its
 administration including the charging of fees for any administrative service
@@ -1399,7 +1415,7 @@ functions and co-operative functions.
 Regulatory handbook
 30
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 (2) The regulatory handbook shall be consistent with any law or any
 regulations or policy directions given or made thereunder.
@@ -1431,10 +1447,10 @@ observed by the committees and officers of the Authority, to keep the regulatory
 handbook under continuing review, and to consult the Financial Secretary and the
 private sector associations on the extent to which the regulatory handbook could
 be made more consistent with section 6.
-49. The Governor  may, by regulation subject to affirmative resolution, provide
+49. The Governor may, by regulation subject to affirmative resolution, provide
 for the administration of any statutory function of government by the Authority.
 Additional powers
-50. (1) Subject to subsections (2) and (3), whoever is a director, officer,
+50. (1) Subject to subsections (2) and (3), a person who is a director, officer,
 employee, agent or adviser of the Authority and who discloses any information -
 Confidentiality
 (a) relating to the affairs of the Authority;
@@ -1446,16 +1462,16 @@ policyholder of, or a company or mutual fund managed by, a
 licensee; or
 31
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 (e) shared by or with an overseas regulatory authority or any
 communication related thereto,
-that  he has acquired in the course of his duties or in the exercise of the
+that he has acquired in the course of his duties or in the exercise of the
 Authority’s functions under this or any other law, is guilty of an offence and
 liable on summary conviction to a fine of ten thousand dollars and to
-imprisonment for one year,  and  on  conviction  on  indictment  to  a  fine  of
-fifty thousand dollars and to imprisonment for three years.
+imprisonment for one year, and on conviction on indictment to a fine of fifty
+thousand dollars and to imprisonment for three years.
 
-(2) Subsection (1) shall not apply to a disclosure-
+(2) Subsection (1) shall not apply to a disclosure -
 (a)
 lawfully required or permitted by any court of competent
 jurisdiction within the Islands;
@@ -1470,7 +1486,7 @@ member, client, policyholder, company or mutual fund, as the
 case may be, which consent has been voluntarily given;
 (d) for the purpose of enabling or assisting the Governor to exercise
 any functions conferred on him under this Law or regulations
-made thereunder or in connection with the dealings between  the
+made thereunder or in connection with the dealings between the
 Governor and the Authority when the Authority exercises its
 functions under this or any other law;
 (e)
@@ -1484,22 +1500,22 @@ policyholder of, or company or mutual fund managed by, a
 licensee to which the information relates to be ascertained;
 (g) lawfully made -
 
-(i) to the Attorney-General or a law enforcement agency in
-the Islands, with a view to the institution of or for the
-purpose of criminal proceedings;
+(i) to the Attorney General or a law enforcement agency in
+the Islands, with a view to the institution of, or for the
+purpose of, criminal proceedings;
 
 (ii) to a person pursuant to the money laundering regulations;
 or
 
 (iii) under subsection (3); or
-(h) for the purposes of any legal proceedings in connection with-
+(h) for the purposes of any legal proceedings in connection with -
 
 (i) the winding-up or dissolution of a licensee; or
 
 (ii) the appointment or duties of a receiver of a licensee.
 32
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 
 (3) Subject to subsection (8), where the Authority is satisfied that a
 request for assistance from an overseas regulatory authority should be granted, the
@@ -1518,9 +1534,9 @@ consent to the use of the information for the purpose of -
 proceedings;
 
 (ii) assisting a self-regulatory organisation with surveillance or
-enforcement activities (insofar as the Authority is
-satisfied that the organisation is involved in the
-supervision of conduct that is the subject of the request); or
+enforcement activities (insofar as the Authority is satisfied
+that the organisation is involved in the supervision of
+conduct that is the subject of the request); or
 
 (iii) assisting a criminal investigation or  prosecution
 of
@@ -1551,7 +1567,8 @@ requirement of the Authority under subsection (5), the Authority may refuse to
 provide the assistance sought.
 33
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
+34
 
 (7) The Authority may decline to exercise its power under subsection (3)
 unless the overseas regulatory authority undertakes to make such contribution
@@ -1591,9 +1608,8 @@ or duties under this Law.
 (3) The Authority shall notify the Financial Secretary of each
 memorandum of understanding and promptly publish the memorandum of
 understanding in the Gazette.
-34
 
-Monetary Authority Law (2008 Revision)
+Monetary Authority Law (2010 Revision)
 FIRST SCHEDULE
 section 34(1)
 Regulation of Banks, Trust Companies, Company Management, Insurance
@@ -1607,6 +1623,7 @@ subordinate legislation, to the Inspector of Financial Services appointed under
 section 12(1) of the Banks and Trust Companies Law (2007 Revision) is to be
 read as a reference to the Authority.
 SECOND SCHEDULE
+section 46
 Fees
 Column 1
 Item
@@ -1617,27 +1634,68 @@ Fee
 Fee for letter confirming registration or
 licensed status of company, etc. and status
 of regulatory filings
-$200
+$400
 1.
 Fee for the approval by the Authority of the
 appointment of a new director of a licensee
-$200
+$400
 2.
 Fee for voluntary surrender of a licence or
-registration certificate to the Authority.
-$200
+registration certificate to the Authority
+$400
 3.
+Application
+fee
+for
+a
+change
+in
+shareholding of a licensee
+$400
+4.
+5.
+Application fee for the appointment of a
+Senior Officer or Manager to a licensee
+$400
+6.
+Application fee for the variation of the
+terms of a licence
+$200
+7.
+Application fee for a change in business
+plan of a licensee
+$200
+35
 
+Monetary Authority Law (2010 Revision)
+36
+8.
+Application fee for a certified copy of a
+licence or certificate
+$200
+9.
+Application fee for an extension to the filing
+of audited financial statements
+$200
+10.
+Application fee for the exemption or waiver
+request
+$200
+11.
+Application fee for the use of a restricted
+word
+$200
+12.
+Application fee for a change of an
+appointed service provider to a licensee
+$200
 THIRD SCHEDULE
-(Sections 2 and 4(4))
+sections 2 and 4(4)
 Private Sector Associations
 
 Cayman Islands Bankers Association
 Cayman Islands Company Managers Association
 Cayman Islands Fund Managers Association
-35
-
-Monetary Authority Law (2008 Revision)
 Cayman Islands Insurance Managers Association
 Cayman Islands Law Society
 Cayman Islands Society of Professional Accountants
@@ -1648,113 +1706,10 @@ Society of Trust and Estate Practitioners (Cayman Islands)
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 13th day of May, 2008.
+Cabinet this 19th day of October, 2010.
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
-Note (not forming part of the Law):
-Under sections 27 and 28 of Law 30 of 2002 provisions regarding validation,
-savings and transitional provisions were made to the following effect-
 
-(1) Any direction, guidance note, statement of principle or guidance, rule,
-code of practice, code of conduct or other instrument issued by the Authority or
-the board in purported exercise of powers conferred by the 2002 Revision, insofar
-as it is not inconsistent with the 2004 Revision, is validated and is to be taken to
-have been lawfully issued and to continue in force as if made under the relevant
-provisions of this Revision.
-
-(2) This Revision does not affect any order or determination made by a
-court prior to the 12th March, 2003.
-
-(3) A person, other than the Financial Secretary, who immediately before
-the 12th March, 2003 was a director of the Authority under the 2002 Revision,
-continues to be a director of the Authority under and for the purposes of this
-Revision for a term expiring on the day on which the appointment of the person
-would have expired under the 2002 Revision.
-
-(4) The person who immediately before the 12th March, 2003 was the
-managing director of the Authority under the 2002 Revision, continues to be the
-managing director of the Authority under and for the purposes of this Revision for
-36
-
-Monetary Authority Law (2008 Revision)
-a term expiring on the day on which the appointment of the person would have
-expired under the 2002 Revision.
-37
-
-Monetary Authority Law (2008 Revision)
-38
-
-Monetary Authority Law (2008 Revision)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-39
-
-Monetary Authority Law (2008 Revision)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(Price $ 8.00)
-40
+(Price $ 7.20)
