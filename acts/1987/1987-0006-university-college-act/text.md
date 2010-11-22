@@ -1,4 +1,4 @@
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 
 
 
@@ -9,12 +9,12 @@ University College Law (2005 Revision)
 
 UNIVERSITY COLLEGE LAW
 
-(2005 Revision)
+(2010 Revision)
 
 
 
 
-Law 6 of 1987 consolidated with Law 17 of 1998 and 17 of 2004.
+Law 6 of 1987 consolidated with Law 17 of 1998, 17 of 2004 and Law 2 of 2010.
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -28,20 +28,21 @@ and previously revised as the Community College Law)-
 
 Law 6 of 1987-25th February, 1987
 Law 17 of 1998-9th October, 1998
-Law 17 of 2004-26th July, 2004.
+Law 17 of 2004-26th July, 2004
+Law 2 of 2010-24th February, 2010.
 
 
-Consolidated and revised this 12th day of July, 2005.
+Consolidated and revised this 2nd day of November, 2010.
 
-Note (not forming part of the Law): This revision replaces the Community
-College Law (1999 Revision) which should now be discarded.
+Note (not forming part of the Law): This revision replaces the University College
+Law (2005 Revision) which should now be discarded.
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 2
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 UNIVERSITY COLLEGE LAW
-(2005 Revision)
+(2010 Revision)
 ARRANGEMENT OF SECTIONS
 
 1.
@@ -79,15 +80,15 @@ Committee
 
 3
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 4
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 UNIVERSITY COLLEGE LAW
-(2005 Revision)
+(2010 Revision)
 
 1.
-This Law may be cited as the University College Law (2005 Revision).
+This Law may be cited as the University College Law (2010 Revision).
 Short title
 2.
 In this Law-
@@ -99,7 +100,8 @@ section 3(5);
 section 3(1);
 “Dean” means the head of a faculty of the College;
 “Governor”, except in section 8(1), means the Governor in Cabinet
-“Minister” means the Member of Cabinet responsible for education matters;
+“Minister” means the Member of Cabinet responsible for education;
+“Minister of Finance” means the Member of Cabinet responsible for finance;
 “member” means a member of the Board, and includes the chairman and a
 temporary member;
 “President” means the President of the College appointed by the Board under
@@ -122,11 +124,11 @@ the Board of Governors appointed in accordance with subsection (3).
 
 (3) The Board shall consist of the President, who shall be a member ex-
 officio, and the following other members appointed by the Governor -
-(a) the Financial Secretary or his nominee;
-(b) a representative of the Minister;
 5
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+(a) a representative of the Minister of Finance;
+(b) a representative of the Minister;
 (c) six members selected from lists to be obtained from bodies
 representing financial, industrial, commercial or other institutions
 and from professional organisations;
@@ -169,11 +171,11 @@ requisition for that purpose addressed to him by any three members.
 
 (10) The chairman or, in his absence, the deputy chairman shall preside at
 all meetings of the Board.
-
-(11) Six members of the Board shall form a quorum at a meeting.
 6
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+
+(11) Six members of the Board shall form a quorum at a meeting.
 
 (12) Decisions of the Board at a meeting shall be arrived at by a majority
 vote; the chairman at a meeting having a casting vote in the event of a tie but not
@@ -215,22 +217,22 @@ conferring any further function on the College.
 (2) The College shall have the power to carry on any activity which
 appears to it to be requisite, advantageous or convenient for or in connection with
 the discharge of its functions.
+7
+
+University College Law (2010 Revision)
 5.
 The College shall pay to each member, in respect of his office, such, if any,
 remuneration and allowances as the Governor may determine and to the
 chairman, in respect of his office, such, if any, remuneration and allowances (in
-Remuneration of
-members
-7
-
-University College Law (2005 Revision)
 addition to any remuneration or allowances to which he may be entitled in respect
 of his office as a member) as may be so determined.
+Remuneration of
+members
 6.
 Such money as has been lent to the College by the Government, with the
 approval of the Standing Finance Committee of the Legislative Assembly, to
 enable the College to commence its functions, shall be repaid by the College at
-such times and by such methods as the Financial Secretary may, with the
+such times and by such methods as the Minister of Finance may, with the
 approval of the said Standing Finance Committee, determine.
 Setting-up loan by
 Government
@@ -263,23 +265,23 @@ sums and on such conditions as may be approved by the Legislative Assembly.
 Loans, grants and
 guarantees
 
-(2) With the approval of the Legislative Assembly, the Financial Secretary
+(2) With the approval of the Legislative Assembly, the Minister of Finance
 may guarantee, in such manner and on such conditions as he may think fit, the
 payment of the principal and of interest on any authorised borrowings of the
 College made otherwise than by way of loan under subsection (1).
 
-(3) Where the Financial Secretary is satisfied that there has been default in
+(3) Where the Minister of Finance is satisfied that there has been default in
 the repayment of any principal moneys or interest guaranteed under subsection
 (2), he shall, with the prior approval of the Standing Finance Committee of the
 Legislative Assembly, direct the repayment out of the revenue of the Islands of
 the amount in respect of which there has been such default.
-11. (1) The Board shall keep such books and records of account and in such
-form and manner as the Financial Secretary may direct.
-Accounts, book-keeping
-and reporting
 8
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+11. (1) The Board shall keep such books and records of account and in such
+form and manner as the Minister of Finance may direct.
+Accounts, book-keeping
+and reporting
 
 (2) Within the period of four months after the end of each academic year
 the Board shall prepare and submit to the Auditor General in respect of that
@@ -288,8 +290,8 @@ academic year -
 of the academic year;
 (b) a statement of revenue and expenditure by the College during the
 academic year; and
-(c) such other statements as may be specified by the Financial
-Secretary.
+(c) such other statements as may be specified by the Minister of
+Finance.
 
 (3) On receipt of the statements referred to in subsection (2), the Auditor
 General shall examine and audit the statements and shall certify the statements,
@@ -300,10 +302,10 @@ end of the academic year to which they relate, return to the Board the certified
 statements together with his report, if any.
 
 (5) On receipt from the Auditor General of the certified statements and his
-report, if any, the Board shall prepare and submit to the Minister and the
-Financial Secretary a report of the financial activities of the College during the
-academic year to which the certified statements relate, which report shall include
-a copy of the certified statements and of the Auditor General’s report, if any.
+report, if any, the Board shall prepare and submit to the Minister and the Minister
+of Finance a report of the financial activities of the College during the academic
+year to which the certified statements relate, which report shall include a copy of
+the certified statements and of the Auditor General’s report, if any.
 
 (6) The report of the Board together with a copy of the certified statements
 and the Auditor General’s report, if any, shall be laid by the Minister on the table
@@ -321,11 +323,11 @@ functions of the College; and
 (b) the power of the Minister to give general directions to the Board
 shall extend to the giving of directions as to any matter relating to
 the establishment or management of the reserve fund, the
-carrying of funds on the credit thereof, or the application thereof,
-notwithstanding that the directions may be of a specific character.
 9
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+carrying of funds on the credit thereof, or the application thereof,
+notwithstanding that the directions may be of a specific character.
 13. (1) The Board shall have power -
 Powers of Board
 (a) subject to any directions under section 15, to control and exercise
@@ -369,13 +371,13 @@ to -
 14. The Board shall submit to the Minister an annual report on the work of the
 College.
 Annual report
+10
+
+University College Law (2010 Revision)
 15. The Minister, after consultation with the Board, may give general directions
 as to the policy to be followed by the Board concerning the functioning of the
 College:
 General directions
-10
-
-University College Law (2005 Revision)
 Provided that such directions shall not apply to -
 (a) subject to section 16(1), the appointment, termination of
 appointment, promotion or discipline of members of the staff;
@@ -411,18 +413,18 @@ Vice Presidents
 all such equipment and other goods the property of the Government used for the
 purposes of or in connection with post-secondary or adult education prior to the
 13th April 1987, which are recorded in an inventory prepared at the direction of
-the Financial Secretary, approved by the Board and entered as assets in the
+the Minister of Finance, approved by the Board and entered as assets in the
 accounts of the College.
 Vesting of property
 
 (2) Subject to the approval of the Governor, all land with the buildings and
 works thereon and all equipment and other goods the property of the
+11
+
+University College Law (2010 Revision)
 Government, which, at any time after the 13th April 1987, may be considered
 necessary by the Board for carrying out the functions of the College shall vest in
 the College.
-11
-
-University College Law (2005 Revision)
 19. (1) There shall be an Administrative and Academic Committee of the
 College, established in accordance with the Schedule.
 Administrative, etc.,
@@ -455,7 +457,7 @@ this Law.
 
 
 SCHEDULE
-(Section 19(1))
+section 19(1)
 
 Constitution and Procedure of the Administrative and Academic Committee
 
@@ -464,13 +466,13 @@ The Administrative and Academic Committee shall comprise-
 (a) the President, as chairman;
 (b) the Vice President or Vice Presidents appointed under section 17;
 (c) three members of the Board, as determined by the Board;
+12
+
+University College Law (2010 Revision)
 (d) the Heads of Departments;
 (e) the Deans of the College;
 (f)
 a Faculty member elected by the Faculty; and
-12
-
-University College Law (2005 Revision)
 (g) subject to paragraph 2, a student representative elected by
 students.
 2.
@@ -500,23 +502,24 @@ to regulate its own procedure and the conduct of its meetings.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 12th day of July, 2005.
+Cabinet this 2nd day of November , 2010.
 
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
-
-
 
 13
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+
+
 14
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
 15
 
-University College Law (2005 Revision)
+University College Law (2010 Revision)
+16
 
 
 
@@ -560,4 +563,3 @@ University College Law (2005 Revision)
 
 
 (Price $3.20)
-16
