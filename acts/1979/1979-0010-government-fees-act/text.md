@@ -1,8 +1,7 @@
-Government Fees Law (2007 Revision)
-
+Government Fees Law (2011 Revision)
 
 GOVERNMENT FEES LAW
-(2007 Revision)
+(2011 Revision)
 Law 10 of 1979 consolidated with the Government Fees Order, 1987, the
 Government Fees Order, 1989, the Government Fees Law Notice published in
 Gazette No. 18 of 1989, the Government Fees (No.2) Order, 1989, the
@@ -10,10 +9,12 @@ Government Fees Order, 1990, the Government Fees Law Notice published in
 Gazette Extraordinary of 12th March, 1990, the Government Fees Order, 1991,
 the Government Fees (No.2) Order, 1991, the Government Fees Law Notice
 published in Gazette No. 2 of 1992, the Government Fees Order, 1993, the
-Government Fees Order, 2002 and the Government Fees Order, 2006, and with
-Law 12 of 2001.
+Government Fees Order, 2002 and the Government Fees Order, 2006, the
+Government Fees Order, 2009, the Government Fees Order, 2010, the
+Government Fees (No. 2) Order, 2010 and with Law 12 of 2001.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
+
 Originally enacted-
 Law 10 of 1979-9th April, 1979
 Law 12 of 2001-25th May, 2001.
@@ -30,22 +31,22 @@ Notice-27th December, 1991
 Order, 1993-18th May, 1993
 Order, 2002-10th January, 2002
 Order (No. 2), 2002-5th March, 2002
-Order, 2006-30th May, 2006.
+Order, 2006-30th May, 2006
 
-Consolidated and revised this 19th day of June, 2007.
+Government Fees Law (2011 Revision)
+Order, 2009-1st December, 2009
+Order, 2010-22nd December, 2009
+Order (No. 2), 2010-9th February, 2010.
 
-Note (not forming part of the Law):  This revision replaces the 2003 Revision
+Consolidated and revised this 31st day of July, 2011.
+
+Note (not forming part of the Law):  This revision replaces the 2007 Revision
 which should now be discarded.
-
-Government Fees Law (2007 Revision)
-
 2
 
-Government Fees Law (2007 Revision)
-
-
+Government Fees Law (2011 Revision)
 GOVERNMENT FEES LAW
-(2007 Revision)
+(2011 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -60,15 +61,15 @@ Prescribed fees
 
 3
 
-Government Fees Law (2007 Revision)
+Government Fees Law (2011 Revision)
 
 4
 
-Government Fees Law (2007 Revision)
+Government Fees Law (2011 Revision)
 GOVERNMENT FEES LAW
-(2007 Revision)
+(2011 Revision)
 1.
-This Law may be cited as the Government Fees Law (2007 Revision).
+This Law may be cited as the Government Fees Law (2011 Revision).
 Short title
 2.
 Where Government is asked or requested to perform any of the
@@ -97,37 +98,58 @@ Provided that this does not apply to any matter where the individual
 benefiting from the administrative act or duty has been domiciled in the Islands
 for not less than twenty years immediately preceding the asking or request for the
 performance of such administrative act or duty.
-3.
-Apostilles performed pursuant to the Hague Convention Abolishing the
-Requirement of Legalisation for Foreign Public Documents, 1961.
+3. (a)
+Apostilles (Issue in two business days).
+$150
+per
+Apostille
+    (b)
+Apostilles (Express Service) (Issue in one
+business day).
+$200
+per
+Apostille
 4.
 Tax concessions undertakings issued under section 6 of the Tax
-Concessions Law (1999 Revision).
-1999 Revision
+Concessions Law (2011 Revision).
+2011 Revision
 5.
-Trust undertakings issued under section 81 of the Trusts Law (2007
+Trust undertakings issued under section 81 of the Trusts Law (2011
 Revision).
-2007 Revision
+2011 Revision
+5
+
+Government Fees Law (2011 Revision)
 6.
 Consular duties performed by the Immigration Department including the
 issuance of visas and entry clearance certificates.
-5
-
-Government Fees Law (2007 Revision)
 7.
-Services rendered under the Exempted Limited Partnership Law (2003
+Services rendered under the Exempted Limited Partnership Law (2011
 Revision.
-2003 Revision
+2011 Revision
 8.
-Authenticating documents.
+(a)
+Authenticating documents (Issue in two business
+days).
+$75     per
+document
+
+(b)
+Authenticating
+documents
+(Express
+Service)
+(Issue in one business day).
+$100     per
+document
 9.
 Giving, granting or issuing a licence, consent or other approval where no fee
 is prescribed.
 10. Processing of an application for the grant of a licence under section 80 of
-the Companies Law (2007 Revision).
-2007 Revision
+the Companies Law (2011 Revision).
+2011 Revision
 11. Services rendered in relation to a company which has a licence under
-section 80 of the Companies Law (2007 Revision).
+section 80 of the Companies Law (2011 Revision).
 
 (i) Amendment to the Memorandum and Articles of Association;
 
@@ -139,72 +161,74 @@ section 2
 Item
 
 U.K. Act
-2. (a) Naturalisation under the British Nationality Act
 
-(Adults).
-
-
-
-
+2. (a)
+Naturalisation under the British Nationality
+Act (Adults).
 (i)
 Application fee
-
-(ii) Filing fee
-$500
-$100
-
-
-     (b) Naturalisation under the British Nationality Act
-
-(Spouses of British Overseas Territories Citizens).
+(ii)
+Filing fee
 
 
 
-
+$625
+$200
+    (b)
+Naturalisation under the British Nationality
+Act (Spouses of British Overseas Territories
+Citizens).
 (i)
 Application fee
-
-(ii) Filing fee
-$500
-$100
-
-
-     (c) Registration under the British Nationality Act
-
-(Minors).
+(ii)
+Filing fee
 
 
 
 
-(i)
-Application fee
-
-(ii) Filing fee
-$150
-$100
-
-
-
-Proof of Nationality
-$100
+$625
+$200
+    (c)
+Registration under the British Nationality Act
 
 
 6
 
-Government Fees Law (2007 Revision)
+Government Fees Law (2011 Revision)
+(Minors).
+(i) Application fee
+(ii) Filing fee
+
+
+$250
+$200
+    (d)
+Proof of Nationality
+$150
+    (e)
+Private Pledge and Presentation Ceremony fee
+$500
+    (f)
+Rescheduling of Pledge and Presentation
+Ceremony fee
+
+$100
+
+
+
 3. Apostilles.
 $100 per Apostille
 
-4. (a) Tax  undertaking granted to an exempted company
-under section 6 of the Tax Concessions Law (1999
+4. (a) Tax undertaking granted to an exempted company
+under section 6 of the Tax Concessions Law (2011
 Revision), a tax undertaking granted to an exempted trust
-under section 81 of the Trusts Law (2007 Revision) and a
+under section 81 of the Trusts Law (2011 Revision) and a
 tax undertaking granted to an exempted limited
 partnership under section 17 of the Exempted Limited
-Partnership Law (2007 Revision) (including duplicates
+Partnership Law (2011 Revision) (including duplicates
 and renewals).
-$500 per
-undertaking
+$1,500 per
+undertaking,
 duplicate and
 renewal
 
@@ -238,6 +262,9 @@ the Dependency
 $10
 
 
+7
+
+Government Fees Law (2011 Revision)
   (iii)  a Student Visa.
 $50
 
@@ -254,9 +281,6 @@ certificate or document.
 $10
 
 
-7
-
-Government Fees Law (2007 Revision)
    (c) Application for an entry clearance, certificate of
 entitlement to the right of abode or a confirmation of the
 right of abode:
@@ -290,9 +314,9 @@ taken for receiving or granting an application for an entry
 clearance from a national or citizen of that State.
 
 
-7.  Inspection of the records and statements filed under
+7. Inspection of the records and statements filed under
 section 9 of the Exempted Limited Partnership Law
-(2007 Revision).
+(2011 Revision).
 $150
 
 
@@ -301,28 +325,82 @@ $50 each document
 
 
 9. (a) Processing of an application for the grant of a
-licence under section 80 of the Companies Law (2007
+licence under section 80 of the Companies Law (2011
 Revision).
 $1,000 per
 application
-     (b) Services rendered in relation to a company which
+    (b) Services rendered in relation to a company which
 has a licence under section 80 of the Companies Law
-(2007 Revision).
+
+8
+
+Government Fees Law (2011 Revision)
+(2011 Revision).
 
 
-
-(i)   Amendment to the Memorandum and Ariticles of
-      Association
+  (i)   Amendment to the Memorandum and Ariticles
+of Association
 $500
- (ii)   Change of name
+   (ii)   Change of name
 $500
-(iii)   Change of Directors.
+  (iii)   Change of Directors.
 $500
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
+Cabinet this 18th day of October, 2011.
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
-(Price $  1.60)
-8
+9
+
+Government Fees Law (2011 Revision)
+10
+
+Government Fees Law (2011 Revision)
+11
+
+Government Fees Law (2011 Revision)
+12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Price $  2.40)
