@@ -1,11 +1,10 @@
-Mutual Funds (Fees) Regulations (2007 Revision)
-
+Mutual Funds (Fees) Regulations (2011 Revision)
 
 MUTUAL FUNDS LAW
-(2007 Revision)
+(2009 Revision)
 
 MUTUAL FUNDS (FEES) REGULATIONS
-(2007 Revision)
+(2011 Revision)
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -15,20 +14,22 @@ Law 4 of 1997 (part) enacted the 24th March, 1997, and with the Mutual Funds
 (Amendment) (Variation of Fees) Regulations, 2001, made the 29th May, 2001,
 the Mutual Funds (Amendment) (Further Variation of Fees) Regulations, 2001
 made the 27th December, 2001, the Mutual Funds (Amendment) Regulations,
-2005 made the 11th October, 2005 and the Mutual Funds (Amendment)
-Regulations, 2006 made the 29th November, 2006.
+2005 made the 11th October, 2005, the Mutual Funds (Amendment) Regulations,
+2006 made the 29th November, 2006 and the Mutual Funds (Fees) (Amendment)
+Regulations, 2009 made the 20th October, 2009.
 
-Consolidated and revised this 19th day of June, 2007.
+Consolidated and revised this 31st day of July, 2011.
 
-Note (not forming part of the Regulations): This revision replaces the 2006
+Note (not forming part of the Regulations): This revision replaces the 2007
 Revision which should now be discarded.
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
 2
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
+3
 MUTUAL FUNDS (FEES) REGULATIONS
-(2007 Revision)
+(2011 Revision)
 ARRANGEMENT OF REGULATIONS
 1.
 Citation
@@ -36,22 +37,21 @@ Citation
 Fees
 3.
 Reduction of fees
-3.
+4.
 Waiver of fees: Cayman Brac and Little Cayman
 
 Schedule: Table of Fees
 
-3
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
 4
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2007 Revision)
+(2011 Revision)
 1.
 These regulations may be cited as the Mutual Funds (Fees) Regulations
-(2007 Revision).
+(2011 Revision).
 Citation
 2.
 The prescribed fee for the purpose of a provision of the Law specified in
@@ -81,7 +81,7 @@ Brac and Little Cayman
 
 5
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
 SCHEDULE
 Regulation 2
 TABLE OF FEES
@@ -113,7 +113,7 @@ fund
 registered with the Authority
 
 
-$2,500
+$3,000
 
 
 
@@ -123,7 +123,7 @@ $2,500
 Application fee for a Mutual Fund
 Licence
 
-$2,500
+$3,000
 
 
 
@@ -133,7 +133,7 @@ $2,500
 Annual licence fee in respect of a
 Mutual Fund Licence.
 
-$2,500
+$3,000
 
 
 
@@ -220,7 +220,7 @@ $7,000
 
 6
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
 7
 14(1)
 Fee payable by a Mutual Fund
@@ -234,7 +234,7 @@ fund regulated pursuant to section
 
 
 
-$2,500
+$3,000
 
 
 
@@ -248,7 +248,7 @@ mutual fund regulated pursuant to
 
 
 
-$2,500
+$3,000
 
 
 
@@ -315,20 +315,42 @@ $25,000
 
 
 $7,000.
+10
+9(2)
+Additional annual fee payable by a
+regulated mutual fund which is a
+segregated portfolio company as
+defined in the Companies Law
+(2011 Revision), in respect of each
+segregated portfolio, save that no
+fee is payable by such mutual fund
+in
+respect
+of
+its
+segregated
+portfolios in excess of twenty five
 
 
 
 
+
+
+
+
+
+$250
 
 7
 
-Mutual Funds (Fees) Regulations (2007 Revision)
+Mutual Funds (Fees) Regulations (2011 Revision)
+8
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of June, 2007.
+Cabinet this 1st day of November, 2011.
 
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
 
@@ -350,4 +372,3 @@ Clerk of Cabinet
 
 
 (Price $ 1.60)
-8
