@@ -1,19 +1,15 @@
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 PARTNERSHIP LAW
-(2002 Revision)
+(2011 Revision)
 
 
 Law 26 of 1983 consolidated with Laws 4 of 1984, 23 of 1986, 15 of 1987, 5 of
-1990, 10 of 1994 and 27 of 2001.
-
+1990, 10 of 1994, 27 of 2001and 38 of 2010.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 
-
-
-
-Originally enacted:
+Originally enacted-
 Law 26 of 1983-13th September, 1983
 Law 4 of 1984-28th February, 1984
 Law 23 of 1986-2nd December, 1986
@@ -21,35 +17,32 @@ Law 15 of 1987-29th April, 1987
 Law 5 of 1990-20th February, 1990
 Law 10 of 1994-23rd September, 1994
 Law 27 of 2001-26th September, 2001
+Law 38 of 2010-15th September, 2010.
 
+Consolidated and revised this 31st day of July, 2011.
 
-
-
-Consolidated and revised this 30th. day of April, 2002.
-
-
-
-Note (not forming part of the Law): This revision replaces the 1995 Revision
+Note (not forming part of the Law): This revision replaces the 2002 Revision
 which should now be discarded.
 
-Partnership Law (2002 Revision)
+
+Partnership Law (2011 Revision)
 2
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 PARTNERSHIP LAW
-(2002 Revision)
+(2011 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
 Short title
 2.
 Definitions
-PART II - Nature Of Partnership
+PART II - Nature of Partnership
 3.
 Definition of partnership
 4.
 Rules for determining existence of partnership
-PART III - Relations Of Partners To Persons Dealing With Them
+PART III - Relations of Partners to Persons Dealing With Them
 5.
 Meaning of firm
 6.
@@ -62,7 +55,8 @@ Partner using credit of firm for private purposes
 Effect of notice that firm will not be bound by acts of partner
 10. Liability of partners
 11. Liability of the firm for wrongs
-I2.Misapplication of money or property received for or in custody of the firm
+I2.
+Misapplication of money or property received for or in custody of the firm
 13. Liability for wrongs joint and several
 14. Improper employment of trust property for partnership purposes
 15. Persons liable by “holding out”
@@ -70,7 +64,7 @@ I2.Misapplication of money or property received for or in custody of the firm
 17. Notice to acting partner to be notice to the firm
 18. Liabilities of incoming and outgoing partners
 19. Revocation of continuing guarantee by change in firm
-PART IV - Relations Of Partners To One Another
+PART IV - Relations of Partners to One Another
 20. Variation by consent of terms of partnership
 21. Partnership property
 22. Property bought with partnership money
@@ -78,17 +72,17 @@ PART IV - Relations Of Partners To One Another
 debt
 24. Rules as to interests and duties of partners subject to special agreement
 25. Expulsion of partner
-26. Retirement from partnership at will
 3
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
+26. Retirement from partnership at will
 27. Where partnership for term is continued over, continuance on old terms
 presumed
-28. Duty of partners to render accounts, etc.
+28. Accounts
 29. Accountability of partners for private profits
 30. Duty of partner not to compete with firm
 31. Rights of assignee of share in partnership
-PART V - Dissolution Of Partnership And Its Consequences
+PART V - Dissolution of Partnership and Its Consequences
 32. Dissolution by expiration or notice
 33. Dissolution by bankruptcy, death or charge
 34. Dissolution by illegality of partnership
@@ -119,15 +113,14 @@ PART VI - Limited Partnerships
 57. Saving
 PART VII - Supplemental
 58. Saving for rules of equity and common law
-
 4
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 PARTNERSHIP LAW
-(2002 Revision)
+(2011 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Partnership Law (2002 Revision).
+This Law may be cited as the Partnership Law (2011 Revision).
 Short title
 2.
 In this Law-
@@ -136,10 +129,10 @@ Definitions
 “court” means the Grand Court;
 “general partner”, in relation to a limited partnership, means a partner who is not
 a limited partner as defined by section 46(2);
-“Governor” means Governor in Council; and
+“Governor” means Governor in Cabinet; and
 “Registrar” means the Registrar of Limited Partnerships appointed under section
 48.
-PART II - Nature Of Partnership
+PART II - Nature of Partnership
 3.
 (1) Partnership is the relation which subsists between persons carrying on
 a business in common with a view to profit.
@@ -147,10 +140,10 @@ Definition of partnership
 
 (2) The relation between members of any company or association which
 is-
-(a) registered as a company under the Companies Law (2002
+(a) registered as a company under the Companies Law (2011
 Revision) or any other law for the time being in force and relating
 to the registration of companies; or
-2002 Revision
+2011 Revision
 (b) formed or incorporated by or in pursuance of any other law, letter
 patent or Royal Charter,
 is not a partnership within the meaning of this Law.
@@ -167,7 +160,7 @@ or do not share any profits made by the use thereof;
 whether the persons sharing such returns have or have not a joint
 5
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 or common right or interest in any property from which or from
 the use of which the returns are derived; and
 (c) the receipt by a person of a share of the profits of a business is
@@ -209,7 +202,7 @@ Persons who have entered into partnership with one another are for the
 purposes of this Law called collectively a firm, and the name under which their
 business is carried on is called the firm-name.
 Meaning of firm
-PART III - Relations Of Partners To Persons Dealing With Them
+PART III - Relations of Partners to Persons Dealing With Them
 6.
 Every partner is an agent of the firm and his other partners for the purpose of
 the business of the partnership; and the acts of every partner who does any act for
@@ -220,7 +213,7 @@ Power of partner to bind
 the firm
 6
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 whom he is dealing either knows that he has no authority, or does not know or
 believe him to be a partner.
 7.
@@ -275,7 +268,7 @@ custody of the firm,
 the firm is liable to make good the loss.
 7
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 13. Every partner is liable jointly with his co-partners and also severally for
 everything for which the firm while he is a partner therein becomes liable under
 either section 11 or 12.
@@ -331,7 +324,7 @@ for partnership debts or obligations incurred before his retirement.
 agreement to that effect between himself and the members of the firm as newly
 8
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 constituted and the creditors, and this agreement may be either expressed or
 inferred as a fact from the course of dealing between the creditors and the firm as
 newly constituted.
@@ -343,7 +336,7 @@ given.
 Revocation of
 continuing guarantee by
 change in firm
-PART IV - Relations Of Partners To One Another
+PART IV - Relations of Partners to One Another`
 20. The mutual rights and duties of partners, whether ascertained by agreement
 or defined by this Law, may be varied by the consent of all the partners, and such
 consent may be either expressed or inferred from a course of dealing.
@@ -384,7 +377,7 @@ of a partner, make an order charging that partner’s interest in the partnershi
 property and profits with payment of the amount of the judgment debt and interest
 9
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 thereon, and may, by the same or a subsequent order, appoint a receiver of that
 partner’s share of profits (whether already declared or accruing) and of any other
 money which may be coming to him in respect of the partnership, and direct all
@@ -436,7 +429,7 @@ every partner may, when he thinks fit, have access to and inspect
 and copy any of them.
 10
 
-Partnership Law (2002 Revision)
+Partnership Law (2011 Revision)
 25. No majority of the partners can expel any partner unless a power to do so
 has been conferred by express agreement between the partners.
 Expulsion of partners
@@ -460,10 +453,29 @@ terms presumed
 (2) A continuance of the business by the partners or such of them as
 habitually acted therein during the term, without any settlement or liquidation of
 the partnership affairs, is presumed to be a continuance of the partnership.
-28. Partners are bound to render true accounts and full information of all things
-affecting the partnership to any partner or his agents.
-Duty of partners to
-render accounts, etc.
+28. (1) Partners are bound to render true accounts and full information of all
+things affecting the partnership to any partner or his agents.
+Accounts
+
+(2) A partner, other than a limited partner, shall keep or cause to be kept
+proper books of account including, where applicable, material underlying
+documentation including contracts and invoices, with respect to -
+(a) all sums of money received and expended by the partnership and
+matters in respect of which the receipt of expenditure takes place;
+(b) all sales and purchases of goods by the partnership; and
+(c) the assets and liabilities of the partnership.
+
+(3) For the purposes of subsection (2), proper books of account shall not
+be deemed to be kept if there are not kept such books as are necessary to give a
+true and fair view of the business and financial condition of the partnership and
+to explain its transactions.
+
+(4) A partner, other than a limited partner, shall cause all books of account
+required to be kept under subsection (2) to be retained for a minimum period of
+five years from the date on which they are prepared.
+
+(5) A partner who knowingly and willfully contravenes subsection (2) or
+(4) shall be subject to a penalty of five thousand dollars.
 29. (1) Every partner must account to the firm for any benefit derived by him
 without the consent of the other partners from any transaction concerning the
 partnership, or from any use by him of the partnership property, name or business
@@ -471,6 +483,9 @@ connection.
 Accountability of
 partners for private
 profits
+11
+
+Partnership Law (2011 Revision)
 
 (2) This section applies also to transactions undertaken after a partnership
 has been dissolved by the death of a partner, and before the affairs thereof have
@@ -490,16 +505,13 @@ which the assigning partner would otherwise be entitled, and the assignee must
 accept the account of profits agreed to by the partners.
 Rights of assignee of
 share in partnership
-11
-
-Partnership Law (2002 Revision)
 
 (2) In case of a dissolution of the partnership, whether as respects all the
 partners or as respects the assigning partner, the assignee is entitled to receive the
 share of the partnership assets to which the assigning partner is entitled as
 between himself and the other partners, and, for the purpose of ascertaining that
 share, to an account as from the date of the dissolution.
-PART V - Dissolution Of Partnership And Its Consequences
+PART V - Dissolution of Partnership and Its Consequences
 32. Subject to any agreement between the partners, a partnership is dissolved-
 Dissolution by
 expiration or notice
@@ -521,6 +533,9 @@ charge
 (2) A partnership may, at the option of the other partners, be dissolved if
 any partner suffers his share of the partnership property to be charged under this
 Law for his separate debt.
+12
+
+Partnership Law (2011 Revision)
 34. A partnership is in every case dissolved by the happening of any event
 which makes it unlawful for the business of the firm to be carried on or for the
 members of the firm to carry it on in partnership.
@@ -540,9 +555,6 @@ carrying on of the business;
 persistently commits a breach of the partnership agreement, or
 otherwise so conducts himself in matters relating to the
 partnership business that it is not reasonably practicable for the
-12
-
-Partnership Law (2002 Revision)
 other partner or partners to carry on the business in partnership
 with him;
 (d) when the business of the partnership can only be carried on at a
@@ -572,6 +584,9 @@ concur for that purpose in all necessary or proper acts, if any, which cannot be
 done without his or their concurrence.
 Right of partners to
 notify dissolution
+13
+
+Partnership Law (2011 Revision)
 38. After the dissolution of a partnership the authority of each partner to bind
 the firm, and the other rights and obligations of the partners, continue
 notwithstanding the dissolution so far as may be necessary to wind up the affairs
@@ -596,9 +611,6 @@ the partnership, apply to the court to wind up the business and affairs of the f
 Rights of partners as to
 application of
 partnership property
-13
-
-Partnership Law (2002 Revision)
 40. Where one partner has paid a premium to another on entering into a
 partnership for a fixed term, and the partnership is dissolved before the expiration
 of that term otherwise than by the death of a partner, the court may order the
@@ -627,6 +639,9 @@ and for any capital contributed by him;
 made by him in respect of the partnership liabilities; and
 (c) to be indemnified by the person guilty of the fraud or making the
 representation against all the debts and liabilities of the firm.
+14
+
+Partnership Law (2011 Revision)
 42. (1) Where any member of a firm has died or otherwise ceased to be a
 partner, and the surviving or continuing partners carry on the business of the firm
 with its capital or assets without any final settlement of accounts as between the
@@ -650,14 +665,11 @@ not in all material respects comply with the terms thereof, he is liable to acco
 under subsection (1).
 43. Subject to any agreement between the partners, the amount due from
 surviving or continuing partners to an outgoing partner or the executors or
+administrators of a deceased partner in respect of the outgoing or deceased
+partner’s share is a debt accruing at the date of the dissolution or death.
 Retiring or deceased
 partner’s share to be a
 debt
-14
-
-Partnership Law (2002 Revision)
-administrators of a deceased partner in respect of the outgoing or deceased
-partner’s share is a debt accruing at the date of the dissolution or death.
 44. In settling accounts between the partners after a dissolution of partnership,
 the following rules shall, subject to any agreement, be observed-
 Rule for distribution of
@@ -682,6 +694,10 @@ to him in respect of capital; and
 
 (iv) the ultimate residue (if any) shall be divided among the
 partners in the proportion in which profits are divisible.
+
+15
+
+Partnership Law (2011 Revision)
 PART VI - Limited Partnerships
 45. Subject to this Part, the preceding Parts shall apply to a limited partnership.
 Law to apply to limited
@@ -707,9 +723,6 @@ contributed.
 (3) A limited partner shall not during the continuance of the partnership,
 either directly or indirectly, draw out or receive back any part of his contribution
 in the shape of dividends, profits or otherwise, and if he does so he shall forthwith
-15
-
-Partnership Law (2002 Revision)
 repay the same and until he does so he shall be liable for the debts and obligations
 of the firm up to the amount so drawn out or received back:
 
@@ -723,10 +736,10 @@ original amount of his capital.
 partner shall be deemed to be a general partner.
 Registration of limited
 partnership
-48. The Registrar of Companies appointed under the Companies Law (2002
+48. The Registrar of Companies appointed under the Companies Law (2011
 Revision) shall be the Registrar of Limited Partnerships.
 Registrar
-2002 Revision
+2011 Revision
 49. (1) The registration of a limited partnership shall be effected by filing with
 the Registrar a declaration under the Voluntary Declarations Law (1998 Revision)
 by all the general partners containing-
@@ -736,6 +749,9 @@ registration
 (a) the firm name;
 (b) the general nature of the business;
 (c) the principal place of business;
+16
+
+Partnership Law (2011 Revision)
 (d) the full name of each of the partners and their respective places of
 residence;
 (e) the term, if any, for which the partnership is entered into, and the
@@ -758,9 +774,6 @@ inspection.
 and
 (b) the information listed in the said declaration has been published
 in the Gazette.
-16
-
-Partnership Law (2002 Revision)
 
 (4) The Registrar shall, on payment to him of a registration fee of eight
 hundred and fifty dollars, issue a certificate of registration under his hand and seal
@@ -773,13 +786,13 @@ registration.
 year, pay to the Registrar an annual fee of four hundred and seventy-five dollars.
 Annual fee
 
-(2) If the annual fee is not paid by the due date, each of the partners is
-guilty of an offence and liable on conviction to a fine of two hundred dollars and
-to a further fine of twenty dollars for each day during which the default continues.
-51.
-(l)
-If, during the continuance of a limited partnership, any change is
-made or occurs in-
+(2) If the annual fee is not paid by the due date, each of the partners
+commits an offence and is liable on conviction to a fine of two hundred dollars
+and to a further fine of twenty dollars for each day during which the default
+continues.
+51. (l)
+If, during the continuance of a limited partnership, any change is made
+or occurs in-
 Changes in limited
 partnership
 (a) the firm name;
@@ -787,6 +800,9 @@ partnership
 (c) the principal place of business;
 (d) the partners or the name of any partner;
 (e) the term of the partnership;
+17
+
+Partnership Law (2011 Revision)
 (f)
 the sum contributed by any limited partner;
 (g) the liability of any partner by reason of his becoming a limited
@@ -805,7 +821,7 @@ such change be filed with the Registrar.
 partner shall thereafter and until it is filed be deemed to be a general partner.
 
 (3) If default is made in compliance with the requirements of this section,
-each of the partners is guilty of an offence and liable on conviction to a fine of
+each of the partners commits an offence and is liable on conviction to a fine of
 five hundred dollars and a further fine of fifty dollars for each day during which
 the default continues.
 52. (1) A limited partner shall not take part in the management of the
@@ -813,9 +829,6 @@ partnership business, and shall not have power or authority to transact the
 business of, and sign for and bind, the firm:
 Modifications of general
 law
-17
-
-Partnership Law (2002 Revision)
 
 Provided that he may, at any time, inspect the books of the firm and examine
 into the state and progress of the partnership business, and may advise as with the
@@ -837,6 +850,9 @@ bankruptcy of a limited partner; and
 part of the partnership contract shall not be a ground for
 dissolution of the partnership by the court unless his share cannot
 be otherwise ascertained and realised.
+18
+
+Partnership Law (2011 Revision)
 
 (5) In the event of the dissolution of a limited partnership its affairs shall,
 unless the court otherwise orders, be wound up by the general partners; and no
@@ -859,9 +875,6 @@ partners;
 assign his share in the partnership, and upon such an assignment
 the assignee shall become a limited partner with all the rights of
 the assignor;
-18
-
-Partnership Law (2002 Revision)
 (c) the other partners shall not be entitled to dissolve the partnership
 by reason of any limited partner suffering his share to be charged
 for his separate debt;
@@ -883,6 +896,9 @@ a certificate of the registration of a limited partnership, or a copy of or extr
 from a registered statement, to be certified by the Registrar, on payment of such
 fees as the Governor may prescribe.
 Inspection of statements
+19
+
+Partnership Law (2011 Revision)
 
 (2) A certificate of registration, or a copy of or extract from a statement
 registered under section 49 or 51, if duly certified by the Registrar to be a true
@@ -899,25 +915,26 @@ shall complete the transaction for which the application has been made by-
 fees are received by 12 noon; or
 
 (ii) 12 noon on the following working day, where the
-application and all fees ae received after 12 noon.
+application and all fees are received after 12 noon.
 
 (2) The express fee referred to in subsection (1) is
 (a) for an application referred to in paragraph (a) of subsection (1)-
 $400; and
 (b) for an application referred to in paragraph (b) of subsection (1)-
 $25.
-56. The Governor may make regulations in respect of limited partnerships
+56. (1) The Governor may make regulations in respect of limited partnerships
 concerning-
 Regulations
-19
-
-Partnership Law (2002 Revision)
 (a) the fees to be paid to the Registrar under this Law;
 (b) the duties to be performed by the Registrar for the purposes of
 this Law;
 (c) the forms to be used for the purposes of this Law; and
 (d) generally, the conduct and regulation of registration under this
 Law and any matters incidental thereto.
+
+(2) The Governor in Cabinet may make regulations prescribing all matters
+that are required or permitted by this Law to be prescribed, or are necessary or
+convenient to be prescribed for giving effect to the purposes of this Law.
 57. (1) Insofar as any registration of a limited partnership effected under the
 repealed Limited Partnership Law or its revision could have been effected under a
 corresponding provision of this Law it shall not be invalidated by the repeal of
@@ -927,6 +944,10 @@ Saving
 (2) A provision in any document referring to the repealed Limited
 Partnerships Law or its revision, so far as may be necessary for preserving its
 effect, be construed as referring to the corresponding provision in this Law.
+
+20
+
+Partnership Law (2011 Revision)
 PART VII - Supplemental
 58. The rules of equity and of common law applicable to partnerships shall
 continue in force, except so far as they are inconsistent with the express
@@ -935,15 +956,63 @@ Saving for rules of
 equity and common law
 
 
+Publication in consolidated and revised form authorised by the Governor in
+Cabinet this 1st day of November, 2011.
+
+
+Kim Bullings
+Clerk of Cabinet
+21
+
+Partnership Law (2011 Revision)
+22
+
+Partnership Law (2011 Revision)
+23
+
+Partnership Law (2011 Revision)
+24
 
 
 
 
 
-Publication in consolidated and revised form authorised by the Governor in Council this
-30th. day of April, 2002.
 
-                                                                                                                   Carmena Watler
-                                                                                                   Clerk of Executive Council
 
-20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Price $ 4.80)
