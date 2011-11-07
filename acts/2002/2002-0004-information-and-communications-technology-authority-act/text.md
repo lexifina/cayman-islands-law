@@ -1,38 +1,38 @@
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 
 
 INFORMATION AND COMMUNICATIONS TECHNOLOGY
 AUTHORITY LAW
 
-(2010 Revision)
+(2011 Revision)
 
 
-Law 4 of 2002 consolidated with Law 19 of 2003, 22 of 2005 and 16 of 2009.
+Law 4 of 2002 consolidated with Law 19 of 2003, 22 of 2005, 16 of 2009 and 13
+of 2011.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
 
 Originally enacted -
 
 Law 4 of 2002-18th March, 2002
 Law 19 of 2003-3rd October, 2003
 Law 22 of 2005-14th October, 2005
-Law 16 of 2009-12th August, 2009.
+Law 16 of 2009-12th August, 2009
+Law 13 of 2011-8th April, 2011.
 
 
-Consolidated and revised this 19th day of October, 2010.
+Consolidated and revised this 31st day of July, 2011.
 
-Note (not forming part of the law): This revision replaces the 2006 Revision
+Note (not forming part of the law): This revision replaces the 2010 Revision
 which should now be discarded.
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 2
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 INFORMATION AND COMMUNICATIONS TECHNOLOGY
 AUTHORITY LAW
-
-(2010 Revision)
+(2011 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -73,10 +73,10 @@ PART III - Licensing
 24. Regulations relating to classes of ICT service
 25. Shares of licensee not to be issued or transferred without approval of the
 Authority
+26. Procedure for the grant of a licence
 3
 
-Information and Communications Technology Authority Law (2010 Revision)
-26. Procedure for the grant of a licence
+Information and Communications Technology Authority Law (2011 Revision)
 27. Assignment or transfer of licence
 28. Duration of licence
 29. Renewal of licence
@@ -115,7 +115,7 @@ PART V - Cease and Desist Orders
 
 4
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 PART VI – Administrative Fines
 58. Administrative fines
 PART VII - Universal Service, Interconnection, Infrastructure Sharing,
@@ -152,7 +152,7 @@ PART X - Offences
 82. Engaging in ICT activities without a licence
 5
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 83. Malicious damage to apparatus
 84. Obstruction of investigation
 85. Refusal to produce documents, etc.
@@ -175,21 +175,21 @@ PART XI-General
 100. Conflict of laws
 101. Transitional arrangements
 
-First Schedule: Procedure of the Board
+Schedule 1: Procedure of the Board
 
-Second Schedule: A Code to Govern the Acquisition by Licensees of Rights
-over Land and Ancillary Rights.
+Schedule 2: A Code to Govern the Acquisition by Licensees of Rights over
+Land and Ancillary Rights.
 
 6
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 INFORMATION AND COMMUNICATIONS TECHNOLOGY
 AUTHORITY LAW
-(2010 Revision)
+(2011 Revision)
 PART I- Introductory
 1.
 (1) This Law may be cited as the Information and Communications
-Technology Authority Law (2010 Revision).
+Technology Authority Law (2011 Revision).
 Short title and
 commencement
 
@@ -208,7 +208,7 @@ entities as are prescribed in regulations made under this Law;
 established by section 3;
 “authorised officer” means a person authorised by the Authority;
 “Board” means the Board of directors established by section 4;
-“Court”, other than in the Second Schedule, means the Grand Court;
+“Court”, other than in Schedule 2, means the Grand Court;
 “director” means a director of the Authority appointed under section 5;
 “document” includes an electronic document;
 “electronic” means relating to technology having electrical, magnetic, optical,
@@ -225,17 +225,19 @@ functions of that office under section 31 of Schedule 2 to the Cayman Islands
 Constitution Order 2009, and to the extent to which a Deputy appointed under
 7
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 section 34 of Schedule 2 to the Cayman Islands Constitution Order 2009 is
 authorised to act, that Deputy;
 “Governor in Cabinet” means the Governor acting in accordance with the advice
 of the Cabinet of the Islands;
 “ICT” means information and communications technology;
+“ICT infrastructure” includes dark fibre;
 “ICT service” means any information technology service, telecommunications
 service, electronic media and broadcast service, Internet service, digital library
 and commercial information service, network-based information service and
 related specialised professional service provided by electronic means and any
-other similar service;
+other similar service and includes a service that consists of or includes the
+provision of ICT infrastructure;
 “ICT network” means any network used in connection with the provision of an
 ICT service;
 “interconnection” means the physical or logical connection of public ICT
@@ -261,11 +263,11 @@ destination of the communication and the date and time it was transmitted or
 received;
 “Minister” means the Minister responsible for information and communications
 technology (ICT);
-“originator”, in relation to a message, means a person who -
-(a) originally sends a message;
 8
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
+“originator”, in relation to a message, means a person who -
+(a) originally sends a message;
 (b) instructs another to send a message that has originated from him
 on his behalf; or
 (c) configures and enables his electronic agent to initiate a message
@@ -307,10 +309,9 @@ optical or other electromagnetic means; and
 “universal service” means any of the categories of service specified by regulations
 made under section 61.
 
-
 9
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 PART II- Establishment, Capital and Administration of Authority
 3.
 (1) There is established an Information and Communications Technology
@@ -362,7 +363,7 @@ such remuneration and allowances as may be determined by the
 Authority.
 10
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) Paragraphs (b) and (c) of subsection (1) shall not apply to a director
 who is appointed managing director under section 6.
@@ -414,7 +415,7 @@ Resignation of directors
 and termination of office
 11
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 (a) resigns his office;
 (b) becomes of unsound mind or incapable of carrying out his duties;
 (c) is declared bankrupt, suspends payment to or compounds with his
@@ -441,7 +442,7 @@ Law 16 of 2009
 Powers and functions of
 Authority
 8.
-The First Schedule has effect with respect to procedure of the Board.
+Schedule 1 has effect with respect to procedure of the Board.
 Procedure of Board
 9.
 (1) Subject to this Law, the Authority has power to do all things necessary
@@ -467,7 +468,7 @@ the Authority are-
 networks where it is reasonable or necessary to do so;
 12
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 (b) to advise the Minister on ICT matters, including compliance with
 Government’s international obligations, market liberalisation and
 competitive pricing;
@@ -518,7 +519,7 @@ verified by affidavit;
 in paragraphs (a), (b), (c) and (d); and
 13
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 (f)
 to do anything it is authorised to do by this Law, the regulations
 or any other enactment.
@@ -565,7 +566,7 @@ miscellaneous expenditure approved by the Financial Secretary.
 its reserve fund at interest.
 14
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 
 (4) The Authority shall cause estimates of expenditure and revenue to be
 prepared and adopted each year in respect of the financial year following, and
@@ -612,7 +613,7 @@ Repayment of advances
 Reserve fund
 15
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) The management of the reserve fund, the sums to be carried, from time
 to time, on the credit thereof, and the application of the fund, shall be as the
@@ -660,7 +661,7 @@ of the Legislative Assembly by the Minister not later than three months followin
 their submission to the Governor in Cabinet.
 16
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 
 (3) The Authority shall publish in the Gazette a statement of its assets and
 liabilities as at the 31st December and the 30th June of each year; and the
@@ -691,13 +692,23 @@ PART III-Licensing
 23. (1) The Authority may grant licences in accordance with this Law.
 Licences
 
-(2) Subject to subsection (3), the Authority, by notice published in the
-Gazette, shall specify the ICT services and ICT networks that are required to be
-licensed.
+(2) Subject to subsections (3) and (3A), the Authority, by notice published
+in the Gazette, shall specify the ICT services and ICT networks that are required
+to be licensed.
 
 (3) In relation to ICT networks or ICT services in either Little Cayman or
 Cayman Brac, the Governor in Cabinet may license such ICT networks and ICT
 services as it sees fit and on such terms and conditions as it sees fit.
+
+(3A) The Governor in Cabinet may, after consultation with the Authority, by
+notice published in the Gazette, exempt a company from the requirement to obtain
+an ICT licence if the sole ICT network or ICT service that the company provides
+is the provision of ICT infrastructure to a wholly-owned subsidiary that is subject
+to this Law, and the exemption shall be subject to such terms and conditions as
+the Governor in Cabinet sees fit.
+17
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (4) The Governor in Cabinet, upon the recommendation of the Authority,
 may establish a class or classes of licence which are exempt from the Local
@@ -707,9 +718,6 @@ Companies (Control) Law (2007 Revision).
 (5) No ICT network or ICT services licensed under this Law is required to
 be licensed under the Trade and Business Licensing Law (2007 Revision).
 2007 Revision
-17
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (6) A licence may specify-
 (a) the operations which the licensee may undertake under that
@@ -750,6 +758,9 @@ with either the legal or a beneficial interest in the shares.
 subsection (1) shall request the approval of the Authority in writing, and the
 Authority shall reply in writing to such request within seven days of the receipt of
 such request.
+18
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (4) Where the Authority refuses to give its consent it shall give reasons in
 writing for such refusal.
@@ -758,9 +769,6 @@ writing for such refusal.
 traded on a stock exchange recognised by the Cayman Islands Monetary
 Authority, waive the obligation to obtain consent under subsection (1), and any
 such waiver -
-18
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) shall be subject to a condition that the licensee shall, as soon as
 reasonably practicable, notify the Authority of -
 (i)
@@ -798,6 +806,9 @@ to obtain the consent of the Authority in accordance with this
 section or proceeds to deal with shares where the Authority has
 refused to consent to such dealing; or
 (b) a licensee fails to comply with subsection (5),
+19
+
+Information and Communications Technology Authority Law (2011 Revision)
 the Authority may, in accordance with this Law, suspend or revoke the licence.
 26. (1) A person who wishes to apply for a licence or the renewal of a licence
 shall, in accordance with a procedure determined by the Authority submit an
@@ -806,9 +817,6 @@ prescribed form and accompanied by such fees as may be determined by the
 Authority.
 Procedure for the grant
 of a licence
-19
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) The Authority may where necessary, before granting or renewing a
 licence under this section, take into account the following matters-
@@ -847,6 +855,9 @@ Islands will be safeguarded.
 (3) In determining, for the purposes of this Law, whether a person is a fit
 and proper person, regard shall be had to all circumstances, including evidence of
 that person’s-
+20
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) honesty, integrity and reputation;
 (b) competence and capability; and
 (c) financial soundness.
@@ -854,9 +865,6 @@ that person’s-
 prior written approval of the Authority.
 Assignment or transfer
 of licence
-20
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) The Authority may approve an application for the assignment of a
 licence under subsection (1) where the Authority is satisfied that the proposed
@@ -895,14 +903,14 @@ the Authority.
 31. (1) A licence may be modified where the Authority and the licensee, by
 agreement in writing, agree to modify the licence.
 Modification of licence
+21
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) Notwithstanding subsection (1) and subject to any special conditions
 concerning modification in the relevant licence, the Authority shall, on the
 direction of the Governor and without the agreement of the licensee, modify a
 licence for reasons of security of the Islands.
-21
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (3) Where the Authority, on the recommendation of the Governor in
 Cabinet, considers that a licence should be modified in the public interest, the
@@ -942,14 +950,14 @@ the Authority.
 (2) Notwithstanding subsection (1), the Authority, on the order of the
 Governor, shall without notice suspend any licence if the suspension is necessary
 for reasons of security of the Islands.
+22
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (3) The Authority shall, before suspending any licence under subsection
 (1), give written notice to the licensee, in which notice the Authority shall draw to
 the attention of the licensee the grounds on which the Authority intends to
 suspend the licence.
-22
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (4) The Authority shall, in case of a breach by a licensee of a condition
 attached to a licence or regulations, give an opportunity to the licensee to remedy
@@ -991,14 +999,14 @@ Register of applications
 and licences
 
 (2) The Authority-
+23
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) shall make available for public inspection during its business
 hours, applications and licences; and
 (b) may permit any person to make copies of any entry in the register
 and may charge such fees as it considers reasonable for such
 copies.
-23
-
-Information and Communications Technology Authority Law (2010 Revision)
 Part IV- Anti-Competitive Practices
 35. (1) This Part deals with-
 Interpretation for the
@@ -1038,6 +1046,9 @@ share markets or sources of supply;
 (d) apply dissimilar conditions to equivalent transactions with
 other parties, thereby placing them at a competitive
 disadvantage; or
+24
+
+Information and Communications Technology Authority Law (2011 Revision)
 (e)
 make the conclusion of contracts subject to acceptance by
 the other parties of supplementary obligations which, by
@@ -1046,9 +1057,6 @@ connection with the subject of such contracts.
 
 (3) Subsection (1) applies only if the agreement, decision or practice is, or
 is intended to be, implemented in the Islands or is, or is intended to be,
-24
-
-Information and Communications Technology Authority Law (2010 Revision)
 implemented in such other manner as will effect the operation of any ICT network
 or ICT service in the Islands.
 
@@ -1086,15 +1094,15 @@ earlier than the date on which it is granted.
 
 (5) The Authority, on an application made in accordance with rules made
 by the Authority, may extend the period for which an exemption has effect; and
+25
+
+Information and Communications Technology Authority Law (2011 Revision)
 the extension shall be made subject to such terms and conditions set out in such
 rules.
 38. The Authority may declare provisions of section 36 inapplicable in the case
 of any agreement which-
 Exemption
 (a) contributes to-
-25
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (i)
 improving production or distribution; or
@@ -1136,6 +1144,9 @@ notice is given.
 
 (7) The Authority may act under subsection (1), (2) or (4) on its own
 initiative or on a complaint made by any person.
+26
+
+Information and Communications Technology Authority Law (2011 Revision)
 40. (1) Any conduct on the part of one or more licensees which amounts to the
 abuse of a dominant position in a market is prohibited if it may affect the trade in
 ICT networks and ICT services within the Islands.
@@ -1144,9 +1155,6 @@ position
 
 (2) The conduct referred to in subsection (1) may, in particular, constitute
 such an abuse if it consists in-
-26
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) directly or indirectly imposing unfair purchase or selling prices or
 other unfair trading conditions;
 (b) limiting production, markets or technical development to the
@@ -1185,15 +1193,15 @@ investigations
 relates.
 
 (3) In subsection (1)-
+27
+
+Information and Communications Technology Authority Law (2011 Revision)
 “specified” means-
 (a) specified, or described, in the notice; or
 (b) falling within a category which is specified, or described, in the
 notice.
 
 (4) The Authority may also specify in the notice-
-27
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) the time and place at which any document is to be produced or
 any information is to be provided; and
 (b) the manner and form in which the document is to be produced or
@@ -1236,6 +1244,9 @@ is reasonably necessary for the purpose;
 document appearing to be of a kind in respect of which the
 application under subsection (1) was granted (“the relevant
 kind”);
+28
+
+Information and Communications Technology Authority Law (2011 Revision)
 (c) to take possession of any documents appearing to be of the
 relevant kind if-
 (i)
@@ -1243,9 +1254,6 @@ such action appears to be necessary for preserving the
 documents or preventing interference with them; or
 (ii) it is not reasonably practicable to take copies of the
 documents on the premises;
-28
-
-Information and Communications Technology Authority Law (2010 Revision)
 (d) to take any other steps which appear to be necessary for the
 purpose mentioned in paragraph (c)(i);
 (e) to require any person to provide an explanation of any document
@@ -1286,15 +1294,15 @@ Entry of premises under
 warrant: supplementary
 (a) the subject matter and purpose of the investigation; and
 (b) the nature of the offence to which the warrant relates.
+29
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) The powers conferred by section 43 shall only be exercised on
 production of a warrant issued under that section.
 
 (3) Where there is no one at the premises when the named officer proposes
 to execute such a warrant he shall, before executing the warrant-
-29
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) take such steps as are reasonable in all the circumstances to
 inform the occupier of the intended entry; and
 (b) if the occupier is informed, afford him or his legal or other
@@ -1333,17 +1341,17 @@ investigation
 (2) Before making the decision, the Authority shall-
 (a) give written notice to any person likely to be affected by the
 proposed decision; and
+30
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) give that person an opportunity to make written representations.
 Enforcement
 47. (1) Where the Authority has made a decision that an agreement infringes
 the section 36 prohibition, it may give to such person as it considers appropriate
-Directions in relation to
-agreements
-30
-
-Information and Communications Technology Authority Law (2010 Revision)
 such written directions as it considers necessary to bring the infringement to an
 end.
+Directions in relation to
+agreements
 
 (2) A direction under this section may, in particular, include provision
 requiring the parties to the agreement to modify the agreement or requiring them
@@ -1379,6 +1387,9 @@ been infringed; or
 (b) has a reasonable suspicion that the section 40 prohibition has
 been infringed,
 but has not completed its investigation into the matter.
+31
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) Where the Authority considers that it is necessary for it to act under
 this section as a matter of urgency for the purpose-
@@ -1386,9 +1397,6 @@ this section as a matter of urgency for the purpose-
 category of person; or
 (b) of protecting the public interest,
 it may give such directions as it considers necessary for that purpose.
-31
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (3) The Authority shall, before giving a direction under this section-
 (a) give written notice to any person to whom it proposes to
@@ -1427,6 +1435,9 @@ representations received within that period of fourteen days.
 Authority is of the opinion that its decision is correct, it shall so notify the
 licensee or the undertaking as soon as possible and, in the case of an infringement
 of a section 36 prohibition, the Authority-
+32
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) may require the licensee or undertaking to pay a penalty in
 respect of the infringement; and
 (b) in addition, may suspend or revoke any licence issued to any
@@ -1436,9 +1447,6 @@ licensee which has infringed section 36.
 section 40 prohibition-
 (a) may require the licensee or undertaking to pay a penalty in
 respect of the infringement; and
-32
-
-Information and Communications Technology Authority Law (2010 Revision)
 (b) in addition, may suspend or revoke any licence issued to any
 licensee which has infringed section 40.
 
@@ -1471,6 +1479,10 @@ amount payable under the penalty notice which remains outstanding.
 (2) In this section-
 “penalty notice” means a notice given under section 51; and
 “specified date” means the date specified in the penalty notice.
+
+33
+
+Information and Communications Technology Authority Law (2011 Revision)
 53. (1) The Authority, with the approval of the Governor in Cabinet, shall
 prepare and publish rules providing for the appropriate amount of any penalty
 under this Part and the Authority, with the approval of the Governor in Cabinet,
@@ -1483,9 +1495,6 @@ appropriate when making or amending rules under this section.
 
 (3) The Authority, when setting the amount of a penalty under this Part,
 shall have regard to the rules for the time being in force under this section.
-33
-
-Information and Communications Technology Authority Law (2010 Revision)
 54. (1) This section applies to any period of time prior to any person entering
 into an agreement where that person is of the opinion that the agreement may
 infringe the section 36 prohibition and he has notified the Authority of the
@@ -1518,6 +1527,9 @@ Cease and desist orders
 contravention of this Law or regulations.
 
 (3) An order under subsection (1) shall -
+34
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) state the nature of the alleged conduct and the name of the person
 against whom the allegation is made; and
 (b) be accompanied by documents, if any, in support of the allegation
@@ -1531,9 +1543,6 @@ the Authority in writing for its decision to be reviewed.
 applied to be heard personally or by a representative, decide whether he shall be
 so heard and, if it is so decided, fix a time and a date for such hearing and notify
 the appellant.
-34
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (6) At every hearing of an appeal where the appellant or his representative
 is present, the appellant or his representative shall be given an opportunity to
@@ -1563,6 +1572,9 @@ in respect of each contravention or failure specified in that section.
 (2) In exercising its powers under this section, the Court shall have regard
 to -
 (a) the nature and extent of the conduct giving rise to the application;
+35
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) the nature and extent of any loss suffered by a person as a result
 of the alleged contravention;
 (c) the circumstances of the alleged contravention; and
@@ -1575,9 +1587,6 @@ directive, rule or regulation, the Authority shall -
 Administrative fines
 (a) notify the licensee in writing, stating the nature of such suspected
 failure to comply or contravention and of the Authority’s
-35
-
-Information and Communications Technology Authority Law (2010 Revision)
 intention to make a determination in respect of any such
 suspected failure to comply or contravention; and
 (b) provide to the licensee documents, if any, in support of the
@@ -1607,6 +1616,9 @@ submission as specified in subsection (3) in respect of a suspected failure to
 comply or contravention, then the licensee shall be considered by the Authority to
 have no evidence to refute the allegation of failure to comply or the
 contravention.
+36
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (7) Where the Authority has decided to hold a hearing, it shall hold such
 hearing within twenty-one days next following the twenty-one day period set out
@@ -1623,9 +1635,6 @@ failure to comply or contravention as specified in subsection (1), and where the
 Authority determines that a licensee has failed to comply with or contravened any
 term, condition, specification or requirement of any licence, order, directive, rule
 or regulation, the Authority may consider the nature, circumstances and any
-36
-
-Information and Communications Technology Authority Law (2010 Revision)
 actual or potential consequences of each and any such failure to comply or
 contravention by the licensee as well as any prior determinations in respect of that
 licensee by the Authority, and may issue a warning or impose a fine not
@@ -1654,6 +1663,9 @@ twenty-one days.
 specified in subsection (12) shall be deemed to be a contravention of this Law and
 shall be deemed to be sufficient grounds for the suspension of any and all licenses
 of the licensee by the Authority under subsection 32 (1) (b).
+37
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (14) Representatives appearing on behalf of a licensee need not be persons
 having legal qualifications.
@@ -1665,13 +1677,10 @@ Numbering, Etc.
 Universal Service
 *59. (1) The Authority, for the purposes set out in section 60, may establish a
 fund to be known as the Universal Service Fund and such fund, if established,
-Universal Service Fund
-*see note on p. 85
-37
-
-Information and Communications Technology Authority Law (2010 Revision)
 shall be managed by the Authority in accordance with regulations made by the
 Governor in Cabinet after consultation with the Authority.
+Universal Service Fund
+*see note on p. 85
 
 (2) The Authority may cause the Universal Service Fund to be subdivided
 into one or more sub-funds for the purpose of administering or funding one or
@@ -1708,6 +1717,9 @@ Provision of Universal
 Service by specified
 categories of licensees
 *see note on p. 85
+38
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) A licensee who is required by its licence to provide one or more
 categories of universal service to any person shall do so on such terms, including
@@ -1719,9 +1731,6 @@ that may be required include-
 emergency services and directory assistance; and
 (b) Internet access together with free Internet access for educational
 or health facilities.
-38
-
-Information and Communications Technology Authority Law (2010 Revision)
 *63. (1) The Authority may include a condition, in the licence of any licensee
 that provides a specified ICT service or ICT network, requiring such licensee to
 provide one or more categories of universal service.
@@ -1758,6 +1767,9 @@ any interconnection with its ICT network and shall, in accordance with this
 section, ensure that the interconnection provided is made at technically feasible
 physical points.
 Interconnection
+39
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) A licensee who wishes to make any interconnection shall make his
 request for interconnection with another licensee in writing.
@@ -1770,9 +1782,6 @@ interconnection service in a reasonable time.
 (4) A request by a licensee to make any interconnection with another
 licensee shall be refused only on reasonable grounds, and such refusal shall be in
 writing.
-39
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (5) Any interconnection provided by a licensee under this section shall be
 provided at reasonable rates, terms and conditions which are not less favourable
@@ -1806,6 +1815,9 @@ inspection during normal working hours.
 (4) The Authority shall, after consulting the Governor in Cabinet, prepare,
 publish, and make available copies of the procedures to be followed by the
 licensees when negotiating interconnection agreements.
+40
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (5) Where parties cannot agree upon interconnection rates, the Authority
 may impose such rates.
@@ -1817,9 +1829,6 @@ Pre-contract disputes
 
 (2) The Authority may make rules applicable to the resolution of pre-
 contract disputes by means of arbitration or other dispute resolution mechanisms.
-40
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (3) A decision of the Authority in relation to any pre-contract dispute shall
 be consistent with any agreement reached between the parties as to matters that
@@ -1852,6 +1861,9 @@ harmonised utilisation of infrastructure, may-
 (a) coordinate with, and issue guidelines to, any or all government
 entities having general authority over matters affecting
 infrastructure; and
+41
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) inquire into and require modification of any agreement or
 arrangements entered into between a licensee and a another
 person or licensee which has the effect of limiting either the
@@ -1864,9 +1876,6 @@ infrastructure arrangements except-
 (a) where there is insufficient capacity taking into account reasonably
 anticipated requirements;
 (b) there are reasons of safety or security; or
-41
-
-Information and Communications Technology Authority Law (2010 Revision)
 (c) there are technical and engineering matters which would make
 such access difficult or impossible.
 70. (1) Where a licensee receives information from another licensee for the
@@ -1899,6 +1908,9 @@ Numbering
 allocation of telephone numbers among licensees in accordance with the
 regulations made in that respect under this Law by the Governor in Cabinet.
 Numbering
+42
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) The Authority shall, in managing the national plan for the allocation of
 numbers among licensees, pay due regard to the existing allocation of numbers.
@@ -1912,9 +1924,6 @@ implementing it; and
 (b) the requirement will not impose an unfair burden on any licensee.
 
 (4) In this section-
-42
-
-Information and Communications Technology Authority Law (2010 Revision)
 “number portability” relates to the ability of customers to change licensee without
 having to change their telephone numbers.
 PART VIII- Service Standards and Data Protection
@@ -1946,6 +1955,9 @@ licensees.
 procedures established under section 72(4)-
 Non-discrimination and
 continuity of supply
+43
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) refuse to provide an ICT service or an ICT network to a
 subscriber; or
 (b) discontinue or interrupt the provision of such an ICT service or
@@ -1960,9 +1972,6 @@ ICT technicians.
 Equipment standards
 and technician
 certification
-43
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) Licensees shall, as a condition of licensing, connect only equipment
 meeting such standards to public ICT networks.
@@ -1995,6 +2004,9 @@ and to imprisonment for two years.
 (2) A person shall not be guilty of an offence under this section if-
 (a) the message is intercepted, monitored or interrupted in obedience
 to a warrant or order issued by the Governor;
+44
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) the message is intercepted, replicated, monitored or interrupted
 for the purpose of preventing a contravention of section 77;
 (c) the person by whom the message is sent or to whom the message
@@ -2007,9 +2019,6 @@ Law;
 (e) the message is intercepted, monitored or interrupted by the ICT
 network provider or ICT service provider over whose network or
 service the message is being transmitted for the purposes of-
-44
-
-Information and Communications Technology Authority Law (2010 Revision)
 (i)
 providing or billing for that ICT network or ICT
 service;
@@ -2045,6 +2054,9 @@ issued by the Governor; or
 (f)
 any disclosure which is made to the Authority for purposes
 connected with the execution of its functions under this Law.
+45
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (4) A licensee shall not be liable for any action or suit for any injury, loss
 or damage resulting from disclosure of information made under subsection (3).
@@ -2057,9 +2069,6 @@ document, message, record, thing, statement or information
 network, ICT service or the users thereof and required by a
 constable of the rank of Inspector or above, upon the written
 request of a constable of the rank of Inspector or above, for the
-45
-
-Information and Communications Technology Authority Law (2010 Revision)
 prevention or detection of crime or for the purposes of any
 criminal proceedings;
 (b)  without reasonable excuse, destroys or alters, or causes to be
@@ -2094,6 +2103,9 @@ by Authority
 (e) a decision that a section 36 prohibition has been infringed;
 (f)
 a decision that a section 40 prohibition has been infringed;
+46
+
+Information and Communications Technology Authority Law (2011 Revision)
 (g) with regard to an individual exemption under Part IV-
 (i)
 a decision to grant or refuse an individual exemption;
@@ -2104,9 +2116,6 @@ condition or obligation has been imposed;
 exemption and as to the period fixed for such exemption;
 (iv) a decision to extend or not to extend the period for which an
 individual exemption has effect; or
-46
-
-Information and Communications Technology Authority Law (2010 Revision)
 (v) a decision on the duration of the extension referred to in
 subparagraph (iv);
 (h) a decision to cancel an exemption;
@@ -2144,6 +2153,9 @@ determination within a reasonable period of time not to exceed twenty-eight days
 deemed to take effect from the date on which the decision was made.
 
 (6) Where an application is made under subsection (2) -
+47
+
+Information and Communications Technology Authority Law (2011 Revision)
 (a) the Authority may, on application by the aggrieved person, order
 that the decision shall not take effect until a determination is
 made under subsection (3); and
@@ -2153,9 +2165,6 @@ a determination under subsection (3).
 79. (1) A person who-
 Third party appeals
 under Part IV
-47
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) is not a party to an agreement in respect of which the Authority
 has made a decision (as specified in paragraphs (e) to (j) of
 section 78 (1)) (“the relevant decision”);
@@ -2191,6 +2200,9 @@ Authority made under subsection (3) or (4).
 
 (6) The making of an application does not suspend the effect of the
 relevant decision.
+48
+
+Information and Communications Technology Authority Law (2011 Revision)
 80. (1) An appeal lies to the Court from any decision of the Authority
 specified in sections 55, 58 and 78 on one or more of the following grounds,
 namely, that the decision is-
@@ -2198,9 +2210,6 @@ Appeals to the Court
 (a) erroneous in law;
 (b) unreasonable;
 (c) contrary to the principles of natural justice; or
-48
-
-Information and Communications Technology Authority Law (2010 Revision)
 (d) not proportionate.
 
 (2) An appeal against the decision of the Authority shall be to the Court by
@@ -2238,6 +2247,9 @@ is frivolous, vexatious or not made in good faith.
 (9) An appeal to the Court against a decision of the Authority shall not
 have the effect of suspending the execution of the decision unless the Court so
 orders.
+49
+
+Information and Communications Technology Authority Law (2011 Revision)
 PART X- Offences
 81. (1) All ICT installations, equipment, apparatus and stations which are used
 in connection with a license issued or applied for under this Law shall be subject
@@ -2245,9 +2257,6 @@ to inspection by a person duly authorised by the Authority.
 Inspections
 
 (2) A person who-
-49
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) intentionally impedes or interferes with the inspection referred to
 in this section;
 (b) does not give information requested in the course of such
@@ -2287,6 +2296,9 @@ offence and liable, on summary conviction, to a fine of ten thousand dollars and
 to imprisonment for one year.
 Obstruction of
 investigation
+50
+
+Information and Communications Technology Authority Law (2011 Revision)
 85. A person who, without reasonable excuse-
 Refusal to produce
 documents, etc.
@@ -2295,9 +2307,6 @@ required by the Authority under this Law; or
 (b) destroys or alters, or causes to be destroyed or altered, any
 document, record, thing or information required to be produced
 under this Law,
-50
-
-Information and Communications Technology Authority Law (2010 Revision)
 is guilty of an offence and liable, on summary conviction, to a fine of ten
 thousand and to imprisonment for one year.
 86. A person who knowingly gives false or misleading information to the
@@ -2334,6 +2343,9 @@ used to commit an offence under this section may, by order of a Court, be
 forfeited to the Government upon conviction of any owner or other person having
 control of such equipment or apparatus regardless of the fact that the operation
 giving rise to the offence has ceased.
+51
+
+Information and Communications Technology Authority Law (2011 Revision)
 89. (1) On a charge of conspiracy to commit an offence under this Law, the
 following questions are immaterial to the accused’s guilt-
 Territorial scope of
@@ -2342,9 +2354,6 @@ inchoate offences
 and
 (b) the question whether any act, omission or other event occurred in
 the Islands.
-51
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) On a charge of attempting to commit an offence under this Law, the
 following questions are immaterial to the accused’s guilt-
@@ -2388,6 +2397,9 @@ Point of Contact
 by the Authority to act as, the Administrative Point of Contact for
 the top level of the global Internet Domain Name System
 assigned to the Islands; or
+52
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) acts or purports to act as, or holds himself out as being authorised
 by the Authority to act as, the Technical Point of Contact for the
 top level of the global Internet Domain Name System assigned to
@@ -2395,9 +2407,6 @@ the Islands,
 is guilty of an offence and liable, on summary conviction, to a fine of ten
 thousand dollars or on conviction on indictment to a fine and to imprisonment for
 one year.
-52
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) A person who, without the written consent of the Authority-
 (a) deals with or assumes any rights in relation to the top level of the
@@ -2433,6 +2442,9 @@ requirement.
 (3) Where a person is charged with an offence under subsection (1) in
 respect of a requirement-
 (a) to provide information;
+53
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) to provide an explanation of a document; or
 (c) to state where a document is to be found,
 it is a defence for him to prove that he had a reasonable excuse for failing to
@@ -2441,9 +2453,6 @@ comply with the requirement.
 (4) Failure to comply with a requirement imposed under section 42 is not
 an offence if the person imposing the requirement has failed to act in accordance
 with that section.
-53
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (5) A person who intentionally obstructs an officer acting in the exercise
 of his powers under section 43 is guilty of an offence.
@@ -2481,6 +2490,9 @@ information
 information to be false or misleading in a material particular; or
 (b) recklessly provides any information to another person which is
 false or misleading in a material particular,
+54
+
+Information and Communications Technology Authority Law (2011 Revision)
 knowing that the information is to be used for the purpose of providing
 information to the Authority in connection with any of its functions under Part IV,
 is guilty of an offence.
@@ -2488,10 +2500,6 @@ is guilty of an offence.
 (3) A person who is guilty of an offence under this section is liable on
 summary conviction to a fine of four thousand dollars and on conviction on
 indictment to a fine and to imprisonment for two years.
-
-54
-
-Information and Communications Technology Authority Law (2010 Revision)
 96. (1) Where a person is convicted of an offence under this Law, the Court
 may make an order for the payment of compensation to any person for any
 damage caused by the offence.
@@ -2531,6 +2539,10 @@ any offence under this Law.
 (a) licence fees;
 (b) infrastructure sharing;
 (c) the numbering system; and
+55
+
+Information and Communications Technology Authority Law (2011 Revision)
+56
 (d) quality standards under section 72 (3),
 and the Authority shall consult with the Minister before making such regulations.
 98. Neither the Authority, nor any director or employee of the Authority, shall
@@ -2538,14 +2550,9 @@ be liable in damages for anything done or omitted in the discharge or purported
 discharge of their respective functions under this Law unless it is shown that the
 act or omission was in bad faith.
 Immunity
-55
-
-Information and Communications Technology Authority Law (2010 Revision)
-56
-99. The provisions of the Second Schedule shall govern the acquisition by ICT
-service providers and ICT network providers of rights to establish ICT
-installations on the land or property of other persons or authorities, and ancillary
-rights.
+99. The provisions of Schedule 2 shall govern the acquisition by ICT service
+providers and ICT network providers of rights to establish ICT installations on the
+land or property of other persons or authorities, and ancillary rights.
 Establishment of ICT
 installations on land
 100. Where there is any inconsistency between this Law and any other law, this
@@ -2576,14 +2583,13 @@ shall be deemed a debt owed to the Government and shall remain recoverable
 after the 17th May, 2002.
 
 
-FIRST SCHEDULE
+Information and Communications Technology Authority Law (2011 Revision)
+SCHEDULE 1
 PROCEDURE OF THE BOARD
 1.
 The Governor in Cabinet shall appoint one of the directors to be the
 Chairman of the Board, and the Managing Director shall, ex officio, be Secretary
 of the Board.
-
-Information and Communications Technology Authority Law (2010 Revision)
 2.
 The validity of any meeting of the Board shall not be affected by any
 vacancy in the directorship of the Board or by any defect in the appointment of
@@ -2618,6 +2624,9 @@ The Board shall have power to-
 (b) delegate any of its daily administrative duties and powers from
 time to time to such sub-committees and to any of their own
 number and to the officers, servants and agents of the Authority,
+57
+
+Information and Communications Technology Authority Law (2011 Revision)
 except that where the Board sets up a sub-committee which consists of members
 other than directors, officers or servants of the Authority, it may only act or
 delegate its duties or powers to such sub-committee with the approval of the
@@ -2628,9 +2637,6 @@ shall be recorded in the minutes and kept by the Secretary to the Board, and the
 Board shall cause any decision, resolution order, policy or rule which affects the
 members of the public to be published in the Gazette, in a website or in a
 newspaper of the Islands.
-57
-
-Information and Communications Technology Authority Law (2010 Revision)
 9.
 The Board may invite any person to attend any meeting of the Board where
 the Board considers it necessary to do so, but that person shall not vote on any
@@ -2648,7 +2654,7 @@ liable on summary conviction to a fine of twenty thousand dollars and to
 imprisonment for two years, or on conviction on indictment to a fine of fifty
 thousand dollars and to imprisonment for five years, unless he proves that he did
 not know that the matter in which he had a pecuniary interest was the subject of
-consideration by the Board .
+consideration by the Board.
 13. (1) For the purposes of paragraph 11, a director shall be treated as having
 an indirect pecuniary interest in a contract, proposed contract, licence or other
 matter if -
@@ -2659,6 +2665,9 @@ proposed contract, licence or other matter under consideration;
 contract was made or is proposed to be made, or who has a direct
 or indirect pecuniary interest in the contract, proposed contract,
 licence or other matter under consideration; or
+58
+
+Information and Communications Technology Authority Law (2011 Revision)
 (c) he or any partner of his is a professional adviser to a person who
 has direct or indirect pecuniary interest in a contract, proposed
 contract, licence or other matter under consideration.
@@ -2671,9 +2680,6 @@ think fit, appoint persons to act as directors for any specified period in any c
 which the number of directors disabled by paragraph 11 at any one time would be
 so great a proportion of the whole as to impede the transaction of business by the
 Board.
-58
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) Nothing in paragraph 11 precludes any director from taking part in the
 consideration or discussion of, or voting on, any question whether an application
@@ -2703,9 +2709,10 @@ public body.
 by the Board, take part in the consideration of the matter, and if allowed to take
 part in the consideration of the matter, he shall not vote on the matter.
 
+59
 
-SECOND SCHEDULE
-
+Information and Communications Technology Authority Law (2011 Revision)
+SCHEDULE 2
 A CODE TO GOVERN THE ACQUISITION BY LICENSEES OF RIGHTS
 OVER LAND AND ANCILLARY RIGHTS
 1.
@@ -2717,9 +2724,6 @@ paragraph (2);
 paragraph 25 or otherwise, the Summary Court;
 “emergency works” in relation to the licensee or a relevant undertaker for the
 purposes of paragraph 20, means works, the execution of which at the time it is
-59
-
-Information and Communications Technology Authority Law (2010 Revision)
 proposed to execute them, is requisite in order to put an end to, or prevent, the
 arising of circumstances then existing or imminent which are likely to cause-
 (a) danger to persons or property;
@@ -2746,6 +2750,9 @@ and references to the installation of ICT apparatus shall be construed according
 “statutory purposes” means the purposes of establishing and running the
 licensee’s ICT network or ICT service; and
 “structure” does not include a building.
+60
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) In this Schedule, references to the alteration of any ICT apparatus
 include reference to the moving, removal or replacement of the ICT apparatus.
@@ -2764,9 +2771,6 @@ works etc.
 provision maintenance, adjustment, repair or alteration of ICT
 apparatus;
 (b) to keep ICT apparatus installed on, under or over that land; or
-60
-
-Information and Communications Technology Authority Law (2010 Revision)
 (c) to enter that land to inspect any ICT apparatus kept installed
 (whether on, under or over that land or elsewhere) for the
 purposes of the licensee’s ICT service or ICT network.
@@ -2796,6 +2800,9 @@ bound by it under subparagraph (2)(b) or (4) is the occupier of the land, as if
 every person for the time being owning an interest in that land had agreed in
 writing to the right being conferred for the said purposes and, subject to its being
 exercised solely for those purposes, to be bound by it.
+61
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (4) In any case where a person owning an interest in land agrees in writing
 (whether when agreeing to the right as occupier or for the purposes of sub-
@@ -2810,9 +2817,6 @@ and
 whose right to occupation of the land derives (by contract or
 otherwise) from a person who at the time the right to occupation
 was granted was bound by virtue of this subparagraph.
-61
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (5) A right falling within subparagraph (1) shall not be exercisable except
 in accordance with the terms (whether as to payment or otherwise) subject to
@@ -2845,6 +2849,9 @@ interest in the land would be prejudicially affected by the
 exercise of the right in question; and
 (b) “lease” includes any strata lot or leasehold tenancy (whether in
 the nature of a head lease, sub-lease or underlease) and any
+62
+
+Information and Communications Technology Authority Law (2011 Revision)
 agreement to grant such a tenancy but not a mortgage by demise
 or sub-demise and “lessee” shall be construed accordingly.
 
@@ -2861,9 +2868,6 @@ a right to interfere with or obstruct that means of entering or leaving the othe
 land.
 Agreement required for
 obstructing access etc.
-62
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (2) The agreement in writing of the occupier for the time being of the other
 land shall be required for conferring any right for the purposes of subparagraph
@@ -2895,6 +2899,9 @@ has been entered into as respects the land under any enactment
 and which, by virtue of that enactment, binds or will bind persons
 deriving title or otherwise claiming under the covenant or a
 person who was a party to the agreement.
+63
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) Where a right has been conferred in relation to any land in accordance
 with paragraph 2 or 3 and anything has been done in exercise of that right, any
@@ -2911,9 +2918,6 @@ enforceable only in accordance with paragraph 18.
 (a) on a right in relation to any land being conferred or varied in
 accordance with paragraph 2, there is a depreciation in the value
 of any relevant interest in the land; and
-63
-
-Information and Communications Technology Authority Law (2010 Revision)
 (b) that depreciation is attributable to the fact that paragraph 18 will
 apply to the removal from the land, when the owner for the time
 being of that interest becomes the occupier of the land, of any
@@ -2941,6 +2945,9 @@ the Arbitration Law (2001 Revision).
 (7) A claim to compensation under subparagraph (4) shall be made by
 giving the licensee notice of the claim and specifying in that notice particulars of-
 (a) the land in respect of which the claim is made;
+64
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) the claimant’s interest in the land and, so far as known to the
 claimant, any other interests in the land;
 (c) the right or variation in respect of which the claim is made; and
@@ -2955,9 +2962,6 @@ Revision) by virtue of this paragraph, where compensation is payable under sub-
 paragraph (4) there shall also be payable, by the licensee to the claimant, any
 reasonable valuation or legal expenses incurred by the claimant for the purposes
 of the preparation and prosecution of his claim for that compensation.
-64
-
-Information and Communications Technology Authority Law (2010 Revision)
 5.
 (1) Where the licensee requires any person to agree for the purposes of
 paragraph 2 or 3 that any right should be conferred on the licensee, or that any
@@ -2989,6 +2993,9 @@ in conferring that right or providing for it to bind any person or any interest 
 land and in dispensing with the need for any person’s agreement, direct that the
 right shall have effect with such modifications, be exercisable on such terms and
 be subject to such conditions as may be specified in the order.
+65
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (5) The terms and conditions specified by virtue of subparagraph (4) in an
 order under this paragraph shall include such terms and conditions as appear to
@@ -3004,9 +3011,6 @@ proceedings relate who may be willing to sit with the Magistrate and act as his
 assessors;
 (b) the remuneration of assessors for sitting under this paragraph
 shall be at such rate as may be prescribed by regulations and shall
-65
-
-Information and Communications Technology Authority Law (2010 Revision)
 be costs in the proceedings unless ordered otherwise by the
 Magistrate;
 (c) an assessor may, if so directed by the Magistrate, inspect the land
@@ -3039,6 +3043,9 @@ removal.
 (2) The Court may, on the application of the licensee, confer on the
 licensee such temporary rights as appear to the Court reasonably necessary for
 securing that, pending the determination of any proceedings under paragraph 5 or
+66
+
+Information and Communications Technology Authority Law (2011 Revision)
 18, the licensee’s ICT service or ICT network is maintained and the ICT
 apparatus properly adjusted and kept in repair.
 
@@ -3057,9 +3064,6 @@ dispensed with
 (a) such terms with respect to the payment of consideration in respect
 of the giving of the agreement, or the exercise of the rights to
 which the order relates, as it appears to the Court would have
-66
-
-Information and Communications Technology Authority Law (2010 Revision)
 been fair and reasonable if the agreement had been given
 willingly and subject to the other provisions of the order; and
 (b) such terms as appear to the Court appropriate for ensuring that
@@ -3087,6 +3091,9 @@ as it thinks fit, any period during which that person-
 (a) was entitled to require the removal of any ICT apparatus from the
 land in question; but
 (b) by virtue of paragraph 18, was not entitled to enforce its removal,
+67
+
+Information and Communications Technology Authority Law (2011 Revision)
 but where the Court takes any such period into account, it may also take into
 account any compensation paid under paragraph 4(4).
 
@@ -3102,9 +3109,6 @@ determined in such other manner as may be specified in the order.
 (5) The Court may, if it thinks fit-
 (a) where the amount of any sum required to be paid by virtue of
 terms specified in an order under paragraph 5 has been
-67
-
-Information and Communications Technology Authority Law (2010 Revision)
 determined, require the whole or any part of any such sum to be
 paid into Court; and
 (b) pending the determination of the amount of any such sum, order
@@ -3135,6 +3139,9 @@ the ground that the conditions mentioned in that subparagraph are not satisfied 
 the ground that, even if the agreement were obtained, the licensee would not
 afford the potential subscriber access to the licensee’s ICT service or ICT network
 and could not be required to afford him access to that system.
+68
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (3) Subject to any order of the Court made in or pending any proceedings
 under subparagraph (2), if at any time after the expiration of a period of twenty-
@@ -3149,9 +3156,6 @@ give such directions as it thinks fit-
 (a) with respect to the separate participation of the licensee in the
 proceedings to which the application gives rise; and
 (b) requiring the licensee to provide information to the Court.
-68
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (5) A covenant, condition or agreement which would have the effect of
 preventing or restricting the taking by any person as a potential subscriber of any
@@ -3183,9 +3187,12 @@ either the agreement required by paragraph 2 or an order of the Court under
 paragraph 5 dispensing with the need for that agreement.
 10. (1) Subject to paragraph 3 and the following provisions of this Schedule,
 where any ICT apparatus is kept installed on or over any land for the purposes of
+Power to install fly lines
+69
+
+Information and Communications Technology Authority Law (2011 Revision)
 the licensee’s ICT service or ICT network, the licensee shall, for the statutory
 purposes, have the right to install and keep installed lines which-
-Power to install fly lines
 (a) pass over other land adjacent to or in the vicinity of the land on or
 over which that ICT apparatus is so kept;
 (b) are connected to that ICT apparatus; and
@@ -3199,9 +3206,6 @@ on or over any land of-
 installed in pursuance of that subparagraph; or
 (b) any line which by reason of its position interferes with the
 carrying on of any business carried on that land.
-69
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (3) In this paragraph-
 “business” includes a trade, profession or employment and includes any activity
@@ -3231,6 +3235,9 @@ for the Minister’s approval.
 works, but, as soon as practicable after commencing any emergency works on any
 tidal water or lands, the licensee shall submit a plan of those works to the Minister
 for the Minister’s approval.
+70
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (5) As soon as reasonably practicable after a plan is submitted to him
 under subparagraph (3) or (4), the Minister shall, after consulting such authorities
@@ -3246,9 +3253,6 @@ the tidal water or lands in question for any loss or damage sustained by those
 persons in consequence of the execution of the works to which the plan relates.
 
 (7) If-
-70
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) the licensee executes any works in exercise of a right conferred
 by this paragraph; but
 (b) those works are executed otherwise than in accordance with a
@@ -3277,6 +3281,9 @@ functions under this paragraph, and of determining whether to exercise those
 functions, to cause a survey or examination to be carried out, at the licensee’s
 expense, of any works or ICT apparatus or of the site or proposed site of any
 works or ICT apparatus.
+71
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (10) Where the Minister is authorised by this paragraph to do any thing at
 the licensee’s expense, the expenses incurred by the Minister in or in connection
@@ -3289,10 +3296,6 @@ ICT apparatus and any works to restore the site of any ICT apparatus to its
 original condition; and
 “tidal water or lands” includes any branch of the sea, the shore below mean high
 water mark and the bed of any tidal water.
-
-71
-
-Information and Communications Technology Authority Law (2010 Revision)
 12. (1) Nothing in the preceding provisions of this Schedule shall authorise the
 doing of anything inside a relevant conduit without the agreement of the person
 with control of that conduit.
@@ -3318,16 +3321,19 @@ of electricity, that box or chamber; or
 (b) a water main or other conduit maintained by an authority or
 person whose business is the conveyance or supply of water for
 the purpose of conveying water from one place to another.
-Compensation for
-injurious affection to
-neighbouring land, etc.
 13. (1) Where a right conferred by or in accordance with any of the preceding
 provisions of this Schedule is exercised, compensation shall be payable by the
 licensee under section 11 of the Land Acquisition Law (1995 Revision) as if that
 section had effect in relation to injury caused by the exercise of such a right as it
+Compensation for
+injurious affection to
+neighbouring land, etc.
+1995 Revision
+72
+
+Information and Communications Technology Authority Law (2011 Revision)
 has effect in relation to damage sustained by a person interested in land by reason
 of the acquisition injuriously affecting his other property.
-1995 Revision
 
 (2) Subparagraph (1) shall not confer any entitlement to compensation on
 any person in respect of the exercise of a right conferred in accordance with
@@ -3339,9 +3345,6 @@ ownership of any interest in the land where the right is exercised.
 (3) Compensation shall not be payable on any claim for compensation
 under this paragraph unless the amount of the compensation exceeds one hundred
 dollars.
-72
-
-Information and Communications Technology Authority Law (2010 Revision)
 14. (1) This paragraph applies where the licensee has completed the
 installation for the purposes of the licensee’s ICT service or ICT network of any
 ICT apparatus, the whole or part of which is at a height of three feet or more
@@ -3372,6 +3375,9 @@ the Court-
 (a) may give such directions as it thinks fit for ensuring that no
 compensation is paid until any proceedings under this paragraph
 have been disposed of; and
+73
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) if the Court makes an order under this paragraph, may provide in
 that order for some or all of the compensation otherwise payable
 under this Schedule to that person not to be so payable, or, if the
@@ -3387,9 +3393,6 @@ notice may apply to the Court to have the objection upheld.
 ICT apparatus appears materially to prejudice the applicant’s enjoyment of, or
 interest in, the land in right of which the objection is made and the Court is not
 satisfied that the only possible alterations of the ICT apparatus will-
-73
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) substantially increase the cost or diminish the quality of the
 service provided by the licensee’s ICT network or ICT service to
 persons who have, or may in future have, access to it;
@@ -3418,6 +3421,9 @@ relates;
 (b) authorise the installation (instead of the ICT apparatus to which
 the objection relates),in a manner and position specified in the
 order, of any ICT apparatus so specified; or
+74
+
+Information and Communications Technology Authority Law (2011 Revision)
 (c) direct that no objection may be made under this paragraph in
 respect of any ICT apparatus the installation of which is
 authorised by the Court.
@@ -3435,9 +3441,6 @@ under paragraph 5, dispensed with the need for the
 agreement of any person; and
 (ii) it would be appropriate for the Court, on such an
 application, to dispense with the need for that agreement,
-74
-
-Information and Communications Technology Authority Law (2010 Revision)
 and, accordingly, for the purposes of dispensing with the need for the agreement
 of any person to the alteration or installation of any ICT apparatus, the Court shall
 have the same powers as it would have if an application had been duly made
@@ -3467,6 +3470,9 @@ address in the Islands at which any notice of objection may be given under
 paragraph 14 in respect of the ICT apparatus in question, and any person giving
 such a notice at that address in respect of that ICT apparatus shall be deemed to
 have been furnished with that address for the purposes of paragraph 21(4)(a).
+75
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (3) If the licensee contravenes the requirements of this paragraph he is
 guilty of an offence and liable on summary conviction to a fine of two thousand
@@ -3482,9 +3488,6 @@ used for the purposes of the licensee’s ICT service or ICT
 network ; or
 (b) will obstruct or interfere with the working of any ICT apparatus
 which is about to be installed for those purposes,
-75
-
-Information and Communications Technology Authority Law (2010 Revision)
 the licensee may, by notice to the occupier of the land on which the tree is
 growing, require the tree to be lopped so as to prevent the obstruction or
 interference.
@@ -3511,6 +3514,9 @@ cause the minimum damage to the tree.
 counter-notice having been given or after the notice has been
 confirmed; or
 (b) the licensee exercises the power conferred by subparagraph (3),
+76
+
+Information and Communications Technology Authority Law (2011 Revision)
 the Court shall, on an application made by a person who has sustained loss or
 damage in consequence of the lopping of the tree or who has incurred expenses in
 complying with the notice, order the licensee to pay that person such
@@ -3528,9 +3534,6 @@ apparatus
 
 (2) Where a notice is given under subparagraph (1) by any person to the
 licensee, the licensee shall comply with it unless he gives a counter-notice under
-76
-
-Information and Communications Technology Authority Law (2010 Revision)
 this subparagraph within a period of twenty-eight days beginning with the giving
 of the notice.
 
@@ -3559,6 +3562,9 @@ under paragraph 5, dispensed with the need for the
 agreement of any person; and
 (ii) it would be appropriate for the Court, on such an
 application, to dispense with the need for that agreement,
+77
+
+Information and Communications Technology Authority Law (2011 Revision)
 and, accordingly, for the purposes of dispensing with the need for the agreement
 of any person to the alteration of any ICT apparatus, the Court shall have the
 same powers as it would have if an application had been duly made under
@@ -3573,9 +3579,6 @@ carried out with such modifications, on such terms and subject to such condition
 as the Court thinks fit, but the Court shall not include any such modifications,
 terms or conditions in its order without the consent of the applicant, and, if such
 consent is not given, may refuse to make an order under this paragraph.
-77
-
-Information and Communications Technology Authority Law (2010 Revision)
 
 (8) An order made under this paragraph on the application of any person
 shall, unless the Court otherwise thinks fit, require that person to reimburse the
@@ -3608,6 +3611,9 @@ removal of the ICT apparatus.
 licensee shall-
 (a) state that that person is not entitled to require the removal of the
 ICT apparatus; or
+78
+
+Information and Communications Technology Authority Law (2011 Revision)
 (b) specify the steps which the licensee proposes to take for the
 purpose of securing a right against that person to keep the ICT
 apparatus on the land.
@@ -3622,9 +3628,6 @@ function in consequence of those steps having been taken.
 (6) Where a counter-notice is given under subparagraph (3) to any person,
 that person may only enforce the removal of the ICT apparatus in pursuance of an
 order of the Court, and, where the counter-notice specifies steps which the
-78
-
-Information and Communications Technology Authority Law (2010 Revision)
 licensee is proposing to take to secure a right to keep the ICT apparatus on the
 land, the Court shall not make such an order unless it is satisfied-
 (a) that the licensee is not intending to take those steps or is being
@@ -3654,6 +3657,9 @@ part of the proceeds of sale on account of those expenses.
 6(3) and 7(3)) be deemed, as against any person who was at any time entitled to
 require the removal of the ICT apparatus, but by virtue of this paragraph not
 entitled to enforce its removal, to have been lawfully so kept at that time.
+79
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (10) Where this paragraph applies in relation to ICT apparatus the alteration
 of which some person (“the relevant person”) is entitled to require in consequence
@@ -3669,9 +3675,6 @@ the making of any alteration in compliance with the requirements
 of the relevant person;
 (c) an order made under this paragraph on an application by the
 relevant person in respect of a counter-notice containing such a
-79
-
-Information and Communications Technology Authority Law (2010 Revision)
 statement shall, unless the Court otherwise thinks fit, require the
 relevant person to reimburse the licensee in respect of any
 expenses which he so incurs; and
@@ -3701,6 +3704,9 @@ likely to involve a temporary or permanent alteration of any ICT apparatus kept
 installed on, under or over any land for the purposes of the licensee’s ICT service
 or ICT network.
 Undertaker’s works.
+80
+
+Information and Communications Technology Authority Law (2011 Revision)
 
 (2) The relevant undertaker shall, not less than ten days before the works
 are commenced, give the licensee a notice specifying the nature of the
@@ -3717,9 +3723,6 @@ with the giving of the notice, give the relevant undertaker a counter-notice whi
 may state either-
 (a) that the licensee intends himself to make any alteration made
 necessary or expedient by the proposed undertaker’s works; or
-80
-
-Information and Communications Technology Authority Law (2010 Revision)
 (b) that he requires the undertaker, in making any such alteration, to
 do so under the supervision and to the satisfaction of the licensee.
 
@@ -3749,6 +3752,9 @@ Court of competent jurisdiction.
 (a) no counter-notice is given under subparagraph (4); or
 (b) the licensee, having given a counter-notice falling within that
 subparagraph, fails within a reasonable time to make any
+81
+
+Information and Communications Technology Authority Law (2011 Revision)
 alteration made necessary or expedient by the proposed
 undertaker’s works or, as the case may be, unreasonably fails to,
 provide the required supervision,
@@ -3762,9 +3768,6 @@ satisfaction of the licensee.
 (2) having been given; or
 (b) unreasonably fails to comply with any reasonable requirement of
 the licensee under this paragraph,
-81
-
-Information and Communications Technology Authority Law (2010 Revision)
 he, subject to subparagraph (9), is guilty of an offence and liable on summary
 conviction to a fine-
 (i)
@@ -3792,6 +3795,10 @@ paragraph; and
 (b) in relation to a relevant undertaker falling within paragraph (b) of
 that definition, any works which that undertaker is authorised to
 execute by or in accordance with any provision of this Schedule.
+
+82
+
+Information and Communications Technology Authority Law (2011 Revision)
 21. (1) Any notice required to be given by the licensee to any person for the
 purposes of any provision of this Schedule shall be in the prescribed form and
 such notice shall indicate to that person the effect of the notice and shall indicate
@@ -3810,9 +3817,6 @@ company or body.
 (4) For the purposes of this Schedule and in accordance with section 53 of
 the Interpretation Law (1995 Revision), the proper address of any person shall be-
 1995 Revision
-82
-
-Information and Communications Technology Authority Law (2010 Revision)
 (a) if the person to whom the notice is to be given has furnished the
 person giving the notice with an address for service under this
 Schedule, that address;
@@ -3841,6 +3845,9 @@ Application to the
 Crown
 
 (2) In this paragraph-
+83
+
+Information and Communications Technology Authority Law (2011 Revision)
 “Crown interest” means an interest which is held in accordance with section 2 or
 3 of the Governor (Vesting of Lands) Law (2005 Revision).
 2005 Revision
@@ -3859,9 +3866,6 @@ under any agreement to which the licensee is a party.
 
 (3) Except as provided under the preceding provisions of this Schedule, a
 licensee shall not be liable to compensate any person for, or be subject to any
-83
-
-Information and Communications Technology Authority Law (2010 Revision)
 other liability in respect of, any loss or damage caused by the lawful exercise of
 any right conferred by or in accordance with this Schedule.
 
@@ -3893,6 +3897,9 @@ may require, to bind any interest in land of the person who gave
 (4) Where, under subparagraph (3), any person is bound by any right, that
 right shall not be exercisable except on the same terms and subject to the same
 conditions as the right which, by virtue of the giving of the consent, was
+84
+
+Information and Communications Technology Authority Law (2011 Revision)
 exercisable before the 17th May, 2002; and where, under the repealed
 Broadcasting Law (1997 Revision), the repealed Radio Law (1996 Revision) or
 the repealed Telephone Law (1997 Revision), those terms or conditions included
@@ -3907,9 +3914,6 @@ virtue of subparagraph (4).
 
 (6) Neither this Schedule nor the repeal of the Telephone Law (1997
 Revision) shall prejudice any rights or liabilities which arise at any time under
-84
-
-Information and Communications Technology Authority Law (2010 Revision)
 any agreement which was entered into before the 17th May, 2002 and relates to
 the installation, maintenance, adjustment, repair, alteration or inspection of any
 ICT apparatus or to keeping any such ICT apparatus installed on, under or over
@@ -3919,7 +3923,7 @@ any land.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of October, 2010.
+Cabinet this 1st day of November, 2011.
 
 
 
@@ -3928,17 +3932,17 @@ Kim Bullings
 Clerk of Cabinet
 
 
-Note (not forming part of the Law): As at the 31st day of July, 2010 sections 59 to
-64 had not yet been brought into force.
+Note (not forming part of the Law): As at the 31 July 2011, sections 59 to 64 had
+not yet been brought into force.
 85
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 86
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 87
 
-Information and Communications Technology Authority Law (2010 Revision)
+Information and Communications Technology Authority Law (2011 Revision)
 88
 
 
