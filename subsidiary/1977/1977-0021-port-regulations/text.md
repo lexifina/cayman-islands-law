@@ -1,8 +1,8 @@
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 PORT AUTHORITY LAW
 (1999 Revision)
 PORT REGULATIONS
-(2008 Revision)
+(2011 Revision)
 Revised under the authority of the Law Revision Law (1999 Revision).
 The Port Regulations made the 26th April, 1977 consolidated with Law 4 of 1997
 (part) enacted the 24th March, 1997 and with the-
@@ -36,7 +36,8 @@ Port (Amendment) Regulations, 1992 made the 19th May, 1992
 Port (Amendment) Regulations, 1994 made the 13th September, 1994
 Port (Amendment) Regulations, 1997 made the 4th March, 1997
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+2
 Port Authority (Safety Equipment on Vessels) Regulations, 1984 made the 24th
 January, 1984
 Port (Grand Cayman Crane Services) Regulations, 1997 made the 4th March,
@@ -46,7 +47,8 @@ Port (Amendment) Regulations, 2001, made the 24th July, 2001
 Port (Amendment) (Container Fees) Regulations, 2002 made the 27th August,
 2002
 Port (Amendment) Regulations, 2006 made the 30th May, 2006
-Port (Amendment) Regulations, 2007 made the 14th August, 2007.
+Port (Amendment) Regulations, 2007 made the 14th August, 2007
+Port (Amendment) Regulations, 2010 made the 9th March, 2010.
 
 
 
@@ -56,16 +58,16 @@ Port (Amendment) Regulations, 2007 made the 14th August, 2007.
 
 
 
-Consolidated and revised this 13th day of May, 2008.
+Consolidated and revised this 31st day of July, 2011.
 
 
-Note (not forming part of the Regulations): This revision replaces the 2007
+Note (not forming part of the Regulations): This revision replaces the 2008
 Revision which should now be discarded.
-2
 
-Port Regulations (2008 Revision)
+
+Port Regulations (2011 Revision)
 PORT REGULATIONS
-(2008 Revision)
+(2011 Revision)
 ARRANGEMENT OF REGULATIONS
 PART I - General
 1.
@@ -98,7 +100,7 @@ PART II - Navigation
 18. Lighthouses
 19. Removal of ships in fairways
 20. Liability of vessels under pilotage
-21. Anchorage or obstruction in turning basins and channels-Ninth Schedule
+21. Anchorage or obstruction in turning basins and channels-Schedule 9
 22. Lights at night
 23. Boats to give way and exhibit requisite lights
 24. Approaches to docks, ship’s ladders and gangways to be kept cleared
@@ -113,7 +115,7 @@ PART II - Navigation
 33. Director to assign berth
 3
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 34. Change of berth
 35. Unauthorised berthing
 36. Ship’s moorings, etc.
@@ -158,7 +160,7 @@ PART III - Control of Ports
 75. Damage to facilities
 4
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 76. Sanitary arrangements in port
 77. No combustible material to be boiled on board ships
 78. Propellers may not be turned in port without warning
@@ -203,13 +205,13 @@ PART IV - Port Dues
 115. Right of admeasurement and incidence of anchorage and lay-up charges
 5
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 116. Cargo dues
 117. Charges for handling goods from or to vessel hook
 118. Terminal use dues
 119. Transhipment to Cayman Brac and Little Cayman
 120. Charge for handling cargo to, or from, closed or covered storage
-121. Charge for handling cargo to, or from, open storage
+121. Repealed
 122. Cargo dues, handling charges, heavy lift charges and tailgate charges, for
 containers
 123. Storage and handling of containers, etc.
@@ -218,6 +220,7 @@ containers
 126. Coopering and sorting
 127. Documentation
 128. Storage charges
+128A.Garbage disposal charges
 PART V - Miscellaneous
 129. Miscellaneous charges
 130. Goods detained by Customs
@@ -244,39 +247,39 @@ PART VII - Licence Fees: Local Vessels
 
 6
 
-Port Regulations (2008 Revision)
-PART VIII - Grand Cayman Crane Service
-149. Crane Services in Grand Cayman
-
-First Schedule: Lighthouses
-
-Second Schedule: Dangerous cargo
-
-Third Schedule: Forms
-
-Fourth Schedule: Prescribed ports
-
-Fifth Schedule: Divers flag and markers
-
-Sixth Schedule: Demarcated navigational channels
-
-Seventh Schedule: Port anchorage area
-
-Eighth Schedule: Watersports areas
-
-Ninth Schedule: Navigational channels
-
+Port Regulations (2011 Revision)
 7
+PART VIII - Crane Service
+149. Crane Services
 
-Port Regulations (2008 Revision)
+Schedule 1: Lighthouses
+
+Schedule 2: Dangerous cargo
+
+Schedule 3: Forms
+
+Schedule 4: Prescribed ports
+
+Schedule 5: Divers flag and markers
+
+Schedule 6: Demarcated navigational channels
+
+Schedule 7: Port anchorage area
+
+Schedule 8: Watersports areas
+
+Schedule 9: Navigational channels
+
+
+Port Regulations (2011 Revision)
 8
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 PORT REGULATIONS
-(2008 Revision)
+(2011 Revision)
 PART I - General
 1.
-These regulations may be cited as the Port Regulations (2008 Revision).
+These regulations may be cited as the Port Regulations (2011 Revision).
 Citation
 2.
 In these regulations-
@@ -310,7 +313,7 @@ Revision);
 2008 Revision
 9
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 “facility” includes any craft, dock, jetty, buoy, marker, machinery, light, building
 or land under the control of the Authority;
 “fairway” means the whole of the navigable channel of a port;
@@ -318,6 +321,7 @@ or land under the control of the Authority;
 assigned to it on terminal property free of terminal demurrage or storage charges
 immediately prior to the loading or subsequent to the discharge of such cargo on
 or off the vessel;
+“GRT” means Gross Registered Tons;
 “handling” means the handling of cargo from vessel hook to tail gate or vice
 versa;
 “heavy lift” means the service of providing heavy lift cranes and equipment for
@@ -348,7 +352,7 @@ addition to sail or manpower to an extent in excess of 5 B.H.P.;
 “swim area” means an area set aside under regulation 142 (1);
 10
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 “tailgate” has reference to the delivery of cargo by the Authority from the place of
 rest to the tailgate of the truck for outbound cargo and from the tailgate of the
 truck to place of rest for inbound cargo;
@@ -366,9 +370,9 @@ of the Authority;
 “tonnage dues” means the charge for the use of wharf but does not include a
 charge for any other service;
 “transit shed” has the meaning ascribed to it by section 2 of the Customs Law
-(2007 Revision) and in addition includes any place so prescribed by these
+(2011 Revision) and in addition includes any place so prescribed by these
 Regulations or designated as such by the Authority;
-2007 Revision
+2011 Revision
 “usage” means the use of the terminal facilities by operators for a purpose for
 which a charge is N.O.S.;
 “various dry container” means a trailer or container which is not refrigerated and
@@ -393,7 +397,7 @@ User creates a binding
 covenant
 11
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 5.
 To the extent that the Director derives his powers and responsibility from
 the Authority there is a right of appeal to the Authority against his decisions,
@@ -450,19 +454,22 @@ Authority may-
 Abandoned cargo
 12
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 (a) dispose of it in accordance with section 24;
 (b) store it off the port at the risk and expense of the owner; or
 (c) retain possession of it until all charges have been paid.
-11. Vessels, within forty-eight hours before arrival or departure, where
+11. (1) Vessels shall give at least forty-eight hours’ notice to the Director, in
+the form prescribed in Schedule 3, prior to arrival.
+Furnishing cargo
+statements and vessel
+reports
+
+(2) Vessels, within forty-eight hours before arrival or departure, where
 practicable, and other users of the harbours and facilities shall produce copies of
 inbound and outbound manifest, or other acceptable documents to the Director, or
 a full and correct statement, signed and certified on a prescribed form, showing
 weights or measurements of the items discharged or loaded and the basis on
 which freight charges are assessed.
-Furnishing cargo
-statements and vessel
-reports
 12. (1) Charges prescribed by these Regulations are due as they accrue and
 payable within seven days after presentation of invoices. The Authority reserves
 the right, in the event of past delay or failure to pay invoices when due, to demand
@@ -474,8 +481,8 @@ Payment for charges
 within thirty days of becoming due shall attract an additional charge-
 (a) of an amount equal to 1.5 per cent of the amount of the unpaid
 charge;
-(b) which shall be added to that unpaid amount on the next 27th day
-of the month following the end of  that thirty day period.
+(b) which shall be added to that unpaid amount on the last day of the
+month following the end of that thirty day period.
 
 (3) Any part of the charge or additional charge which remains unpaid on
 the next and each subsequent 27th day of the month after the day on which an
@@ -483,7 +490,7 @@ additional charge was added under subregulation (2) above-
 (a) shall attract a further additional charge equal to 1.5 per cent of the
 total amount remaining due to the Authority in respect of those
 unpaid charges;
-(b) which shall be added to that total unpaid amount on the 27th day
+(b) which shall be added to that total unpaid amount on the last day
 of each such month.
 
 (4) Any additional charge referred to in this regulation shall become due
@@ -494,12 +501,12 @@ No debtor substitution
 allowed
 14. The Authority may require a deposit or bond in advance of charges which
 may accrue against a vessel or from other users of its facilities and use of its
-facilities may be denied until such deposit or bond is provided upon the scale of
-seven dollars per ton loaded.
 Deposits or bonds
 13
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+facilities may be denied until such deposit or bond is provided upon the scale of
+twice the charges which may so accrue.
 15. Vessels and other users of ports and facilities are required to permit
 inspection of manifest of cargo, passengers and other relevant documents for the
 purpose of audit and the estimation of charges.
@@ -519,9 +526,9 @@ a cash bond for an appropriate amount.
 Insurance certificates
 PART II - Navigation
 18. Lighthouses and daymarkers are, for the purpose of their control, prescribed
-in the First Schedule and may be varied in number and description from time to
-time by the Authority in exercise of its function under paragraph (c) of section 6
-by Notice published in the Gazette and, for the maintenance thereof, the Authority
+in Schedule 1 and may be varied in number and description from time to time by
+the Authority in exercise of its function under paragraph (c) of section 6 by
+Notice published in the Gazette and, for the maintenance thereof, the Authority
 shall have recourse to a port due called aids to navigation being a charge
 prescribed in regulation 113.
 Lighthouses
@@ -530,25 +537,25 @@ permission of the Director.
 Removal of ships in
 fairways
 
-(2) A vessel anchoring in contravention of subregulation (2) shall, in
+(2) A vessel anchoring in contravention of subregulation (1) shall, in
 addition to any penalty, be liable to be removed at the vessel’s risk and expense.
 20. Vessels navigating under pilotage are answerable for any loss or damage
 caused by fault of navigation.
 Liability of vessels
 under pilotage
 21. It is unlawful to anchor any vessel in any of the turning basins or channels in
-the ports or in a navigational channel listed in the Ninth Schedule, or otherwise to
-obstruct navigation except in cases of actual emergency.
+the ports or in a navigational channel listed in Schedule 9, or otherwise to obstruct
+navigation except in cases of actual emergency.
 Anchorage or
 obstruction in turning
 basins and channels-
+14
+
+Port Regulations (2011 Revision)
 22. (1) Vessels anchored, moored or manoeuvring in the territorial water-ways
 of the Islands must at all times exhibit the lights required for their class by
 collision regulations.
 Lights at night
-14
-
-Port Regulations (2008 Revision)
 
 (2) Vessels having explosives on board shall, when within the limits of a
 port, keep conspicuously exhibited at the fore by day a red flag (B International
@@ -568,26 +575,26 @@ gangways to be kept
 cleared
 25. (1) No wreck shall be sunk or other object, other than a mark or buoy for
 which permission has been obtained under regulation 29, placed on the ocean bed
-without the permission of the Governor in Council.  An application for such
+without the permission of the Governor in Cabinet.  An application for such
 permission shall be made to the Authority, which shall, before forwarding its
-recommendation thereon to the Governor in Council, obtain the advice of the
+recommendation thereon to the Governor in Cabinet, obtain the advice of the
 Minister responsible for natural resources matters.
 Sinking, etc., of objects
 
 (2) The sinking of any object in a port shall be reported immediately to the
 Director.
-26. Whoever deposits, places or discharges into territorial waters, any ballast,
-dunnage, sewage, butcher’s offal, garbage, dead animals, gaseous liquid or solid
-matter, oil, gasoline, residuum of gas, calcium, carbide, trade waste, tar or refuse,
-or any other matter which is capable of producing floating matter or; scum on the
-surface of the water, sediment or obstruction on the ocean bed, or odours or gases
-of putrefaction is guilty of an offence.
+26. A person who deposits, places or discharges into territorial waters, any
+ballast, dunnage, sewage, butcher’s offal, garbage, dead animals, gaseous liquid
+or solid matter, oil, gasoline, residuum of gas, calcium, carbide, trade waste, tar or
+refuse, or any other matter which is capable of producing floating matter or; scum
+on the surface of the water, sediment or obstruction on the ocean bed, or odours or
+gases of putrefaction commits an offence.
 Pollution of air and
 water
-27. Whoever, within one thousand five hundred feet of a port terminal facility,
-proceeds at a speed exceeding five knots or endangers other vessels or structures
-or causes wake damage (subject, however, to the duty of the Master to maintain
-steerage way) is guilty of an offence.
+27. A person who, within one thousand five hundred feet of a port terminal
+facility, proceeds at a speed exceeding five knots or endangers other vessels or
+structures or causes wake damage (subject, however, to the duty of the Master to
+maintain steerage way) commits an offence.
 Speed, etc.
 28. Vessels entering or leaving port shall have anchors clear and ready for use
 and vessels arriving shall have their derricks hoisted and ready if weather permits.
@@ -596,19 +603,19 @@ readiness
 29. (1) No lateral, cardinal, isolated danger, safe water or special marks shall
 be erected or buoys laid down within the territorial waters without the permission
 of the Authority.  Where any buoy is proposed to be placed within any restricted
+Erection of marks,
+laying of buoys
+15
+
+Port Regulations (2011 Revision)
 marine area or any area designated as a marine park under sections 10 and 11
 respectively of the Marine Conservation Law (2007 Revision), or in coral, the
 Authority shall, before deciding whether to grant permission, obtain the advice of
-Erection of marks,
-laying of buoys
-2007 Revision
-15
-
-Port Regulations (2008 Revision)
 the Minister responsible for natural resources matters. Such permission may be
 granted subject to whatever conditions the Authority deems appropriate.
+2007 Revision
 
-(2) Prescribed charges are payable in respect of any buoys laid within the
+(2) A charge of $50.00 is payable in respect of each buoy laid within the
 territorial waters and such buoys may be removed at the expense of the owner if
 at any time the Authority so requires.
 
@@ -646,17 +653,17 @@ fifty yards therefrom.
 
 (7) Nothing in this regulation shall apply to any vessel-
 (a) engaged in rescue operations;
+16
+
+Port Regulations (2011 Revision)
 (b) carrying a constable, or a Fisheries Officer appointed under
 section 5 of the Marine Conservation Law (2007 Revision), when
 carrying out their respective duties as such.
 2007 Revision
-16
-
-Port Regulations (2008 Revision)
 
 (8) For the purposes of this regulation “divers down flag” and “divers
-light” are as prescribed in the Fifth Schedule.
-31. (1) It is the duty of  every person having control of a power boat within
+light” are as prescribed in Schedule 5.
+31. (1) It is the duty of every person having control of a power boat within
 territorial waters-
 Power boats
 (a) so to navigate such boat as to avoid collision with or injury to
@@ -693,12 +700,12 @@ no danger to such vessels or to swimmers or divers is involved.
 
 (7) The minimum crew for a ski-boat is two persons, one at the helm or
 wheel and one acting as lookout.
+17
+
+Port Regulations (2011 Revision)
 
 (8) No water skiing may be conducted unless the sea is clear for one
 hundred yards ahead and fifty yards either side of the ski-boat.
-17
-
-Port Regulations (2008 Revision)
 
 (9) The Director may, by notice in writing published in the Gazette and in
 one newspaper printed in the Islands, exempt from any or all of the provisions of
@@ -707,9 +714,9 @@ such period of time, in respect of such place or places and subject to such
 conditions as are in such notice also specified.
 32. Vessels desiring a berth at any port in the Islands shall, as far in advance of
 the date of docking as possible, make application to the Director in writing in the
-manner prescribed in the Third Schedule specifying the name of the vessel, size,
-the date and estimated time of arrival, date and time of sailing and the nature and
-quantity of cargo, if any, and request the vessel to be loaded or unloaded.
+manner prescribed in Schedule 3 specifying the name of the vessel, size, the date
+and estimated time of arrival, date and time of sailing and the nature and quantity
+of cargo, if any, and request the vessel to be loaded or unloaded.
 Application for berth
 and for the loading or
 unloading of vessels
@@ -719,7 +726,8 @@ persons in charge shall obey the Director’s orders.
 Director to assign berth
 
 (2) Vessels shall not proceed alongside any wharf without the permission
-of the Director, but shall anchor until such permission is received.
+of the Director, and they shall comply with all directions given by the Director
+until such permission is received.
 
 (3) The master is responsible for all damage or consequences resulting
 from any erroneous declaration made by himself or his representatives as to the
@@ -742,16 +750,16 @@ the Director is subject to an assessment in an amount equal to twice the publish
 port dues. Such vessel may, without notice, be moved by the Director to a
 properly designated berth at the risk and expense of the vessel.
 Unauthorised berthing
+18
+
+Port Regulations (2011 Revision)
 36. (1) Vessels within a port shall have sufficient hands on board to attend to
 their moorings, and to cause them to be slackened or hove in as necessary. No
 rope shall be made fast except to dolphins, buoys, moorings and bollards placed
 for that purpose, and no wire rope may be used unless the bollards and the edge of
-Ship’s moorings, etc.
-18
-
-Port Regulations (2008 Revision)
 the coping of the wharf are protected from chafes to the satisfaction of the
 Director. Chain cables may not be used for mooring alongside a wharf.
+Ship’s moorings, etc.
 
 (2) Vessels shall anchor, moor, and berth to the satisfaction of the
 Director, and shall take such additional precautions in severe weather as may be
@@ -797,13 +805,13 @@ board
 unauthorised person may board or leave an arriving vessel.
 Customs, immigration
 and health formalities
-43. Vessels shall give at least four hours notice to the Director, in the form
-prescribed in the Third Schedule, prior to departure.
-Due notice of departure
-to be given
 19
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+43. Vessels shall give at least four hours notice to the Director, in the form
+prescribed in Schedule 3, prior to departure.
+Due notice of departure
+to be given
 44. No vessel shall receive clearance from Customs except on the production of
 a certificate from the Director certifying that it has complied with these
 Regulations.
@@ -848,16 +856,16 @@ reasonable dispatch
 
 (2) The Director may, in the event of excessive accumulation of goods
 upon a wharf require any ship to reduce or suspend the rate of discharge of cargo.
+20
+
+Port Regulations (2011 Revision)
 51. The Director may, with the consent of Customs and after giving two hours
 notice to the owner or other persons entitled to receive goods, or, if the owner or
 consignee cannot be found, then without such notice, order the removal and, if
 necessary, the destruction of any such goods if they are of an offensive nature and
-Offensive cargo
-20
-
-Port Regulations (2008 Revision)
 such removal or destruction shall be at the expense of the owner, consignee or
 other person concerned.
+Offensive cargo
 52. No ship’s gear, dunnage, cattle fittings or the like shall be placed on any
 wharf without the Director’s permission.
 Ship’s gear, repairs, etc.
@@ -867,12 +875,12 @@ practice. The Director may, in his discretion, refuse to land or ship animals if
 landing or shipping would entail unnecessary suffering to any animal.
 Treatment of animals
 54. Vessels having on board goods of a dangerous or inflammable nature as
-prescribed in the Second Schedule shall, twenty-four hours before arrival, give
-notice thereof to the Director, and such cargo shall not be landed before such
-notice has been received by the Director.  If such goods are so landed, the
-Director may order them to be placed on board the vessel whence they came or
-otherwise deal with the vessel and goods as he considers necessary at the risk and
-expense of the ship.
+prescribed in Schedule 2 shall, twenty-four hours before arrival, give notice
+thereof to the Director, and such cargo shall not be landed before such notice has
+been received by the Director.  If such goods are so landed, the Director may
+order them to be placed on board the vessel whence they came or otherwise deal
+with the vessel and goods as he considers necessary at the risk and expense of the
+ship.
 Master or agent to give
 notice of dangerous
 cargo
@@ -883,7 +891,7 @@ Control of quantity of
 explosives
 56 Except with the permission of the Director and subject to such conditions as
 the Director may impose, explosives shall not be loaded, unloaded or landed
-except between the hours of 07.00 and 18.00.
+except between the hours of 18:00 and 06:00.
 Hours during which
 explosives may be
 landed
@@ -897,19 +905,20 @@ declared by special letter to the Director, which letter must be delivered where
 practicable twenty-four hours prior to the arrival of the vessel. This letter must
 contain a description of the dangerous cargo carried by the vessel, listing the kind
 of explosives, number of packages, and where they are stowed. The vessel must
-comply with the international regulations which apply to such cases. Prescribed
-signals must be shown by day and night and all necessary precautions must be
-taken. The Authority reserves the right to accept or refuse cargo which may be
-considered dangerous to persons or property.
+comply with the international regulations which apply to such cases and must
+remain five miles from any port until otherwise directed by the Director.
+Prescribed signals must be shown by day and night and all necessary precautions
+must be taken. The Authority reserves the right to accept or refuse cargo which
+may be considered dangerous to persons or property.
 Notification of
 explosives
+21
+
+Port Regulations (2011 Revision)
 59. (1) Explosives on board a vessel which are not in a safe magazine shall,
 while the hatch is open, be kept carefully covered and due care taken to prevent
 any water from seeping into any explosive or its container.
 Explosives to be covered
-21
-
-Port Regulations (2008 Revision)
 
 (2) Should explosives escape from a package containing them, they shall
 be collected and dealt with in accordance with the Explosives Regulations (1997
@@ -934,7 +943,7 @@ Permits to land
 explosives
 62. Except with the permission of the Director and subject to such conditions as
 the Director may impose, aggregate shall not be loaded, unloaded or landed
-except between the hours of 1900 and 0700.
+except between the hours of 18:00 and 06:00.
 Hours during which
 aggregate may be landed
 63. Except with the permission of the Director, no vessel may land or unload
@@ -959,14 +968,14 @@ contain -
 (b) the name, description and quantity of the aggregate;
 (c) the country from which the aggregate is to be imported;
 (d) the name and address of the manufacturer of the aggregate;
+22
+
+Port Regulations (2011 Revision)
 (e) the proposed method of landing, loading or unloading the
 aggregate; and
 (f)
 an outline of the safety measures which the applicant intends to
 employ to prevent spillage of the aggregate.
-22
-
-Port Regulations (2008 Revision)
 66. (1) Vessels in port are subject to inspection by the Director at any time,
 which inspection may extend to every part thereof including cargo gear.
 Inspection
@@ -1007,13 +1016,13 @@ property without first obtaining a permit from the Director.
 Solicitation
 73. It is an offence to allow stevedore’s tools, appliances, equipment, vehicles or
 any other objects not being cargo to remain on the wharves and wharf premises or
-in the transit sheds, unless so permitted by the Director, or to store cargo or gear
-on the aprons, driveways, roadways or any other locations so as to hamper normal
-port operations.
 Wharf obstruction
 23
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+in the transit sheds, unless so permitted by the Director, or to store cargo or gear
+on the aprons, driveways, roadways or any other locations so as to hamper normal
+port operations.
 74. Vessels and all other users of the facilities are responsible for the general
 cleanliness of the property allocated, assigned or leased to them. This includes
 parts of the aprons, gutters, and truck docks used in connection with any specific
@@ -1052,7 +1061,7 @@ regulations 76 to 80
 80. (1) A vessel of a length of over eight feet but not exceeding twenty feet
 overall shall carry not less than-
 Safety equipment on
-vessels of  8-20 feet
+vessels of 8-20 feet
 (a) one life preserver or buoyant vest for each person on board; and
 (b) unless the vessel is a windsurfer or a hobby craft-
 
@@ -1065,12 +1074,12 @@ in effective working condition:
 
 Provided that where the Director is satisfied that any vessel or class of vessel
 is of such a type that it is not intended, or that it is not necessary, to carry all or
+24
+
+Port Regulations (2011 Revision)
 any of such equipment, he may, by certificate under his hand, exempt such vessel
 or class of vessel from all or any of the provisions of subparagraphs (i) to (iii) of
 paragraph (b).
-24
-
-Port Regulations (2008 Revision)
 
 (2) Any such vessel which is equipped with an inboard motor, fitted with
 built-in or fixed fuel tanks or equipped with a cooking or heating appliance shall
@@ -1115,14 +1124,14 @@ content; or
 (b) one dry-chemical extinguisher of not less than six and one quarter
 pounds content,
 in effective working condition.
+25
+
+Port Regulations (2011 Revision)
 82. (1) A vessel of a length of over forty feet overall shall carry not less than-
 Safety equipment on
 vessels exceeding 40
 feet
 (a) one life preserver or buoyant vest for each person on board;
-25
-
-Port Regulations (2008 Revision)
 (b) two life buoys;
 (c) one anchor with not less than one hundred feet of cable or rope
 attached;
@@ -1162,7 +1171,7 @@ Powers of inspection of
 safety equipment
 86. (1) The owner of a vessel or boat is responsible for compliance with
 regulations 80 to 84 in relation to that vessel or boat and, in the event of any
-contravention thereof, is guilty of an offence unless he can show that such
+contravention thereof, commits an offence unless he can show that such
 contravention was without his knowledge or consent.
 Offences
 
@@ -1172,7 +1181,7 @@ include the person in charge of the vessel or boat or, if no person is in charge
 thereof, all persons using it.
 26
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 87. Notwithstanding regulations 80 to 84, the Governor in Cabinet may, in
 special circumstances or in respect of any particular occasion, by notice published
 in the Gazette, declare that regulations 80 to 84 or any part thereof shall not apply
@@ -1224,7 +1233,7 @@ repacked on board the carrying vessel to his satisfaction.
 Defective packages
 27
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 95. (1) When acid, grease, oil, tar, pitch, paint or other similar substances are
 landed in a leaky condition, the Director may, in his discretion, repair the leaky or
 defective packages at the expense of the vessel, and may refill any package from
@@ -1260,9 +1269,9 @@ dangerous goods
 responsible for all unclaimed property left therein, and he shall take such property
 forthwith to the Customs.
 Unclaimed goods
-99. Whoever, except with the permission of the Director, boards or leaves a ship
-while such ship is in motion or otherwise than by means of a gangway or efficient
-pilot ladder is guilty of an offence.
+99. A person who, except with the permission of the Director, boards or leaves a
+ship while such ship is in motion or otherwise than by means of a gangway or
+efficient pilot ladder commits an offence.
 Boarding or leaving
 ships
 100. Vessels will be provided with sufficient passes by the Director for crew
@@ -1280,7 +1289,7 @@ wear identification
 Authority’s office and shall enter and leave the port area through the port gate
 28
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 provided for the purpose and while on port premises are subject to the Director’s
 lawful orders. The Director may, if he so desires, have all persons and vehicles
 checked before entering and leaving port areas.
@@ -1320,10 +1329,10 @@ assigned
 
 (2) Persons in charge of vehicles within a port area shall move their
 vehicles as required by the Director. Whoever refuses to move his vehicle when
-required is guilty of an offence and such vehicle may be moved by the Director at
+required commits an offence and such vehicle may be moved by the Director at
 the risk and expense of the owner.
-106. Whoever drives a mechanically propelled vehicle within a port area so as to
-cause danger to any person or property is guilty of an offence.
+106. A person who drives a mechanically propelled vehicle within a port area so
+as to cause danger to any person or property commits an offence.
 Dangerous driving
 107. Drivers and persons in charge of mechanically propelled vehicles shall, at all
 times while entering or leaving a port area, conduct themselves in an orderly
@@ -1332,14 +1341,14 @@ and with the terms of any notices and signs exhibited by order of the Authority.
 Behaviour of motorists
 29
 
-Port Regulations (2008 Revision)
-108. Whoever, in a port area, disregards a traffic signal or fails to stop when
-called upon to do so by a constable or other authorised person is guilty of an
+Port Regulations (2011 Revision)
+108. A person who, in a port area, disregards a traffic signal or fails to stop when
+called upon to do so by a constable or other authorised person commits an
 offence.
 Traffic signals
-109. Whoever, unless authorised so to do by the Authority, advertises or causes
-any advertisement to be exhibited on any premises or property of the Authority
-within a port area is guilty of an offence.
+109. A person who, unless authorised so to do by the Authority, advertises or
+causes any advertisement to be exhibited on any premises or property of the
+Authority within a port area commits an offence.
 Advertising on port
 property
 PART IV - Port Dues
@@ -1349,66 +1358,58 @@ Piloting of vessels
 (a) for the piloting of vessels on arrival and departure and the shifting
 of the same from one berth to another:
 each vessel move
+
 In excess of 100 to 1,000 GRT
 $52.50
+
 In excess of 1,000 to 2,000 GRT
 $73.50
+
 In excess of 2,000 to 5,000 GRT
 $105
+
 In excess of 5,000 GRT
 $157.50
 (b) for piloting every vessel from a port to
-any anchorage outside the harbour limits;
-20% additional
-to rates at (a)
-above
+any anchorage outside the harbour
+limits;
+20% additional to
+rates at (a) above
 (c) for piloting every vessel from one
-anchorage to another within the harbour by day
-(0800 to 1700 hours).
-20% additional
-to rates at (a)
-above
+anchorage to another within the harbour
+by day (0800 to 1700 hours).
+20% additional to
+rates at (a) above
 (d) for piloting vessels in or out of the
 harbour by night (1700 to 0800 hours)
-50%.
-additional to
+50%. additional to
 day rates.
 
 
 111. The following dues are payable for running lines for the arrival, departure
 and shifting of vessels-
 Running lines
-In excess of 100 GRT to 1,000 GRT
-each vessel move
-   From 0800 to 1700 hours
-$15.75
-   From 1700 to 0800 hours
-$26.25
+up to 500 GRT
+$50 each vessel
+move
+in excess of 500 GRT to 1,000 GRT
+$150 each vessel
+move
 In excess of 1,000 GRT to 2,000 GRT
-each vessel move
-   From 0800-1700 hours
-$52.50
-   From 1700-0800 hours
-$84
-In excess of 2,000 GRT
-each vessel move
-   From 0800-1700 hours
-$36.75
-   From 1700 -0800 hours
-$47.25
+$250 each vessel
+move
 
 
+112. Pratique payable from 1600-0800 hours and all
+$10.50
+Pratique
 30
 
-Port Regulations (2008 Revision)
-112. Pratique payable from 1600-0800 hours and all
+Port Regulations (2011 Revision)
 times on Sundays and public holidays. (This due is
 payable to the Customs).
-$10.50
 
-Pratique
-113. Dues payable for navigational aids per call per
-ship
+113. Dues payable for navigational aids per call per ship
 $36. 75
 Aids to navigation
 114. (1) Berthing charges are based on the highest gross registered tonnage or
@@ -1416,11 +1417,11 @@ the overall length of the vessel as shown in Lloyd’s Register of Shipping,
 whichever is the greater.
 Berthing charges
 
-(2) Anchorage or lay-up charges at the rate of five and one half cents per
-foot of the overall length of the vessel (as calculated in subregulation (1)) per day
-or part thereof for each day or part thereof after the first seventy-two hours shall
-be paid by all vessels except locally owned vessels whilst in a port awaiting
-orders or whilst laying-up within territorial waters.
+(2) Anchorage or lay-up charges at the rate of fifteen cents per foot of the
+overall length of the vessel (as calculated in subregulation (1)) per day or part
+thereof for each day or part thereof after the first seventy-two hours shall be paid
+by all vessels except locally owned vessels whilst in a port awaiting orders or
+whilst laying-up within territorial waters.
 115. (l)
 The Authority reserves the right to admeasure any vessel when deemed
 necessary and use such admeasurement as the basis for berthing charges.
@@ -1430,23 +1431,28 @@ anchorage and lay-up
 charges
 
 (2) The following are payable as berthing charges-
+(a) at Jackson Point Terminal -
+
 Rates
-First 24 hours
-each subsequent 24 hours
-Per ton, or
+Per 24 hours or part thereof
+Per gross ton
 8 1/2 cents
-6 1/2 cents
 per foot
-42 cents
-32 cents
+42 cents;
+and
 
 
+(b) at a Port Authority Cargo Dock -
+
+Rates
+Per 24 hours or part thereof
+Per gross ton
+20 cents
+per foot
+50 cents;
 
 
-(3) The rates prescribed in subregulation (2) are not chargeable while a
-ship is unable to discharge or load cargo by reason of -
-(a) weather conditions; or
-(b) lack of space alongside a wharf.
+(3) Repealed
 
 (4) Salvage vessels, tugs and dredgers while locally based and ships at
 anchor are exempt from berthing charges.
@@ -1457,13 +1463,13 @@ anchor are exempt from berthing charges.
 (c) vessels belonging to Her Majesty;
 (d) vessels belonging to the Government; and
 (e) vessels belonging to the government of any nation,
+31
+
+Port Regulations (2011 Revision)
 are exempt from port dues.
 
 (6) Pleasure vessels which are not locally owned are exempted from all
-ports dues other than berthing charges under regulation 110 and this regulation:
-31
-
-Port Regulations (2008 Revision)
+ports dues other than berthing charges under regulation 114 and this regulation:
 
 Provided, that the Director may waive such charges where the vessel
 concerned is not carrying passengers for reward and, in the opinion of the
@@ -1478,94 +1484,74 @@ movements and will be allowed one authorised free time period.
 
 (3) No charge for cargo dues will be made on ship’s stores.
 
-(4) Cargo dues shall be calculated at forty cubic ft. or two thousand lbs. per
-ton, landed or loaded, whichever is applied by the Authority at the following
-rates-                                                                                                               Per ton
-(a) Imports (other than gasoline, and cargo contained in             $3.52
+(4) Cargo dues shall be calculated at forty cubic ft. or two thousand lbs.
+per ton, landed or loaded, whichever is applied by the Authority at the following
+rates-
 
-a trailer or container)
-(b) Exports (other than gasoline, and cargo contained in             $2.05
+Per ton
+(a) Imports (other than gasoline, diesel, aviation gas,
+aviation jet fuel, and cargo contained in a trailer or
+container)
+$16.65
 
-a trailer or container)
-(c) Gasoline (imports or exports)                                               $10.55
-(d) Exports of cargo contained in a trailer or container             $16.65
+(b) Exports (other than gasoline, and cargo contained in a
+trailer or container)
+$16.65
+(c) Gasoline (imports or exports)
+$10.55
+(d) Exports of cargo contained in a trailer or container
+(other than recycled material)
+$16.65
+(e) Imports of diesel, aviation gas and aviation jet fuel
+$3.52
+(f)
+Recycled material exported for profit
+$4.00.
 117. (1) The charge for handling each consignment of cargo coming into the
 port from a vessel’s hook or, in the case of a container equipped with wheels from
 alongside a vessel to a place of rest in the port area is in accordance with the
-following scale-
+following scale -
 Charges for handling
 goods from or to vessel
 hook
-(a) Lumber-                                  per 1,000 board feet, or part thereof
+(a) Aggregate
+$2.50
+per ton or part thereof
+(b) Bulk cement
+$9.14
+per ton or part thereof
+(c) Goods N.O.S. not contained
 
-(i) loose                                                                             $14.07
-
-(ii) bundled                                                                           $9.87
-(b) Steel and  pipes over twenty-five ft. in length                      $11.24
-                                                                                                per ton or part thereof
-(c) Fertiliser, cement or animal feed bagged                                $7.04
-(d) Motor cars, buses, farm tractors, trucks, grading
-
-and road making implements, cement trucks and
-
-lifting equipment                                                                     $5.62
-                                                                                                per ton or part thereof
-(e) Aggregate                                                                                $2.00
-                                                                                                per ton or part thereof
-(f) Bulk cement                                                                            $9.14
-                                                                                                per ton or part thereof
-(g) Goods N.O.S. not contained in a trailer or container              $9.14
+in a trailer or container
+$16.65
 32
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+per ton or part thereof.
 
-(2) The charge for handling each consignment of cargo leaving the port
-from a place of rest within the port area to a vessel hook is in accordance with the
-following scale-
-(a) Goods produced or manufactured in the
-Islands and contained in a trailer or container
-loaded by or at the expense of the shipper
-thereof
-                 $4.78
-per ton or part
-thereof
-(b) Motor cars, buses, farm tractors, trucks,
-grading and road making implements,
-cement trucks and lifting equipment
-
-                 $5.46
-per 2,000 lbs or
-part thereof
-
-(c) Goods N.O.S.-if not contained in a trailer or
-container
-                 $8.19
-per ton or part
-thereof
+(2) Repealed
 
 (3) The charge for handling, both inwards and outwards, each consignment
 of cargo transhipped through the port area shall be -
-(a) if the cargo is contained in a trailer or container, at the rate of one
-hundred and thirty-six dollars and fifty cents for each twenty foot
-length and pro rata; or
-(b) if the cargo is not so contained, at the rate of twelve dollars and
-twenty-nine cents per ton.
+(a) if the cargo is contained in a trailer or container, at the rate of
+$200.00 for each twenty foot length and pro rata; or
+(b) if the cargo is not so contained, at the rate of $16.65 per ton.
 
 (4) The charges for off-loading cargo from a vessel and reloading it onto
 the same vessel shall be-
 (a) for cargo in a container, for each twenty feet
 length, and pro rata; or
 
-               $54.60
+   $100.00
 (b) for cargo otherwise than in a container or a
 trailer, per ton
 
-               $12.29
+   $16.65
 118. The terminal use dues for all cargo, including vehicles, coming into the port
 terminal facility at George Town from a ship, or leaving the facility to a ship, for
-the handling of which the Authority’s equipment is not used, are $7.50 per twenty
-foot unit, increased proportionally according to length for units longer than
-twenty feet, with a minimum per unit of $7.50.
+the handling of which the Authority’s equipment is not used, are $20.00 per
+twenty foot unit, increased proportionally according to length for units longer
+than twenty feet, with a minimum per unit of $20.00.
 Terminal use dues
 119. Notwithstanding regulations 116 and 117, goods passing to or from Cayman
 Brac and Little Cayman shall not in the course of re-export or transhipment
@@ -1574,74 +1560,23 @@ otherwise be liable by virtue of those regulations.
 Transhipment to
 Cayman Brac and Little
 Cayman
-120. (1) The charge for handling, on one occasion only, a consignment of cargo
-(other than cargo contained in a trailer or container) from a place of rest within
+120. (1) The charge for trucking cargo from ship-side to the distribution centre
+at the Industrial Park is -
 Charge for handling
 cargo to, or from, closed
 or covered storage
-33
 
-Port Regulations (2008 Revision)
-closed or covered storage in the port area to tailgate, or from tailgate to such
-place, is at the rate of $2.84 per ton or part thereof.
+(a) for a container 20 feet long or less
+$30.00
+(b) for a container more than 20 feet long but
+not more than 40 feet long
 
-(2) For the purposes of this regulation, delivery within the port area of
-possession to any person entitled thereto for removal by him by any means
-whatsoever from the port area shall be deemed to be delivery to tailgate.
+$60.00
+(c)  for a container more than 40 feet long
+$67.50.
 
-(3) The charge for trucking cargo from ship-side to the distribution centre
-at the Industrial Park is-
-(a) for a container ten feet long or less
-               $14.96
-(b) for a container more than ten feet long but
-not more than twenty feet long
-               $30
-(c) for a container more than  twenty feet long
-               $60
-(d) for breakbulk cargo and cement, for each ton
-or part of a ton (by weight or measurement,
-whichever is the greater)
-
-                $1.42
-(e) vehicle in container
-              $15.75.
-121. (1) The charge for handling, on one occasion only, a consignment of cargo
-from a place of rest within any open or ground storage in the port area to tailgate
-or from tailgate to such a place is in accordance with the following scale-
-Charge for handling
-cargo to, or from, open
-storage
-(a) Steel, that is to say, reinforcing bars (in coils
-or bundles), angles, flats, channels, beams,
-wire rod, wire strand, sheets and plates, pipes
-over twenty-five feet long
-per 2,000 lbs or
-part thereof
-                 $4.10
-(b) Fertiliser, cement and animal feed bagged
-                     Nil
-(c) Motor cars, buses, farm tractors, trucks,
-grading and road making implements,
-cement trucks and lifting equipment
-
-
-                 $2.10
-
-
-(with a minimum charge of $4.00)
-
-(d) Cargo (including cargo carried by but
-excluding cargo carried in trailers or
-containers) not specified in paragraphs (a),
-(b) or (c)
-
-
-
-                $2.73.
-
-(2) For the purposes of this regulation, delivery within the port area of
-possession to any person entitled thereto for removal by him by any means
-whatsoever from the port area shall be deemed to be delivery to tailgate.
+121. Repealed by regulation 19 of the Port (Amendment) Regulations, 2010.
+Repealed
 122.  (1) The following flat rate charges are payable as cargo dues, handling
 charges, heavy lift charges and tailgate charges, for cargo contained in trailers and
 containers –
@@ -1652,13 +1587,13 @@ charges, for containers
 (a) Dedicated dry container
 twenty
 feet in length
-
-                                            $353.81
-34
-
-Port Regulations (2008 Revision)
 and pro rata
 
+
+                                            $353.81
+33
+
+Port Regulations (2011 Revision)
 (b) Various
 dry
 container
@@ -1699,23 +1634,23 @@ of the handling by any person other than the Authority with its permission, of a
 container equipped with wheels and capable of being moved under motive power
 of its own or derived from another vehicle.
 123. (1) The following charges are payable for handling of empty containers
-and trailers-
+and trailers and chassis-
 Storage and handling of
 containers, etc.
-(a)    up to twenty feet in length
-      $3.52 per unit
-(b) over twenty  feet in length
-      $6.35 per unit
+(a) up to twenty feet in length
+      $4.00 per unit
+(b) over twenty feet in length
+      $8.00 per unit
 
 (2) The following charges are payable for storage of empty containers and
-trailers in excess of twenty-four hours, for each twenty-four hours or part thereof
-thereafter-
-(a) if the container or trailer is up to twenty feet
-in length
-     $2.10 per unit
-(b) if the container or trailer is over twenty feet
-in length
-     $3.52 per unit.
+trailers and chassis in excess of twenty-four hours, for each twenty-four hours or
+part thereof thereafter-
+(a) if the container, trailer or chassis is up to
+twenty feet in length
+     $4.00 per unit
+(b) if the container, trailer or chassis is over
+twenty feet in length
+     $7.00 per unit.
 
 (3) Handling and storage charges under this regulation are payable by the
 agent.
@@ -1723,18 +1658,18 @@ agent.
 than crated vessels or vessels loaded in containers-
 Handling of vessels
 (a) vessels up to fourteen feet in length
-               $35.18
+               $50.00
 (b) vessels over fourteen feet up to twenty-two
 feet in length
 
-               $91.61
-35
-
-Port Regulations (2008 Revision)
+             $100.00
 (c) vessels over twenty-two feet in length per
 linear foot or part thereof
 
-                $4.41.
+                $6.00.
+34
+
+Port Regulations (2011 Revision)
 125. The schedule of unit rates covering terminal handling of loaded containers
 and trailers does not include the loading or unloading of contents of same. Should
 this service be required, rates are available upon request.
@@ -1746,15 +1681,13 @@ of the three dimensions, the following additional charges shall apply per ton or
 part thereof-
 Coopering and sorting
 for sorting to any mark or size
-              $6.83.
+$10.00.
 
 (2) Additional labour found necessary to effect the handling of damaged
 goods and commodities or to repair containers found in other than good condition
 on arrival will be charged additionally for the account of the vessel or the carrier.
 
-(3) Goods and commodities arriving in apparently damaged condition will
-be kept apart from sound cargo and delivered to “damaged locker” (which is to be
-considered as place of rest for damaged cargo) if not otherwise instructed.
+(3) Repealed
 
 (4) Goods and commodities held in open areas are at owner’s risk as to
 loss and damage caused by weather, deterioration or any other cause.
@@ -1771,32 +1704,39 @@ the whole consignment under which the goods are shipped and delivered; and
 “subsidiary marks and numbers” mean those which are mixed with other
 consignments not common to the one consignment.
 127. To expedite prompt handling of goods through the terminal areas, the
-following documents will be required (original or certified facsimiles):
+following documents will be required (originals, electronically transmitted copies
+or certified facsimiles) -
 Documentation
-(a) For inbound cargo-
+(a) for inbound cargo -
 
 (i) 2 legible copies of vessel manifest (required at least forty-
-eight hours prior to arrival of vessel); and
+eight hours prior to arrival of vessel);
 
-(ii) 1 copy of steamship company release (delivery order).
-(b) For outbound cargo-
-36
+(ii) 1 copy of steamship company release (delivery order);
 
-Port Regulations (2008 Revision)
+(iii) the Bills of Laden; and
+
+(iv) the Loading Guide or Stow Plan; and
+(b) for outbound cargo -
+35
+
+Port Regulations (2011 Revision)
 
 (i) 1 copy of loading list (required if possible twenty-four hours
 prior to vessel loading);
 
-(ii) 1 copy of Customs report outwards; and
+(ii) 1 copy of Customs report outwards;
 
 (iii) 2 legible copies of vessel manifest (required within three
-days after departure of vessel).
+days after departure of vessel); and
+
+(iv) the Bills of Laden.
 128. (1) The free time allowed for assembling outbound cargo on and for
 removing inbound cargo from the port excluding Saturdays, Sundays and public
 holidays is five days. The free time allowed for assembling outbound cargo
 commences at 0001 hours of the day following placement of the cargo, and the
 free time allowed for removing inbound cargo commences at 0001 hours of the
-day following the day the vessel completed discharging.
+day following the day the vessel docked.
 Storage charges
 
 (2) Cargo remaining in a port after expiry of free time shall be assessed at
@@ -1804,25 +1744,51 @@ excess storage charge as follows-
 (a) for each day or fraction thereof, per ton or
 part thereof; and
 
-                $2.10
+$2.10
 (b) in excess of thirty days, per ton or part
 thereof
 
-                $5.25.
+ $5.25.
 
 (3) Cargo delivered on the port for export and not loaded on a vessel
-berthed at that port but moved inland from that port is subject to excess charges
-commencing with the date of arrival at that port.
+berthed at that port but moved inland from that port is subject to excess storage
+charges commencing with the date of arrival at that port.
+
+(3A) The Director may waive or reduce excess storage charges where he is
+satisfied that the circumstances so warrant.
 
 (4) Upon completion of the time specified for free time and demurrage,
 goods shall be removed to the Queen’s Warehouse-
 per ton or part thereof
 Charge for removal
-                               $3.15.
+$3.15.
 
 (5) Goods and commodities declared as carried and manifested on a
 weight basis can, at the discretion of the Authority, be measured and, if
 applicable, be subject to terminal charges on a measurement basis.
+128A
+The following charges are payable for garbage disposal services
+supplied at a port, or for the use of garbage disposal facilities at a port, in respect
+of -
+Garbage disposal
+charges
+(a) a commercial vessel less than 500
+GRT
+$75 per voyage
+
+(b) a commercial vessel not less than
+500 GRT
+$300 per voyage
+(c) a locally based commercial vessel
+$100 per month
+36
+
+Port Regulations (2011 Revision)
+(d) any other non-commercial vessel
+$15.00 per voyage;
+and, upon receipt of the relevant charge, the Authority may issue a Garbage
+Disposal Certificate certifying that the vessel’s garbage was disposed of properly
+in a port.
 PART V - Miscellaneous
 129. (1) Perishable goods if not cleared shall be removed by the Authority and
 sold after forty-eight hours.
@@ -1833,38 +1799,31 @@ working hours as prescribed by the Authority from time to time. Outside normal
 working hours, services performed by the Authority on or to a vessel are charged
 to the vessel’s account at the rate of overtime prescribed by the Authority plus
 five per cent.
-37
-
-Port Regulations (2008 Revision)
 
 (3) The charge for the use of forklifts in the hold of a vessel or for other
 work is as follows, not including overtime worked by the driver, which is for
 vessel’s account-
-(a)   up to twelve thousand pounds lifting capacity per
+(a) up to twelve thousand pounds lifting capacity per
 unit, per hour or part thereof
 
-        $26.25
-(b)   container forklift
-        $52.50
+        $50.00
+(b) container forklift
+      $100.00
 
+(4) Repealed
 
-(4) Rental of ninety ton crane in Cayman Brac, per hour or
-part thereof
-subject to a minimum charge of $300.
-
-        $78.75
 
 (5) The following permit fees are applicable to the following business
 categories for the privilege of conducting operations from a port-
-(a)    fuelling or watering vessels by truck, per firm
+(a) fuelling or watering vessels by truck, per firm
        $105
-(b)    distribution of merchandise, not otherwise listed,
+(b) distribution of merchandise, not otherwise listed,
 for sale by foreign vessels, for each seven days or
 part thereof in port
 
 
       $341.25
-(c)    telephones
+(c) telephones
       $105
 (d) ship to shore passenger service (other than a service provided by
 boats forming part of the equipment of any vessel)-
@@ -1888,6 +1847,9 @@ basis-
 
 (ii) sixty feet in length or more
         $1,050
+37
+
+Port Regulations (2011 Revision)
 (f)    crane services, per crane, per annum
           $ 525
 (g)    haulage of merchandise for reward, per unit
@@ -1897,22 +1859,14 @@ The above permit fees, unless otherwise prescribed, will be applied on a calenda
 year basis. Firms commencing business after 30th June of any calendar year will
 pay fifty per cent of the scheduled yearly fee.
 
-(6) A fee of twenty-six dollars and twenty-five cents per point per day or
-part thereof is payable in respect of electricity services supplied at a port.
+(6) A fee of fifty dollars per point per day or part thereof is payable in
+respect of electricity services supplied at a port.
 
-(7) The fees for ship to shore passenger service shall be as follows-
-per boat per day
-(a) where the vessel is 60 feet or less
-              $26.25
-per boat per day
-38
-
-Port Regulations (2008 Revision)
-(b) where the vessel is over 60 feet
-           $31.50
+(7) The fees for ship to shore passenger service shall be $0.35 per
+manifested cruise passenger.
 
 (8) The owners or the agent of every ship shall pay to the Authority a
-wharfage fee of $1.64 for every passenger appearing on the manifest.
+wharfage fee of $2.46 for every passenger appearing on the manifest.
 130. Goods detained by Customs for examination may, at the discretion of the
 Director, be exempt from storage charges during the period they are so detained,
 that is, from the date the documents are stopped by Customs until the date of
@@ -1943,6 +1897,9 @@ fourteen working days from the posted date of arrival of the vessel by which the
 goods were imported until the date fixed as the loading date of the co-carrying
 vessel.
 Transhipment cargo
+38
+
+Port Regulations (2011 Revision)
 
 (2) If while awaiting reshipment, transhipment cargo leaves the port area,
 ordinary import and export charges shall apply thereto.
@@ -1955,16 +1912,13 @@ Claims for refund of
 overcharge
 134. For the avoidance of doubt it is hereby declared that these Regulations, in so
 far as they relate to merchant shipping, shall be subject to the Merchant Shipping
-Law (2005 Revision) and to such provisions of the Merchant Shipping Acts 1894-
+Law (2011 Revision) and to such provisions of the Merchant Shipping Acts as are
+in force in the Islands and to such subsidiary legislation of the aforesaid Laws and
+Acts as are in force in the Islands.
 Regulations to be
 subject to Merchant
 Shipping Laws
-2005 Revision
-39
-
-Port Regulations (2008 Revision)
-1986 as are in force in the Islands and to such subsidiary legislation of the
-aforesaid Laws and Acts as are in force in the Islands.
+2011 Revision
 135. Notwithstanding any other provision in these Regulations, no submarine or
 other submersible vessel shall be permitted to enter a port without the prior
 approval of the Director.
@@ -1984,20 +1938,22 @@ to the holder thereof while on the port premises due to the working of cranes,
 machinery or any other cause whatsoever.
 Licences or permits
 138. Forms for the use of the public in complying with these Regulations are
-prescribed in the Third Schedule.
+prescribed in Schedule 3.
 Forms
-139. Whoever fails to comply with a lawful direction of the Director or who
+139. A person who fails to comply with a lawful direction of the Director or who
 contravenes any regulation, whether such contravention is or is not stated to be an
-offence is guilty of an offence against paragraph (i) or (j), as the case may be, of
+offence commits an offence against paragraph (i) or (j), as the case may be, of
 section 14(2) and punishable accordingly.
 Offences and penalties
-140. Ports required by section 13 to be prescribed are prescribed in the Fourth
-Schedule.
+140. Ports required by section 13 to be prescribed are prescribed in Schedule 4.
 Prescribed ports
 141. The port anchorage areas for the ports of George Town and Cayman Brac
-are prescribed in the Seventh Schedule.
+are prescribed in Schedule 7.
 Designation of port
 anchorage areas
+39
+
+Port Regulations (2011 Revision)
 PART VI - Recreational Activities
 142. The regulations in this Part are supplementary to and not in derogation from
 the other provisions of the Law and Regulations.
@@ -2008,9 +1964,6 @@ such vessel is equipped with a life jacket of a kind approved by the Director an
 that such vessel is seaworthy in its condition and equipment and that at least one
 person competent in vessel-handling is included in the crew.
 Vessels
-40
-
-Port Regulations (2008 Revision)
 
 (2) Vessels anchored more than two hundred yards from the shoreline
 must carry riding lights by night unless otherwise authorised in that behalf by the
@@ -2025,23 +1978,21 @@ and racing officials.
 (5) At least one person shall remain on board and act as lookout on any
 dive-boat or other vessel whilst divers therefrom are down.
 144. (1) Save as authorised by the Director no person may dive in a
-navigational channel listed in the Ninth Schedule.
+navigational channel listed in Schedule 9.
 Divers
 
 (2) A person diving, except in a swim area, shall-
-(a) by day display a float, marker or flag as prescribed in the Fifth
-Schedule;
-(b) by night display the lights prescribed in the Fifth Schedule.
+(a) by day display a float, marker or flag as prescribed in Schedule 5;
+(b) by night display the lights prescribed in Schedule 5.
 145. (1) Save as authorised by the Director no person may swim in a
-navigational channel listed in the Ninth Schedule.
+navigational channel listed in Schedule 9.
 Swimmers
 
 (2) Swimming in the sea by shore based swimmers is restricted to an area
 of two hundred yards from the shoreline save that such restriction does not apply
 between sunrise and sunset to swimmers who clearly display a float or marker
-prescribed in the Fifth Schedule.
-146. The areas described in the Eighth Schedule are designated as watersports
-areas.
+prescribed in Schedule 5.
+146. The areas described in Schedule 8 are designated as watersports areas.
 Designation of water
 sports areas
 147. (1) Any person in control of a beach to which access is provided from the
@@ -2049,6 +2000,9 @@ sea may, with the approval of the Authority, set aside an area within two hundre
 yards of the shore as swim areas, provided that such area is kept marked by
 marker buoys which have been approved by the Authority.
 Swim areas
+40
+
+Port Regulations (2011 Revision)
 
 (2) No vessel shall enter a swim area marked with such marker buoys
 unless engaged in rescue operations or in an emergency, and unless the master is
@@ -2056,13 +2010,10 @@ satisfied that there is no danger to any swimmer.
 PART VII - Licence Fees: Local Vessels
 148. (1) The owner of a vessel specified in subregulation (2) shall, on or before
 31st January in each year, obtain from the Director in respect of the vessel a
-Licence fees: local
-vessels
-41
-
-Port Regulations (2008 Revision)
 licence upon payment to the Director of the fee specified in subregulation (2) in
 respect of such vessel.
+Licence fees: local
+vessels
 
 (2) Each of the following fees listed under the heading “Fee” shall be
 payable in respect of the vessel listed immediately opposite under the heading
@@ -2095,6 +2046,10 @@ at the rate of twenty-five per cent of the whole annual fee for each quarter or 
 of a quarter of each year.
 
 (5) Licence fees shall be payable once in each calendar year.
+41
+
+Port Regulations (2011 Revision)
+42
 
 (6) The Port Authority shall remit the licence fees collected by it under
 this Part (less two per cent of the total collected) to Government on a monthly
@@ -2103,21 +2058,23 @@ basis within thirty days of the collection of the fees for a particular month.
 (7) The Governor in Cabinet may, from time to time, waive, reduce or
 suspend any or all of the fees specified in this regulation in relation to any person
 or group of persons in the Cayman Islands.
-
-42
-
-Port Regulations (2008 Revision)
-PART VIII - Grand Cayman Crane Services
-149. (1) The charge in Grand Cayman for the off-loading from or loading onto
-a vessel or otherwise handling by the crane of the Authority of a container, trailer
-or other means of conveyance, for each twenty foot length and pro rata, is fifteen
-dollars.
+PART VIII - Crane Services
+149. (1) The charge for the off-loading from or loading onto a vessel or
+otherwise handling by the crane of the Authority of a container, trailer or other
+means of conveyance is -
 Crane services in Grand
 Cayman
+(a) for each twenty foot length and pro rata, $50.00;
+(b) for crane lifts not less than 70,000 lbs. but less than 100,000 lbs.,
+$700.00 for the first hour and $700.00 per hour thereafter per
+crane;
+(c) for crane lifts not less than 100,000 lbs., $1,000.00 per lift for the
+first hour and $1,000.00 per hour thereafter per crane; and
+(d) for crane re-rigging, $500.00 per lift.
 
 (2) Notwithstanding subregulation (1), there shall be a minimum charge of
-three hundred and fifty dollars per hour for a minimum of two hours for any crane
-services provided by the Authority under this regulation.
+$400.00 per hour for a minimum of two hours for any crane services provided by
+the Authority under this regulation.
 
 (3) Where the Authority is unable for any reason to provide its crane for
 any of the services provided by the Authority, the Director may authorise any
@@ -2128,16 +2085,14 @@ necessary in the circumstances.
 (4) Where the Director authorises any person or company to use a crane in
 accordance with subregulation (3), there shall be a surcharge for every container,
 trailer or other means of conveyance, for each twenty foot length and pro rata, of
-seven dollars and fifty cents.
+$25.00.
 
-(5) There shall be a surcharge of seven dollars and fifty cents for each
-twenty foot length and pro rata for every container, trailer or other  means of
-conveyance landed at the port in Grand Cayman without the aid of the Authority’s
-crane.
-43
+(5) There shall be a surcharge of $25.00 for each twenty foot length and
+pro rata for every container, trailer or other means of conveyance landed at the
+port in Grand Cayman without the aid of the Authority’s crane.
 
-Port Regulations (2008 Revision)
-FIRST SCHEDULE
+Port Regulations (2011 Revision)
+SCHEDULE 1
 LIGHTHOUSES
 regulation 18
 GRAND CAYMAN
@@ -2166,15 +2121,11 @@ Visibility 12 Miles.
 South West Point
 Quick Flash Red
 Visibility 9 Miles.
-LITTLE CAYMAN
-South West Point
-Flash every 5 seconds
-Elevation 30 Ft.
-Visibility 10 Miles.
-44
 
-Port Regulations (2008 Revision)
-SECOND SCHEDULE
+43
+
+Port Regulations (2011 Revision)
+SCHEDULE 2
 DANGEROUS CARGO
 regulation 54
 The following items are dangerous for the purpose of regulation 54-
@@ -2200,14 +2151,14 @@ vitriol;
 zinc chloride, unslaked lime, etc., which must be protected from water;
 all inflammable solids such as resin, sulphur, camphor; and
 any other item of cargo ordered by the Director to be treated as dangerous.
-45
+44
 
-Port Regulations (2008 Revision)
-THIRD SCHEDULE
+Port Regulations (2011 Revision)
+SCHEDULE 3
 FORMS
 Form PA. 1
 PORT REGULATIONS
-(2008 Revision)
+(2011 Revision)
 regulation 32
 To Port Director_________________________________________________
 NOTICE OF ARRIVAL AND APPLICATION FOR A BERTH
@@ -2237,15 +2188,15 @@ _________________________________________________________________
 Agent___________________________________________________________
 Date______________________________Signed_________________________
 
-46
+45
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 MASTER / AGENT
 * Delete whichever is not applicable.
 (To be submitted in duplicate.)
 PORT REGULATIONS
 Form PA. 2
-(2008 Revision)
+(2011 Revision)
 regulation 138
 REQUISITION FOR PORT SERVICES
 Date__________________
@@ -2279,9 +2230,9 @@ The cash deposit in the sum of_________dollars and_______________cents
 is here forwarded.
 ________________
 MASTER / AGENT
-47
+46
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 _________________________________________________________________
 To be completed in the Department.
 The following arrangements have been made for the supply of services required-
@@ -2295,7 +2246,7 @@ Date________________________                                       _____________
 PORT DIRECTOR
 Form PA. 3
 PORT REGULATIONS
-(2008 Revision)
+(2011 Revision)
 NOTICE OF DEPARTURE OF A SHIP
 regulation 43
 TO:_________________________________                    ___________________
@@ -2317,9 +2268,10 @@ Port at which voyage commenced_________________________________
 Last port of call_______________________________________________
 8.
 Next port of call______________________________________________
-48
+47
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+48
 9.
 Cargo discharged, B/L Tons_______________cu. ft._________________
 10. No. of mail bags______________________________________________
@@ -2328,23 +2280,503 @@ Cargo discharged, B/L Tons_______________cu. ft._________________
 13. Draft forward________________________aft.______________________
 14. Remarks_____________________________________________________
 _______________________________________________________________
-_______________________________________________________________
+______________________________________________________________
+
+
+
+
+Port Regulations (2011 Revision)
+PORT REGULATIONS
+(2008 Revision)
+PRE-ARRIVAL NOTIFICATION VESSEL INFORMATION
+regulation 11(1)
+
+
+Port Authority of the Cayman Islands
+Pre-Arrival Notification
+Instructions & Information
+
+
+Note that the form can be downloaded using the link to the following website:
+http://www.caymanport.com/Forms.php, then completed in Excel format and e-mailed
+to pfso@caymanport.com and icm@gov.ky
+
+Please save this file as a template for future use.
+
+You will be prompted to give the template a name (like ‘Cayman Pre-Arrival Notification’)
+and choose a place to save it.
+
+You can then fill out this spreadsheet each time you need to send a Pre-Arrival Notification
+to the Port Authority of the Cayman Islands -
+
+1.      By double-clicking on the icon representing the file you saved.
+2.      The file will open and you can enter the information required. Once you have
+completed filling out the first sheet, you can move to the next sheet by using the tabs at the
+bottom of the spreadsheet.
+3.      Once you have completed the form, save it by clicking File | Save As.
+4.      You will be prompted to give the document a name (you may want to use the
+name of your vessel and the date the notice is for) and choose a place to save it (i.e. ‘Cayman
+Pre-Arrival Notifications’).
+5.      The file can then be e-mailed to the Port Facility Security Officer at
+jwoods@caymanport.com.
+
+
+
 49
 
-Port Regulations (2008 Revision)
-FOURTH SCHEDULE
+Port Regulations (2011 Revision)
+Suggestions:
+
+If you are a shipping agent, you can have your clients fill out the spreadsheet on the ship
+and then have them send you a copy when they send it to the Port Authority. This may save
+you from having to forward the information.
+
+Before e-mailing, please check to ensure all required fields are filled in to avoid any delay
+in processing and subsequent delay of the vessel.
+
+To assist you in completing the form, certain cells have comments to explain what is
+required. Simply place the cursor over a red flag displayed in the upper right corner of the
+cell. A dialog box that appears has helpful information regarding information required in that
+cell.
+
+
+
+Important Information:
+
+Port Authority:  Please file Pre-Arrival Notification at least 24 hours before vessel
+arrives in the Cayman Islands. The form also has tabs at the bottom for Services Requested;
+Crew List; Passenger List; Embarking Crew/Passenger List and Disembarking Passenger
+Crew List. Complete them as applicable. When you are within VHF radio communication
+distance of the Cayman Islands, contact Port Security on VHF Channel 16.
+Customs:  The following forms are required by Customs - Clearance from last port
+(original); Pre-Arrival Notification (2 copies); Maritime Declaration of Health; Stores List;
+Crew List; Crew Declaration; Passenger List; Embarking Crew/Passenger List;
+Disembarking Passenger Crew List.
+Immigration:  The following forms are required by Immigration - Clearance from last
+port (original); Pre-Arrival Notification (2 copies); Maritime Declaration of Health; Crew
+List; Passenger List; Embarking Crew/Passenger List; Disembarking Passenger Crew List.
+Shipping Agents:  Should you require an agent, the following is a list of Ship's Agents
+that are available in Grand Cayman: Bodden Shipping Agency Ltd - 345 949 6254;
+Thompson Shipping Company Ltd 345 949 8044; West Indian Agencies Ltd 345 945 7126;
+Shelby Agency 345 949 2101 and Cayman Freight Shipping Services 345 949 4977.
+Marine Conservation Law:  No harmful effluents, or raw sewage (grey, or black
+water) may be discharged in Cayman waters.  Penalty - Fine up to $500,000, 12 months’
+imprisonment, confiscation of vessel.
+
+
+50
+
+Port Regulations (2011 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vessel Name
+Call Sign
+Vessel ID Number
+Country of
+Registry
+
+
+
+
+
+Completed worksheet may be
+emailed to pfso@caymanport.com
+Port Authority of the Cayman Islands
+Pre-Arrival Notification
+Vessel Information
+
+
+
+GRT
+Length of Vessel
+Draft of Vessel
+Vessel's Current Position
+(Latitude/Longitude, place)
+Type of Vessel
+
+
+
+
+
+Registered Owner
+Operator
+Name of Vessel's Charterer
+
+
+
+
+
+
+
+
+
+INTERNATIONAL SHIP SECURITY CERTIFICATE
+
+Date of Issuance
+ISSC Issued by:
+
+ISSC Type
+
+Flag Administration or RSO
+
+
+
+
+
+If an Interim ISSC was issued, choose/indicate reason:
+
+
+
+
+
+
+
+
+CSO Name
+CSO 24 Hour Tel. Number & e-mail address
+Name of Ship Security Officer (SSO)
+
+
+
+VOYAGE INFORMATION
+Port
+Estimated Date & Time of Arrival
+Estimated Date & Time of Departure
+51
+
+Port Regulations (2011 Revision)
+
+
+
+
+
+
+Date of Ship's Last Visit (dd/mm/yy)
+Next Port of Call
+Date of Report (dd/mm/yy)
+
+
+
+VOYAGE HISTORY
+
+
+Last Ten Ports/Places Visited
+Ship Security
+Level in these
+ports
+24-hour Agent/POC
+(Name & Telephone Number)
+Date & Time of
+Arrival
+(dd/mm/yy
+hh:mm)
+Date & Time of
+Departure (dd/mm/yy
+hh:mm)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have any special security arrangements been taken by the ship during ship / port interface at the last 10 ports of call?
+
+
+
+
+
+Please detail:
+
+CARGO
+
+
+
+
+General Description of Cargo
+Quantity of
+Passengers/Cargo
+
+Any Dangerous Cargo over 10kg?
+
+
+
+
+
+If yes, attach DCM.
+
+
+
+
+
+
+52
+
+Port Regulations (2011 Revision)
+
+
+
+
+
+
+
+Vessel Name
+Call Sign
+Vessel ID Number
+Country of Registry
+
+
+Completed worksheet may be
+emailed to pfso@caymanport.com
+Port Authority of the Cayman Islands
+Pre-Arrival Notification
+Services Required
+
+
+
+
+
+
+Type of Vessel
+Length of Vessel
+Beam of Vessel
+Draft of Vessel
+GRT
+Date of Report
+
+
+
+
+
+
+Registered Owner
+Operator
+Name of Vessel's Charterer
+
+
+
+
+
+
+
+
+
+
+Services Required by the Vessel at the Port of:
+
+Pilot
+
+
+
+Port Labour
+
+
+
+Diesel fuel (gals.)
+
+Berth
+
+Crane
+
+Fresh Water
+(gals.)
+
+Anchorage
+
+Forklifts onboard
+
+Garbage disposal
+
+
+
+Mooring Gangs
+
+
+
+Sewage disposal
+
+
+Other Services Required (please stipulate):
+
+
+
+
+
+
+
+
+
+53
+
+Port Regulations (2011 Revision)
+
+
+
+
+
+
+
+Vessel Name
+Call Sign
+Vessel ID Number
+Country of Registry
+
+
+Port Authority of the Cayman Islands
+Port Authority of the Cayman Islands
+Completed worksheet may be
+emailed to pfso@caymanport.com
+Pre-Arrival Notification
+Crew List
+
+
+
+
+
+
+
+
+Name in Full
+Identification (ID) - Passport or
+Other Picture ID
+Family Name
+Given Name and
+Initial
+Date of
+Birth (DD-
+MMM-YYYY)
+Place of
+Birth
+Type
+Number
+Position or
+Duties
+Where
+Embarked
+(Port or Place &
+Country)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vessel Name
+Call Sign
+Vessel ID Number
+Country of Registry
+
+
+
+Port Authority of the Cayman Islands
+Pre-Arrival Notification
+Non-Crew & Passenger
+Completed worksheet may be
+emailed to pfso@caymanport.com
+
+
+
+
+
+
+Name in Full
+Date of Birth
+(dd-mm-yy)
+Nationality
+Identification (ID) - Passport
+Where Embarked
+(Port or Place & Country)
+54
+
+Port Regulations (2011 Revision)
+
+Family Name
+Given Name and
+Initial
+
+
+Type
+Number
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SCHEDULE 4
 PRESCRIBED PORTS
 regulation 140
 Port of George Town
 British Admiralty Chart No. 462
 The limits of the Port of George Town are defined as follows-
-From latitude 19° 22' 12" N. longitude 81° 25' W, thence in the true direction of
-180° T. for 6.2 miles to latitude 19 °15' 57" N. longitude 81 °25' 00" W., thence in
-the true direction 090° T. for 1.6 miles to South West Pt. light. latitude. 19°
-15'57" N. longitude 81° 23' 18" W., thence along the foreshore at the average high
+From latitude 19 22' 12" N. longitude 81 25' W, thence in the true direction of
+180 T. for 6.2 miles to latitude 19 15' 57" N. longitude 81 25' 00" W., thence in
+the true direction 090 T. for 1.6 miles to South West Pt. light. latitude. 19
+15'57" N. longitude 81 23' 18" W., thence along the foreshore at the average high
 water mark to South West Point, thence along to George Town including all
 marine works, wharves and property vested in the Crown thence along to Low Pt.
-and thence along the foreshore to latitude 19° 22' 12" N. longitude 81° 25' 00"W.,
+and thence along the foreshore to latitude 19 22' 12" N. longitude 81 25' 00"W.,
 being the area that includes waters and ocean bed to the average high water mark
 of George Town Harbour lying within the defined limits so described.
 Port of Cayman Brac
@@ -2354,25 +2786,26 @@ The limits of the Port of Cayman Brac are defined as follows-
 Brac East, and
 (b) an area bounded by a line starting at a point on the average high
 water mark being the boundary between parcels 5 and 9 in Block
-109B, Cayman Brac East, latitude 19° 44' 42" N., 79° 46' 6" W.,
+109B, Cayman Brac East, latitude 19 44' 42" N., 79 46' 6" W.,
 thence along the average high water mark in a north-easterly
 direction for a distance of approximately .78 miles to a point on
-the average high water mark being the boundary between parcels
-5 and 6 in Block 108D, Cayman Brac East, latitude 19° 45" 19",
-longitude 79° 45' 26", thence on a bearing of true North for a
-distance of .16 miles to a point being latitude 19°45’19”,
-longitude 79°45' 26", thence on a bearing of 245° for a distance
-of 3.46 miles to a point being latitude 19° 43' 3" longitude 79° 48'
-46", thence on a bearing of south for a distance of .16 miles to a
-50
+55
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+the average high water mark being the boundary between parcels
+5 and 6 in Block 108D, Cayman Brac East, latitude 19 45" 19",
+longitude 79 45' 26", thence on a bearing of true North for a
+distance of .16 miles to a point being latitude 1945’19”,
+longitude 7945' 26", thence on a bearing of 245 for a distance
+of 3.46 miles to a point being latitude 19 43' 3" longitude 79 48'
+46", thence on a bearing of south for a distance of .16 miles to a
 point on the average high water mark being the boundary between
 parcel 24 in Block 101C, Cayman Brac East, and the road,
-latitude 19° 43' 43" longitude 79° 48' 46", thence in a north-
+latitude 19 43' 43" longitude 79 48' 46", thence in a north-
 easterly direction along the average high water mark for a
 distance of approximately 2.75 miles to the starting point.
-FIFTH SCHEDULE
+
+SCHEDULE 5
 DIVERS DOWN FLAG
 regulation 144
 BLUE
@@ -2381,30 +2814,26 @@ WHITE
 OR
 
 
-RED
 
 
 
-
-
-
-
-WHITE
-RED
 
 
 
 
 (International Code “A”)
+RED
+WHITE
+RED
+56
+
+Port Regulations (2011 Revision)
 DIVERS FLOAT OR MARKER
 a white object on the surface,
 SWIMMERS FLOAT OR MARKER
 clearly visible at two hundred
 yards
 
-51
-
-Port Regulations (2008 Revision)
 DIVERS LIGHTS
 0 red
 red over white over red,
@@ -2414,31 +2843,34 @@ displayed vertically
 
 0 red
 
-SIXTH SCHEDULE
+
+SCHEDULE 6
 DEMARCATED NAVIGATIONAL CHANNELS
 regulation 21
 Either 15-inch equilateral triangles with reflectors lined up on each
 side of the channel
 OR
 flashing green lights 0   0   0   0   0   0
-from open sea →                  LAND
+from open sea                   LAND
 flashing red lights 0    0    0    0    0   0
-SEVENTH SCHEDULE
+
+SCHEDULE 7
 PORT ANCHORAGE AREA
 regulation 141
 The following area is designated the port anchorage area for the Port of George
 Town-
-From Lat 19° 18' 36" N, and Long 81° 23' 19" W, thence in a westerly direction
-to a point at Lat 19° 18' 36" N and Long 81° 23' 48" W, thence in a southerly
-direction to a point at Lat 19° 17' 34" N and Long 81° 23' 38" S, thence in an
-easterly direction to a point on the shore at Lat 19° 17' 34" N, and Long 81° 23' 7"
-W and thence along the Foreshore to Lat 19° 18' 36"N and Long 81° 23' 19" W.
+From Lat 19 18' 36" N, and Long 81 23' 19" W, thence in a westerly direction
+to a point at Lat 19 18' 36" N and Long 81 23' 48" W, thence in a southerly
+direction to a point at Lat 19 17' 34" N and Long 81 23' 38" S, thence in an
+easterly direction to a point on the shore at Lat 19 17' 34" N, and Long 81 23' 7"
+W and thence along the Foreshore to Lat 19 18' 36"N and Long 81 23' 19" W.
+57
+
+Port Regulations (2011 Revision)
 Being all that area that includes waters and ocean bed to the average high water
 mark of George Town Harbour lying within the defined limits so described.
-52
 
-Port Regulations (2008 Revision)
-EIGHTH SCHEDULE
+SCHEDULE 8
 WATERSPORTS AREAS
 regulation 146
 WEST BAY BEACH
@@ -2466,9 +2898,9 @@ On the coast at Colliers Cay at Lat 19° 20' 03" N Long 81° 05' 08" W, north al
 the coast 1/2 mile to Lat 19° 20' 29" N Long 81° 05' 12" W, east to the reef to Lat
 19° 20' 29" N Long 81° 04' 54" W, south along the reef to Lat 19° 20' 03" N Long
 81° 04' 51" W.
-53
+58
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 RUM POINT
 The north west tip at Lat 19° 22' 22" N Long 81° 16' 20" W, south east along the
 coast for 1/2 Mile to Lat 19° 22' 07" N Long 81° 15' 57" W, north east to the reef
@@ -2485,12 +2917,12 @@ then south west to Head Sound to Lat 19° 18' 12" N Long 81° 18' 29" W, then
 south east, north east and westerly, along the shoreline of Duck Pond Bight, back
 to the starting point on Duck Pond Cay.
 CAYMAN BRAC
-Commencing at The Rock at Lat 19° 42' 24" N and Long 79° 51' 00" W, thence
-easterly along the Foreshore to Lat 19° 42' 50" N and Long 79° 50' 00" W to the
-Stake Bay Launching Ramp, thence northerly to Lat 19° 43' 10" N and Longitude
-79° 50' 00" W thence westerly to Latitude 19° 42' 42" N and Longitude 79° 51'
+Commencing at The Rock at Lat 19 42' 24" N and Long 79 51' 00" W, thence
+easterly along the Foreshore to Lat 19 42' 50" N and Long 79 50' 00" W to the
+Stake Bay Launching Ramp, thence northerly to Lat 19 43' 10" N and Longitude
+79 50' 00" W thence westerly to Latitude 19 42' 42" N and Longitude 79 51'
 10" W.
-NINTH SCHEDULE
+SCHEDULE 9
 NAVIGATIONAL CHANNELS
 regulations 21, 144(1) and 145(1)
 GRAND CAYMAN
@@ -2518,9 +2950,9 @@ EAST END
 
 19°18'38"N
 81°03'44"W
-54
+59
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 
 SOUTH CHANNEL
 19°18'04"N
@@ -2594,10 +3026,10 @@ NORTH SOUND
 81°19'25"W
 
 19°22'48"N
-81°19'28"W
+8119'28"W
 
 19°22'46"N
-81°19'52"W
+8119'52"W
 
 RUM POINT
 19°23'03"N
@@ -2612,9 +3044,9 @@ NORTH SOUND
 19°22'29"N
 81°18'02"W
 
-55
+60
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 BLUFF BAY
 19°21'40"N
 81° 07'33"W
@@ -2706,9 +3138,9 @@ DOCK CHANNEL
 19°45'00"N
 79°46'12"W
 
-56
+61
 
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
 CAYMAN BRAC
 19°40'54"N
 79°53'18"W
@@ -2728,7 +3160,7 @@ LITTLE CAYMAN
 EAST END
 19°42'48"N
 79°57'48"W
- CHANNEL
+CHANNEL
 19°42'42"N
 79°57'18"W
 
@@ -2762,21 +3194,19 @@ DOCK CHANNEL
 80°06'36"W
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 13th day of May, 2008.
+Cabinet this 1st day of November, 2011.
 
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
-57
+62
 
-Port Regulations (2008 Revision)
-58
+Port Regulations (2011 Revision)
+63
 
-Port Regulations (2008 Revision)
-59
-
-Port Regulations (2008 Revision)
+Port Regulations (2011 Revision)
+64
 
 
 
@@ -2796,5 +3226,4 @@ Port Regulations (2008 Revision)
 
 
 
-Price ( $ 12.00)
-60
+Price ($12.80)
