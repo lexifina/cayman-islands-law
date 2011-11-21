@@ -1,37 +1,37 @@
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 SECURITIES INVESTMENT BUSINESS LAW
-
-(2010 Revision)
+(2011 Revision)
 
 
 Law 44 of 2001 consolidated with the Securities Investment Business Law, 2001
 (Commencement) Order, 2002 made the 6th August, 2002, the Securities
 Investment Business (Amendment) Order, 2002 made the 6th August, 2002 and
 the Securities Investment Business Law, 2001 (Further Commencement) Order,
-2003 made the 22nd July, 2003 and Law 26 of 2009.
+2003 made the 22nd July, 2003, Law 26 of 2009 and Law 15 of 2011.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted-
 
 Law 44 of 2001 -10th January, 2002
-Law 26 of 2009 - 19th October, 2009.
+Law 26 of 2009 - 19th October, 2009
+Law 15 of 2011-11th April, 2011.
 
 
 
-Consolidated and revised this 2nd day of November, 2010.
-Note (not forming part of the Law): This revision replaces the 2004 Revision
+Consolidated and revised this 31st day of July, 2011.
+
+Note (not forming part of the Law): This revision replaces the 2010 Revision
 which should now be discarded.
 
 
-Securities Investment Business Law (2010 Revision)
-
+Securities Investment Business Law (2011 Revision)
 2
 
-Securities Investment Business Law (2010 Revision)
- SECURITIES INVESTMENT BUSINESS LAW
-(2010 Revision)
+Securities Investment Business Law (2011 Revision)
+SECURITIES INVESTMENT BUSINESS LAW
+(2011 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -40,10 +40,10 @@ Short title
 Interpretation
 3.
 Group of companies
-PART II- Securities Investment Business
+PART II - Securities Investment Business
 4.
 Meaning of securities investment business
-PART III- Licensing and Regulation of Licensee
+PART III - Licensing and Regulation of Licensee
 5.
 Requirement for a licence
 6.
@@ -69,13 +69,13 @@ Use of words connoting securities investment business
 21. Winding up
 22. Appeals against decisions made under section 17 (2) (i) and (viii)
 23. Appeals against other decisions of the Authority
-PART IV- False or Misleading Market and Insider Dealing
+PART IV - False or Misleading Market and Insider Dealing
 24. Creation of false or misleading market
 25. Insider dealing.
 26. Defences
 3
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 27. Territorial scope of offence insider dealing
 28. Limits on section 25
 29. Dealing in listed securities
@@ -94,37 +94,37 @@ PART VI – General
 40. Transitional provisions
 41. Amendment of the Schedules
 
-First Schedule:  Securities
+Schedule 1:  Securities
 
-Second Schedule:  Securities investment business - regulated activities
+Schedule 2:  Securities investment business - regulated activities
 
-Third Schedule:  Excluded activities
+Schedule 3:  Excluded activities
 
-Fourth Schedule:  Excluded persons
+Schedule 4:  Excluded persons
 
 4
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 SECURITIES INVESTMENT BUSINESS LAW
-(2010 Revision)
+(2011 Revision)
 Part I - Introductory
 1.
-This Law may be cited as the Securities Investment Business Law (2010
+This Law may be cited as the Securities Investment Business Law (2011
 Revision).
 Short title
 2.
 In this Law -
 Definitions
 “Authority” means the Cayman Islands Monetary Authority established under
-section 5(1) of the Monetary Authority Law (2010 Revision);
-2010 Revision
+section 5(1) of the Monetary Authority Law (2011 Revision);
+2011 Revision
 “broker member” means a broker member of the Exchange;
 “client” means a person with or for whom securities investment business is
 transacted;
 “company” means a body corporate constituted under the Laws of the Islands or
 any other jurisdiction;
 “court” means the Grand Court;
- “customer” means a person, other than an individual, to whom a supplier sells
+“customer” means a person, other than an individual, to whom a supplier sells
 goods or supplies services, or agrees to do so, and where the customer is a
 member of a group of companies, any other company which is a member of that
 group of companies;
@@ -135,7 +135,7 @@ Transactions Law (2003 Revision);
 “Exchange” means the Cayman Islands Stock Exchange, established under
 section 4 of the  Stock Exchange Company Law (2001 Revision);
 2001 Revision
-“group of companies”  has the meaning assigned by section 3;
+“group of companies” has the meaning assigned by section 3;
 “high net worth person” means-
 
 (i) an individual whose net worth is at least $800,000 or its
@@ -149,28 +149,28 @@ commercial reasons related to a business or businesses (other than securities
 investment business) carried on by them;
 5
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 “licence” means a licence granted under this Law;
 “listed security ” means any security which is listed on the Exchange;
 “market maker” means a person who engages in activities specified in paragraph
-1 (b) of the Second Schedule in compliance with the rules of any market in
-securities operating under the oversight of or rules made by a recognised
-securities exchange or a recognised overseas regulatory authority;
+1 (b) of Schedule 2 in compliance with the rules of any market in securities
+operating under the oversight of or rules made by a recognised securities
+exchange or a recognised overseas regulatory authority;
 “members of the public” means any person other than a person-
-(a) referred to in paragraphs 1 to 5 of the Fourth Schedule;
+(a) referred to in paragraphs 1 to 5 of Schedule 4;
 (b) regulated by the Authority; or
 (c) regulated by a recognised overseas regulatory authority;
 “net worth” means the excess of assets over liabilities;
 “partnership” means a general or limited partnership established under the
-Partnership Law (2002 Revision), an exempted limited partnership registered
-under the Exempted Limited Partnership Law (2010 Revision) or a partnership
+Partnership Law (2011 Revision), an exempted limited partnership registered
+under the Exempted Limited Partnership Law (2011 Revision) or a partnership
 established under the laws of a jurisdiction other than the Islands;
-2002 Revision
-2010 Revision
+2011 Revision
+2011 Revision
 “prescribed” means prescribed by any regulation made under this Law;
 “proprietary assets” means the total assets of any company, partnership or trust;
- “recognised overseas regulatory authority” means a regulatory authority which,
-in a country or territory outside the Islands, exercises one or more functions
+“recognised overseas regulatory authority” means a regulatory authority which, in
+a country or territory outside the Islands, exercises one or more functions
 corresponding to the Authority’s under this Law and which the Authority has
 declared by notice published in the Gazette to be recognised for the purposes of
 this Law:
@@ -181,7 +181,7 @@ be so recognised for the purposes of this Law;
 members in relation to the carrying on of activities constituting securities
 investment business which the Authority has declared by notice published in the
 Gazette to be so recognised for the purposes of this Law;
-“securities” means assets, rights or interests specified in the First Schedule;
+“securities” means assets, rights or interests specified in Schedule 1;
 “securities investment business” has the meaning assigned to it in section 4;
 “senior officer” means a director, managing director, president, or chief executive
 officer;
@@ -190,7 +190,7 @@ officer;
 (b) regulated by a recognised overseas regulatory authority;
 6
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 (c) any of whose securities are listed on recognised securities
 exchange; or
 (d) who -
@@ -203,7 +203,7 @@ evaluating the merits of a proposed transaction; and
 amounts of at least $80,000 or its equivalent in any other
 currency, in the case of each single transaction; and
 “supplier” means a person whose main business is to dispose of goods or supply
-services and not to carry on any of the activities specified in the Second Schedule.
+services and not to carry on any of the activities specified in Schedule 2.
 3.
 (1) For the purposes of this Law, a group of companies comprises every
 company which, directly or indirectly, is a subsidiary of the same holding
@@ -228,38 +228,38 @@ Part II –Securities Investment Business
 4.
 (1) For the purposes of this Law and subject to section 5(2), a person
 carries on securities investment business if that person is engaged in the course of
-business, in any one or more of the activities set out in the Second Schedule  and
-that person-
+business, in any one or more of the activities set out in Schedule 2 and that
+person-
 Meaning of securities
 investment business
 (a) is-
 
-(i) a company incorporated under the Companies Law (2010
+(i) a company incorporated under the Companies Law (2011
 Revision);
-2010 Revision
+2011 Revision
 
 (ii) a general partnership established under the Partnership Law
-(2002 Revision);
-2002 Revision
+(2011 Revision);
+2011 Revision
 7
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (iii) a limited partnership registered under the Partnership Law
-(2002 Revision);
+(2011 Revision);
 
 (iv) an exempted limited partnership registered under the
-Exempted Limited Partnership Law (2010 Revision);
-2010 Revision
+Exempted Limited Partnership Law (2011 Revision);
+2011 Revision
 
 (v) a foreign company registered under Part IX of the
-Companies Law (2010 Revision); or
+Companies Law (2011 Revision); or
 (b) has established a place of business in the Islands through which
 such  activities are carried on.
 
-(2) The activities set out in the Third Schedule do not constitute securities
+(2) The activities set out in Schedule 3 do not constitute securities
 investment business for the purposes of this Law.
-Part III- Licensing and Regulation of Licensee
+Part III - Licensing and Regulation of Licensee
 5.
 (1) A person shall not carry on or purport to carry on securities investment
 business unless that person holds a licence granted under this Law or is exempt
@@ -267,8 +267,8 @@ from holding a licence.
 Requirement for a
 licence
 
-(2) The persons specified in the Fourth Schedule do not require a licence
-to conduct securities investment business.
+(2) The persons specified in Schedule 4 do not require a licence to conduct
+securities investment business.
 
 (3) For the purposes of subsection (1), a person may be considered to
 purport to carry on securities investment business where he-
@@ -281,24 +281,24 @@ he is carrying on securities investment business; or
 business.
 
 (4) Notwithstanding subsection (2), a person to whom paragraph 1, 4 or 5
-of the Fourth Schedule refers shall register with the Authority and such person, in
-order to be registered, shall-
+of Schedule 4 refers shall register with the Authority and such person, in order to
+be registered, shall-
 (a) file with the Authority, on or before the 31st January in each
 year, an annual declaration, in such form as the Authority may
 approve, declaring that he is a person to whom any of paragraph
-1, 4 or 5 of the Fourth Schedule applies; and
+1, 4 or 5 of Schedule 4 applies; and
 (b) pay to the Authority an annual fee of $3,500 at the time of filing
 the declaration.
 
-(5) The Authority may, from time to time, require a person to whom the
-Fourth Schedule applies to provide the report specified under section 17(2)(v).
+(5) The Authority may, from time to time, require a person to whom
+Schedule 4 applies to provide the report specified under section 17(2)(v).
 8
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (6) Subject to subsection (2) and section 40, a person who carries on or
 purports to carry on securities investment business without being the holder of a
-current licence under this Law is guilty of an offence and liable on summary
+current licence under this Law commits an offence and is liable on summary
 conviction to a fine of one hundred thousand dollars and to imprisonment for one
 year, and in the case of a continuing offence, to a fine of ten thousand dollars for
 each day during which the offence continues.
@@ -306,7 +306,7 @@ each day during which the offence continues.
 (7) A contract, transaction, obligation or instrument entered into by any
 person shall not be rendered unenforceable merely because it is entered into in
 connection with securities investment business carried on by that person in
-contravention of  subsection (1).
+contravention of subsection (1).
 6.
 (1) A person, other than a person to whom section 5 (2) refers, who wishes
 to carry on securities investment business shall apply in writing to the Authority
@@ -319,8 +319,8 @@ subsection (1), either-
 (b) grant the licence subject to conditions; or
 (c) refuse the licence.
 
-(3) A licence shall specify one or more of the activities set out in the
-Second Schedule that the licensee is permitted to carry on.
+(3) A licence shall specify one or more of the activities set out in Schedule
+2 that the licensee is permitted to carry on.
 
 (4) An application under this section shall include such information and
 shall be accompanied by such fee as may be prescribed.
@@ -343,7 +343,7 @@ and scale of the business; and
 persons,
 9
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 and where the Authority is satisfied, it may grant a licence to the applicant either
 unconditionally or subject to such conditions as the Authority considers
 appropriate.
@@ -381,21 +381,22 @@ the business address of the licensee and details of the activities that the lice
 permitted to carry on and such other information as may be prescribed and such
 register shall be available to the public.
 
-(13) A person licensed under this Law or a person specified in the Fourth
-Schedule is not required to be licensed under the-
-(a) Local Companies (Control) Law (1999 Revision);
-1999 Revision
+(13) A person licensed under this Law or a person specified in Schedule 4
+is not required to be licensed under the-
+(a) Local Companies (Control) Law (2007 Revision);
+2007 Revision
 (b) Banks and Trust Companies Law (2009 Revision);
 2009 Revision
 2008 Revision
 2003 Revision
 (c) Insurance Law (2008 Revision);
 (d) Companies Management Law (2003 Revision)
+
 10
 
-Securities Investment Business Law (2010 Revision)
-(e) Mutual Funds Law (2007 Revision); or
-2007 Revision
+Securities Investment Business Law (2011 Revision)
+(e) Mutual Funds Law (2009 Revision); or
+2009 Revision
 2007 Revision
 (f)
 Trade and Business Licensing Law (2007 Revision),
@@ -447,7 +448,7 @@ representing more than ten per cent of the licensee’s issued
 share capital or total voting rights; or
 11
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (iii)  the acquisition by any person or group of persons of shares
 representing more than ten per cent of the issued share
@@ -498,8 +499,8 @@ months of the receipt of notice from the Authority of its requirements, the
 Authority may revoke its licence.
 12
 
-Securities Investment Business Law (2010 Revision)
-10.  A licensee shall separately account for the funds and property of each client
+Securities Investment Business Law (2011 Revision)
+10. A licensee shall separately account for the funds and property of each client
 and for the licensee’s own funds and property.
 Segregation of property
 11. (1) The Governor in Cabinet may, after consultation with the Authority,
@@ -545,7 +546,7 @@ Guidance notes
 notice shall indicate the date on which the guidance notes come into effect.
 13
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (3) The Authority may also adopt any rules or codes issued by the
 Exchange or any recognised securities organisation and shall give notice of such
@@ -573,27 +574,27 @@ forward to the Authority-
 (a) his audited accounts for the financial year just ended; and
 (b) a certificate of compliance with the provisions of this Law and
 any regulations made under this Law or the Monetary Authority
-Law (2010 Revision), signed by the licensee or if a company, a
+Law (2011 Revision), signed by the licensee or if a company, a
 director of the licensee.
-2010 Revision
+2011 Revision
 
 (3) A licensee may not change its auditor without the prior written
 approval of the Authority and the licensee shall explain the circumstances giving
 rise to the change of auditor prior to such approval being given.
 
 (4) A person who signs a certificate under subsection (2)(b) knowing or
-believing that such certificate is false is guilty of an offence and liable on
+believing that such certificate is false commits an offence and is liable on
 summary conviction to a fine of five thousand dollars and such person-
 (a) may have his licence or the licence held by the company of which
 he is a director revoked; and
 (b) may not be granted a further licence, nor be permitted to be a
-director of a company  which holds a licence.
+director of a company which holds a licence.
 
 (5) Any licensee who fails to comply with subsection (2) within the
 prescribed period or any extension to such granted by the Authority for good
 14
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 cause shown, is liable to a late filing fee of fifty dollars for each day or part
 thereof that compliance remains outstanding.
 14. (1) A licensee shall not, without the prior written approval of the
@@ -644,19 +645,19 @@ or
 
 (iv) carrying out any other functions of the Authority.
 
-(2)  The Authority may in writing authorise any other person to assist it to
+(2) The Authority may in writing authorise any other person to assist it to
 perform its functions under this Law.
 15
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (3) This Law is deemed to be a regulatory law for the purposes of the
-Monetary Authority Law (2010 Revision).
-2010 Revision
+Monetary Authority Law (2011 Revision).
+2011 Revision
 
 (4) A person who knowingly or recklessly provides any information to the
-Authority which is false or misleading in a material particular is guilty of an
-offence and liable on summary conviction to a fine of ten thousand dollars and to
+Authority which is false or misleading in a material particular commits an offence
+and is liable on summary conviction to a fine of ten thousand dollars and to
 imprisonment for six months.
 17. (1) Without prejudice to any other action that may be instituted or
 taken against a licensee, if at any time it appears to the Authority that a licensee
@@ -700,7 +701,7 @@ including an injunction or restitution or disgorgement order
 under section 18;
 16
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (iv) publish in the Gazette and in any official publications of the
 Authority, a breach by any person of this Law, of any
@@ -754,7 +755,7 @@ Authority shall consult with the Exchange and provide it with a copy of any
 notification issued under subsection (3).
 17
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (5) A person appointed under subsection (2)(vii) or (viii) or whose
 appointment has been extended under subsection (6)(b) shall, from time to time at
@@ -770,13 +771,13 @@ report of the affairs of the licensee and of his recommendations thereon.
 licensee to reorganise its affairs in a manner approved by it; or
 (d) revoke the licence and apply to the court for an order that the
 licensee, if the licensee is a company, be wound up by the court
-in which case the provisions of the Companies Law (2010
+in which case the provisions of the Companies Law (2011
 Revision) relating to the winding up of a company shall apply.
-2010 Revision
+2011 Revision
 
 (7) Notwithstanding any other provision in this Law, the Authority may
 cancel a licence if the licensee has ceased, or wishes to cease, to carry on
-securities investment business, or has not commenced business within 1 year of
+securities investment business, or has not commenced business within one year of
 the date of the grant of the licence.
 
 (8) Whenever the Authority revokes or cancels a licence under this section
@@ -804,7 +805,7 @@ other provision of this Law or any regulations made hereunder, the court may
 order that person, and any other person who appears to the court to have been
 18
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 knowingly concerned in the contravention, to take such steps as the court may
 direct for restoring the parties to the transaction to the position in which they
 were before the transaction was entered into.
@@ -848,7 +849,7 @@ section applies.
 (8) Nothing in this section shall affect the rights of secured creditors.
 19
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (9) The court shall not exercise the powers conferred on it by subsections
 (2) to (6) unless a reasonable opportunity has been given to persons affected to
@@ -888,12 +889,12 @@ Authority pursuant to a power conferred by this Law.
 
 (4) An auditor shall not be liable in damages for anything done or omitted
 to be done in the discharge or proposed discharge of his functions under this Law
-in relation to the preparation of a report under  section 17 (2)(v) or in relation to
+in relation to the preparation of a report under section 17 (2)(v) or in relation to
 any notice given under subsection (1) unless it is shown that the act or omission
 was in bad faith.
 20
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 20. (1) If the court, on sworn information on oath, is satisfied that the
 conditions in subsection (2) are fulfilled and either-
 Entry and search of
@@ -924,13 +925,13 @@ to, the Authority as may be necessary to ensure the successful execution of the
 warrant.
 
 (5) The constable authorised by any such warrant to search any premises
-may, if so authorised by the warrant, search every person who is found in  those
+may, if so authorised by the warrant, search every person who is found in those
 premises and may seize any documents found in the possession of any such
 person or in such premises which he has reasonable ground for believing ought to
 have been produced pursuant to a lawful request from the Authority.
 
 (6) A person who wilfully obstructs a constable in the exercise of any
-powers conferred on him by this section is guilty of an offence and liable on
+powers conferred on him by this section commits an offence and is liable on
 summary conviction to a fine of one hundred thousand dollars and to
 imprisonment for five years.
 
@@ -938,7 +939,7 @@ imprisonment for five years.
 this section.
 21
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 21. (1) The Authority may apply to the court for a licensee, former licensee or
 company that is or has been in contravention of section 5(1) to be wound up by
 the Court, notwithstanding any winding up of the company voluntarily.
@@ -991,7 +992,7 @@ decisions of the
 Authority
 22
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 may be allowed allow, appeal therefrom to the Governor in Cabinet and the
 decision made on such appeal shall be final.
 
@@ -1008,11 +1009,11 @@ Part IV - False or Misleading Market and Insider Dealing
 24. A person who creates or does anything which is calculated to create a false
 or misleading appearance of active trading in any listed securities or a false or
 misleading appearance with respect to the market for, or the price of, any such
-securities is guilty of an offence.
+securities commits an offence.
 Creation of false or
 misleading market
 25. Subject to the defences available under this Law, any individual who has
-information as an insider is guilty of an offence of insider dealing if-
+information as an insider commits an offence of insider dealing if-
 Insider dealing
 (a) he deals in listed securities that are price-affected securities in
 relation to the information;
@@ -1022,8 +1023,8 @@ relation to the information; or
 (c) he discloses the information otherwise than in the proper
 performance of the functions of his employment, office or
 profession, to another person.
-26. (1) An individual is not guilty of insider dealing by virtue of dealing in
-listed securities or encouraging another person to do so if he shows-
+26. (1) An individual does not commit the offence of insider dealing by virtue
+of dealing in listed securities or encouraging another person to do so if he shows-
 Defences
 (a) that he did not at the time expect the dealing to result in a profit
 attributable to the fact that the information in question was price-
@@ -1036,10 +1037,10 @@ would be prejudiced by not having the information; or
 information.
 23
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
-(2) An individual is not guilty of insider dealing by virtue of a disclosure
-of information if he shows-
+(2) An individual does not commit the offence of insider dealing by virtue
+of a disclosure of information if he shows-
 (a) that he did not at the time expect any person, because of the
 disclosure, to deal in listed securities; or
 (b) that, although he had such an expectation at the time, he did not
@@ -1087,7 +1088,7 @@ the acquisition or disposal or the series of
 acquisitions or disposals; and
 24
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (ii) that the information which he had as an insider was market
 information arising directly out of his involvement in the
@@ -1135,7 +1136,7 @@ Limits on section 25
 25.
 25
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 29. A person deals in listed securities if-
 Dealing in listed
 securities
@@ -1160,7 +1161,7 @@ by another.
 (3) “Acquisition” or “disposal” in relation to a listed security includes
 agreeing to acquire or dispose of a listed security or entering into or terminating a
 contract which creates the listed security, as the case may be.
-31.  “Inside information” means information which-
+31. “Inside information” means information which-
 Inside information
 (a) relates to particular listed securities or to a particular issuer of
 listed securities or to particular issuers of listed securities and not
@@ -1190,7 +1191,7 @@ issuer of listed securities;
 employment, office or profession; or
 26
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (iii) by virtue of the direct or indirect source of his information
 being a person who has it in either of the ways set out in (i)
@@ -1221,7 +1222,6 @@ large;
 (d) it is communicated only on payment of a fee; or
 (e) it is published only outside the Islands.
 35. (1) Any person who commits an offence under section 24 or 25 is liable-
-
 Penalties
 (a) on summary conviction, to a fine of four thousand dollars and to
 imprisonment for one year; or
@@ -1240,7 +1240,7 @@ Authority in relation to
 broker members
 27
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 
 (2) In this section –
 “specified matter” means -
@@ -1259,15 +1259,15 @@ material matters relating to the standing with the Authority of the Exchange’s
 broker members who are licensees of the Authority.
 
 (4) A person who, not being a broker member of the Exchange, passes
-himself off as such is guilty of an offence and liable on summary conviction to a
+himself off as such commits an offence and is liable on summary conviction to a
 fine of fifty thousand dollars.
 Part VI - General
 37. (1) Where an offence under, or under any regulation made under, this Law
 which has been committed by a body corporate is proved to have been committed
 with the consent or connivance of, or to be attributable to any neglect on the part
 of any senior officer of the body corporate, or any person who was purporting to
-act in any such capacity, he as well as the body corporate is guilty of that offence
-and is liable to be proceeded against and punished accordingly
+act in any such capacity, he as well as the body corporate commits that offence
+and is liable to be proceeded against and punished accordingly.
 Offences by
 corporations
 
@@ -1284,9 +1284,9 @@ act or omission was in bad faith.
 Indemnity
 28
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 39. A person who contravenes any provision or requirement of this Law for
-which no offence is specifically created is guilty of an offence and liable on
+which no offence is specifically created commits an offence and is liable on
 summary conviction to a fine of four thousand dollars.
 Offences
 40. A person who immediately before the date of commencement of this Law
@@ -1300,28 +1300,27 @@ application is finally disposed of or withdrawn.
 Order amend the Schedules.
 Amendment of the
 Schedules
-29
 
-Securities Investment Business Law (2010 Revision)
-FIRST SCHEDULE
+SCHEDULE 1
 section 2
 Securities
 Shares
 1.
 Any of the following securities -
 (a) shares and stock of any kind in the share capital of a company;
+
 (b) interests in a limited partnership established under the Partnership
-Law (2002 Revision);
-2002 Revision
+Law (2011 Revision);
+2011 Revision
 (c) interests in an exempted limited partnership as defined in the
-Exempted Limited Partnership Law (2010 Revision);
-2010 Revision
+Exempted Limited Partnership Law (2011 Revision);
+2011 Revision
 (d) interests in a limited partnership, or an exempted limited
 partnership, constituted under the laws of a jurisdiction other than
 the Islands; and
 (e) units of participation in a unit trust as defined in the Mutual
-Funds Law (2007 Revision).
-2007 Revision
+Funds Law (2009 Revision).
+2009 Revision
 Instruments creating or acknowledging indebtedness
 2.
 Debentures, debenture stock, loan stock, bonds, certificates of deposit and
@@ -1329,6 +1328,9 @@ any other instruments creating or acknowledging indebtedness other than -
 (a) any instrument acknowledging or creating indebtedness for, or
 for money borrowed to defray, the consideration payable under a
 contract for the supply of goods or services;
+29
+
+Securities Investment Business Law (2011 Revision)
 (b) a check or other bill of exchange, a bankers draft or a letter of
 credit;
 (c) a bank note, a statement showing a balance in a current, deposit
@@ -1344,9 +1346,6 @@ Instruments giving entitlements to securities
 3.
 Warrants and other instruments entitling the holder to subscribe for
 securities falling within paragraph 1 or 2.
-30
-
-Securities Investment Business Law (2010 Revision)
 Certificates representing certain securities
 4.
 Certificates or other instruments which confer contractual or proprietary
@@ -1370,6 +1369,9 @@ Rights under a contract for the disposal of a commodity or property of any
 other description under which delivery is to be made at a future date and at a
 price agreed upon when the contract is made other than a contract made for
 commercial and not investment purposes.
+30
+
+Securities Investment Business Law (2011 Revision)
 7.
 A contract is to be regarded as made for investment purposes if it is made or
 traded on a recognised securities exchange or made otherwise than on a
@@ -1388,9 +1390,6 @@ that it is made for investment purposes -
 other property or uses it in his business; or
 (b) the seller delivers or intends to deliver the property or the
 purchaser takes or intends to take delivery of it.
-31
-
-Securities Investment Business Law (2010 Revision)
 10. It is an indication that a contract is made for commercial purposes that the
 prices, the lot, the delivery date or other terms are determined by the parties for
 the purposes of the particular contract and not by reference (or not solely by
@@ -1412,6 +1411,10 @@ the contact; or
 standard lot and quality, notwithstanding that provision is made
 for a variation in the price to take account of any variation in
 quantity or quality on delivery.
+
+31
+
+Securities Investment Business Law (2011 Revision)
 Contracts for differences
 13. Rights under -
 (a) a contract for differences; or
@@ -1432,10 +1435,7 @@ received by way of deposit on terms that any
 interest or other return to be paid on the sum
 deposited will be calculated by reference to
 fluctuations in an index or other factor.
-32
-
-Securities Investment Business Law (2010 Revision)
-SECOND SCHEDULE
+SCHEDULE 2
 section 4
 Securities investment business - regulated activities
 The following activities are activities carried on in the course of securities
@@ -1456,6 +1456,9 @@ transaction;
 (ii) holds himself out as engaging in the business of
 underwriting securities of the kind to which the transaction
 relates; or
+32
+
+Securities Investment Business Law (2011 Revision)
 
 (iii) regularly solicits members of the public with the purpose of
 inducing them, as principals or agents, to buy, sell,
@@ -1476,9 +1479,6 @@ exercise of discretion.
 4.
 Advising on securities
 Advising a person on securities if the advice is-
-33
-
-Securities Investment Business Law (2010 Revision)
 (a) given to the person in his capacity as an investor or potential
 investor or in his capacity as agent for an investor or a potential
 investor; and
@@ -1490,7 +1490,7 @@ security; or
 
 (ii) exercising any right conferred by a security to buy, sell,
 subscribe for, underwrite a security.
-THIRD SCHEDULE
+SCHEDULE 3
 section 4
 Excluded activities
 The activities specified in this Schedule are not considered securities investment
@@ -1498,28 +1498,30 @@ business in the following circumstances-
 1.
 Dealing in securities
 (1) Securities evidencing indebtedness:
+33
+
+Securities Investment Business Law (2011 Revision)
 Where a person as principal or agent buys, sells, subscribes for or underwrites
 securities and such securities create or acknowledge indebtedness in respect of
 any loan, credit, guarantee or other similar financial accommodation or assurance
 which such person or his principal has made, granted or provided.
 (2) Issuing, redeeming or repurchasing securities:
 Where a company, partnership or trust issues, redeems or repurchases any of its
-securities falling within paragraphs 1 to 3 of the First Schedule.
+securities falling within paragraphs 1 to 3 of Schedule 1.
+(2A) Disposing of treasury shares:
+Where a company disposes of any of its treasury shares.
 (3) Risk management:
 Where a person buys, sells, subscribes for or underwrites securities and -
 (a) the transaction relates to securities falling within paragraph 5, 6
-or 13 of the First Schedule;
+or 13 of Schedule 1;
 (b) none of the parties to the transaction are individuals;
 (c) the sole or main purpose for which the person concerned enters
 into the transaction (either by itself or in combination with other
 such transactions) is to limit the extent to which a relevant
 business will be affected by any identifiable risk arising
 otherwise than as a result of the carrying on of any activities
-34
-
-Securities Investment Business Law (2010 Revision)
-specified in the Second Schedule and which is not excluded by
-virtue of this Schedule; and
+specified in Schedule 2 and which is not excluded by virtue of
+this Schedule; and
 (d) the relevant business is a business other than securities
 investment business carried on by-
 
@@ -1536,6 +1538,9 @@ purposes of or in connection with the disposal of goods or supply of services or
 related disposal or supply by a supplier to a customer and the supplier is acting-
 (a) as a principal; or
 (b) as an agent,
+34
+
+Securities Investment Business Law (2011 Revision)
 and the supplier does not hold himself out generally as engaging in the buying,
 selling, subscribing for or underwriting of securities and does not regularly solicit
 members of the public to buy, sell, subscribe for or underwrite securities.
@@ -1549,16 +1554,14 @@ received in respect of such other services.
 (6) Employee schemes:
 Where an employer buys, sells, subscribes for or underwrites securities in
 connection with the operation of a share or pension scheme (and the employer is
-not or not yet subject to the provisions of the National Pensions Law (2000
+not or not yet subject to the provisions of the National Pensions Law (2010
 Revision) for the benefit of employees or former employees, or of their spouses,
 widows, widowers or children or step-children under the age of eighteen.
+2010 Revision
 (7) Application of proprietary assets:
 Where a company, partnership or trust, acting as principal and dealing only on its
 own behalf buys, sells or subscribes for securities by applying its proprietary
-assets, otherwise than as described in paragraph 1 (b) of the Second Schedule.
-35
-
-Securities Investment Business Law (2010 Revision)
+assets, otherwise than as described in paragraph 1 (b) of Schedule 2.
 2.
 Arranging deals in securities
 (1) Arranging own deals:
@@ -1573,6 +1576,9 @@ necessary or incidental part of other services provided in the course of carryin
 on that profession or business and is not separately remunerated otherwise than as
 part of any remuneration received in respect of such other services.
 (3) Enabling parties to communicate:
+35
+
+Securities Investment Business Law (2011 Revision)
 Where a person makes arrangements to provide means by which one party to a
 transaction (or potential transaction) is able to communicate with other parties to
 the transaction or potential transaction.
@@ -1587,16 +1593,13 @@ securities.
 Where a person makes arrangements to introduce a person to another person and-
 
 (i) the person to whom introductions are to be made is a person
-referred to in the Fourth Schedule; and
+referred to in Schedule 4; and
 
 (ii) the introduction is made with a view to the provision of
 independent advice or the independent exercise of discretion
 in relation to securities generally or in relation to any class
 of securities to which the arrangements relate.
 (7) Arrangements for the issue of securities:
-36
-
-Securities Investment Business Law (2010 Revision)
 Where a person makes arrangements in respect of a transaction referred to in
 paragraphs 1 (1) and 1 (7).
 (8) Disposal of goods or supply of services:
@@ -1608,8 +1611,12 @@ Where a person makes arrangements in connection with the operation by an
 employer of a share or pension scheme for the benefit of employees or former
 employees, or of their spouse, widows, widowers or children or step-children
 under the age of eighteen (where the arrangements are not regulated by the
-National Pensions Law (2000 Revision).
-2000 Revision
+National Pensions Law (2010 Revision).
+2010 Revision
+
+36
+
+Securities Investment Business Law (2011 Revision)
 3.
 Managing securities
 Where a person manages securities that are or are to be managed for the purposes
@@ -1632,12 +1639,9 @@ Where a person gives legal, accounting or other advice and the advice is given i
 the course of carrying on any profession or business not otherwise constituting
 securities investment business and the giving of the advice is a necessary or
 incidental part of other services provided in the course of carrying on that
-37
-
-Securities Investment Business Law (2010 Revision)
 profession or business and is not separately remunerated otherwise than as part of
 any remuneration received in respect of such other services.
-FOURTH SCHEDULE
+SCHEDULE 4
 section 2 and 5
 Excluded persons
 1.
@@ -1649,6 +1653,9 @@ company any other company which is part of the same group of companies as that
 person) with the person carrying on the securities investment business where the
 activities constituting such securities investment business are to be carried on for
 the purposes of or in connection with that joint enterprise.
+37
+
+Securities Investment Business Law (2011 Revision)
 3.
 The following persons-
 (a) the Exchange;
@@ -1675,9 +1682,6 @@ business is being conducted.
 A person carrying on securities investment business only in the course of
 acting in any of the following capacities:
 (a) director;
-38
-
-Securities Investment Business Law (2010 Revision)
 (b) partner;
 (c) liquidator (including a provisional liquidator);
 (d) trustee in bankruptcy;
@@ -1696,6 +1700,9 @@ person receives for acting in that capacity; and
 (ii) does not hold himself out as carrying on securities
 investment business other than as a necessary or incidental
 part of performing functions in that capacity, or
+38
+
+Securities Investment Business Law (2011 Revision)
 
 (iii) is acting on behalf of a company, partnership or trust that is
 otherwise licensed or exempted from licensing under this
@@ -1703,8 +1710,7 @@ Law.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 2nd of November, 2010.
-
+Cabinet this 1st of November, 2011.
 
 
 Kim Bullings
@@ -1712,7 +1718,7 @@ Clerk of Cabinet
 
 39
 
-Securities Investment Business Law (2010 Revision)
+Securities Investment Business Law (2011 Revision)
 40
 
 
