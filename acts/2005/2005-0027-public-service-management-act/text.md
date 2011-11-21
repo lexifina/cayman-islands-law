@@ -1,39 +1,42 @@
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 
 
 
 
 
 PUBLIC SERVICE MANAGEMENT LAW
-(2010 Revision)
+(2011 Revision)
 
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
-Law 27 of 2005 consolidated with Law 19 of 2006 and 24 of 2009.
+Law 27 of 2005 consolidated with Law 19 of 2006, 24 of 2009, 17 of 2010 and
+40 of 2010.
 
 
 
 Originally enacted -
 Law 27 of 2005-9th November, 2005
 Law 19 of 2006-31st July, 2006
-Law 24 of 2009-15th October, 2009.
+Law 24 of 2009-15th October, 2009
+Law 17 of 2010-28th June, 2010
+Law 40 of 2010-15th September, 2010.
 
 
-Consolidated and revised this 2nd day of November, 2010.
+Consolidated and revised this 31st day of July, 2011.
 
-Note (not forming part of the Law):  This revision replaces the 2007 Revision
-which should not be discarded.
+Note (not forming part of the Law):  This revision replaces the 2010 Revision
+which should now be discarded.
+
+Public Service Management Law (2011 Revision)
 
 
-
-Public Service Management Law (2010 Revision)
 2
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 PUBLIC SERVICE MANAGEMENT LAW
-(2010 Revision)
+(2011 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -41,7 +44,7 @@ Short title
 2.
 Definitions and interpretation
 3.
-Consequential repeal
+Repealed
 PART II - Public Service Values and Code of Conduct
 4.
 Public Service Values
@@ -75,7 +78,7 @@ Head of Civil Service
 23. Political pressure from Members of Legislative Assembly
 3
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 Portfolio of Civil Service
 24. Duties of Portfolio of Civil Service
 25. Powers of Portfolio of Civil Service
@@ -101,20 +104,20 @@ and portfolios
 Employment Arrangements for Auditor General and Complaints Commissioner
 35. Procedure for appointing Auditor General
 36. Procedure for appointing Complaints Commissioner
-36A. Procedure for appointing Director of Public Prosecution
+36A. Procedure for appointing Director of Public Prosecutions
 37. Remuneration and terms and conditions of employment of Auditor General
 and Complaints Commissioner
 37A. Remuneration and terms and conditions of Information Commissioner
 38. Dismissal and early retirement of Auditor General and Complaints
 Commissioner
 38A. Term of office and removal of Information Commissioner
-38B. Sections 30, 31 and 32 apply to Director of Public Prosecution
+38B. Sections 30, 31 and 32 apply to Director of Public Prosecutions
 PART VII - Personnel Arrangements for Staff
 Authority to Appoint, Remunerate and Dismiss Staff
 39. Extent to which chief officer may exercise powers under this Part
 4
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 40. Chief officer’s powers to appoint, promote and transfer staff
 41. Procedures and requirements for appointment
 42. Basis of employment of staff
@@ -123,7 +126,7 @@ Public Service Management Law (2010 Revision)
 45. Power of chief officer to delegate
 46. Delegation of personnel authorities to heads of department
 47. General personnel authorities
-48. Appointment and dismissal of police officers
+48. Repealed
 Performance Management Arrangements for Staff
 49. Annual performance agreements with staff
 50. Annual performance assessment of staff
@@ -152,7 +155,7 @@ Protection from Liability
 government companies
 5
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 Personnel Regulations
 67. Power to make regulations
 Cayman Islands Civil Service Association
@@ -161,13 +164,15 @@ Offences
 69. Offences
 6
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 PUBLIC SERVICE MANAGEMENT LAW
-(2010 Revision)
+(2011 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Public Service Management Law (2010
-Revision).
+This Law may be cited as the Public Service Management Law (2011
+Revision) and came into operation on 1st January, 2007, except sections 11(2)(b),
+17(2), 28(2)(b), 32, 43(2), 51 and 52, which shall come into force on such date as
+the Cabinet may by Order specify.
 Short title
 2.
 (1) In this Law -
@@ -182,7 +187,7 @@ Complaints
 Commissioner,
 the
 Commissioner of Police, the Deputy Commissioner of Police, the
-Information Commissioner, the Director of Public Prosecution,
+Information Commissioner, the Director of Public Prosecutions,
 the Cabinet Secretary and the Assistant Commissioner of Police -
 the Governor;
 (b) in the case of the chief officers of ministries and portfolios - the
@@ -193,11 +198,11 @@ with delegated authority from the chief officer to make personnel
 decisions;
 “Cabinet” means the Governor in Cabinet;
 “Caymanian” means a person who possesses Caymanian status under the
-Immigration Law (2010 Revision) or any earlier law providing for the same or
+Immigration Law (2011 Revision) or any earlier law providing for the same or
 similar rights and includes a person who acquired that status under Part III of the
-Immigration Law (2010 Revision);
+Immigration Law (2011 Revision);
 
-2010 Revision
+2011 Revision
 “chief officer” means -
 (a) in the case of a ministry - the Permanent Secretary of that
 ministry;
@@ -211,12 +216,12 @@ the Governor;
 (ii) in the case of the Portfolio of Legal Affairs - such public
 officer in the Portfolio as may be designated by the
 Governor;
+7
+
+Public Service Management Law (2011 Revision)
 
 (iii) in the case of the Portfolio of Finance and Economics - such
 public officer as may be designated by the Governor; and
-7
-
-Public Service Management Law (2010 Revision)
 
 (iv) in the case of the Portfolio of the Civil Service - such public
 officer in the Portfolio as may be designated by the
@@ -236,7 +241,7 @@ Information Commissioner;
 (h) in the case of the Cabinet Office - the Cabinet Secretary; and
 (i)
 in the case of the Office of Public Prosecution - the Director of
-Public Prosecution.
+Public Prosecutions.
 “civil servant” means a person employed by the government, but does not include
 a Member of the Legislative Assembly other than an Official Member, and is a
 public officer for the purposes of the Constitution;
@@ -259,11 +264,11 @@ date as the Cabinet may determine;
 “fixed-term employment agreement” means an employment agreement which has
 a defined date of cessation;
 “government company” means -
-(a) a company in which the Government has a controlling interest;
-and
 8
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
+(a) a company in which the Government has a controlling interest;
+and
 (b) in respect of each such company, includes all subsidiary entities
 of the company;
 “gross misconduct” means misconduct that is of such a serious nature or
@@ -305,11 +310,11 @@ is the person whose qualifications, skills, knowledge,
 experience and integrity make him the most suitable for the
 position, taking into account any requirement in this Law or
 personnel regulations to give preference to Caymanians;
-(b) in relation to discipline, dismissal, retirement or termination of
-employment for any other reason, means a process which
 9
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
+(b) in relation to discipline, dismissal, retirement or termination of
+employment for any other reason, means a process which
 provides an opportunity for the civil servant concerned to be
 informed of all relevant matters and is afforded an opportunity to
 make representations in an environment that is neutral and
@@ -347,7 +352,7 @@ civil servant as a result of his employment as a civil servant;
 is not so severe as to be gross misconduct;
 10
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 “staff” or “staff member” means a civil servant, other than the chief officer,
 employed in a civil service entity and does not include an Official Member nor a
 Judge or Magistrate;
@@ -379,6 +384,7 @@ required, the same person is both the Head of the Civil Service and Official
 Member responsible for the Portfolio of Internal and External Affairs.
 3.
 Omitted as a consequence of the repeal of section 2(3).
+Repealed
 PART II – Public Service Values and Code of Conduct
 4.
 The values to which the public service shall aspire and which shall govern
@@ -392,7 +398,7 @@ of natural justice, and to support public participation in the
 democratic process;
 11
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 (c) to strive continually for efficiency, effectiveness and value for
 money in all government activities;
 (d) to adhere to the highest ethical, moral and professional standards
@@ -441,7 +447,7 @@ a public servant must obey the law and comply with all lawful
 and reasonable directions, including work place rules established
 12
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 by his chief officer or a person with delegated authority from the
 chief officer;
 (g) a public servant must disclose, and take reasonable steps to avoid,
@@ -491,7 +497,7 @@ performance management arrangements for, Official Members in accordance with
 Part IV.
 13
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 
 (6) The Governor shall retain responsibility for the employment of the
 Auditor General in accordance with section 114(1) of the Constitution and Part
@@ -503,7 +509,8 @@ and Part VI of this Law.
 
 (8) The Governor shall retain responsibility for the employment of the
 Commissioner of Police, Deputy Commissioner and Assistant Commissioner in
-accordance with section 48.
+accordance with section 8 of the Police Law, 2010.
+Law 36 of 2010
 
 (8A) The Governor shall retain personal responsibility for the employment
 of the Cabinet Secretary in accordance with section 48 of the Constitution and
@@ -516,7 +523,7 @@ Law 10 of 2007
 
 (8C) The Governor shall retain responsibility for the employment of any
 office referred to in section 106(4) of the Constitution in accordance with section
-106 of the Constitution and this Law.
+106 of the Constitution and this Law.`
 
 (8D) The Governor shall ensure that financial provision already exists for
 any action that he may take in regard to the employment of civil servants, in
@@ -543,7 +550,7 @@ officers of ministries and portfolios, which powers are to be
 exercised in accordance with Part VI; and
 14
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 (b) chief officers’ powers relating to the personnel arrangements for
 staff in their civil service entity, which powers are to be exercised
 in accordance with Part VII.
@@ -584,15 +591,15 @@ but before doing so shall consult the Head of the Civil Service.
 (3) Where a delegation has been revoked under subsection (2), the
 Governor may in writing reissue a delegation and in doing so may attach such
 terms and conditions as he thinks fit.
+15
+
+Public Service Management Law (2011 Revision)
 PART IV - Personnel Arrangements for Official Members
 9.
 (1) Official Members shall be appointed as follows -
 Appointment of Official
 Members
-15
-
-Public Service Management Law (2010 Revision)
-(a) The Deputy Governor shall be appointed by the Governor acting
+(a) the Deputy Governor shall be appointed by the Governor acting
 in accordance with section 34 of the Constitution;
 (b) the Attorney General shall be appointed by the Governor acting
 in his discretion as advised by the Judicial and Legal Services
@@ -633,13 +640,13 @@ considering the appointment or reappointment of an Official Member.
 under terms and conditions of employment specified in personnel regulations.
 Employment of Official
 Members
+16
+
+Public Service Management Law (2011 Revision)
 
 (2) Official Members shall be employees of the government and employed
 on the basis of an employment agreement prepared in accordance with personnel
 regulations.
-16
-
-Public Service Management Law (2010 Revision)
 
 (3) If an Official Member is dismissed or retires early on medical grounds
 (under section 12), the Official Member’s employment with the government is
@@ -652,11 +659,19 @@ Official Members
 
 (2) The remuneration level referred to in subsection (1) shall -
 (a) be within the remuneration band specified in the personnel
-regulations; and
+regulations; but, where in the opinion of the Cabinet the public
+interest so requires, the agreed salary or wages may be reduced
+for a specified period and the agreed allowances may be reduced
+or discontinued for a specified period; and
 (b) include a performance-related portion established in accordance
 with the provisions of personnel regulations, the payment of
 which shall be based on the performance of the Official Member
 for the year as determined by the Governor.
+
+(3) Paragraph 3 of Schedule 4 to the Personnel Regulations (2011
+Revision) does not apply to an employment agreement that is varied for a
+specified period pursuant to subsection (2)(a).
+2011 Revision
 12. (1) Except in cases where the Constitution specifically provides for the
 dismissal or early retirement of an Official Member (in which case the relevant
 provisions shall govern), the Governor may dismiss an Official Member but may
@@ -677,6 +692,9 @@ Official Member to take early retirement on medical grounds where the Official
 Member has a permanent disability but shall do so in accordance with the
 procedures specified in regulations for retiring civil servants early on medical
 grounds.
+17
+
+Public Service Management Law (2011 Revision)
 
 (3) The Governor shall seek the advice of the Judicial and Legal Services
 Commission before undertaking any action in relation to the employment of the
@@ -692,9 +710,6 @@ the Governor and involving the Official Member concerned.
 Performance
 assessments of Official
 Members
-17
-
-Public Service Management Law (2010 Revision)
 
 (2) Before completing a performance assessment, the Governor shall
 consult with the Official Member about the extent to which the Official Member
@@ -725,6 +740,9 @@ resource policies and practices for the civil service as a whole;
 (b) succession planning for the positions of chief officers;
 (c) encouraging and assisting chief officers with succession planning
 for senior appointments in their civil service entities;
+18
+
+Public Service Management Law (2011 Revision)
 (d) entering into annual performance agreements with chief officers
 of ministries and portfolios in accordance with section 16;
 (e) undertaking the annual performance assessments of chief officers
@@ -739,9 +757,6 @@ accordance with section 29;
 (i)
 recommending to the Governor the remuneration of persons
 specified in section 18;
-18
-
-Public Service Management Law (2010 Revision)
 (j)  monitoring the human resource policies and practices of civil
 service entities, and advising the Governor on the revocation or
 reissuing of personnel authorities under section 8;
@@ -780,6 +795,9 @@ financial year.
 (3) In undertaking performance assessments at the end of the financial
 year, and determining the amount of any performance-related remuneration, the
 Head of the Civil Service shall act on the basis of the facts before him and, in
+19
+
+Public Service Management Law (2011 Revision)
 relation to the aspects of performance specified in the annual budget statement
 established under section 42 of the Public Management and Finance Law (2010
 Revision), shall base his assessment on a factual comparison of actual
@@ -793,9 +811,6 @@ Salaries of certain posts
 (a) elected members of the Cabinet;
 (b) the Speaker, Deputy Speaker and Members of the Legislative
 Assembly;
-19
-
-Public Service Management Law (2010 Revision)
 (c) judges and magistrates;
 (d) members of the boards or other governing bodies (however
 called) of statutory authorities and government companies;
@@ -832,6 +847,9 @@ Civil Service otherwise directs, continue to enjoy remuneration and other
 conditions of employment that are not less favourable than the terms and
 conditions to which the employee was entitled immediately before ceasing to be a
 civil servant.
+20
+
+Public Service Management Law (2011 Revision)
 
 (3) Subsection (2) shall cease to have effect on the next occasion when
 there is a variation in remuneration and conditions in the statutory authority or
@@ -846,9 +864,6 @@ person or authority other than the Governor to the extent
 specified in this Law; and
 (b) ensure that open and fair employment processes operate in the
 civil service.
-20
-
-Public Service Management Law (2010 Revision)
 22. (1) If, at any time, the Head of the Civil Service is satisfied, either
 personally or on the basis of information received, that political pressure is being
 exerted on a chief officer, or a person with delegated authority from a chief
@@ -883,11 +898,14 @@ political pressure is being placed on a chief officer, or a person with delegate
 authority from the chief officer, by a Member of the Legislative Assembly other
 than a Minister or Official Member, the Head of the Civil Service shall advise the
 Premier or the Leader of the Opposition, as the case may be, of his concerns and
-request that the Premier or the Leader of the Opposition, discuss the matter with
-the Member concerned.
 Political pressure from
 Members of Legislative
 Assembly
+21
+
+Public Service Management Law (2011 Revision)
+request that the Premier or the Leader of the Opposition, discuss the matter with
+the Member concerned.
 
 (2) If, following the actions required by subsection (1), the Head of the
 Civil Service is still of the opinion that political pressure is being placed on a
@@ -897,9 +915,6 @@ the Head of the Civil Service shall advise the Governor of his concerns who, aft
 consultation with the Premier, or the Leader of the Opposition, as the case may
 be, may issue an instruction to the relevant Member to desist and the Member
 shall do so.
-21
-
-Public Service Management Law (2010 Revision)
 Portfolio of Civil Service
 24. In relation to civil service human resource matters, the Portfolio of the Civil
 Service shall be responsible for -
@@ -934,6 +949,9 @@ the case of the chief officers of the Audit Office, the Portfolio of
 Legal Affairs and the Office of the Complaints Commissioner, to
 the Governor, on the results of such enquiries (including
 recommendations for sanctions);
+22
+
+Public Service Management Law (2011 Revision)
 (j)
 assisting with the appointment of Official Members;
 (k) assisting with the appointment of chief officers to the extent
@@ -948,9 +966,6 @@ human resource practices from civil service entities  and the civil service enti
 shall accede to such requests.
 Powers of Portfolio of
 Civil Service
-22
-
-Public Service Management Law (2010 Revision)
 PART VI - Personnel Arrangements for Chief Officers
 Employment Arrangements for Chief Officers of Ministries and Portfolios
 26. (1) When there is a vacancy or an impending vacancy in the position of a
@@ -962,17 +977,17 @@ Procedure for appointing
 chief officers of
 ministries and portfolios
 (a)
-The Head of the Civil Service shall, following consultation with
+the Head of the Civil Service shall, following consultation with
 the Official Member or Minister responsible for the ministry or
 portfolio to which a chief officer is to be appointed, define the
 duties of the position and the qualifications, skills, knowledge and
-experience required of the appointee in a job description.
+experience required of the appointee in a job description;
 (b)
-The Head of the Civil Service shall then notify the vacancy in
-such manner as enables suitably qualified persons to apply for the
-position.
+the Head of the Civil Service shall then notify the vacancy in such
+manner as enables suitably qualified persons to apply for the
+position;
 (c)
-Upon the closing of applications, the Head of the Civil Service
+upon the closing of applications, the Head of the Civil Service
 shall prepare a shortlist of suitable candidates for interview
 consisting of at least two persons who, in the opinion of the Head
 of the Civil Service, have the -
@@ -982,28 +997,28 @@ out the duties required for the position in a highly
 competent manner; and
 (ii)
 integrity to carry out the duties in a politically neutral
-manner.
+manner;
 (d)
-In placing persons on the shortlist, the Head of the Civil Service
+in placing persons on the shortlist, the Head of the Civil Service
 shall take into account only the attributes set out in paragraph (c)
 and, if the Head of the Civil Service is of the opinion that no
 candidate satisfies all the requirements of paragraph (c), he shall
+23
+
+Public Service Management Law (2011 Revision)
 re-notify the vacancy under paragraph (b) as if it was being
-notified for the first time.
+notified for the first time;
 (e)
-All candidates on the shortlist are to be interviewed by a panel
+all candidates on the shortlist are to be interviewed by a panel
 chaired by the Head of the Civil Service using a comparable
-interviewing approach for each applicant.
+interviewing approach for each applicant; and
 (f)
-Following the interviews, and after consultation with the
+following the interviews, and after consultation with the
 Governor, the Head of the Civil Service may appoint the
 candidate from the shortlist that in his opinion best satisfies all the
 criteria set out in paragraph (c), and where, after applying the
 criteria, two or more persons rank broadly at the same level,
 Caymanians shall be given preference.
-23
-
-Public Service Management Law (2010 Revision)
 
 (2) The Head of the Civil Service may reappoint a chief officer who has
 reached the end of a fixed-term employment agreement and such reappointment
@@ -1036,6 +1051,9 @@ for the ministry or portfolio for which the chief officer on transfer
 is working; and
 (b) shall, where the chief officer on transfer is to occupy a position
 other than that of chief officer, consult with the chief officer of
+24
+
+Public Service Management Law (2011 Revision)
 the ministry or portfolio to which the chief officer on transfer is
 to be transferred.
 
@@ -1048,9 +1066,6 @@ ministry or portfolio.
 Service is to ensure that an open and fair employment process operates.
 
 (9) In this section -
-24
-
-Public Service Management Law (2010 Revision)
 “chief officer on transfer” means the chief officer who is being considered for
 transfer.
 27. (1) A chief officer of a ministry or portfolio is to be employed in
@@ -1078,11 +1093,22 @@ and portfolios
 (2) The remuneration level of a chief officer of a ministry or portfolio
 shall -
 (a) be within the remuneration band established in the personnel
-regulations; and
+regulations; but, where in the opinion of the Cabinet the public
+interest so requires, the agreed salary or wages may be reduced
+for a specified period and the agreed allowances may be reduced
+or discontinued for a specified period; ; and
 (b) include a performance-related portion established in accordance
 with personnel regulations, the payment of which is to be based
 on the performance of the chief officer’s ministry or portfolio for
 a financial year in accordance with section 32.
+25
+
+Public Service Management Law (2011 Revision)
+
+(3) Paragraph 3 of Schedule 4 to the Personnel Regulations (2011
+Revision) does not apply to an employment agreement that is varied for a
+specified period pursuant to subsection (2)(a).
+2011 Revision
 29. (1) Subject to the requirements of the personnel regulations, the Head of
 the Civil Service may dismiss a chief officer of a ministry or portfolio, but may
 do so only on the basis of -
@@ -1103,9 +1129,6 @@ has a permanent disability.
 
 (3) The Head of the Civil Service may retire a chief officer in order to
 improve the efficiency of the civil service entity, but shall do so in accordance
-25
-
-Public Service Management Law (2010 Revision)
 with the procedures established in personnel regulations for retiring civil servants
 to improve the organisation.
 
@@ -1132,6 +1155,9 @@ and portfolios
 (2) Prior to the commencement of each financial year, a chief officer of a
 portfolio shall prepare and agree with the Official Member responsible for the
 portfolio concerned, an annual performance agreement.
+26
+
+Public Service Management Law (2011 Revision)
 
 (3) The performance agreement shall comprise -
 (a) the period to be covered by the performance agreement;
@@ -1142,6 +1168,7 @@ accordance with the Public Management and Finance Law (2010
 Revision), including the outputs to be purchased by the Cabinet
 and the ownership performance expected of the ministry or
 portfolio;
+
 2010 Revision
 (c) the internal outputs that the chief officer is to produce during the
 performance period;
@@ -1152,9 +1179,6 @@ is expected to undertake during the performance period;
 (f)
 any other performance expectations as may be specified and
 agreed between the chief officer and Head of the Civil Service;
-26
-
-Public Service Management Law (2010 Revision)
 (g) such other matters as may be required by personnel regulations to
 be included in the performance agreement;
 (h) the procedures for changing the performance agreement during
@@ -1182,12 +1206,15 @@ it, be modified during the financial year to which it relates.
 31. (1) The performance of a chief officer of a ministry is to be reviewed at
 the end of each financial year by means of an annual performance assessment
 undertaken by the Head of the Civil Service (with the assistance of the Portfolio
-of the Civil Service as required) after consultation with the Minister responsible
-for the ministry and involving the chief officer.
 Annual performance
 assessment of chief
 officers of ministries
 and portfolios
+27
+
+Public Service Management Law (2011 Revision)
+of the Civil Service as required) after consultation with the Minister responsible
+for the ministry and involving the chief officer.
 
 (2) The performance of a chief officer of a portfolio is to be reviewed at
 the end of each financial year by means of an annual performance assessment
@@ -1203,9 +1230,6 @@ agreement made during the year.
 
 (4) Before completing a performance assessment, the Head of the Civil
 Service or the Official Member, as the case may be, shall consult with the chief
-27
-
-Public Service Management Law (2010 Revision)
 officer concerned and any other persons the Head of the Civil Service or the
 Official Member, as the case may be, thinks relevant about their views on the
 extent to which the chief officer has achieved the performance specified in the
@@ -1235,6 +1259,9 @@ assessment process undertaken under section 31.
 (3) The amount of the performance-related remuneration is to be
 determined by reference to the extent of achievement of the chief officer’s annual
 performance agreement for the financial year.
+28
+
+Public Service Management Law (2011 Revision)
 Appeal Processes for Chief Officers of Ministries and Portfolios
 33. (1) A civil servant applying for the position of chief officer of a ministry
 or portfolio may appeal to the Civil Service Appeals Commission about an
@@ -1256,9 +1283,6 @@ make a recommendation to the Governor within thirty days of the appeal being
 lodged and its recommendation shall be based on the information provided by the
 appellant together with information provided by the Head of the Civil Service and
 any other information that the Commission considers relevant.
-28
-
-Public Service Management Law (2010 Revision)
 
 (4) The Governor shall receive the recommendation and act upon it as he
 sees fit and his decision shall be final.
@@ -1285,6 +1309,9 @@ officer shall provide evidence to the Civil Service Appeals Commission to show
 that the Head of the Civil Service or Official Member, as the case may be, has
 acted in an unfair or biased manner, or in a manner which is inconsistent with the
 requirements of section 28, 29, 31 or 32.
+29
+
+Public Service Management Law (2011 Revision)
 Employment Arrangements for Auditor General and Complaints Commissioner
 35. Where there is a vacancy for the position of Auditor General, section 26
 shall apply except that the functions of the Head of the Civil Service shall be
@@ -1297,12 +1324,12 @@ shall be undertaken by the Governor.
 Procedure for appointing
 Complaints
 Commissioner
-36A. Where there is a vacancy for the position of Director of Public Prosecution,
+36A. Where there is a vacancy for the position of Director of Public Prosecutions,
 section 26 shall apply except that the functions of the Head of the Civil Service
 shall be undertaken by the Governor.
 Procedure for appointing
 Director of Public
-Prosecution
+Prosecutions
 
 
 Remuneration and terms
@@ -1311,17 +1338,14 @@ employment of Auditor
 General and Complaints
 Commissioner
 37. (1) Section 27 shall apply to the Auditor General, the Director of Public
-Prosecution and the Complaints Commissioner.
+Prosecutions and the Complaints Commissioner.
 
-(2) Section 28 (1) and (2) (a) shall apply to the Auditor General, the
-Director of Public Prosecution and the Complaints Commissioner except that any
-29
+(2) Section 28(1) and (2)(a) shall apply to the Auditor General, the
+Director of Public Prosecutions and the Complaints Commissioner except that
+any reference in those sections to the Head of the Civil Service shall be replaced
+with the Governor.
 
-Public Service Management Law (2010 Revision)
-reference in those sections to the Head of the Civil Service shall be replaced with
-the Governor.
-
-(3) Section 28(2)(b) shall apply to the Director of Public Prosecution.
+(3) Section 28(2)(b) shall apply to the Director of Public Prosecutions.
 Remuneration and terms
 and conditions of
 Information
@@ -1331,7 +1355,7 @@ the Freedom of Information Law, 2007, section 27(1) and (2) shall apply to the
 Information Commissioner.
 Law 10 of 2007
 38. Sections 57, 114(1) and 120(2) of the Constitution shall apply to the
-Director of Public Prosecution, the Auditor General and the Complaints
+Director of Public Prosecutions, the Auditor General and the Complaints
 Commissioner, except that any reference to the Head of the Civil Service shall be
 replaced with the Governor.
 Dismissal and early
@@ -1345,10 +1369,13 @@ Law 10 of 2007
 38A. When the Information Commissioner’s term expires or he is removed under
 section 35(3) of the Freedom of Information Law, 2007, his employment with the
 government is terminated concurrently.
-38B.  Sections 30, 31 and 32 shall apply to the Director of Public Prosecution.
+38B.  Sections 30, 31 and 32 shall apply to the Director of Public Prosecutions.
 Sections 30, 31 and 32
 apply to Director of
-Public Prosecution
+Public Prosecutions
+30
+
+Public Service Management Law (2011 Revision)
 PART VII - Personnel Arrangements for Staff
 Authority to Appoint, Remunerate and Dismiss Staff
 39. This Part applies to a chief officer where that chief officer has a delegation
@@ -1380,9 +1407,6 @@ appointment
 
 (2) Before any action is taken to fill a vacancy in a civil service entity
 (either by appointment, promotion or transfer) the appointing officer shall ensure
-30
-
-Public Service Management Law (2010 Revision)
 that the duties of the position, and the qualifications, skills, knowledge and
 experience required of the appointee are defined and documented in a job
 description.
@@ -1399,6 +1423,9 @@ enables suitably qualified persons to apply for the position.
 shortlist of suitable candidates for interview consisting of at least two persons
 who, in the opinion of the appointing officer, have the qualifications, skills,
 knowledge and experience necessary for the position.
+31
+
+Public Service Management Law (2011 Revision)
 
 (6) Persons shall be placed on the shortlist only on the basis of their
 qualifications, skills, knowledge and experience and if the appointing officer is of
@@ -1429,9 +1456,6 @@ same level, Caymanians shall be given preference.
 (8) If the vacant position is one normally filled by a wage worker,
 candidates need only be interviewed if it is thought necessary by the appointing
 officer.
-31
-
-Public Service Management Law (2010 Revision)
 
 (9) If the preferred candidate is not known to the interview panel, the
 appointing officer is to obtain references on the preferred candidate to satisfy
@@ -1447,6 +1471,9 @@ civil servants who have reached the end of a fixed-term employment agreement.
 the retirement age for civil servants and such reappointments shall be made in
 accordance with personnel regulations relating to reappointment of civil servants
 who have attained retirement age.
+32
+
+Public Service Management Law (2011 Revision)
 
 (12) An appointing officer may appoint a staff member to act in a position
 when the substantive holder of the position is absent or when the position is
@@ -1475,9 +1502,6 @@ operates.
 (16) In appointing or reappointing any staff member referred to under
 section 106(4) of the Constitution, the appointing officer shall consult with the
 Judicial and Legal Services Commission.
-32
-
-Public Service Management Law (2010 Revision)
 42. (1) All staff of a civil service entity shall be employees of the government
 and employed on the basis of an employment agreement prepared in accordance
 with personnel regulations and the agreement shall include the remuneration and
@@ -1496,6 +1520,9 @@ employee of the government but the tenure and other terms of conditions of
 employment of the civil servant shall be determined by the chief officer of the
 new civil service entity as part of the appointment process and in accordance with
 section 43.
+33
+
+Public Service Management Law (2011 Revision)
 
 (4) Except as provided in subsection (5), where a civil servant is
 transferred from one civil service entity to another civil service entity under
@@ -1512,7 +1539,9 @@ favourable, as the case may be, and for that purpose section 43 will apply.
 time to time, between the chief officer (or person with delegated authority) and
 the staff member concerned, provided that the remuneration level is within the
 remuneration band established for the relevant position and specified in the
-personnel regulations.
+Personnel Regulations; but, where in the opinion of the Cabinet the public interest
+so requires, the agreed salary or wages may be reduced for a specified period and
+the agreed allowances may be reduced or discontinued for a specified period.
 Remuneration and other
 terms and conditions of
 employment
@@ -1524,13 +1553,16 @@ personnel regulations, the payment of which is to be based on the staff member�
 performance for a financial year in accordance with section 52.
 
 (3) The terms and conditions of staff of a civil service entity shall be
-agreed from time to time between the chief officer (or person with delegated
-authority) and the staff member concerned but must comply with the minimum
-33
-
-Public Service Management Law (2010 Revision)
+agreed, from time to time, between the chief officer (or person with delegated
+authority) and the staff member concerned but shall comply with the minimum
 terms and conditions specified for the employment of civil servants in personnel
-regulations.
+regulations; but, where in the opinion of the Cabinet the public interest so
+requires, the agreed terms and conditions may for a specified period be varied.
+
+(4)  Paragraph 3 of Schedule 4 to the Personnel Regulations (2011
+Revision) does not apply to an employment agreement that is varied for a
+specified period pursuant to subsection (1) or (3).
+2011 Revision
 44. (1) Subject to this section and the requirements of personnel regulations, a
 chief officer may -
 Power to discipline,
@@ -1540,6 +1572,9 @@ or otherwise terminate
 (b) dismiss staff;
 (c) retire staff early on medical grounds;
 (d) retire staff to improve the organisation; or
+34
+
+Public Service Management Law (2011 Revision)
 (e) otherwise terminate the employment of staff.
 
 (2) A chief officer may delegate his powers under subsection (1) to a head
@@ -1573,9 +1608,6 @@ of civil servants on medical grounds.
 officer may retire a staff member in order to improve the efficiency of the civil
 service entity, but shall do so in accordance with the procedures established in
 personnel regulations for retiring civil servants to improve the organisation.
-34
-
-Public Service Management Law (2010 Revision)
 
 (7) In exercising his authorities under paragraph (1)(e), an appointing
 officer may make a staff member redundant if the duties and functions assigned
@@ -1587,6 +1619,9 @@ established in personnel regulations for making civil servants redundant.
 
 (8) In taking any actions involving the discipline, dismissal, early
 retirement on medical grounds, retirement to improve the organisation or
+35
+
+Public Service Management Law (2011 Revision)
 otherwise terminating the employment of staff, the appointing officer is to ensure
 that an open and fair employment process operates.
 
@@ -1623,9 +1658,6 @@ delegate directly and not by delegation.
 any of the powers of the delegant nor shall any such delegation affect the
 responsibility of that person for the actions of the delegate, and once a decision is
 made, it shall, for all purposes, be as good as having been made by the delegant.
-35
-
-Public Service Management Law (2010 Revision)
 
 (7) A delegation under this section, until  revoked, continues in force,
 notwithstanding that the delegant has ceased to hold office as such, and shall
@@ -1634,11 +1666,14 @@ limiting the authorities conferred on the successor by or under this Law.
 46. The chief officer shall, unless there are good reasons to the contrary,
 delegate his authorities provided by sections 40, 41, 42, 43 and 44 to a head of
 department or other manager in the civil service entity in relation to the staff for
-which that head of department or other manager in the civil service entity is
-responsible.
 Delegation of personnel
 authorities to heads of
 department
+36
+
+Public Service Management Law (2011 Revision)
+which that head of department or other manager in the civil service entity is
+responsible.
 47. (1) A chief officer shall have such powers as are necessary to carry out the
 functions, duties and responsibilities established by section 40, 41, 42, 43, 44 and
 45.
@@ -1648,35 +1683,9 @@ authorities
 (2) A chief officer or other person acting under a delegation from a chief
 officer exercising his powers under sections 40, 41, 42, 43, 44 and 45 must do so
 without patronage or favouritism.
-48. (1) Notwithstanding sections 39 to 47, -
-Appointment and
-dismissal of police
-officers
-(a) the Commissioner of Police, Deputy Commissioner and Assistant
-Commissioner shall be appointed, disciplined, dismissed, retired
-early or otherwise dealt with only by the Governor and only in
-accordance with section 8 (1) and any other relevant provisions
-of the Police Law (2006 Revision) and any regulations made
-thereunder; and
-(b) other police officers of the Royal Cayman Islands Police Force
-shall be appointed, disciplined, dismissed, retired early or
-otherwise dealt with only by the Commissioner of Police and
-only in accordance with section 8 (2) and any other relevant
-provisions of the Police Law (2006 Revision) and regulations
-made thereunder, but this power shall, in relation to gazetted
-officers, be exercised in consultation with the Governor;
-2006 Revision
-(c) for the avoidance of doubt, it is declared that staff who work with
-the police force but who are not police officers shall be appointed
-by the relevant chief officer, who may delegate this power to the
-Commissioner of Police, and for this purpose, sections 45 and 46
-shall apply.
+48. Repealed by Law 40 of 2010.
+Repeaeled
 
-(2) For the avoidance of doubt, it is declared that except only as provided
-in subsection (1), this Law applies to the Commissioner and other police officers.
-36
-
-Public Service Management Law (2010 Revision)
 Performance Management Arrangements for Staff
 49. (1) Prior to the commencement of each financial year, a chief officer shall
 enter into a performance agreement with each head of department and any other
@@ -1707,6 +1716,9 @@ performance period;
 is expected to undertake during the performance period;
 (h) any other performance expectations as may be specified and
 agreed between the parties;
+37
+
+Public Service Management Law (2011 Revision)
 (i)
 such other matters as may be required by personnel regulations to
 be included in the performance agreement;
@@ -1722,9 +1734,6 @@ concerned.
 
 (5) The performance agreement may, with the agreement of the parties to
 it, be modified during the financial year to which it relates.
-37
-
-Public Service Management Law (2010 Revision)
 50. (1) The performance of a staff member reporting directly to the chief
 officer is to be reviewed at the end of each financial year by means of an annual
 performance assessment undertaken by the chief officer and involving the staff
@@ -1761,7 +1770,9 @@ arrangements comply with the personnel regulations.
 Authority to operate
 performance incentive
 arrangements
+38
 
+Public Service Management Law (2011 Revision)
 
 (2) Performance incentive arrangements, including performance-related
 remuneration, are to be directly linked to the performance assessment system
@@ -1773,13 +1784,9 @@ Calculation of
 performance component
 of staff remuneration
 
-
 (2) The amount of performance-related remuneration is to be determined
 by reference to the extent of achievement of the staff member’s annual
 performance agreement for the financial year.
-38
-
-Public Service Management Law (2010 Revision)
 Appeal Processes for Staff
 53. (1) A civil servant seeking appointment may appeal to the chief officer
 about any appointment decision made under this Part by a head of department or
@@ -1815,6 +1822,9 @@ Commission
 staff member shall provide evidence to the Civil Service Appeals Commission to
 show that the chief officer acted in an unfair or biased manner, or in a manner
 inconsistent with the requirements of this Part.
+39
+
+Public Service Management Law (2011 Revision)
 
 (3) The Civil Service Appeals Commission shall render a decision on the
 appeal within thirty days, and such decision shall be based on the information
@@ -1827,12 +1837,8 @@ termination of employment, the Civil Service Appeals Commission may, before
 hearing the matter in full and rendering a final decision thereon, make such
 interim orders as it thinks fit including -
 (a) temporary reinstatement of the appellant;
-39
-
-Public Service Management Law (2010 Revision)
 (b) placing him on suspension on such terms and conditions as it
 thinks fit.
-
 Other Personnel Obligations of Chief Officer
 55. (1) A chief officer shall operate a personnel policy that complies with the
 principle of being a good employer, that being an employer who operates a
@@ -1869,6 +1875,9 @@ Chief officer to publish
 and promote Public
 Servant’s Code of
 Conduct
+40
+
+Public Service Management Law (2011 Revision)
 PART VIII - Civil Service Appeals Commission
 Appointment of Civil
 Service Appeals
@@ -1879,9 +1888,6 @@ accordance with this section.
 (2) The Civil Service Appeals Commission shall consist of a Chairman
 and not less than four or more than six other members, appointed by the Governor
 acting in his discretion.
-40
-
-Public Service Management Law (2010 Revision)
 
 (3) The members of the Civil Service Appeals Commission shall be
 appointed by instrument under the public seal for such period, not being less than
@@ -1919,6 +1925,9 @@ determine.
 33, 34 and 54.
 Duties of Civil Service
 Appeals Commission
+41
+
+Public Service Management Law (2011 Revision)
 60. On the appeal of any decision, the Civil Service Appeals Commission may
 make such determination as it considers appropriate and may, without limiting the
 generality of this power, grant monetary relief and make interim orders.
@@ -1932,9 +1941,6 @@ any reason.
 Meetings, procedures,
 etc., of Civil Service
 Appeals Commission
-41
-
-Public Service Management Law (2010 Revision)
 
 (2) All decisions of the Civil Service Appeals Commission shall be by
 majority vote of members present but the chairman shall have a casting vote
@@ -1967,6 +1973,11 @@ public interest.
 Privilege of Civil
 Service Appeals
 Commission documents
+
+
+42
+
+Public Service Management Law (2011 Revision)
 PART IX - Miscellaneous
 Provisions relating to Portfolio of Legal Affairs
 63. (1) Notwithstanding section 26 (1) (f), before appointing a person to be
@@ -1982,9 +1993,6 @@ Affairs
 Portfolio of Legal Affairs shall consult with the Attorney General and the Judicial
 and Legal Services Commission about any actions under those sections taken in
 relation to a staff member who is a Crown Counsel.
-42
-
-Public Service Management Law (2010 Revision)
 
 (3) Notwithstanding section 50, the chief officer of the Portfolio of Legal
 Affairs shall consult with the Attorney General and the Judicial and Legal
@@ -2017,6 +2025,11 @@ government not liable
 for actions of statutory
 authorities and
 government companies
+
+
+43
+
+Public Service Management Law (2011 Revision)
 Personnel Regulations
 67. (1) The Cabinet may, on the advice of the Head of the Civil Service, make
 regulations -
@@ -2036,9 +2049,6 @@ to establish procedures for disciplining and dismissing civil
 servants;
 (g) to establish procedures to be applied in the case of redundancy,
 early retirement of civil servants or other termination;
-43
-
-Public Service Management Law (2010 Revision)
 (h) to establish internal grievance procedures to be followed by civil
 service entities;
 (i)
@@ -2065,6 +2075,9 @@ Offences
 Offences
 (a) otherwise than in the course of his duty directly or indirectly by
 himself or by any other person in any manner influences or
+44
+
+Public Service Management Law (2011 Revision)
 attempts to influence any decision of the Civil Service Appeals
 Commission;
 (b) without reasonable excuse fails to appear before the Civil Service
@@ -2078,27 +2091,25 @@ or under that person’s control; or
 the Commission; or
 (c) makes any statement or gives any information to the Civil Service
 Appeals Commission, knowing it to be false or misleading,
-is guilty of an offence and is liable to imprisonment for six months.
+commits an offence and is liable to imprisonment for six months.
 
-(2) A public servant who is or has been a member of the security or
-intelligence services as defined in section 3(8) of the Freedom of Information
-Law, 2007 and who without lawful authority discloses information relating to
+(2) A public servant who is or has been a member of
+the security or intelligence services as defined in section 3(8)
+of the Freedom of Information Law, 2007 and who without
+lawful authority discloses information relating to strategic or operational
+intelligence gathering activities commits an offence and is liable upon conviction
+to imprisonment for six months.
 Law 10 of 2007
-44
-
-Public Service Management Law (2010 Revision)
-strategic or operational intelligence gathering activities commits an offence and is
-liable upon conviction to imprisonment for six months.
 
 (3) For purposes of subsection (2) disclosure prohibited by that subsection
 includes disclosure which purports to be a disclosure of such information or
 which is intended to be taken by those to whom it is addressed as being such a
 disclosure.
-45
 
-Public Service Management Law (2010 Revision)
+
+
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 2nd day of November, 2010.
+Cabinet this 1st day of November, 2011.
 
 
 Kim Bullings
@@ -2112,6 +2123,9 @@ Note:  For transitional provisions, see sections 69 to 71 of Law 27 of 2005.
 
 
 
+45
+
+Public Service Management Law (2011 Revision)
 
 
 
@@ -2138,10 +2152,10 @@ Note:  For transitional provisions, see sections 69 to 71 of Law 27 of 2005.
 
 46
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 47
 
-Public Service Management Law (2010 Revision)
+Public Service Management Law (2011 Revision)
 48
 
 
