@@ -1,44 +1,49 @@
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
 
 
 
 
 ANIMALS LAW
-(1999 Revision)
+(2003 REVISION)
 
 ANIMALS (PROHIBITED DOGS) REGULATIONS
-(2004 Revision)
-
-
-
+(2012 REVISION)
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 
-
-
-
-
 The Animals (Prohibited Dogs) Regulations, 2002 made the 13th August, 2002
 consolidated with the Animals (Prohibited Dogs) (Amendment) Regulations,
-2003 made the 28th July, 2003.
+
+Animals (Prohibited Dogs) Regulations (2012 Revision)
+2003 made the 28th July, 2003 and the Animals (Prohibited Dogs) (Amendment)
+Regulations, 2011 made the 15th March, 2011.
 
 
+Consolidated and revised this 31st day of July, 2012.
 
 
+Note (not forming part of the Law): This revision replaces the 2004 Revision
+which should now be discarded.
 
 
-
-Consolidated and revised this 6th day of July, 2004.
-
-
-Animals (Prohibited Dogs) Regulations (2004 Revision)
 2
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 ANIMALS (PROHIBITED DOGS) REGULATIONS
-(2004 Revision)
+(2012 Revision)
 ARRANGEMENT OF REGULATIONS
 
 1.
@@ -59,23 +64,24 @@ Identification of registered dogs
 Possession of prohibited dogs
 9.
 Seizure of prohibited dogs
+10. Police dogs
 3
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 4
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 ANIMALS (PROHIBITED DOGS) REGULATIONS
 
-(2004 Revision)
+(2012 Revision)
 
 1.
 These regulations may be cited as the Animals (Prohibited Dogs)
-Regulations (2004 Revision).
+Regulations (2012 Revision).
 Citation
 2.
-For the purposes of section 45 the following types of dogs are prohibited
-dogs-
+Subject to regulation 10 for the purposes of section 45 of the Law the
+following types of dogs are prohibited dogs-
 Types of prohibited dogs
 (a) Mallanois;
 (b) Mastiff breeds with the exception of the following breeds-
@@ -130,7 +136,7 @@ regulation 2.
 Other prohibited dogs
 5
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 
 (2) A notice under this regulation may provide exceptions from any
 restriction imposed by the notice in such cases and subject to compliance with
@@ -187,7 +193,7 @@ registered dogs
 number assigned to the dog, and such tag shall be worn by the dog at all times.
 6
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 
 (3) The CAVO may also cause a mark designated by him to be tattooed,
 inserted in the dog as a microchip or otherwise permanently marked upon such
@@ -237,7 +243,7 @@ premises, and such sign shall be-
 Dog”; and
 7
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 (d) placed in such a position on the premises that any member of the
 public will be able to see such sign on approaching the premises.
 9.
@@ -280,29 +286,72 @@ dog, the CAVO shall provide evidence that the dog is prohibited dog.
 regulations the CAVO shall report the matter to the Legal Department for
 prosecution, and that owner shall be liable, on summary conviction, to a fine of
 four thousand dollars.
-
-
-
-
+10. (1) This regulation applies to any Mallanois imported into the Islands, by
+the Royal Cayman Islands Police Service, to be used for lawful purposes by a
+constable while carrying out his duties; and, in this regulation, “police dog”
+means any such Mallanois.
+Police dogs
 8
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 6th day of July, 2004.
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 
+(2) The Commissioner of Police or a person authorised by him shall
+register any police dog imported into the Islands and regulations 5(2) and (3) and
+7 shall, subject to necessary modifications, apply in respect of such registration.
 
+(3) No person shall-
+(a) breed, or breed from, a police dog;
+(b) sell or exchange a police dog, or offer, advertise or expose a
+police dog for sale or exchange;
+(c) make or offer to make a gift of a police dog, or advertise or
+expose a police dog as a gift; or
+(d) abandon a police dog or, being for the time being in charge of a
+police dog, allow it to stray.
 
-Carmena Watler
-Clerk of Cabinet
+(4) No person shall have a police dog in his possession or custody unless
+such police dog is registered pursuant to this regulation.
+
+(5) Subregulation (3)(b) and (c) shall not make unlawful anything done
+with a view to the police dog in question being removed from the Islands.
+
+(6) A person who publishes an advertisement in contravention of
+subregulation (3)(b) or (c) -
+(a) shall not, on being convicted, be liable to imprisonment if he
+shows that he published the advertisement to the order of
+someone else and did not himself devise it; or
+(b) shall not be convicted if, in addition, he shows that he did not
+know and had no reasonable cause to suspect that it related to a
+police dog.
+
+(7) Section 45 of the Law and regulations 4, 5(1), 6, 8 and 9 do not apply
+to a police dog.
+
+(8) If the Commissioner of Police determines that a police dog is no longer
+to be retained by the Royal Cayman Islands Police Service -
+(a) the CAVO may cause the police dog to be destroyed humanely;
+or
+(b) subject to the approval of the Commissioner of Police, any person
+may acquire the police dog and, upon the acquisition, section 45
+of the Law and regulations 4 to 9 shall apply subject to necessary
+modifications.
 9
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
+
+Publication in consolidated and revised form authorised by the Governor in
+Cabinet this 18th day of September, 2012.
+
+
+
+Kim Bullings
+Clerk of Cabinet
 10
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
 11
 
-Animals (Prohibited Dogs) Regulations (2004 Revision)
+Animals (Prohibited Dogs) Regulations (2012 Revision)
+12
 
 
 
@@ -347,4 +396,3 @@ Animals (Prohibited Dogs) Regulations (2004 Revision)
 
 
 Price $ 2.40
-12
