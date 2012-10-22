@@ -1,11 +1,23 @@
-Mutual Funds (Fees) Regulations (2011 Revision)
+Mutual Funds (Fees) Regulations (2012 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
 
 MUTUAL FUNDS LAW
-(2009 Revision)
+(2009 REVISION)
 
 MUTUAL FUNDS (FEES) REGULATIONS
-(2011 Revision)
-
+(2012 REVISION)
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -13,23 +25,23 @@ The Mutual Fund Regulations made the 31st August, 1993, consolidated with
 Law 4 of 1997 (part) enacted the 24th March, 1997, and with the Mutual Funds
 (Amendment) (Variation of Fees) Regulations, 2001, made the 29th May, 2001,
 the Mutual Funds (Amendment) (Further Variation of Fees) Regulations, 2001
+
+Mutual Funds (Fees) Regulations (2012 Revision)
+2
 made the 27th December, 2001, the Mutual Funds (Amendment) Regulations,
 2005 made the 11th October, 2005, the Mutual Funds (Amendment) Regulations,
-2006 made the 29th November, 2006 and the Mutual Funds (Fees) (Amendment)
-Regulations, 2009 made the 20th October, 2009.
+2006 made the 29th November, 2006, the Mutual Funds (Fees) (Amendment)
+Regulations, 2009 made the 20th October, 2009 and the Mutual Funds (Fees)
+(Amendment) Regulations made the 10th January, 2012.
 
-Consolidated and revised this 31st day of July, 2011.
+Consolidated and revised this 31st day of July, 2012.
 
-Note (not forming part of the Regulations): This revision replaces the 2007
+Note (not forming part of the Regulations): This revision replaces the 2011
 Revision which should now be discarded.
 
-Mutual Funds (Fees) Regulations (2011 Revision)
-2
-
-Mutual Funds (Fees) Regulations (2011 Revision)
-3
+Mutual Funds (Fees) Regulations (2012 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2011 Revision)
+(2012 Revision)
 ARRANGEMENT OF REGULATIONS
 1.
 Citation
@@ -42,16 +54,17 @@ Waiver of fees: Cayman Brac and Little Cayman
 
 Schedule: Table of Fees
 
+3
 
-Mutual Funds (Fees) Regulations (2011 Revision)
+Mutual Funds (Fees) Regulations (2012 Revision)
 4
 
-Mutual Funds (Fees) Regulations (2011 Revision)
+Mutual Funds (Fees) Regulations (2012 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2011 Revision)
+(2012 Revision)
 1.
 These regulations may be cited as the Mutual Funds (Fees) Regulations
-(2011 Revision).
+(2012 Revision).
 Citation
 2.
 The prescribed fee for the purpose of a provision of the Law specified in
@@ -81,7 +94,7 @@ Brac and Little Cayman
 
 5
 
-Mutual Funds (Fees) Regulations (2011 Revision)
+Mutual Funds (Fees) Regulations (2012 Revision)
 SCHEDULE
 Regulation 2
 TABLE OF FEES
@@ -110,10 +123,29 @@ a
 regulated
 mutual
 fund
-registered with the Authority
+registered
+with
+the
+Authority
+except where the regulated mutual
+fund is a master fund
+
+
 
 
 $3,000
+
+
+
+
+1A
+4(3)(d)
+Annual registration fee in respect
+of a master fund registered with the
+Authority
+
+
+$2,500
 
 
 
@@ -131,7 +163,7 @@ $3,000
 3
 9(1)
 Annual licence fee in respect of a
-Mutual Fund Licence.
+Mutual Fund Licence
 
 $3,000
 
@@ -187,14 +219,6 @@ to
 provide
 mutual
 fund
-administration in respect of
-more
-than
-fifty
-regulated
-mutual funds
-(c) Application fee for a Mutual
-Fund Administrators Licence
 
 
 
@@ -209,6 +233,17 @@ $20,000
 
 
 
+6
+
+Mutual Funds (Fees) Regulations (2012 Revision)
+administration in respect of
+more
+than
+fifty
+regulated
+mutual funds
+(c) Application fee for a Mutual
+Fund Administrators Licence
 
 
 $25,000
@@ -218,9 +253,6 @@ $7,000
 
 
 
-6
-
-Mutual Funds (Fees) Regulations (2011 Revision)
 7
 14(1)
 Fee payable by a Mutual Fund
@@ -314,7 +346,7 @@ $20,000
 $25,000
 
 
-$7,000.
+$7,000
 10
 9(2)
 Additional annual fee payable by a
@@ -340,19 +372,18 @@ portfolios in excess of twenty five
 
 
 $250
-
 7
 
-Mutual Funds (Fees) Regulations (2011 Revision)
+Mutual Funds (Fees) Regulations (2012 Revision)
 8
 
+
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 1st day of November, 2011.
+Cabinet this 18th day of September, 2012.
 
 
 Kim Bullings
 Clerk of Cabinet
-
 
 
 
