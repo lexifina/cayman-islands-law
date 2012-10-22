@@ -1,44 +1,54 @@
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
 
 
 
 
 
 PUBLIC SERVICE MANAGEMENT LAW
-(2011 Revision)
+(2011 REVISION)
 
 PERSONNEL REGULATIONS
-(2011 Revision)
-
+(2012 REVISION)
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
 
 Personnel Regulations, 2006 made the 19th December, 2006.
 
 
+Personnel Regulations (2012 Revision)
 
 Consolidated with the -
 Personnel (Amendment) Regulations, 2009 made the 13th October, 2009
 Personnel (Amendment) Regulations, 2010 made the 30th June, 2010
-Personnel (Amendment) Regulations, 2011 made the 14th June, 2011.
+Personnel (Amendment) Regulations, 2011 made the 14th June, 2011
+Personnel (Amendment) (No. 2) Regulations, 2011 made the 9th December,
+2011.
 
 
 
 
-Consolidated and revised this 31st day of July, 2011.
+Consolidated and revised this 31st day of July, 2012.
 
 
+Note (not forming part of the Regulations): This revision replaces the 2011
+Revision which should now be discarded.
 
-
-
-Personnel Regulations (2011 Revision)
 
 2
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 PERSONNEL REGULATIONS
-(2011 Revision)
+(2012 Revision)
 ARRANGEMENT OF REGULATIONS
 PART 1 - Introductory
 1.
@@ -79,7 +89,7 @@ agreement
 17. Appointment of acting chief officer
 3
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 Terms of Employment of Chief Officers
 18. Chief officer terms and conditions
 19. Chief officer remuneration
@@ -120,7 +130,7 @@ activity in the workplace
 activity outside the workplace
 4
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 42. Dismissing staff for serious misconduct or significant inadequate
 performance
 43. Retiring staff early on medical grounds
@@ -145,23 +155,23 @@ Schedule 4 - Template for Employment Agreements for Civil Servants
 
 5
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 6
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 PERSONNEL REGULATIONS
-(2011 Revision)
+(2012 Revision)
 PART 1 - Introductory
 1.
-These regulations may be cited as the Personnel Regulations (2011
+These regulations may be cited as the Personnel Regulations (2012
 Revision).
 Citation
 2.
 (1) In these regulations-
 Interpretation
-“Caymanian” has the same meaning as in section 2 of the Immigration Law (2011
+“Caymanian” has the same meaning as in section 2 of the Immigration Law (2012
 Revision);
-2011 Revision
+2012 Revision
 “Chief Medical Officer” means the person appointed to the position of that title in
 the ministry responsible for health;
 “child” means-
@@ -189,7 +199,7 @@ responsibility for him; or
 (c) a relative of his;
 7
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 “full-time study” means undertaking a full-time course at an approved
 educational institution either in the Cayman Islands or overseas while being
 absent from normal employment duties during the period of the course;
@@ -197,8 +207,8 @@ absent from normal employment duties during the period of the course;
 “interim position” means a position in a civil service entity from which the
 substantive holder of the position is or is expected to be absent for a period longer
 than twelve months;
-“Law” means the Public Service Management Law (2011 Revision);
-2011 Revision
+“Law” means the Public Service Management Law (2012 Revision);
+2012 Revision
 “medical board” means the medical board appointed under regulation 53;
 “open-term employment agreement” means an agreement with no fixed date for
 the end of employment other than the date of retirement;
@@ -233,20 +243,20 @@ Schedule 4, which shall apply from such date as the Cabinet may by Order
 specify.
 8
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (3) The decision of the Head of the Civil Service as to the correct
 interpretation of these regulations shall not be subject to appeal.
 PART 2 - Employment of Official Members
 Procedures Applying to the Appointment and Reappointment of Official Members
-Actions to finalise
-appointment of Official
-Members
 4.
 Before  making the appointment of an Official Member under section 9(1)
 and (2) of the Law, the Governor shall agree with the person to be appointed an
 employment agreement, a specific remuneration level and other terms and
 conditions of employment in accordance with the requirements of this Part.
+Actions to finalise
+appointment of Official
+Members
 5.
 Before reappointing an Official Member who has reached the end of a
 fixed-term employment agreement under section 9(3) of the Law, the Governor
@@ -297,7 +307,7 @@ new
 fixed-term
 9
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 employment agreement for a period of no more than two
 years, a specific remuneration level and other terms and
 conditions of employment with the reappointed chief
@@ -357,7 +367,7 @@ Member that are the subject of concern;
 writing), including providing him with a copy of the evidence
 10
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 collected, and advise him that the actions or omissions may be
 grounds for instant dismissal;
 (c) provide an opportunity for the Official Member to explain his
@@ -382,13 +392,13 @@ to a staff member shall be replaced with an Official Member.
 11. (1) Before determining whether to dismiss an Official Member on the
 grounds of serious misconduct or significant inadequate performance under
 section 12(1) of the Law, the Governor shall-
+(a) collect evidence of the actions or omissions of the Official
+Member that are the subject of concern;
 Dismissing Official
 Members for serious
 misconduct or
 significant inadequate
 performance
-(a) collect evidence of the actions or omissions of the Official
-Member that are the subject of concern;
 (b) advise the Official Member of the concerns (both orally and in
 writing) including providing him with a copy of the evidence
 collected, allow him to provide an explanation, and (if the
@@ -406,7 +416,7 @@ serious misconduct or significant inadequate performance under section 12(1) of
 the Law exist, the Governor may dismiss the Official Member.
 11
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (3) Upon deciding to dismiss an Official Member under paragraph (2), the
 Governor, at the earliest opportunity, shall-
@@ -457,7 +467,7 @@ medical grounds under the terms of his employment agreement;
 and
 12
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) provide the Official Member with three months’ notice of the
 retirement.
 PART 3 –Employment of Chief Officers
@@ -507,7 +517,7 @@ chief officer on a fixed-term employment agreement for a further
 period, taking into account-
 13
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (i) the performance of the chief officer to date;
 
@@ -565,7 +575,7 @@ employment with the reappointed chief officer in
 accordance with the requirements of this Part; or
 14
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (ii) declare the position vacant and initiate the appointment of a
 new chief officer in accordance with sections 26(1), 35 or
@@ -616,7 +626,7 @@ follows-
 agreement; and
 15
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) non-Caymanians shall be employed on a fixed-term employment
 agreement for a period of no more than three years.
 
@@ -667,7 +677,7 @@ for gross misconduct under sections 29(1) or 38 of the Law have been proven, the
 appointing officer may dismiss the chief officer with immediate effect.
 16
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (3) Upon deciding to dismiss a chief officer under paragraph (2), the
 appointing officer, at the earliest opportunity, shall -
@@ -718,7 +728,7 @@ for serious misconduct or significant inadequate performance under sections
 chief officer.
 17
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (3) If, after the process specified in paragraph (1)(d) or (1)(g) has been
 completed, the appointing officer is of the view that the chief officer has
@@ -766,7 +776,7 @@ substantial way;
 ministry or portfolio to which the chief officer is appointed;
 18
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (c) advise the chief officer of the concerns (both orally and in
 writing) including providing him with a copy of the evidence
 collected, and provide an opportunity for the chief officer to
@@ -816,7 +826,7 @@ provide an opportunity for the chief officer to explain his
 position; and
 19
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (c) re-evaluate the effect of retiring the chief officer in light of the
 explanation provided in subparagraph (b), and notify the chief
 officer (both orally and in writing) of the results of the re-
@@ -858,7 +868,7 @@ closing date for applications shall be no less than fourteen
 calendar days.
 20
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 26. When in compiling the shortlist under section 41(6) of the Law a
 Caymanian and a non-Caymanian are found to rank broadly at the same level, the
 Caymanian shall be given preference.
@@ -911,7 +921,7 @@ period, taking into account-
 (ii) other possible candidates for the position;
 21
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (iii) the requirement that where two or more persons rank
 broadly at the same level in terms of qualifications, skills,
@@ -969,7 +979,7 @@ that the provisions of paragraph (1) are complied with in making the
 reappointment.
 22
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 31. (1) An appointing officer who is appointing a staff member to act in a
 position under section 41(12) of the Law may, under section 41(12A) of the Law,
 do so without following the notification, short-listing, interviewing or other
@@ -1021,7 +1031,7 @@ public interest
 section 41 (12B) of the Law, he shall satisfy himself that making the appointment
 23
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 will not unreasonably prejudice the ability of other persons to be considered for
 the position.
 Terms of Employment of Staff
@@ -1072,7 +1082,7 @@ second probationary period, the appointing officer shall either -
 agreement shall be entered into with the staff member in
 24
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 accordance with the requirements of this Part and the staff
 member’s term  of employment shall be determined in
 accordance with regulation 34; or
@@ -1124,7 +1134,7 @@ month), and a reasonable amount of support for the staff
 member to take corrective action;
 25
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (c) shall, if insufficient corrective action is taken-
 
 (i) advise the staff member of the ongoing concern (both orally
@@ -1173,7 +1183,7 @@ being removed from his personnel file.
 there is a further instance of minor misconduct or inadequate performance during
 26
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 the further warning period, the appointing officer may discipline the staff member
 using one of the disciplinary actions or omissions specified in paragraph (2)
 provided that the appointing officer first-
@@ -1226,7 +1236,7 @@ involving criminal
 activity in the workplace
 27
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (a) collect evidence of the staff member’s alleged criminal activity
 and satisfy himself that such activity is significant enough to fall
 within the definition of gross misconduct;
@@ -1270,18 +1280,18 @@ summaries shall be provided every twelve months until the matter is resolved in
 accordance with paragraph (4) or (5).
 28
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 41. (1) Before determining whether to dismiss a staff member on the grounds
 of gross misconduct, and that gross misconduct involves alleged criminal activity
 outside the work place, an appointing officer shall-
+(a) establish that the staff member has been charged with a criminal
+offence by the police;
 Suspending and
 dismissing staff for
 gross misconduct
 involving criminal
 activity outside the
 workplace
-(a) establish that the staff member has been charged with a criminal
-offence by the police;
 (b) establish whether the criminal offence-
 
 (i) involves such disrepute as is referred to in section 5(2)(e) of
@@ -1327,7 +1337,7 @@ significant inadequate
 performance
 29
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (a) collect evidence of the actions or omissions of the staff member
 which are the subject of concern;
 (b) advise the staff member of the concerns (both orally and in
@@ -1375,7 +1385,7 @@ orally and in writing) that the further warning period has expired and the warni
 is being removed from his personnel file.
 30
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (5) If, after the process specified in paragraph (3)(b) has been completed,
 there is a further instance of serious misconduct or significant inadequate
@@ -1426,7 +1436,7 @@ establish whether any of those positions are suitable for the staff
 member, taking into account the nature of his disability.
 31
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (2) If after the process specified in paragraph (1) has been completed-
 (a) the Chief Medical Officer has confirmed that the disability is
@@ -1473,7 +1483,7 @@ organisation under the terms of his employment agreement; and
 retirement.
 32
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 45. (1) Before determining whether to make a staff member redundant under
 section 44 (7) of the Law, the appointing officer shall-
 Making staff redundant
@@ -1518,7 +1528,7 @@ appointing officer, have the lesser potential to contribute to the
 performance of the civil service entity in the future,
 33
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 subject to a requirement that where two or more persons are rated broadly equally
 on the basis of subparagraphs (a) to (d), Caymanians shall be given preference in
 retaining their position.
@@ -1565,7 +1575,7 @@ period of time does not do so, notify the staff member (both
 orally and in writing) that his failure to re-obtain the
 34
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 qualification, licence or certification will result in his
 employment being terminated.
 
@@ -1611,7 +1621,7 @@ awarded the incentive shall be clearly specified in the
 performance agreement for the period;
 35
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (d) the extent to which performance has been achieved shall be
 determined as part of the regular performance assessment
 process;
@@ -1675,7 +1685,7 @@ entity’s line of business;
 in a manner consistent with safety and in compliance with
 36
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 the standards and guidelines recommended by the
 manufacturer;
 
@@ -1728,7 +1738,7 @@ agreements and assessments, and any other personnel-related
 matters relating to the staff member;
 37
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) leave records for each staff member including leave entitlements,
 leave taken and leave available for each type of leave the staff
 member is entitled to;
@@ -1786,7 +1796,7 @@ other dollar based remuneration components to the employees in
 their entity; and
 38
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) recording such other employment-related information about
 employees in their entity as is required from time to time by the
 Portfolio of the Civil Service.
@@ -1834,7 +1844,7 @@ satisfactorily resolved, the staff member may then communicate
 the grievance to his chief officer (where the chief officer is not
 39
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 also the staff member’s appointing officer), who shall then
 discuss the matter with the staff member and then address the
 issue in such manner as the chief officer considers appropriate
@@ -1889,7 +1899,7 @@ they became vacant.
 (3) The succession plan shall identify-
 40
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (a) the key managerial and technical positions in the civil service
 entity for which developing or maintaining capability for that
 position is important to the operation of the civil service entity;
@@ -1936,7 +1946,7 @@ had access, or issued or entrusted to him, including an identity
 card; and
 41
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) any dye, seal or stamp of, or belonging to, or used, made or
 provided by government,
 but a head of department, chief officer or Head of the Civil Service may, in his
@@ -1975,7 +1985,7 @@ for full-time employees as is agreed between the appointing
 officer and the employee concerned.
 42
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (2) An employee may take a reasonable amount of time for medical,
 optical or dental visits if these occur during normal working hours but shall
@@ -2025,7 +2035,7 @@ appointing officer but shall not exceed $1,500 per year.
 (iv) Police allowances for Police Officers as follows-
 43
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (A) Allowances as specified in the Schedule to the Police
 Regulations; and
 (B) Beat officers’ allowance of $150 per month.
@@ -2049,17 +2059,13 @@ in addition to the remuneration established in accordance with paragraph 1-
 (a) pension contributions for employees who are members of the
 Public Service Pension Scheme and required to contribute to it in
 accordance with the provisions of the Public Service Pensions
-Law (2011 Revisions) as follows -
+Law (2011 Revision) as follows -
 2011 Revision
 
-(i) an employee pension contribution at the rate of 6.192% of
-wages or salary plus an employee pension contribution at
-the rate of 6% of any acting allowance or duty allowance
-paid under subparagraph (2)(f) or (g); and
+(i) an employee pension contribution at the rate of 6% of
+wages or salary plus any acting or duty allowance; and
 
-(ii) an equivalent employer contribution of 6.192% of wages or
-salary plus an equivalent employer contribution of 6% of
-any acting allowance or duty allowance;
+(ii) an equivalent 6% employer contribution;
 (b) medical, dental and optical benefits in accordance with paragraph
 9 of this Schedule;
 (c) where the employee was already entitled to it on 30 June 2005, a
@@ -2081,14 +2087,14 @@ of the normal hours of work as follows-
 (i) for employees on bands H and above, no overtime but time-
 off-in-lieu on a one-to-one basis may be granted at the
 discretion of the appointing officer;
-44
-
-Personnel Regulations (2011 Revision)
 
 (ii) for employees on bands I or below whose normal working
 hours are not shift based-
 (A) overtime at time-and-a-half for normal working days
 and Saturdays, and double time for Sundays, which in
+44
+
+Personnel Regulations (2012 Revision)
 the case of salaried employees shall be calculated
 under subparagraph (3); or
 (B) time-off-in-lieu on a one-to-one basis taken at the
@@ -2135,13 +2141,13 @@ employee shall be entitled to an acting allowance at such point on
 the remuneration band of the substantive post as the appointing
 officer will determine but, this point shall not exceed the
 remuneration received by the substantive post holder;
-45
-
-Personnel Regulations (2011 Revision)
 (g) where, for a period of at least fifteen consecutive calendar days
 the employee undertakes duties that are substantially in excess of,
 or substantially more onerous than, those of his normal position,
 the employee shall be entitled to an extra duty allowance and the
+45
+
+Personnel Regulations (2012 Revision)
 amount of the allowance shall be determined by the appointing
 officer but shall be reflective of the scope and magnitude of the
 extra duties;
@@ -2195,13 +2201,13 @@ other
 dollar-based
 remuneration
 components will be paid-
-46
-
-Personnel Regulations (2011 Revision)
 (A) in arrears on a monthly basis, or in exceptional
 circumstances and where agreed by the appointing
 officer on a fortnightly basis; and
 (B) by direct deposit into the employee’s bank account;
+46
+
+Personnel Regulations (2012 Revision)
 
 (ii) performance-related pay by lump sum payment via direct
 deposit at the next payday after the amount of the payment
@@ -2260,13 +2266,13 @@ R, GAA, GBB
 18 work days
 20 work
 days
-47
-
-Personnel Regulations (2011 Revision)
 (b) for employees whose hours of attendance are shift based, the
 number of days specified in sub-subparagraph (a) but calculated
 as the number of hours and reflecting the average normal hours
 of work over the shift cycle;
+47
+
+Personnel Regulations (2012 Revision)
 (c) for full-time Police Officers-
 
 (i) Constable: 165 hours;
@@ -2314,12 +2320,12 @@ appointing officer;
 except that the appointing officer may approve the carrying
 forward of leave to the following leave period in such amount as
 the appointing officer may determine; in making such approvals
-48
-
-Personnel Regulations (2011 Revision)
 an appointing officer will not unreasonably deny a request for a
 carry forward of leave if the employee has been prevented from
 taking leave during the year;
+48
+
+Personnel Regulations (2012 Revision)
 (d) if the employee becomes ill during his annual leave, he will be
 regarded as being on sick leave during the period of illness in
 accordance with paragraph 6 of this Schedule; and
@@ -2361,13 +2367,13 @@ Other leave entitlements
 7.
 An employee is entitled to other leave as follows-
 (a) maternity and paternity leave calculated on the following basis -
-49
-
-Personnel Regulations (2011 Revision)
 
 (i) a female employee who has completed at least twelve
 months continuous service is entitled to 90 working days
 maternity leave surrounding the birth or adoption of a child
+49
+
+Personnel Regulations (2012 Revision)
 and this shall be made up of 30 working days on normal pay
 and the remainder without pay;
 
@@ -2408,14 +2414,14 @@ employee;
 family, (guardian, grandmother, grandfather, spouse, child,
 father, mother, brother, sister) paid bereavement leave of up
 to 10 working days per year;
-50
-
-Personnel Regulations (2011 Revision)
 
 (ii) in the event of a serious illness or other calamitous
 occurrence to a member of the employee’s immediate
 family, compassionate leave on full pay of up to 7 working
 days per year;
+50
+
+Personnel Regulations (2012 Revision)
 (d) special leave where the employee is selected to represent the
 Cayman Islands as a manager or member of a sporting or cultural
 body at a national meet, that leave being up to 10 working days
@@ -2455,15 +2461,15 @@ accommodation costs incurred during treatment, in
 accordance with the health insurance coverage provided by
 the company for the time being providing medical coverage
 for the Government of the Islands; and
-51
-
-Personnel Regulations (2011 Revision)
 
 (iii) if the employee, or family member who is normally resident
 in the Cayman Islands, dies while being treated overseas,
 the Government will meet the transportation costs of
 returning the body to the Cayman Islands or, if the
 employee was recruited overseas, the country of residence;
+51
+
+Personnel Regulations (2012 Revision)
 (b) free dental treatment other than cosmetic dentistry (as determined
 by the Chief Dental Officer), in accordance with the health
 insurance coverage provided by the company for the time being
@@ -2502,9 +2508,6 @@ as the appointing officer may determine;
 packing, transporting by sea, and insuring in transit 120
 cubic feet or 1,000 pounds (whichever is the greater) of
 personal effects from the country of residence to the
-52
-
-Personnel Regulations (2011 Revision)
 Cayman Islands and return, or such other reasonable amount
 as the appointing officer may determine;
 
@@ -2512,6 +2515,9 @@ as the appointing officer may determine;
 Cayman Islands and 2 days’ hotel accommodation prior to
 departure from the Cayman Islands at the end of
 employment; and
+52
+
+Personnel Regulations (2012 Revision)
 
 (iv) a settlement allowance equal to one month’s salary payable
 during the first week of resident service; provided that
@@ -2551,9 +2557,6 @@ $200 overseas;
 level when these costs are covered in part by another organisation
 or sponsor) when attending a course or conference as part of
 official duties-
-53
-
-Personnel Regulations (2011 Revision)
 
 (i) course or conference fees;
 
@@ -2562,6 +2565,9 @@ appointing officer;
 
 (iii) reasonable accommodation costs as approved by the
 appointing officer;
+53
+
+Personnel Regulations (2012 Revision)
 
 (iv) reasonable meal (but not bar), communication, laundry, taxi
 and other miscellaneous costs as approved by the appointing
@@ -2604,12 +2610,12 @@ is complied with; and
 reimbursement for himself rather than referring it to his
 appointing officer.
 Reimbursement of study costs
-54
-
-Personnel Regulations (2011 Revision)
 12. (1) An employee undertaking part-time or full-time study with the
 approval of his appointing officer is entitled to the reimbursement of study costs
 or a financial advance at the discretion of the appointing officer as follows-
+54
+
+Personnel Regulations (2012 Revision)
 (a) in the case of an employee undertaking part-time study that is
 related to his employment, the tuition and examination fees for
 courses approved by the appointing officer; and
@@ -2653,18 +2659,19 @@ Other conditions of employment
 (a) comply with the Public Servant’s Code of Conduct, any
 workplace rules, and any reasonable instructions issued by his
 appointing officer;
-55
-
-Personnel Regulations (2011 Revision)
 (b) provide the name and address of his next-of-kin and dependants
 to his appointing officer at the time of appointment and to update
 that information if it changes; and
+55
+
+Personnel Regulations (2012 Revision)
 (c) submit to a medical examination if required to do so by his
 appointing officer to establish his fitness for duty or to test for
 excessive blood alcohol or use of illicit drugs.
 
 (2) Failure to comply with these conditions of employment is a ground for
 discipline or dismissal.
+
 Terms and conditions if transferred to a public authority
 14. (1) If a civil servant becomes an employee of a statutory authority or
 government company as a result of a restructuring under section 20 of the Law,
@@ -2695,9 +2702,10 @@ Caymanian that are in excess of those applying to a resident
 Caymanian (including reimbursement of travel costs at the end of
 his period of employment) will be forfeited from the date he
 becomes a Caymanian.
+
 56
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 Discipline of an employee
 17. Employees who are civil service entity staff members may be disciplined by
 an appointing officer for minor misconduct or inadequate performance over a
@@ -2741,7 +2749,7 @@ by giving six months’ written notice of his retirement date, to his appointing
 officer.
 57
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 (2) Other employees on open-ended employment agreements may
 terminate their employment by giving one month’s written notice of their
@@ -2786,7 +2794,7 @@ section 44(4) of the Law and regulations 35 and 42;
 Law and regulation 43;
 58
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (d) retirement to improve the organisation under section 44 (6) of the
 Law and regulation 44; or
 (e) redundancy under section 44 (7) of the Law and regulation 45; or
@@ -2832,7 +2840,7 @@ employment agreement and that agreement comes to a natural
 end as the result of an effluxion of time.
 59
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 SCHEDULE 2
 REMUNERATION BANDS
 paragraph 3 of Schedule 1
@@ -2868,7 +2876,7 @@ regulations 8, 19, 36 and paragraph 3 of Schedule 1
 Performance-related remuneration shall be calculated as follows-
 60
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (a) performance shall be assessed in accordance with a five point
 rating scale as follows -
 
@@ -2919,7 +2927,7 @@ of the Public Service Management Law, 2011 and Regulation 42.
 
 61
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 SCHEDULE 4
 EMPLOYMENT AGREEMENTS
 regulations 9, 20 and 37
@@ -2967,7 +2975,7 @@ an outline of disciplinary and termination processes; and
 (m) such other information as may be agreed.
 62
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 5.
 Employment agreements shall be signed by the employee and the appointing
 officer.
@@ -3008,7 +3016,7 @@ year] and is for [select relevant period] an indefinite period of time (open-ter
 [or]a fixed period ending on [insert day, month and year] (fixed-term
 63
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 employment agreement) [or]a six month probationary period ending on [insert
 day, month and year].
 Place of Work
@@ -3066,7 +3074,7 @@ this
 subsubparagraph];
 64
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (g) public holiday pay, where the employee is entitled to it, as
 specified in paragraph 4 of Schedule 1 to Personnel Regulations,
 a copy of which is attached to this Agreement;
@@ -3110,7 +3118,7 @@ service entity concerned, to the back of employment agreement];
 and
 65
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 (b) participate in the employer’s performance management system
 including the preparation of annual performance agreements and
 annual performance assessments.
@@ -3148,7 +3156,7 @@ SIGNED (on behalf of the employer)
 [Signature of Appointing Officer]
 66
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 
 
 …………………………………………………
@@ -3166,7 +3174,7 @@ SIGNED (employee)
 Date
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 1st day of November, 2011.
+Cabinet this 18th day of September, 2012.
 
 
 Kim Bullings
@@ -3199,7 +3207,7 @@ Clerk of Cabinet
 
 67
 
-Personnel Regulations (2011 Revision)
+Personnel Regulations (2012 Revision)
 68
 
 
