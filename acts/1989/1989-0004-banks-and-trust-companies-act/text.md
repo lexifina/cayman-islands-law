@@ -1,19 +1,33 @@
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2013.
 
 BANKS AND TRUST COMPANIES LAW
-
-(2009 Revision)
-
+(2013 Revision)
 
 
 Law 4 of 1989 consolidated with Laws 20 of 1993, 28 of 1993, 16 of 1996 (part),
-10 of 1998, 12 of 1999, 3 of 2000, 2 of 2001, 35 of 2002, 31 of 2006 and 8 of
-2008.
+10 of 1998, 12 of 1999, 3 of 2000, 2 of 2001, 35 of 2002, 31 of 2006, 8 of 2008, 7
+of 2012 and 32 of 2012.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 Originally enacted-
 Law 4 of 1989-15th  March, 1989
+
+Banks and Trust Companies Law (2013 Revision)
 Law 20 of 1993-24th  September, 1993
 Law 28 of 1993-29th November, 1993
 Law 16 of 1996-20th September, 1996
@@ -23,18 +37,18 @@ Law 3 of 2000-14th July, 2000
 Law 2 of 2001-20th April, 2001
 Law 35 of 2002-19th December, 2002
 Law 31 of 2006-29th September, 2006
-Law 8 of 2008-30th June, 2008.
+Law 8 of 2008-30th June, 2008
+Law 7 of 2012-29th August, 2012
+Law 32 of 2012-23rd November, 2012.
 
-Consolidated and revised this 16th day of June, 2009.
-Note (not forming part of the Law): This revision replaces the 2007 Revision
+Consolidated and revised this 31st day of July, 2013.
+Note (not forming part of the Law): This revision replaces the 2009 Revision
 which should now be discarded.
-
-Banks And Trust Companies Law (2009 Revision)
 2
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 BANKS AND TRUST COMPANIES LAW
-(2009 Revision)
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -60,6 +74,7 @@ Capital funds requirements
 13. Obligations of auditors
 14. Certain prohibitions on licensee
 15. General requirements for trust companies
+15A. Annual fees in relation to provision of registered office services
 16. Number and approval of directors
 17. Powers and duties of Authority
 18. Additional powers of Authority
@@ -74,15 +89,15 @@ Capital funds requirements
 27. Regulations
 3
 
-Banks And Trust Companies Law (2009 Revision)
-
+Banks and Trust Companies Law (2013 Revision)
 4
 
-Banks And Trust Companies Law (2009 Revision)
+
+Banks and Trust Companies Law (2013 Revision)
 BANKS AND TRUST COMPANIES LAW
-(2009 Revision)
+(2013 Revision)
 1.
-This Law may be cited as the Banks and Trust Companies Law (2009
+This Law may be cited as the Banks and Trust Companies Law (2013
 Revision).
 Short title
 2.
@@ -91,9 +106,9 @@ Definitions
 “authorised agent” means a person so designated by a bank or trust company
 under paragraph (b) of section 6(2);
 “Authority” means the Cayman Islands Monetary Authority established under
-section 3(1) of the Monetary Authority Law (2004 Revision) and includes any
+section 3(1) of the Monetary Authority Law (2011 Revision) and includes any
 employee of the Authority acting under the Authority’s authorisation;
-2004 Revision
+2011 Revision
 “bank” means a person carrying on banking business;
 “banking business” means the business of receiving (other than from a bank or
 trust company) and holding on current, savings, deposit or other similar account
@@ -112,8 +127,8 @@ officers of licensees holding licences for trust business under
 section 6(5).
 “Court” means the Grand Court;
 “debt” has the meaning assigned to that expression in section 2 of the Mutual
-Funds Law (2009 Revision);
-2009 Revision
+Funds Law (2013 Revision);
+2013 Revision
 “Governor” means the Governor in Cabinet;
 “licence” means a licence granted under section 6;
 “licensee” means a person holding a licence under this Law;
@@ -122,7 +137,7 @@ generally accepted accounting principles subject to adjustment for non-admitted
 assets as determined by the Authority;
 5
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 “trust business” means the business of acting as trustee, executor or administrator;
 and
 “trust company” means a company carrying on trust business.
@@ -177,7 +192,7 @@ form as the Authority may approve, declaring-
 is a subsidiary;
 6
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 
 (iii) the names of the directors and senior officers of the
 controlled subsidiary; and
@@ -190,14 +205,14 @@ pay to the Government the prescribed fee.
 
 (5) A controlled subsidiary that is registered under subsection (4) may, on
 payment of the prescribed fee, act as a trustee of a trust that is registered as a
-mutual fund under the Mutual Funds Law (2009 Revision) without being licensed
+mutual fund under the Mutual Funds Law (2013 Revision) without being licensed
 as a mutual fund administrator under that Law, if the licensee by which the
 controlled subsidiary is owned is itself licensed under that Law to administer such
 trust.
-2009 Revision
+2013 Revision
 
-(6) Whoever contravenes this section or any regulations made under
-subsection (2) is guilty of an offence and liable on summary conviction to a fine
+(6) A person who contravenes this section or any regulations made under
+subsection (2) commits an offence and is liable on summary conviction to a fine
 of ten thousand dollars and to imprisonment for one year, and in the case of a
 continuing offence to a fine of one thousand dollars for each day during which the
 offence continues.
@@ -229,7 +244,7 @@ licensee may appoint them to act either separately or jointly.
 (4) A licensee shall not-
 7
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 (a) cease to have a principal office in the Islands;
 (b) change its principal office in the Islands without the prior
 approval of the Authority;
@@ -275,17 +290,17 @@ company which is not carrying on business in the Islands;
 resident in the Islands, except a claim resulting from-
 8
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 
 (i) a loan to an exempted or an ordinary non-resident company
 not carrying on business in the Islands;
 
 (ii) a loan by way of mortgage to a member of its staff or to a
 person possessing or being deemed to possess Caymanian
-status under the Immigration Law (2009 Revision) for the
+status under the Immigration Law (2013 Revision) for the
 purchase or construction of a residence in the Islands to be
 owner-occupied;
-2009 Revision
+2013 Revision
 
 (iii) a transaction with another licensee; or
 
@@ -327,7 +342,7 @@ the fee.
 may refuse to grant a licence.
 9
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 
 (11) The Authority shall refuse to grant a licence if the Authority is of the
 opinion that the business to which the application relates would not be carried on
@@ -379,7 +394,7 @@ to have such control or ownership; and
 Authority may deem necessary.
 10
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 
 (3) In subsection (1) the reference to shares being transferred or disposed
 of includes not only the transfer or disposal of the legal interest in the shares but
@@ -424,19 +439,19 @@ requirements
 “cash equivalent instruments” means a highly liquid security with a known
 market value and a maturity, when acquired, of less than three months.
 10. (1) A licensee holding a licence for the carrying on of banking business
-and incorporated under the Companies Law (2007 Revision) shall not, at any
+and incorporated under the Companies Law (2013 Revision) shall not, at any
 time, have a capital adequacy ratio of less than ten per cent (or such other
 percentage as may be determined by the Authority from time to time) as
 Capital adequacy ratio
-2007 Revision
+2013 Revision
 11
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 calculated in accordance with such form, content and manner as may be
 prescribed.
 
 (2) The Authority may, if it considers it to be appropriate in the particular
-circumstances of a licensee incorporated under the Companies Law (2007
+circumstances of a licensee incorporated under the Companies Law (2013
 Revision) having regard to the risks arising from the activities of the licensee and
 such other factors as the Authority considers relevant, vary the capital adequacy
 ration applicable to that licensee.
@@ -479,7 +494,7 @@ Authority may withdraw any approval given under subsection (1).
 or, if such bank or trust company is already in possession of a licence, the
 12
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 Authority may revoke such licence if, in the Authority’s opinion, such bank or
 trust company is carrying on or intending to carry on banking or trust business, as
 the case may be, under a name which-
@@ -496,29 +511,29 @@ any department, branch, agency or organ of Government, or of
 any officer thereof, or is recognised in the Islands as a national or
 central bank or trust company.
 
-(6) Whoever contravenes this section is guilty of an offence and liable on
-summary conviction to a fine of ten thousand dollars and to imprisonment for one
-year and, in the case of a continuing offence, to a fine of one thousand dollars for
-each day during which the offence continues.
-12. (1) Every licensee incorporated under the Companies Law (2007
+(6) A person who contravenes this section commits an offence and is liable
+on summary conviction to a fine of ten thousand dollars and to imprisonment for
+one year and, in the case of a continuing offence, to a fine of one thousand dollars
+for each day during which the offence continues.
+12. (1) Every licensee incorporated under the Companies Law (2013
 Revision) shall have its accounts audited annually or at such other times as the
 Authority may require by an auditor, who shall be a chartered accountant,
 certified public accountant or some other professionally qualified accountant,
 approved by the Authority.
 Accounts
-2007 Revision
+2013 Revision
 
 (2) The audited accounts shall be forwarded to the Authority within three
 months of the end of the financial year of the licensee, unless prior written
 approval for an extension has been granted by the Authority.
 
-(3) Every licensee not incorporated under the Companies Law (2007
+(3) Every licensee not incorporated under the Companies Law (2013
 Revision) shall provide a copy of the audited annual accounts of its head office to
 the Authority within three months of the end of the financial year of such parent
 company, unless prior approval for an extension has been granted by the
 Authority.
 
-(4) When a licensee incorporated under the Companies Law (2007
+(4) When a licensee incorporated under the Companies Law (2013
 Revision) changes its auditor, the Authority may require the former auditor to
 explain the circumstances responsible for such change.
 13. (1) If an auditor, in the course of carrying out an audit of the accounts of a
@@ -526,7 +541,7 @@ licensee, obtains information or suspects that the licensee is-
 Obligation of auditors
 13
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 (a) unable or likely to become unable to meet its obligations as they
 fall due;
 (b) carrying on or attempting to carry on business or is winding up its
@@ -542,12 +557,12 @@ compliance with-
 
 (i) this Law or any regulations made hereunder;
 
-2008 Revision
-2009 Revision
+2011 Revision
+2013 Revision
 
-(ii) the Monetary Authority Law (2008 Revision);
+(ii) the Monetary Authority Law (2011 Revision);
 
-(iii) the Money Laundering Regulations (2009 Revision); or
+(iii) the Money Laundering Regulations (2013 Revision); or
 
 (iv) a condition of the licence,
 the auditor shall immediately give the Authority written notice of his information
@@ -579,7 +594,7 @@ accounts of a licensee includes an auditor who was engaged to carry out such an
 audit or who was in the course of carrying out such an audit but resigned before
 14
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
 carrying out or completing the audit or whose contract to carry out or complete
 the audit was otherwise terminated.
 
@@ -588,20 +603,18 @@ audit of the accounts of a licensee an obligation to do anything that he would n
 otherwise be required to do in accordance with generally accepted auditing
 standards, other than the obligation to provide notice and reasons to the Authority.
 
-(8) Whoever contravenes subsection (1) is guilty of an offence and liable
-on summary conviction to a fine of twenty thousand dollars.
-14. (1) A licensee incorporated under the Companies Law (2007 Revision)
-holding a licence for the carrying on of banking business shall not acquire or hold
-a beneficial interest in an entity, whether directly or indirectly, so that the value of
-the interest at any time exceeds twenty per cent of the net worth of the licensee-
+(8) A person who contravenes subsection (1) commits an offence and is
+liable on summary conviction to a fine of twenty thousand dollars.
+14. (1) A licensee incorporated under the Companies Law (2013 Revision)
+shall not, without the prior written approval of the Authority-
 Certain prohibitions on
 licensee
-2007 Revision
-(a) except with the prior written approval of the Authority; or
-(b) except insofar as may be necessary with respect to any interest
-acquired by the licensee in satisfaction of debts due to it,
+2013 Revision
+(a) open outside the Islands, a subsidiary, branch, agency or
+representative office; or
+(b) change its name.
 
-(2) A licensee incorporated under the Companies Law (2007 Revision)
+(2) A licensee incorporated under the Companies Law (2013 Revision)
 holding a licence for the carrying on of banking business shall not acquire or hold
 a beneficial interest in an entity, whether directly or indirectly, so that the value of
 the interest at any time exceeds twenty per cent of the net worth of the licensee-
@@ -626,11 +639,11 @@ of the net worth of the licensee.
 
 (4) Where the licensee exercises its legal right in respect of any property
 which is the security for any debt, the licensee may acquire such property, but in
-15
-
-Banks And Trust Companies Law (2009 Revision)
 that case the property shall not be retained for a period in excess of five years
 without the permission of the Authority.
+15
+
+Banks and Trust Companies Law (2013 Revision)
 
 (5) Nothing in this section shall require a licensee-
 (a) which holds a licence for the carrying on of banking business;
@@ -658,6 +671,35 @@ financial position and reputation of the licensee and its parent company, and th
 existence of any group coverage or financial commitment made by the parent
 company or other appropriate body to cover risks in respect of the licensee’s trust
 business.
+15A.(1)
+A licensee holding a Trust licence shall pay the prescribed fee for each
+company for which the licensee provided a registered office up to the 31st day of
+December in the preceding year.
+Annual fees in relation
+to provision of
+registered office services
+
+(2) Subsection (1) shall not apply to a company over which the licensee
+has power by virtue of the articles of association of the company -
+(a) to appoint or remove unilaterally the directors of the company; or
+(b) through a chain of one or more companies, to procure the
+appointment or removal unilaterally of the directors of the
+company.
+
+(3) Every Trust licensee shall, on or before every 15th day of January, pay
+the annual fee referred to in subsection (1) for the benefit of the revenue and,
+unless the Authority waives the annual fee, there shall be payable by a licensee
+who fails to pay the annual fee by that date a surcharge not exceeding one-twelfth
+of that fee for every month or part of a month that the fee is not paid, such
+surcharge being for the benefit of the revenue.
+16
+
+Banks and Trust Companies Law (2013 Revision)
+
+(4) Where the annual fee is not paid on or before the 15th day of January,
+the unpaid annual fee may be sued for by the Crown by action as a civil debt and
+the Crown may require, and the court may order, the payment of any penalties
+accrued in respect of the late payment of the fee.
 16. (1) A licensee shall at no time have less than two directors.
 Number and approval of
 directors
@@ -674,17 +716,14 @@ may be, senior officer.
 (4) Approval granted under subsection (2)-
 (a) ipso facto lapses if the director or senior officer becomes
 bankrupt or is convicted of an offence involving dishonesty; and
-16
-
-Banks And Trust Companies Law (2009 Revision)
 (b) may be revoked by the Authority.
 
 (5) Approval granted under paragraph (b) of section 6(2) may be revoked
 by the Authority.
 17. (1) It is the duty of the Authority-
+(a) to maintain a general review of banking practice in the Islands;
 Powers and duties of
 Authority
-(a) to maintain a general review of banking practice in the Islands;
 (b) whenever it thinks fit, to examine, by way of the receipt of
 regular returns or in such other manner as it thinks necessary, the
 affairs or business of any licensee carrying on business in or from
@@ -703,6 +742,9 @@ it thinks fit.
 (2) The Authority may-
 (a) examine and make decisions with respect to applications for
 licences;
+17
+
+Banks and Trust Companies Law (2013 Revision)
 (b) examine all proposals and make decisions in respect of the
 exercise of its powers under sections 18, 19 and 20; and
 (c) take all necessary action, including originating applications to the
@@ -713,18 +755,15 @@ every provision of this Law.
 entitled at all reasonable times-
 (a) to have access to such books, records, vouchers, documents, cash
 and securities of any licensee; and
-(b) to request any information, matter or thing from any person who
-it has reasonable grounds to believe is carrying on banking or
-trust business in the Islands in contravention of section 5(1) or
+(b) to request any information, matter or thing from any person
+whom it has reasonable grounds to believe is carrying on banking
+or trust business in the Islands in contravention of section 5(1) or
 (2),
 as the Authority may reasonably require for the purpose of enabling it to perform
 its functions under this Law.
 
 (4) The Authority may, in writing, authorise any other person to assist the
 Authority in the performance of its functions under this Law, and the Authority
-17
-
-Banks And Trust Companies Law (2009 Revision)
 may make provision for the payment of such person’s remuneration and expenses
 whether or not the performance of the function has been completed.
 
@@ -749,6 +788,9 @@ been conducted in a fit and proper manner;
 a person holding a position as a director, manager or officer of a
 licensee’s business is not a fit and proper person to hold the
 respective position; or
+18
+
+Banks and Trust Companies Law (2013 Revision)
 (g) a person acquiring control or ownership of a licensee in the
 circumstances set out in paragraph (a) of section 7(2) is not a fit
 and proper person to have such control or ownership,
@@ -775,10 +817,6 @@ manager of a business appointed under section 18 of the
 Bankruptcy Law (1997 Revision); and
 1997 Revision
 
-18
-
-Banks And Trust Companies Law (2009 Revision)
-
 (vi) require such action to be taken by the licensee as the
 Authority considers necessary.
 
@@ -802,17 +840,20 @@ licensee to reorganise its affairs in a manner approved by the
 Authority; or
 (d) revoke the licence and apply to the Court for an order that the
 licensee be forthwith wound up by that Court in which case the
-provisions of the Companies Law (2007 Revision) relating to the
+provisions of the Companies Law (2013 Revision) relating to the
+19
+
+Banks and Trust Companies Law (2013 Revision)
+2013 Revision
 winding up of a company by that Court shall, mutatis mutandis,
 apply.
-2007 Revision
 
 (5) Notwithstanding any provisions herein, the Authority may revoke a
 licence if the licensee-
 (a) has ceased to carry on banking business or trust business; or
 (b) goes into liquidation or is wound up or otherwise dissolved.
 
-(6) Whenever the Authority revokes a licence under sub-paragraph (i) of
+(6) Whenever the Authority revokes a licence under subparagraph (i) of
 subsection (1), paragraph (d) of subsection (4) or subsection (5) the Authority
 shall cause notice of such revocation to be gazetted, and may also cause such
 notice to be published (whether within the Islands or elsewhere) in such
@@ -825,9 +866,6 @@ interests of its depositors, the beneficiaries of any trust, or other creditors,
 Court shall make such order as it shall consider appropriate.
 Authority may apply to
 Court
-19
-
-Banks And Trust Companies Law (2009 Revision)
 
 (2) Where a petition for the winding up of a licensee, or a person who has
 at any time been a licensee, is presented by a person other than the Authority, the
@@ -853,6 +891,9 @@ Surrender of licence
 (a) has ceased to carry on such business, and produces evidence that
 it has repaid all deposits held by it and has transferred all trust
 assets held or administered by it: or
+20
+
+Banks and Trust Companies Law (2013 Revision)
 (b) is being wound up voluntarily and produces evidence that it is
 solvent and able forthwith to repay all deposits held by it and all
 its other creditors and has transferred all trust assets held or
@@ -862,10 +903,10 @@ and the Authority may thereupon approve the surrender.
 (2) In the case of an application under paragraph (b) of subsection (1) the
 Authority may apply to the Court for the licensee to be wound up either by that
 Court or subject to its supervision, and on the making of such an order the
-provisions of the Companies Law (2007 Revision) relating to the winding up of a
+provisions of the Companies Law (2013 Revision) relating to the winding up of a
 company by or subject to the supervision of that Court shall, mutatis mutandis,
 apply.
-2007 Revision
+2013 Revision
 21. The Chief Justice may make rules governing the procedure in relation to
 applications to the Court under section 17(5), paragraph (d) of section 18(4),
 section 19 and section 20(2).
@@ -874,9 +915,6 @@ rules
 22. (1) If a Justice of the Peace is satisfied by information on oath given by the
 Authority or by a person authorised under section 17(4) to assist him either that-
 Power of search
-20
-
-Banks And Trust Companies Law (2009 Revision)
 (a) there is reasonable ground for suspecting that an offence against
 this Law has been or is being committed and that evidence of the
 commission of the offence is to be found at any premises
@@ -900,6 +938,9 @@ he has reasonable grounds to believe to have recently left or to be about to ent
 those premises or that vehicle, vessel or aircraft, as the case may be, and may
 seize any books, records, vouchers, documents, cash or securities found in the
 possession of any such person or in such premises or in such vehicle, vessel or
+21
+
+Banks and Trust Companies Law (2013 Revision)
 aircraft which he has reasonable grounds for believing ought to have been
 produced under section 17(3):
 
@@ -910,22 +951,20 @@ subsection, be searched except by a female.
 he may use such force as is reasonably necessary for the purpose of exercising
 that power.
 
-(4) Whoever obstructs the Authority or any other person in the exercise of
-any powers conferred on it or him under this section is guilty of an offence and
-liable on summary conviction to a fine of ten thousand dollars and to
-imprisonment for one year.
+(4) A person who obstructs the Authority or any other person in the
+exercise of any powers conferred on it or him under this section commits an
+offence and is liable on summary conviction to a fine of ten thousand dollars and
+to imprisonment for one year.
 23. Any licensee or any director or officer of a licensee who knowingly or
-wilfully supplies false or misleading information to the Authority is guilty of an
-offence and liable on summary conviction to a fine of ten thousand dollars and to
-imprisonment for one year.
+wilfully supplies false or misleading information to the Authority commits an
+offence and is liable on summary conviction to a fine of ten thousand dollars and
+to imprisonment for one year.
 False or misleading
 information
-21
-
-Banks And Trust Companies Law (2009 Revision)
-24. Whoever contravenes any provision or requirement of this Law for which no
-offence is specifically created is guilty of an offence and liable on summary
-conviction to a fine of ten thousand dollars and to imprisonment for one year.
+24. A person who contravenes any provision or requirement of this Law for
+which no offence is specifically created commits an offence and is liable on
+summary conviction to a fine of ten thousand dollars and to imprisonment for one
+year.
 Offences
 25. (1) An appeal lies to the Court from any decision of the Authority-
 Appeals
@@ -946,6 +985,9 @@ upon notice to the Authority, apply to the Court for leave to extend the time
 within which the notice of appeal prescribed by this section may be served and
 the Court upon hearing of such application may extend the time prescribed by this
 section as it deems fit.
+22
+
+Banks and Trust Companies Law (2013 Revision)
 
 (3) The Authority shall, upon receiving the notice of appeal, transmit to
 the Clerk of the Court without delay a copy of the decision and all papers relating
@@ -968,14 +1010,11 @@ remit the matter with the opinion of the Court thereon to the Authority.
 
 (7) An appeal against a decision of the Authority shall not have the effect
 of suspending the execution of such decision.
-22
-
-Banks And Trust Companies Law (2009 Revision)
 26. The Authority shall not be liable in damages for anything done or omitted in
 the discharge or purported discharge of their respective functions under this Law,
 unless it is shown that the act or omission was in bad faith.
 Immunity
-27. The Governor may make regulations-
+27. (1) The Governor may make regulations-
 Regulations
 (a) to prescribe the information, particulars and references which
 may be prescribed under section 6(1) or 11(3);
@@ -983,20 +1022,20 @@ may be prescribed under section 6(1) or 11(3);
 (c) to prescribe fees payable under this Law; and
 (d) generally for carrying this Law into effect.
 
-
-
+(2) Regulations made under this Law may create offences punishable on
+summary conviction by a fine not exceeding ten thousand dollars.
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 16th day of June, 2009.
-
+Cabinet this 3rd day of September, 2013.
 
 
 Carmena Watler
-Clerk of Cabinet
+Acting Clerk of Cabinet
 
 23
 
-Banks And Trust Companies Law (2009 Revision)
+Banks and Trust Companies Law (2013 Revision)
+24
 
 
 
@@ -1041,4 +1080,3 @@ Banks And Trust Companies Law (2009 Revision)
 
 
 (Price $ 4.80)
-24
