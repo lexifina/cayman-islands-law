@@ -1,17 +1,34 @@
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2013.
 
 ELECTIONS LAW
 
-(2009 Revision)
+(2013 Revision)
 
 Law 36 of 1983 consolidated with Laws 2 of 1987, 15 of 1988, 20 of 1990 (part),
-10 of 1992, 12 of 1996, 19 of 1996, 14 of 1999, 17 of 1999, 18 of 2004 and 13 of
-2008, and with the Elections (Amendment) (Ballot Paper for By-Elections) Rules,
-1990 and the Elections (Amendment) Rules, 1992.
+10 of 1992, 12 of 1996, 19 of 1996, 14 of 1999, 17 of 1999, 18 of 2004, 13 of
+2008, 34 of 2012 and with the Elections (Amendment) (Ballot Paper for By-
+Elections) Rules, 1990 and the Elections (Amendment) Rules, 1992.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted-
+
+Elections Law (2013 Revision)
 Law 36 of 1983-2nd December, 1983
 Law 2 of 1987-25th February, 1987
 Law 15 of 1988-9th September, 1988
@@ -23,26 +40,22 @@ Law 14 of 1999-4th August, 1999
 Law 17 of 1999-17th September, 1999
 Law 18 of 2004-28th July, 2004
 Law 13 of 2008-30th June, 2008
-Law 21 of 2008-18th December, 2008.
+Law 21 of 2008-18th December, 2008
+Law 34 of 2012-10th December, 2012.
 Originally made-
 
 Rules, 1990-17th April, 1990
 Rules, 1992-28th April, 1992
 
-Consolidated and revised this 16th day of June, 2009.
+Consolidated and revised this 31st day of July, 2013.
 
-Note (not forming part of the Law): This revision replaces the 2004 Revision
+Note (not forming part of the Law): This revision replaces the 2009 Revision
 which should now be discarded.
-
-Elections Law (2009 Revision)
 2
 
-Elections Law (2009 Revision)
-
+Elections Law (2013 Revision)
 ELECTIONS LAW
-
-(2009 Revision)
-
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 PART I-Introductory
 1.
@@ -83,11 +96,11 @@ PART III-Registration of Political Parties
 25. Grounds for refusal
 26. Registration procedure
 27. Appeals
-3
-
-Elections Law (2009 Revision)
 PART IV-Arrangements for Elections
 28. Issue of writs for holding elections
+3
+
+Elections Law (2013 Revision)
 29. Nominations
 30. Offences in respect of nomination papers
 31. Withdrawal or death of candidate
@@ -128,11 +141,11 @@ PART V-Election Expenses
 65. Candidates expenses
 66. Unauthorised expenditure
 67. Limitation on election expenses
-4
-
-Elections Law (2009 Revision)
 68. Time for sending in and paying claims
 69. Return as to election expenses
+4
+
+Elections Law (2013 Revision)
 70. Penalty for sitting or voting where no return and declarations transmitted
 71. Disclosure by candidates
 72. Prohibition of expenses not authorised by candidate
@@ -169,10 +182,10 @@ day
 97. Definition of undue influence
 98. Definition of personation
 99. Penalties for bribery, treating, undue influence
+100. Penalty for personation
 5
 
-Elections Law (2009 Revision)
-100. Penalty for personation
+Elections Law (2013 Revision)
 101. Incapacity to vote or to be elected following a conviction for bribery,
 treating, undue influence or personation
 102. Illegal practices and penalties
@@ -185,22 +198,21 @@ PART X-Miscellaneous Provisions
 108. Computation of time
 109. Power to make rules
 
-First Schedule: Electoral districts
+Schedule 1: Electoral districts
 
-Second Schedule: Forms
+Schedule 2: Forms
 
-Third Schedule: Election Rules (2009 Revision)
+Schedule 3: Election Rules (2013 Revision)
 
-Fourth Schedule: Procedure for the issuing of electors registration cards
+Schedule 4: Procedure for the issuing of electors registration cards
 6
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 ELECTIONS LAW
-
-(2009 Revision)
+(2013 Revision)
 PART I-Introductory
 1.
-This Law may be cited as the Elections Law (2009 Revision).
+This Law may be cited as the Elections Law (2013 Revision).
 Short title
 2.
 (1) In this Law -
@@ -234,14 +246,16 @@ pursuant to this Law to the faithful performance of which duty he may be sworn;
 electromagnetic, or similar capabilities, whether digital, analogue or otherwise;
 7
 
-Elections Law (2009 Revision)
-“Form” means the form set out as such in the Second Schedule;
+Elections Law (2013 Revision)
+“Form” means the form set out as such in Schedule 2;
+Schedule 2
 “Governor” means the person for the time being holding the office of Governor
 of the Islands, and includes any person for the time being lawfully performing the
-functions of that office under section 1 of Schedule 2 to the Cayman Islands
-(Constitution) Orders 1972 to 2004, and, to the extent to which a Deputy
-appointed under section 4 of Schedule 2 to the Cayman Islands (Constitution)
-Orders 1972 to 2004 is authorised to act, that Deputy;
+functions of that office under section 31 of Schedule 2 to the Cayman Islands
+Constitution Order 2009, and, to the extent to which a Deputy appointed under
+section 34 of Schedule 2 to the Cayman Islands Constitution Order 2009 is
+authorised to act, that Deputy;
+UKSI 1379 of 2009
 “Governor in Cabinet” means the Governor acting in accordance with the advice
 of the Cabinet of the Islands;
 “mobile station” means a mobile polling station established under section 50(2)
@@ -274,7 +288,7 @@ Governor under section 8;
 deposited in the ballot box but has been found by the presiding officer to be
 8
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 spoiled or improperly printed, or which has been handed by the presiding officer
 to an elector to cast his vote, and-
 (a) has been spoiled in marking by the elector; and
@@ -303,8 +317,8 @@ circulating in the Islands; and
 or report may be reproduced and printed by a computer.
 PART II-Electoral Districts and Registration of Electors
 3.
-The Governor, in his discretion, shall appoint a senior public officer to be
-Supervisor of Elections who shall-
+The Governor, in his discretion, shall appoint a senior public officer or a
+retired senior public officer to be Supervisor of Elections who shall-
 Appointment, powers
 and duties of Supervisor
 (a) exercise general direction and supervision over the administrative
@@ -317,13 +331,13 @@ and
 Law are conferred and imposed upon him.
 4.
 (1) The Governor, in his discretion, shall appoint not more than three
-public officers to be Deputy Supervisors of Elections.
+public officers or retired public officers to be Deputy Supervisors of Elections.
 Appointment, powers
 and duties of Deputy
 Supervisors
 9
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (2) Subject to the general direction and supervision of the Supervisor and
 to such conditions, exceptions and qualifications as he may direct, each Deputy
@@ -344,15 +358,16 @@ representatives
 (e) North Side Electoral District; and
 (f)
 East End Electoral District,
-the extent of each such electoral district being set out in the First Schedule.
+the extent of each such electoral district being set out in Schedule 1.
+Schedule 1
 
 (2) An electoral district shall be represented in the Assembly by the
 following number of elected members-
 (a) West Bay Electoral District - four elected members;
-(b) George Town Electoral District - four elected members;
+(b) George Town Electoral District - six elected members;
 (c) Cayman Brac and Little Cayman Electoral District - two elected
 members;
-(d) Bodden Town Electoral District- three elected members;
+(d) Bodden Town Electoral District- four elected members;
 (e) North Side Electoral District - one elected member; and
 (f)
 East End Electoral District- one elected member.
@@ -375,7 +390,7 @@ factors as may affect the facility of communication between various places withi
 the polling division.
 10
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 7.
 (1) The Supervisor shall, from time to time, appoint for each electoral
 district a registering officer who shall be qualified as an elector in that electoral
@@ -429,7 +444,7 @@ by any election officer or other person.
 Taking of oaths
 11
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (2) Every person who is required to take an oath pursuant to Part II and IV
 may elect to make a solemn affirmation instead of taking such oath.
@@ -448,23 +463,23 @@ Application to register
 as elector
 
 (2) Where a person who has not attained the age of eighteen years is
-registered as a elector under section 25(c) of Schedule 2 to the Cayman Islands
-(Constitution) Orders 1972 to 2008 -
+registered as an elector under section 90(1)(c) of Schedule 2 to the Cayman
+Islands Constitution Order 2009 -
 (a) his entry in the register shall give the date on which he will attain
 that age; and
 (b) until the date given in the entry, he shall not by virtue of the entry
 be treated as an elector for any purposes other than those of an
 election subsequent to that date.
 
-(3) Whoever knowingly makes a statement in Form 4 which is false in any
-material particular or who knowingly submits any document in support of the
-application which is false in any material particular or which has been altered
-without lawful authority is guilty of an offence and liable on summary conviction
+(3) A person who knowingly makes a statement in Form 4 which is false
+in any material particular or who knowingly submits any document in support of
+the application which is false in any material particular or which has been altered
+without lawful authority commits an offence and is liable on summary conviction
 to a fine of five hundred dollars and to imprisonment for three months.
 
 (4) The registration date specified in section 2 shall, for the purposes of
-section 25 of Schedule 2 to the Cayman Islands Constitution Orders 1972-1993,
-be deemed to be the date of registration.
+section 90 of Schedule 2 to the Cayman Islands Constitution Order 2009, be
+deemed to be the date of registration.
 12. (1) In each quarter, a list of electors (hereinafter in this Law referred to as
 “the revised list”) shall be compiled by the registering officer for each electoral
 district of all persons entitled to vote at the election of a member or members of
@@ -478,7 +493,7 @@ described in section 18(3)) for that electoral district cannot be brought into f
 the Register of Electors in force when the new Register of Electors should have
 12
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 come into force shall continue in operation and be deemed to be the Register of
 Electors for such electoral district.
 13. (1) It shall be the duty of every registering officer to compile the revised
@@ -525,7 +540,7 @@ district and that it does not contain the name of any person who is not qualifie
 registration as an elector in Form 4 and who has not so registered that applicant
 13
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 shall forthwith give notice of refusal of the application in Form 6 by causing it to
 be delivered to the residence of the applicant.
 
@@ -541,7 +556,7 @@ fails to give notice of refusal under subsection (6); or
 (d)
 enters on the revised list the name of any person who is not
 entitled to have his name entered thereon,
-is guilty of an offence and liable on summary conviction to a fine of five hundred
+commits an offence and is liable on summary conviction to a fine of five hundred
 dollars and to imprisonment for three months.
 
 (8) Where a person whose name does not appear on the current register
@@ -580,7 +595,7 @@ the registration date, record in alphabetical order of their surnames on the rev
 Revised list
 14
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 list in Form 8, the names of all persons entitled to be registered as electors who
 are ordinarily resident on the specified day in the electoral district for which he is
 appointed, and shall cause a copy of such list, dated and signed by him, to be
@@ -626,7 +641,7 @@ occupations of the persons who have made the same. Such list shall be published
 and shall be open to the inspection of the public free of charge during the hours of
 15
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 business in each day for a period of fifteen days after the preparation of such list
 at such places as the Governor may direct in the electoral district to which such
 list applies and at the Elections Office in George Town.
@@ -675,7 +690,7 @@ sign his name to every page of each revised list when the same is finally settle
 any person is without foundation or is frivolous, he may order such person to pay
 16
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 the actual costs of the inquiry including the costs of witnesses, and such costs
 shall be recoverable by an action before any court of competent jurisdiction.
 
@@ -700,16 +715,16 @@ the last day of such quarter.
 
 (4) Copies of the Register of Electors shall be offered for sale in printed or
 electronic form at prices set by the Supervisor from time to time.
-Duty of certain public
-officers to supply
-information
-2007 Revision
 19. (1) The Registrar-General shall, between the first and tenth day of each
 month, transmit to the Supervisor a list of persons aged seventeen years or over
 whose deaths have, during the preceding month, been registered under the Births
 and Deaths Registration Law (2007 Revision). The list submitted shall contain
 the full first and surnames, the usual street address, date of birth, sex and
 occupation of each person listed.
+Duty of certain public
+officers to supply
+information
+2007 Revision
 
 (2) The Clerk of the Court shall, between the first and tenth day of each
 quarter, transmit to the Supervisor a list of all persons who, at the date of the
@@ -729,38 +744,38 @@ been so certified or adjudged.
 information under subsection (1), (2) or (3), forward to the registering officer for
 17
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 each electoral district information received by him concerning persons whom he
 believes to be registered or qualified to be registered in such electoral district.
 20. (1) Every person whose name appears on the Register of Electors and who
-follows the procedures set out in the Fourth Schedule shall be issued by the
-Supervisor with an electors registration card in Form 11.
+follows the procedures set out in Schedule 4 shall be issued by the Supervisor
+with an electors registration card in Form 11.
 Electors registration
 cards
 
 (2) The procedure for the issue of electors registration cards shall be as set
-out in the Fourth Schedule.
+out in Schedule 4.
 
 (3) The electors registration card shall be supplied within thirty days of
 the transmission to the Supervisor of the lists under section 18(3).
 
-(4) Whoever, without lawful authority, destroys, mutilates, defaces,
+(4) A person who, without lawful authority, destroys, mutilates, defaces,
 removes or makes any alteration in an electors registration card or any duplicate
-of the same is guilty of an offence and liable on summary conviction to a fine of
+of the same commits an offence and is liable on summary conviction to a fine of
 five hundred dollars and to imprisonment for three months.
 
 (5) When the electors registration card of any person has been lost,
 mutilated, defaced or destroyed such person shall, upon making application in
 Form 12 to the Supervisor, and provided that he has complied with the
-procedures set out in the Fourth Schedule, be entitled to receive a duplicate card.
-The Supervisor, when issuing such duplicate card, shall endorse such card with
-the word “Duplicate” prominently displayed thereon and shall, at the same time,
+procedures set out in Schedule 4, be entitled to receive a duplicate card. The
+Supervisor, when issuing such duplicate card, shall endorse such card with the
+word “Duplicate” prominently displayed thereon and shall, at the same time,
 transmit to the registering officer for the electoral district in respect of which the
 card applies, notification that such duplicate has been issued.
 
-(6) Whoever makes an application under subsection (5) which is false in
-any material particular is guilty of an offence and liable on summary conviction
-to a fine of five hundred dollars and to imprisonment for three months.
+(6) A person who makes an application under subsection (5) which is false
+in any material particular commits an offence and is liable on summary
+conviction to a fine of five hundred dollars and to imprisonment for three months.
 21. Any person whose name appears on the Register of Electors and who
 changes his name, occupation or street address shall -
 Change of elector’s
@@ -779,7 +794,7 @@ street address is located; and
 one polling division to another within the same electoral district,
 18
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 return his elector registration card to the Supervisor for it to be
 altered accordingly and replaced.
 PART III-Registration of Political Parties
@@ -827,7 +842,7 @@ applicant accordingly.
 (a) the name of each political party registered under this Part;
 19
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (b) if an abbreviation of the name was given in the application, that
 abbreviation;
 (c) the name and address of the person who made the application for
@@ -860,7 +875,7 @@ place of nomination of candidates, the day on which, if necessary, the poll shal
 be taken, being not less than six weeks after the day of such nomination, and the
 day on or before which such writ shall be returnable to the Governor.
 29. (1) On receipt of a writ under section 28(1) a returning officer shall
-publish a notice in Form 15 specifying the day and place fixed for the receipt of
+publish a notice in Form 17 specifying the day and place fixed for the receipt of
 nominations.
 Nominations
 
@@ -874,7 +889,7 @@ be in Form 18.
 in one electoral district only.
 20
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (5) A candidate for election shall-
 (a) be nominated on a nomination paper by at least two persons who,
@@ -909,26 +924,26 @@ that electoral district in Form 16, and thereupon this Part shall apply, except 
 for the period of not less than six weeks specified in section 28(2) there shall be
 substituted a period of more than three months.
 30. (1) A person-
-Offences in respect of
-nomination papers
 (a) who signs a nomination paper nominating a candidate for
 election in an electoral district; and
+Offences in respect of
+nomination papers
 (b) who at the date of signing the nomination paper-
 (i)
 is not a registered elector of that electoral district; or
 (ii) knows that the person nominated is not qualified to be
 elected as a member of the Assembly,
-is guilty of an offence and liable on conviction to a fine of two thousand dollars.
+commits an offence and is liable on conviction to a fine of two thousand dollars.
 
 (2) A person -
 21
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (a) who signs a nomination paper to signify his consent to being
 nominated as a candidate for election; and
 (b) who, at the time of signing the nomination form, knows that he is
 not qualified to be elected as a member of the Assembly,
-is guilty of an offence and liable on conviction to a fine of five thousand dollars.
+commits an offence and is liable on conviction to a fine of five thousand dollars.
 31. (1) A candidate may withdraw his candidature if he gives the returning
 officer a signed notice of his intention to do so at least ten clear days before the
 day fixed for taking the poll.
@@ -967,7 +982,7 @@ candidates is equal to the number of members to be returned in
 respect of that electoral district,
 22
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 the returning officer shall, without waiting for the day fixed for holding the poll-
 (c) by endorsement on the writ, in accordance with Form 19, certify
 the return of the remaining candidates; and
@@ -984,14 +999,14 @@ Deposits
 (3) The full amount of every deposit made under subsection (1) shall
 forthwith after its receipt be transmitted by the returning officer to the chief
 officer in the Portfolio of Internal and External Affairs (as defined in section 3 of
-the Public Management and Finance Law (2005 Revision)), for transmission to
+the Public Management and Finance Law (2013 Revision)), for transmission to
 the Financial Secretary.
-2005 Revision
+2013 Revision
 
 (4) If, after the deposit is made, the candidature is withdrawn in
 accordance with section 31(1), the deposit shall be returned by the chief officer in
 the Portfolio of Internal and External Affairs (as defined in section 3 of the Public
-Management and Finance Law (2005 Revision)), to the person by whom it was
+Management and Finance Law (2013 Revision)), to the person by whom it was
 made, and if the candidate dies after the deposit is made and before taking the
 poll, the deposit, if made by him, shall be returned to his legal personal
 representative, or, if not made by him, shall be returned to the person by whom it
@@ -1016,7 +1031,7 @@ publication of date and
 place, etc.
 23
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 returning officer shall adjourn the election to the day specified in the writ, and the
 poll shall be taken on such day in the manner hereinafter provided.
 
@@ -1062,7 +1077,7 @@ as a polling station; and
 the building as a polling station.
 24
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 36. (1) The Supervisor shall, subject to the approval of the Governor, appoint
 a presiding officer to attend at each polling station to receive the votes, but he
 shall not so appoint any person who has been employed by or on behalf of a
@@ -1076,10 +1091,10 @@ officer to undertake those duties.
 (3) Forthwith upon his appointment every presiding officer shall take and
 subscribe an oath in Form 21 and shall transmit such oath to the Supervisor.
 37. (1) The Supervisor shall, subject to the approval of the Governor, appoint-
-Field officers, logistics
-officers and poll clerks
 (a) such field officers and logistics officers, as may be necessary for
 the conduct of the elections; and
+Field officers, logistics
+officers and poll clerks
 (b) a poll clerk or poll clerks for every polling station in an electoral
 district.
 
@@ -1113,7 +1128,7 @@ material
 (2) The returning officer shall provide each polling station with-
 25
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (a) a statement showing the number of ballot papers so provided,
 with their serial numbers;
 (b) the necessary materials to enable electors to mark the ballot
@@ -1164,7 +1179,7 @@ alphabetically arranged in the order of their surnames and numbered accordingly
 shall be printed exactly as they are set out in the nomination paper. Each ballot
 26
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 paper shall have a serial number printed on the back and shall have attached to it
 a counterfoil with the same serial number printed on the face and there shall be a
 line of perforations between the ballot paper and the counterfoil.
@@ -1189,9 +1204,9 @@ electoral district or polling division no persons shall vote at any polling stat
 other than the polling station which has been allotted to them by notice made by
 the Supervisor.
 
-(3) Whoever contravenes this section is guilty of an offence and liable on
-summary conviction before a magistrate to a fine of one thousand dollars or to
-imprisonment for six months.
+(3) A person who contravenes this section commits an offence and is
+liable on summary conviction before a magistrate to a fine of one thousand
+dollars or to imprisonment for six months.
 44. No person shall vote for the election of more candidates than there are seats
 to be filled.
 Restriction on voting
@@ -1207,7 +1222,7 @@ Proceedings at poll
 shall call on the electors to vote.
 27
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (3) The presiding officer shall secure the admittance of every elector in the
 polling station and shall see that they are not impeded or molested at or about the
@@ -1255,7 +1270,7 @@ within polling stations
 and keep a written record of each person who presents himself as an elector and
 28
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 hear his name as given by him, but so that they cannot see how any elector votes.
 They shall not interfere in the proceedings save insofar as they may be allowed
 by this Law.
@@ -1303,7 +1318,7 @@ disability to deposit the ballot in the ballot box, the presiding officer shall,
 elector’s behalf, deposit the ballot in the ballot box.
 29
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (4) An elector who has inadvertently so dealt with the ballot paper
 delivered to him that it cannot conveniently be used shall restore it to the
@@ -1333,8 +1348,8 @@ elsewhere?”.
 (2) If any person refuses to answer to any such questions put to him in this
 section provided, the presiding officer shall refuse to give him a ballot paper.
 
-(3) Whoever knowingly makes a false answer to any such question is
-guilty of an offence and liable, on summary conviction before a magistrate, to a
+(3) A person who knowingly makes a false answer to any such question
+commits an offence and is liable, on summary conviction before a magistrate, to a
 fine of five hundred dollars or to imprisonment for six months.
 49. (1) Subject to this Law as to proof of qualifications as an elector, and as to
 the administration of oaths, if a person representing himself to be a particular
@@ -1352,7 +1367,7 @@ such elector, and the poll clerk shall enter in the poll book-
 (a) the name of such elector;
 30
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (b) a note of his having voted on a second ballot paper issued under
 the same name; and
 (c) any objections made on behalf of any, and of which, of the
@@ -1389,7 +1404,7 @@ institution, or because he is a geriatric at home;
 (ii) by reason either of blindness or any other physical
 incapacity to go in  person to the polling station or, if able
 to go, to vote unaided; or
-(iii)  to go in person to the polling station because of the
+(iii) to go in person to the polling station because of the
 general nature of his occupation, service or employment;
 and
 (b) that elector is not entitled under section 52 to vote as an absent
@@ -1400,7 +1415,7 @@ absent elector voting at a mobile station and if his application is allowed by t
 registering officer under section 53.
 31
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (2) The Supervisor, subject to the approval of the Governor, may-
 (a) establish mobile polling stations for the purposes of this section;
@@ -1451,7 +1466,7 @@ Arrangement for postal
 voting
 32
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 be sent for the purpose and if his application is allowed by the registering
 officer under section 53.
 
@@ -1500,7 +1515,7 @@ and in the poll book, if such name has been entered in the said book, and the
 words “Refused to be sworn” shall be written thereafter.
 33
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 56. (l)
 The following persons shall be permitted to remain in the polling
 station during the time the poll remains open -
@@ -1551,7 +1566,7 @@ having voted and the number of unused ballot papers, if any, in
 order to ascertain that all ballot papers are accounted for.
 34
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (2) The presiding officer, accompanied by the poll clerks, police officers,
 and candidate or agent who may be present, shall deliver the ballot boxes, the
@@ -1597,7 +1612,7 @@ remain in the place where the boxes are opened and the votes are counted during
 the time when the boxes are being opened or the votes are being counted.
 35
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (4) Nothing in subsection (2) or (3) shall be taken as prohibiting a person
 referred to in those subsections from entering or leaving at any time a place
@@ -1605,7 +1620,7 @@ where votes are being counted.
 
 (5) Persons shall not assemble or congregate within one hundred yards of
 a place where votes are being counted, and any person who so assembles or
-congregates is guilty of an offence and liable on conviction to a fine of five
+congregates commits an offence and is liable on conviction to a fine of five
 hundred dollars or to imprisonment for six months.
 
 (6) If, in the course of counting the votes, any ballot paper is found with
@@ -1644,7 +1659,7 @@ returning officer.
 counted and a list shall be kept of the number of votes given to each candidate
 36
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 and of the number of rejected ballot papers. The rejected ballot papers must be
 put into one packet and the remaining used ballot papers into another, both of
 which must be sealed by the returning officer and may be sealed or signed by
@@ -1689,11 +1704,11 @@ forming a queue with other electors also waiting; or
 in such polling station.
 37
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
-(3) Whoever contravenes this section is guilty of an offence and liable on
-summary conviction before a magistrate to a fine of five hundred dollars and to
-imprisonment for six months.
+(3) A person who contravenes this section commits an offence and is
+liable on summary conviction before a magistrate to a fine of five hundred dollars
+and to imprisonment for six months.
 60. (1) During the hours that the poll is open upon polling day, no person
 shall, upon any public road or in any public place within one hundred yards of
 any building in which a polling station is situate, seek to influence any elector to
@@ -1702,9 +1717,9 @@ vote or has voted.
 Influencing electors to
 vote for any candidate
 
-(2) Whoever contravenes subsection (l) is guilty of an offence and liable
-on summary conviction before a magistrate to a fine of five hundred dollars and
-to imprisonment for six months.
+(2) A person who contravenes subsection (l) commits an offence and is
+liable on summary conviction before a magistrate to a fine of five hundred dollars
+and to imprisonment for six months.
 61. (1) The returning officer within the time specified for the return of any
 writ shall forward to the Supervisor -
 Election return
@@ -1739,7 +1754,7 @@ candidate or candidates so elected and in the order in which it was received.
 members elected to serve in the Assembly, transmit the writ with the return
 38
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 endorsed thereon to the Governor within the time specified in such writ. The
 Governor shall within seven days of the receipt of the said writ return the same to
 the Supervisor for safe custody in accordance with section 62.
@@ -1761,10 +1776,10 @@ neglected or refused to make such return of his election shall forfeit to the pe
 aggrieved the sum of two thousand dollars and costs in addition to all damages
 sustained.
 62. (1) Subject to subsections (2) and (3), the Supervisor shall ensure that -
-Custody of election
-documents
 (a) the election documents referred to in section 61(1) are kept in
 safe custody; and
+Custody of election
+documents
 (b) the keys to the ballot boxes containing the said documents in a
 vault or strong-room are held by the Governor.
 
@@ -1787,7 +1802,7 @@ in relation to an election or for the purpose of a petition which has been filed
 questioning an election or return.
 39
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (5) Any such order for the inspection or production of election documents
 may be made subject to such conditions as to persons, time place and mode of
@@ -1820,7 +1835,7 @@ written notice of his name and address to the returning officer.
 corporate or unincorporated, is an offence under this Law, any person who at the
 time of the act or omission was a director, general manager, secretary or other
 similar officer of the association or body, or was purporting to act in any such
-capacity, shall be guilty of that offence if it is proved -
+capacity, commits that offence if it is proved -
 (a) that the act or omission took place with his consent or
 connivance; or
 (b) that he failed to exercise all due diligence to prevent the
@@ -1834,25 +1849,26 @@ Candidate’s expenses
 (a) of holding public meetings or organising any public display;
 40
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (b) of issuing advertisements, circulars or publications; or
 (c) of otherwise presenting to the electors the candidate or his views
 or the extent or nature of his backing or disparaging another
 candidate.
 
-(2) Whoever -
+(2) A person who -
 (a) incurs or aids, abets, counsels or procures any other person to
 incur, any election expenses in contravention of this Law; or
 (b) knowingly makes a false declaration as to election expenses,
-is guilty of an illegal practice.
+commits an illegal practice.
 66. (1) Where an expenditure is incurred in contravention of this Part, the
 person by whom such expenditure was incurred and the candidate in connection
 with whose candidature it was incurred shall, in addition to any other penalty to
-which either of them may be liable, be deemed to be guilty of an illegal practice.
+which either of them may be liable, be deemed to have committed an illegal
+practice.
 Unauthorised
 expenditure
 
-(2) No candidate shall be deemed to be guilty of an illegal practice by
+(2) No candidate shall be deemed to have committed an illegal practice by
 reason of any other person having incurred any expenditure in connection with
 the candidature of the candidate in contravention of this Part, unless it is proved
 that such expenditure was incurred with his knowledge or consent or that he did
@@ -1878,14 +1894,14 @@ compliance with the Law; or
 candidate with respect to services rendered or material supplied
 before such notification.
 
-(4) A candidate who knowingly acts in contravention of this section is
-guilty of an illegal practice.
+(4) A candidate who knowingly acts in contravention of this section
+commits an illegal practice.
 41
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
-(5) A political party which acts in contravention of this section is guilty of
-an offence and liable on summary conviction to a fine of twenty-five thousand
+(5) A political party which acts in contravention of this section commits
+an offence and is liable on summary conviction to a fine of twenty-five thousand
 dollars.
 68. (1) Every claim against a candidate in respect of election expenses which
 is not sent to him within twenty-one days after the date on which the result of the
@@ -1896,7 +1912,7 @@ paying claims
 date on which the result of the election is declared.
 
 (3) A candidate who pays a claim in contravention of subsection (1) or
-who makes a payment in contravention of subsection (2) is guilty of an illegal
+who makes a payment in contravention of subsection (2) commits an illegal
 practice.
 69. (1) Within thirty-five days after the date on which the election is declared,
 every candidate shall deliver to the Supervisor a true return in the form requested
@@ -1919,7 +1935,7 @@ agent from any source in connection with the election.
 publish a summary thereof accompanied by a notice of the time and place at
 which the return and the documents in support thereof can be inspected.
 
-(4) Whoever knowingly makes a false or incorrect return is guilty of an
+(4) A person who knowingly makes a false or incorrect return commits an
 illegal practice.
 70. (1) If, in the case of any candidate, the return and declaration as to election
 expenses is not delivered before the expiry of the period limited for that purpose,
@@ -1933,7 +1949,7 @@ and declarations
 transmitted
 42
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (2) Civil proceedings for the penalty under this section shall be
 commenced within one year beginning with the day on which the penalty is
@@ -1961,7 +1977,7 @@ inspection, along with the return required under section 69(1).
 (5) The Supervisor shall ensure that these provisions are complied with,
 and where he has reason to believe that any person has committed an offence
 against these provisions, the Supervisor shall report the facts on which that belief
-is based to the Attorney-General.
+is based to the Director of Public Prosecutions.
 
 (6) The Supervisor shall keep a copy of the return at his office until the
 close of the poll for the second general election that takes place after the date on
@@ -1973,8 +1989,8 @@ of Interests Law, 1996, the Register of Interests Law, 1996 shall, to the extent
 the inconsistency, prevail over that provision of this Part.
 Law 13 of 1996
 
-(8) A person who fails to comply with the provisions of this section is
-guilty of an illegal practice.
+(8) A person who fails to comply with the provisions of this section
+commits an illegal practice.
 72. (1) No expenses shall, with a view to promoting or procuring the election
 of a candidate at an election, be incurred by any person other than the candidate
 or persons authorised in writing by the candidate on account-
@@ -1984,7 +2000,7 @@ candidate
 (a) of holding public meetings or organising any public display;
 43
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (b) of issuing advertisements, circulars or publications; or
 (c) of otherwise presenting to the electors the candidate or his views
 or the extent or nature of his backing or disparaging another
@@ -2021,22 +2037,22 @@ the matter for which the expenses were incurred.
 as may be required by the Supervisor, and the authority received from the
 candidate shall be annexed to the return.
 
-(4) Whoever-
+(4) A person who-
 (a) incurs, aids, abets, counsels or procures any other person to incur
 any expenses in contravention of this section; or
 (b) knowingly makes the declaration required by subsection (2)
 falsely,
-is guilty of an offence and liable on summary conviction to a fine of five
+commits an offence and is liable on summary conviction to a fine of five
 thousand dollars.
 44
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (5) Where any act or omission of an association or body of persons,
 corporate or unincorporated, is an offence under this section, any person who at
 the time of the act or omission was a director, general manager, secretary or other
 similar officer of the association or body, or was purporting to act in any such
-capacity, shall be deemed to be guilty of that offence unless he proves-
+capacity, shall be deemed to have committed that offence unless he proves-
 (a) that the act or omission took place without his consent or
 connivance; and
 (b) that he exercised all due diligence to prevent the commission of
@@ -2044,23 +2060,23 @@ the offence as he ought to have exercised having regard to the
 nature of his functions in that capacity and to all the
 circumstances.
 73. In this Part -
-Definition of “election
-expenses” for the
-purposes of this Part
 “election expenses” means expenses incurred by a candidate in respect of the
 conduct or management of an election contested by that candidate, after
 nomination.
+Definition of “election
+expenses” for the
+purposes of this Part
 PART VI - Political Broadcasts
 74. (1) No political broadcast or political announcement shall be made by any
 person except in accordance with this Part; but where the exercise of any power
 conferred by or under this Part would be inconsistent with the exercise of a power
 conferred by or under the Information and Communications Technology
-Authority Law (2006 Revision), the provisions of the Information and
-Communications Technology Authority Law (2006 Revision), shall to the extent
+Authority Law (2011 Revision), the provisions of the Information and
+Communications Technology Authority Law (2011 Revision), shall to the extent
 of the inconsistency prevail over the provisions of this Part.
 Regulation of political
 broadcasts
-2006 Revision
+2011 Revision
 
 (2) The provisions of this Part shall, with the necessary changes being
 made, apply in respect of a by-election as they apply to an election.
@@ -2081,7 +2097,7 @@ indicated visually or aurally as may be appropriate having regard to the mode of
 the broadcast or announcement -
 45
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (a) the name of the political party or candidate (as the case may be)
 responsible for the broadcast or announcement; and
 (b) the fact that the broadcast or announcement has been paid for.
@@ -2103,7 +2119,7 @@ or Government policy or policy approved by the Assembly; and
 (b) an appeal on a matter of national importance.
 79. A person who, in contravention of this Part, makes or carries on or procures
 any other person to make or carry on, any political broadcast, political
-announcement or election advertising, is guilty of an illegal practice.
+announcement or election advertising, commits an illegal practice.
 Broadcasting offences
 80. In this Part -
 Definitions in this Part
@@ -2126,12 +2142,12 @@ advertising an event, which is paid for by or on behalf of a political party or 
 candidate;
 46
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 “political broadcast” means a broadcast, whether by television or radio, designed
 to promote or reduce the popularity of a political party or a candidate; and
 “text” includes any script, whether written or recorded.
 PART VII - Publication of Statistical Information
-81. (1) A person is guilty of an illegal practice if, in contravention of this Part,
+81. (1) A person commits an illegal practice if, in contravention of this Part,
 he publishes statistical information relative to an election.
 Regulation of statistical
 information
@@ -2146,16 +2162,16 @@ Publication of statistical
 information
 83. A person who compiles or uses any false statistical information (including
 an opinion poll) with a view to exerting an influence upon or affecting an
-election, is guilty of an illegal practice.
+election, commits an illegal practice.
 Falsification of
 statistical information
 84. Notwithstanding section 2(2)(a), in this Part -
-Definition of “publish”
-for the purposes of this
-Part
 “publish” includes to communicate by any manner whatever, orally, in writing or
 by electronic means, or to reveal in any manner whatever, and to any person
 whatever, other than the Supervisor or a Deputy Supervisor.
+Definition of “publish”
+for the purposes of this
+Part
 PART VIII-Election Petitions
 85. A petition complaining of the undue election or undue return of a member
 of the Assembly (in this Law called an election petition) may be presented to the
@@ -2177,7 +2193,7 @@ costs
 return made by the returning officer of the member to whose
 47
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 election the petition relates, unless it questions the return or
 election upon an allegation of corrupt practices and specifically
 alleges a payment of money or other reward to have been made
@@ -2232,7 +2248,7 @@ and sworn in the same manner, as nearly as circumstances admit, as in the trial 
 Powers of Judge
 48
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 a civil action in the Grand Court, and such witnesses shall be subject to the same
 penalties for perjury.
 PART IX-Election Offences
@@ -2245,9 +2261,9 @@ Intoxicating liquor not to
 be sold or given
 2000 Revision
 
-(2) Whoever contravenes this section is guilty of an offence and liable on
-summary conviction before a magistrate to a fine of five hundred dollars or to
-imprisonment for six months.
+(2) A person who contravenes this section commits an offence and is
+liable on summary conviction before a magistrate to a fine of five hundred dollars
+or to imprisonment for six months.
 92. (1) Every employer shall, on polling day allow to every elector in his
 employ a reasonable period for voting, and no employer shall make any
 deduction from the pay or other remuneration of any such elector or impose upon
@@ -2257,16 +2273,16 @@ employees time
 
 (2) Any employer who, directly or indirectly, refuses, or by intimidation,
 undue influence or in any other way, interferes with the granting to any elector in
-his employ of such period for voting, as is in this section provided, is guilty of an
-offence and on summary conviction before a magistrate liable to a fine of five
+his employ of such period for voting, as is in this section provided, commits an
+offence and on summary conviction before a magistrate is liable to a fine of five
 hundred dollars or to imprisonment for six months.
 93. Every election officer who-
-Offences by election
-officers
 (a) makes, in any record, return or other document which he is
 required to keep or make under this Law, any entry which he
 knows or has reasonable cause to believe to be false, or does not
 believe to be true;
+Offences by election
+officers
 (b) permits a person, whom he knows or has reasonable cause to
 believe not to be a person unable from physical or other disability
 to vote without assistance, to vote in the manner provided by this
@@ -2281,7 +2297,7 @@ which he knows or has reasonable cause to believe such person is
 entitled to vote;
 49
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (e) wilfully neglects or refuses to count any vote which he knows or
 has reasonable cause to believe is validly cast for any candidate
 in accordance with this Law; or
@@ -2289,7 +2305,7 @@ in accordance with this Law; or
 wilfully counts any vote as being cast for any candidate, which
 he knows or has reasonable cause to believe was not validly cast
 for such candidate,
-is guilty of an offence, and on summary conviction before a magistrate, liable to a
+commits an offence, and on summary conviction before a magistrate, is liable to a
 fine of five hundred dollars and to imprisonment for six months.
 94. (1) No person shall furnish or supply any loudspeaker, bunting, ensign,
 banner, standard or set of colours or any other flag, to any person with intent that
@@ -2326,14 +2342,14 @@ extend to the furnishing or supplying of any banner bearing only the name of any
 candidate, or only such name preceded by the words “Vote for”, or of any rosette,
 or to the use of any such banner on any vehicle, or of any such rosette.
 
-(5) Whoever contravenes this section is guilty of an offence and liable on
-summary conviction before a magistrate to a fine of five hundred dollars or to
-imprisonment for six months.
+(5) A person who contravenes this section commits an offence and is
+liable on summary conviction before a magistrate to a fine of five hundred dollars
+or to imprisonment for six months.
 50
 
-Elections Law (2009 Revision)
-95. (1) The following persons shall be deemed guilty of bribery under this
-Law-
+Elections Law (2013 Revision)
+95. (1) The following persons shall be deemed to have committed the offence
+of bribery under this Law-
 Definition of bribery
 (a) every person who, directly or indirectly, by himself or by any
 other person on his behalf, gives, lends, or agrees to give or lend,
@@ -2379,7 +2395,7 @@ receives, agrees or contracts for any money, gift, loan or valuable
 consideration, office, place or employment for himself or for any
 51
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 other person, for voting or agreeing to vote, or for refraining or
 agreeing to refrain from voting at any election; and
 (g) every person who, after any election, directly or indirectly, by
@@ -2404,7 +2420,8 @@ procuring the election of a candidate; and
 (d) payments made in respect of postage, stationery, printing,
 advertising, the distribution of advertising material and the use of
 any public address system.
-96. The following persons shall be deemed guilty of treating under this Law-
+96. The following persons shall be deemed to have committed the offence of
+treating under this Law-
 Definition of treating
 (a) every person who corruptly, by himself or by any other person,
 either before, during or after an election, directly or indirectly,
@@ -2422,34 +2439,35 @@ restraint, or inflicts or threatens to inflict, by himself or by any other perso
 temporal or spiritual injury, damage, harm or loss upon or against any person, in
 order to induce or compel such person to vote or refrain from voting or on
 account of such person having voted or refrained from voting at any election, or
-who by abduction, duress or any fraudulent device or contrivance, impedes or
 Definition of undue
 influence
 52
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+who by abduction, duress or any fraudulent device or contrivance, impedes or
 prevents the free exercise of the franchise of any elector, or thereby compels,
 induces or prevails upon any elector, either to give or refrain from giving his vote
-at any election, shall be guilty of undue influence under this Law.
+at any election, shall have committed the offence of undue influence under this
+Law.
 98. Every person who at an election applies for a ballot paper in the name of
 another person, whether that name be the name of a person living or dead, or of a
 fictitious person, or who, having voted once at any election, applies at the same
-election for a ballot paper in his own name, shall be guilty of personation under
-this Law.
+election for a ballot paper in his own name, shall have committed the offence of
+personation under this Law.
 Definition of
 personation
-99. Whoever is guilty of bribery, treating or undue influence under this Law, or
-of procuring, counselling, aiding or abetting any such offence is liable on
-summary conviction before a magistrate to a fine of two thousand dollars or to
-imprisonment for twelve months.
+99. A person who commits the offence of bribery, treating or undue influence
+under this Law, or of procuring, counselling, aiding or abetting any such offence
+is liable on summary conviction before a magistrate to a fine of two thousand
+dollars or to imprisonment for twelve months.
 Penalties for bribery,
 treating, undue influence
-100. Whoever is guilty of personation, or of aiding, abetting, counselling or
-procuring the commission of the offence of personation is liable on summary
-conviction before a magistrate to a fine of two thousand dollars or to
+100. A person who commits the offence of personation, or of aiding, abetting,
+counselling or procuring the commission of the offence of personation is liable on
+summary conviction before a magistrate to a fine of two thousand dollars or to
 imprisonment for twelve months.
 Penalty for personation
-101. Whoever has been convicted of bribery, treating, undue influence or
+101. A person who has been convicted of bribery, treating, undue influence or
 personation, or of aiding, abetting, counselling or procuring the commission of
 any of the said offences shall (in addition to any other punishment) be incapable
 during a period of five years from the date of conviction-
@@ -2467,18 +2485,18 @@ the appeal is determined and thereafter, unless the conviction is quashed, remai
 in force for a period of five years from the determination of the appeal except the
 Court hearing the appeal directs that the period of five years shall run from the
 date of conviction.
-102. (1) Subject to subsections (2) and (3), whoever -
-Illegal practices and
-penalties
+102. (1) Subject to subsections (2) and (3), a person who -
 (a) votes, or induces or procures any person to vote, at any election,
 knowing that he or such other person is prohibited by this Law,
 or by any law in force in the Islands, from voting at such
 election;
-(b) before or during an election knowingly publishes a false
-statement of the withdrawal of a candidate at such election for
+Illegal practices and
+penalties
 53
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+(b) before or during an election knowingly publishes a false
+statement of the withdrawal of a candidate at such election for
 the purpose of promoting or procuring the election of another
 candidate;
 (c) between the date of the publication by the returning officer of a
@@ -2493,14 +2511,14 @@ before or during an election for the purpose of affecting the
 return of a candidate at the election, makes or publishes any false
 statement of fact in relation to the personal character or conduct
 of the candidate,
-is guilty of an illegal practice.
+commits an illegal practice.
 
-(2) Whoever is guilty of an illegal practice under this section or any other
-provision of this Law, is liable on summary conviction to a fine of five hundred
-dollars or to imprisonment for six months.
+(2) A person who commits an illegal practice under this section or any
+other provision of this Law, is liable on summary conviction to a fine of five
+hundred dollars or to imprisonment for six months.
 
-(3) A person charged under paragraph (d) of subsection (1) shall not be
-guilty of an illegal practice if he can show that he had reasonable grounds for
+(3) A person charged under paragraph (d) of subsection (1) shall not have
+committed an illegal practice if he can show that he had reasonable grounds for
 believing, and did in fact believe, the statement he made to be true.
 
 (4) A candidate shall not be liable nor shall his election be avoided for any
@@ -2515,18 +2533,18 @@ or
 procured or materially assisted in consequence of the making or
 publishing of such false statement.
 
-(5) Whoever, between the date of the publication by the returning officer
-of a notice in accordance with section 29(1) and the day after polling at the
-election, whether in a general election or in a by-election, incites, combines or
+(5) A person who, between the date of the publication by the returning
+officer of a notice in accordance with section 29(1) and the day after polling at
+the election, whether in a general election or in a by-election, incites, combines or
 conspires with others to act in a disorderly manner with intent to prevent the
 transaction of the business of a public meeting called for the purpose of
-promoting the election of a candidate as a member to serve in the Assembly, is
-guilty of an illegal practice and liable on summary conviction before a magistrate
-to a fine of five hundred dollars and to imprisonment for six months and, in
+promoting the election of a candidate as a member to serve in the Assembly,
 54
 
-Elections Law (2009 Revision)
-addition, shall be incapable during a period of five years from the date of
+Elections Law (2013 Revision)
+commits an illegal practice and is liable on summary conviction before a
+magistrate to a fine of five hundred dollars and to imprisonment for six months
+and, in addition, shall be incapable during a period of five years from the date of
 conviction of being registered as an elector or of voting at any election, or of
 being a candidate for election to the Assembly, or if elected before his conviction,
 of retaining his seat as a member.
@@ -2544,11 +2562,11 @@ perpetual injunction by the Grand Court from any repetition of that false
 statement or of a false statement of a similar character in relation to the candidate
 and for the purpose of granting an interim injunction prima facie proof of the
 falsity of the statement shall be sufficient.
-103. (1) Whoever -
-Offences in respect of
-ballot papers
+103. (1) A person who -
 (a) forges or counterfeits, or fraudulently defaces or destroys, any
 ballot paper;
+Offences in respect of
+ballot papers
 (b) without due authority supplies a ballot paper to any person;
 (c) fraudulently puts into any ballot box any paper other than the
 ballot paper which he is authorised by law to put in;
@@ -2558,7 +2576,7 @@ interferes with any ballot box or packet of ballot papers then in
 use for the purposes of any election; or
 (f)
 not being duly registered as an elector, votes at any election,
-is guilty of an offence and liable on summary conviction before a magistrate to a
+commits an offence and is liable on summary conviction before a magistrate to a
 fine of one thousand dollars or to imprisonment for six months.
 
 (2) In any information or prosecution for an offence in relation to the
@@ -2568,11 +2586,11 @@ officer at such election.
 104. (1) Every election officer and every agent appointed under section
 40(1)(a) or (b), or section 64(1) in attendance at a polling station shall maintain
 and aid in maintaining the secrecy of the voting in such station, and no person
-shall interfere with or attempt to interfere with an elector when marking his vote,
 Secrecy of voting
 55
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+shall interfere with or attempt to interfere with an elector when marking his vote,
 or otherwise attempt to obtain in the polling station any information as to the
 candidate for whom any elector in such station is about to vote or has voted.
 
@@ -2586,9 +2604,9 @@ paper.
 his ballot paper after he has marked it so as to make known to any person the
 name of the candidate for whom or against whose name he has marked his vote.
 
-(4) Whoever contravenes this section is guilty of an offence and liable, on
-summary conviction before a magistrate, to a fine of five hundred dollars or to
-imprisonment for six months.
+(4) A person who contravenes this section commits an offence and is
+liable, on summary conviction before a magistrate, to a fine of five hundred
+dollars or to imprisonment for six months.
 PART X- Miscellaneous Provisions
 105. No elector who has voted at any election shall, in any legal proceedings to
 question the election or return, be required to state for whom he voted.
@@ -2617,7 +2635,7 @@ done on a Sunday or on any day excluded by subsection (1), that thing may be
 done on the next day, not being one of such excluded days.
 56
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 109. (1) The Governor in Cabinet, acting on the recommendation of the
 Supervisor, may make rules-
 Power to make rules
@@ -2658,11 +2676,12 @@ magistrate to such fine not exceeding five hundred dollars or to such term of
 imprisonment not exceeding six months as may be prescribed therein.
 
 (3) Until varied or revoked by rules made under this section the rules set
-out in the Third Schedule shall have effect.
+out in Schedule 3 shall have effect.
+Schedule 3
 57
 
-Elections Law (2009 Revision)
-FIRST SCHEDULE
+Elections Law (2013 Revision)
+SCHEDULE 1
 section 5(1)
 ELECTORAL DISTRICTS
 Electoral District
@@ -2714,7 +2733,7 @@ Town Road and the road to North Side, at
 grid reference 7 001 110 ft. N 1 577 310 ft.
 58
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 E to a point in the North Sound, at grid
 reference 7 021 000 ft. N 1 538 710 ft. E.
 
@@ -2750,8 +2769,8 @@ reference 7 020 160 ft. N, 1 587 810 ft. E.
 
 59
 
-Elections Law (2009 Revision)
-SECOND SCHEDULE
+Elections Law (2013 Revision)
+SCHEDULE 2
 FORMS
 FORM 1
 sections 2 and 45(4)
@@ -2877,11 +2896,11 @@ section 7(6)
 OATH OF REGISTERING OFFICER
 I,                                       , do swear that I will faithfully perform all the duties of
 registering officer of the                      electoral district in accordance with the
-Elections Law (2009 Revision) without partiality, fear, favour or affection, to the
+Elections Law (2013 Revision) without partiality, fear, favour or affection, to the
 best of my ability.
 60
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 SO HELP ME GOD.
 _____________________
 Registering Officer
@@ -2901,7 +2920,7 @@ appointed
 returning
 officer/deputy returning officer for the _____________________electoral district
 do swear that I will faithfully perform all the duties of such returning
-officer/deputy returning officer in accordance with the Elections Law (2009
+officer/deputy returning officer in accordance with the Elections Law (2013
 Revision) to the best of my ability.
 SO HELP ME GOD.
 
@@ -2917,7 +2936,7 @@ CAYMAN ISLANDS
 
 ELECTIONS LAW
 
-(2009 Revision)
+(2013 Revision)
 section 11
 APPLICATION FOR REGISTRATION AS AN ELECTOR
 
@@ -2928,10 +2947,10 @@ of ______________________________________________________________,
 (full street address)
 61
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 whose occupation is___________________________________, being of the
-male/female sex do hereby apply   to  be registered   as   an   elector   for  the
-(delete as appropriate)
+male/female sex do hereby apply to be registered as an elector for the (delete as
+appropriate)
 Electoral District of _________________________________, and do declare that
 the following particulars are, to the best of my knowledge and belief, true and
 correct in all respects.
@@ -2995,7 +3014,7 @@ Signature of Applicant
 
 62
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 For
 
@@ -3048,7 +3067,7 @@ attained that age, he will attain that age on or before the day
 fixed for holding the poll at the election; and
 63
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (iii) he is a British Overseas Territories citizen by virtue of a
 connection with the Islands; and
 (iv) he is domiciled and resident in the Islands at the date of
@@ -3093,7 +3112,7 @@ twelve months, or any greater punishment.
 
 64
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 5
 
 REGISTRATION NOTICE
@@ -3133,15 +3152,15 @@ twenty-one days beginning on the ________ day of __________,
 (i)
 any post office or sub-post office;
 (ii) the registering office for any electoral district; or
-(iii) the Elections Office,
+(iii) the Elections Office
 
-Tower Building,
+150 Smith Road Centre
 
-North Church Street,
+2nd floor
 
-George Town,
+George Town
 
-Grand Cayman.
+Grand Cayman
 (f)
 The registering officer for the electoral district is ____________.
 
@@ -3150,12 +3169,12 @@ Date                                                                            
 
 65
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 6
 CAYMAN ISLANDS
 ELECTIONS LAW
 section 13(6)
-(2009 Revision)
+(2013 Revision)
 NOTICE OF REFUSAL OF APPLICATION FOR REGISTRATION AS
 AN ELECTOR
 
@@ -3191,7 +3210,7 @@ insertion of my name and street address) (by the correction of the particulars o
 my name and street address) as shown on the attached form.
 66
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 (strike out bracketed words not applicable)
 
@@ -3255,7 +3274,7 @@ And that I object to the inclusion in that list of
 _________________________________________________________________
 67
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 on the ground that he/she is disqualified for inclusion in the list because
 _________________________________________________________________
 _________________________________________________________________
@@ -3299,7 +3318,7 @@ IF FOUND DELIVER TO NEAREST POST OFFICE
 
 68
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 12
 APPLICATION FOR A DUPLICATE ELECTORS REGISTRATION
 CARD
@@ -3307,12 +3326,12 @@ CAYMAN ISLANDS
 
 ELECTIONS LAW
 section 20(5)
-(2009 Revision)
+(2013 Revision)
 
 To the Supervisor of Elections
 Elections Office
-Tower Building
-North Church Street
+150 Smith Road Centre
+2nd Floor
 George Town
 Grand Cayman
 
@@ -3324,7 +3343,7 @@ solemnly and sincerely declare that -
 Islands Constitution contained in the Second Schedule to the
 Cayman Islands (Constitution) Orders 1972 to 1993;
 (b) I am not disqualified from voting under section 26 of the said
-Order or under the Elections Law (2009 Revision);
+Order or under the Elections Law (2013 Revision);
 (c) I was the holder of a electors registration card which was issued
 to me (on or around the ______day of __________, 20_______)
 (insert date if known)
@@ -3348,7 +3367,7 @@ card.
 (*delete as applicable)
 69
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 Dated this______________day of _______________, 20____.
 Signature of applicant:_____________________________________
 Signature of witness:______________________________________
@@ -3365,7 +3384,7 @@ CAYMAN ISLANDS
 
 ELECTIONS LAW
 section 21
-(2009 Revision)
+(2013 Revision)
 
 To the Registering Officer for the _____________________Electoral District.
 I, _____________________________________________________________,
@@ -3406,7 +3425,7 @@ I ceased to reside at ____________________________________
                                                          (insert full street address of previous residence)
 70
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 in
 the
@@ -3442,12 +3461,12 @@ APPLICATION FOR THE REGISTRATION OF A POLITICAL PARTY
 CAYMAN ISLANDS
 ELECTIONS LAW
 section 24
-(2009 Revision)
+(2013 Revision)
 
 To the Supervisor of Elections
 Elections Office
-Tower Building
-North Church Street
+150 Smith Road Centre
+2nd floor
 George Town
 Grand Cayman
 
@@ -3459,9 +3478,9 @@ ________________________________________________________________,
 (Give postal address including street address)
 71
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
-Under section 24 of the Elections Law (2009 Revision) set out the following
+Under section 24 of the Elections Law (2013 Revision) set out the following
 particulars -
 
 _________________________________________________________________
@@ -3497,12 +3516,12 @@ Date of application
 
 72
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 15
 CERTIFICATE OF REGISTRATION OF A POLITICAL PARTY
 CAYMAN ISLANDS
 ELECTIONS LAW
-(2009 Revision)
+(2013 Revision)
 section 26
 
 I, ……………………………………, Supervisor of Elections, hereby certify that
@@ -3513,7 +3532,7 @@ the …………………………………… has met the requirements stipulat
 
 (Insert name of political party)
 
-section 26 of the Elections Law (2009 Revision) and has been entered in the
+section 26 of the Elections Law (2013 Revision) and has been entered in the
 register of political parties.
 
 
@@ -3537,7 +3556,7 @@ Dated at George Town, Grand Cayman, the …….. day of ……………….. 20.
 
 73
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 16
 section 28(2)
 WRIT OF ELECTION
@@ -3549,7 +3568,7 @@ Head of the Commonwealth, Defender of the Faith.
 To                                                                                           the Returning Officer
 of                                                       electoral district.
 
-WHEREAS by section 28(1) of the Elections Law (2009 Revision) it is provided
+WHEREAS by section 28(1) of the Elections Law (2013 Revision) it is provided
 that for the purpose of every general election of members of the Legislative
 Assembly. and for the purpose of the election of members to supply vacancies
 caused by death, resignation or otherwise, the Governor shall issue writs of
@@ -3584,7 +3603,7 @@ Governor
 
 74
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 17
 section 29(1)
 NOTICE OF NOMINATION
@@ -3629,7 +3648,7 @@ Legislative Assembly-
 district; and
 75
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 (b) declare that to the best of my belief I am qualified for election as
 a member of the Legislative Assembly.
 Signature of candidate_______________________________________________
@@ -3676,7 +3695,7 @@ afternoon in the following polling stations established in the said electoral
 district, that is to say-
 76
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 Location of polling stations:
 
 
@@ -3721,7 +3740,7 @@ I,                                                                , the undersig
 officer/logistics officer for the polling station at                 in the
 77
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
 
 electoral district swear that I will act faithfully in my said capacity of
@@ -3759,38 +3778,29 @@ DIRECTION FOR THE GUIDANCE OF ELECTORS
 1.
 An elector must not vote at more than one polling station.
 2.
-An elector may vote for 1, 2, 3, or 4 candidates. If the elector votes for more
-than 4 candidates the ballot paper is void and none of the votes will be counted.
-(In the case of the West Bay and George Town Electoral Districts)
-2.
-An elector may vote for 1, 2, or 3 candidates. If the elector votes for more
-than 3 candidates the ballot paper is void and none of the votes will be counted.
-(In the case of Bodden Town Electoral District)
+An elector may vote for the number of candidates as specified below -
+In the case of the West Bay and Bodden Town Electoral Districts: An
+elector may vote for 1, 2, 3, or 4 candidates. If the elector votes for
+more than 4 candidates the ballot paper is void and none of the votes will
+be counted;
+
 78
 
-Elections Law (2009 Revision)
-2.
-An elector may vote for 1 or 2 candidates. If the elector votes for more than
-2 candidates the ballot paper is void and none of the votes will be counted.
-(In the case of the Cayman Brac and Little Cayman Electoral District)
-2.
-An elector may vote for 1 candidate only. If the elector votes for more than
-1 candidate the ballot paper is void and none of the votes will be counted.
-(In the case of the North Side and East End Electoral Districts)
-2.
-An elector may vote for up to (insert number of vacancies) candidate(s). If
-the elector votes for more than that number the ballot paper is void and none of
-the votes will be counted.
-
-
-
-
-
-
-
-
-
-(In the case of a by-election)
+Elections Law (2013 Revision)
+In the case of the Georgetown Electoral District: An elector may vote for
+1, 2, 3, 4, 5 or 6 candidates. If the elector votes for more than 6
+candidates the ballot paper is void and none of the votes will be counted;
+In  the  case  of  the  Cayman  Brac  and  Little  Cayman Electoral
+District: An elector may vote for 1 or 2 candidates. If the elector votes
+for more than 2 candidates the ballot paper is void and none of the votes
+will be counted;
+In the case of the North Side and East End Electoral Districts: An elector
+may vote for 1 candidate only. If the elector votes for more than 1
+candidate the ballot paper is void and none of the votes will be counted; or
+In the case of a by-election: An elector may vote for up to (insert
+number of vacancies) candidate(s). If the elector votes for more than
+that number the ballot paper is void and none of the votes will be
+counted.
 3.
 If an elector attempts to give a candidate more than 1 vote the candidate will
 be awarded 1 vote only.
@@ -3817,12 +3827,11 @@ If an elector inadvertently spoils a ballot paper he or she can obtain another
 one by returning the spoilt one to the presiding officer.
 9.
 A person given a ballot paper must not take it from the polling station.
-10. After voting an elector must leave the polling station.
-(The appropriate clause 2 is to be inserted)
-
 79
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+10. After voting an elector must leave the polling station.
+(The appropriate clause 2 is to be inserted)
 
 FORM 25
 section 40(4)
@@ -3837,7 +3846,6 @@ station marks his ballot paper in my presence at this election.
 SO HELP ME GOD.
 __________________
 Signature
-
 
 Sworn before me at                             this          day of                  20__.
 
@@ -3854,7 +3862,6 @@ Consecutive number given elector in poll book____________________________
 (Counterfoil)
 
 BALLOT PAPER
-
 Polling day_______________________________________________________
 No.__________   _____________________________Initial of presiding officer
 _________________________________________________________________
@@ -3864,11 +3871,10 @@ JAMES, JOHN PETER
 2.
 ROBINSON, PETER FREDERICK
 
-
-
 80
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+
 FORM 27
 section 49(1)
 
@@ -3911,11 +3917,11 @@ section 55(1)
 OATH THAT THE ELECTOR IS THE PERSON INTENDED TO BE
 REFERRED TO IN THE OFFICIAL LIST OF ELECTORS
 
-You swear that you are qualified to vote at this election of a member/members to
-serve in the Legislative Assembly and are not disqualified from voting thereat
 81
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+You swear that you are qualified to vote at this election of a member/members to
+serve in the Legislative Assembly and are not disqualified from voting thereat
 and that you verily believe that you are the person intended to be referred to by
 the entry in the official List of Electors used at the polling station, of the
 name_______________ whose occupation is given as_______________and
@@ -3929,37 +3935,45 @@ section 55(2)
 OATH OF QUALIFICATION AS AN ELECTOR
 You swear-
 l.
-That on the 31st day of January, 1988, being the date immediately preceding
-the date of the coming into force of section 4 of the Cayman Islands
-(Constitution) (Amendment) Order 1987 you were entitled to be registered as an
-elector: or
+That-
+(a) on the 5th day of November 2009, being the date immediately
+preceding the date of the coming into force of the Cayman
+Islands Constitution Order 2009, you were entitled to be
+registered as an elector; or
+b)
+you -
+
+(i)
+are a Caymanian
+
+(ii) have attained the age of eighteen years;
+
+(iii) were resident in the Cayman Islands at the date of
+
+registration; and
+
+(iv) have been resident in the Cayman Islands for a period
+
+or periods amounting to not less than two years
+
+out of the four years immediately preceding the date of
+
+registration; or
+(c) on the day of the issue of a writ ordering an election, you were
+otherwise qualified under paragraph (b) but have not attained
+the age of eighteen years but you will attain that age on or before
+the polling day at the election.
 2.
-That you possess Caymanian Status, have attained the age of eighteen years,
-are a British Overseas Territories Citizen by virtue of a connection with the
-Cayman Islands, were domiciled and resident in the Cayman Islands at the date of
-your registration as an elector and either-
-(a) were born in the Cayman Islands, or of parents or grandparents
-one of whom was born in the Cayman Islands, and were
-ordinarily resident in the Cayman Islands for a period or periods
-amounting to two years out of the three years immediately
-preceding the date of such registration; or
-(b) were ordinarily resident in the Cayman Islands for a period or
-periods amounting to seven years out of the nine years
-immediately preceding the date of such registration, and that in
-the three years immediately preceding the date of such
-registration the number of days on which you were absent from
-the Cayman Islands did not exceed three hundred.
-3.
 That you are not within any of the classes of persons who lack qualification
 or are disqualified by reason of crime or mental incapacity.
+3.
+That you are not disqualified under the Elections Law (2013 Revision).
 4.
-That you are not disqualified under the Elections Law (2009 Revision).
-5.
 That you are not the returning officer for this electoral district,
 SO HELP YOU GOD.
 82
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM 32
 section 61(1)(a)
 
@@ -3981,10 +3995,10 @@ Returning Officer
 
 83
 
-Elections Law (2009 Revision)
-THIRD SCHEDULE
+Elections Law (2013 Revision)
+SCHEDULE 3
 ELECTIONS RULES
-(2009 Revision)
+(2013 Revision)
 ARRANGEMENT OF RULES
 PART I-Introductory
 1.
@@ -4028,27 +4042,27 @@ Persons entitled to be present at the issue and receipt of postal ballot papers
 Appendix: Forms
 84
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 ELECTIONS RULES
-(2009 Revision)
+(2013 Revision)
 section 109(3)
 PART I-Introductory
 1.
-These rules may be cited as the Election Rules (2009 Revision).
+These rules may be cited as the Election Rules (2013 Revision).
 Citation
 2.
 (1) The appointment of a registration agent for registration under section
 13(8) shall be made in Form A in the Appendix, or a form to the like effect.
-Appointment of
-registration agent by
-person likely to be
-absent when preliminary
-list is prepared
 
 (2) The form of appointment shall be prepared in duplicate. Both copies
 shall be retained by the registration agent so appointed until the registering officer
 undertakes the preparation of the revised list under section 13 whereupon one
 copy shall be delivered to the registering officer.
+Appointment of
+registration agent by
+person likely to be
+absent when preliminary
+list is prepared
 PART II-Absent Electors
 3.
 (1) An application to be treated as an absent elector shall be made to the
@@ -4063,9 +4077,10 @@ disability, to complete or sign the form without assistance it may be completed 
 signed, or both, in the presence of the applicant and in the applicant’s name by
 some other person, not being a candidate for election or the agent of such a
 candidate. Where this is done the person completing or signing the form must
-also complete and sign the portion of Form B headed “Declaration of person who
-assists an applicant”, in both cases in the presence of a witness who shall then
-also sign both parts of the form and write in his full name in the spaces provided.
+also complete and sign the portion of Form B or C headed “Declaration of person
+who assists an applicant”, in both cases in the presence of a witness who shall
+then also sign both parts of the form and write in his full name in the spaces
+provided.
 
 (2) If the reason, or one of the reasons, for the application to be treated as
 an absent elector is that set out in paragraph (b) of section 52(1) (blindness or
@@ -4076,7 +4091,7 @@ from a registered health practitioner in the form set out in Form F;
 election or an application to be no longer so treated shall be disregarded if it is
 85
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 received by the registering officer after the twelfth day before the day of the poll
 at the election:
 Provided that an application to be treated as an absent elector on the ground
@@ -4087,11 +4102,7 @@ constable may be allowed after the said twelfth day.
 application to be treated as an absent elector shall notify the applicant of his
 decision.
 
-(5) When, under paragraph (c) of section 53(3), the registering officer
-gives notice to an absent elector that he has reason to believe there has been a
-material change of circumstances that person shall cease to be treated as an
-absent elector seven days after the date on which the registering officer sends
-such notice.
+(5) Repealed by section 8 of Law 17 of 2013
 
 (6) Any candidate for election (whether standing in the district where the
 applicant will vote or in any other district) or an agent of any such candidate
@@ -4101,29 +4112,29 @@ elector;
 (b) signs any such application on behalf of an applicant; or
 (c) acts as the witness to the signing of such an application, or of a
 declaration of a person who assists an applicant,
-is guilty of an offence and liable on conviction to a fine of five hundred dollars or
+commits an offence and is liable on conviction to a fine of five hundred dollars or
 to imprisonment for six months and such application is also void.
 
-(7) Whoever-
+(7) A person who-
 (a) signs the declaration by the applicant or signs the declaration by
 a person who assists an applicant in Form B or C knowing or
 believing the declaration to be false; or
 (b) completes Form B or C on behalf of the applicant or signs Form
 B or C on behalf of the applicant, without also completing the
 declaration by a person who assists an applicant,
-is guilty of an offence and liable on conviction to a fine of five hundred dollars or
+commits an offence and is liable on conviction to a fine of five hundred dollars or
 to imprisonment for six months.
 4.
 (1) Subject to subrules (2) and (3), the record or list of absent electors
 shall be in such form as appears to the registering officer to be convenient.
 List of absent electors
-86
-
-Elections Law (2009 Revision)
 
 (2) The address to which a ballot paper is to be sent shall be placed
 opposite the name and number in the register of each absent elector in the absent
 electors’ list for each electoral district.
+86
+
+Elections Law (2013 Revision)
 
 (3) As soon as the absent electors’ list for an electoral district has been
 prepared the registering officer shall publish it by making a copy thereof
@@ -4164,15 +4175,15 @@ identity
 election (whether standing in the district where the applicant will vote or any
 other district) or by an agent of any such candidate. Contravention of this
 provision renders the ballot paper to which it relates void.
-87
-
-Elections Law (2009 Revision)
 
 (3) A candidate for election (whether standing in the district where the
 elector will vote or in any other district) or agent of any such candidate who acts
-as the witness to the signing of any declaration of identity, is guilty of an offence
-and liable on conviction to a fine of five hundred dollars or to imprisonment for
+as the witness to the signing of any declaration of identity, commits an offence
+and is liable on conviction to a fine of five hundred dollars or to imprisonment for
 six months.
+87
+
+Elections Law (2013 Revision)
 9.
 (1) No person other than-
 Persons entitled to be
@@ -4214,9 +4225,6 @@ returning officer.
 (7) A candidate may himself do any act or thing which any agent of his, if
 appointed, would have been authorised to do, or may assist his agent in doing any
 such act or thing.
-88
-
-Elections Law (2009 Revision)
 
 (8) Where in this Part any act or thing is required or authorised to be done
 in the presence of the candidates or their agents, the non-attendance of any such
@@ -4224,9 +4232,12 @@ candidate or agent at the time and place appointed for the purpose shall not, if
 act or thing is otherwise duly done, invalidate the act or thing done.
 10. (1) Every person attending the proceedings on the issue or receipt of
 postal ballot papers shall make a declaration of secrecy in the Form D as set out
+Declaration of secrecy
+88
+
+Elections Law (2013 Revision)
 in the Appendix, or in a form as near thereto as circumstances admit, before the
 issue of postal ballot papers:
-Declaration of secrecy
 Provided that if any person only attends the proceedings on the receipt of
 postal ballot papers he need not make the declaration before the issue but shall
 make it before he is permitted to attend the proceedings on the receipt of postal
@@ -4238,7 +4249,7 @@ presence either of a Justice of the Peace or of the returning officer.
 
 (3) Any person before whom a declaration is authorised to be made under
 this rule may take the declaration. Any person who contravenes such declaration
-is guilty of an offence and liable on conviction by a magistrate to a fine of five
+commits an offence and is liable on conviction by a magistrate to a fine of five
 hundred dollars or to imprisonment for six months.
 11. (1) The returning officer shall give each candidate not less than two days
 notice in writing of the time and place at which he shall issue the postal ballot
@@ -4261,9 +4272,6 @@ papers
 
 (2) The number of a postal ballot paper shall be marked on the declaration
 of identity sent with that paper.
-89
-
-Elections Law (2009 Revision)
 13. Where a returning officer is satisfied that two or more entries in the absent
 electors’ list relate to the same elector, he shall not issue more than one ballot
 paper in respect of the same elector.
@@ -4274,6 +4282,9 @@ identity and envelope for their return (hereinafter referred to as a “covering
 envelope”) which he is required by rule 6 to send a postal elector, send a smaller
 envelope marked “ballot paper envelope” bearing the number of the ballot paper.
 Ballot paper envelope
+89
+
+Elections Law (2013 Revision)
 15. All envelopes addressed to postal electors shall be counted and forthwith
 delivered by the returning officer to the nearest head post office, or such other
 office as may be arranged with the Postmaster General, and the Postmaster
@@ -4312,9 +4323,6 @@ and shall seal such packets.
 (2) The sealed packets may be opened by the returning officer for the
 purpose of a subsequent issue and on completion of that issue shall be again made
 up and sealed in accordance with subrule (1).
-90
-
-Elections Law (2009 Revision)
 18. The returning officer shall, immediately upon receipt (either by hand or by
 post) of a covering envelope before the close of the poll, place it unopened in a
 postal electors’ box locked and sealed in accordance with rule 16.
@@ -4327,6 +4335,9 @@ electors’ ballot box
 
 (2) When a postal electors’ ballot box has been opened, the returning
 officer shall count and note the number of covering envelopes.
+90
+
+Elections Law (2013 Revision)
 20. (1) Before proceeding to open the covering envelopes, the returning
 officer shall, for the purpose of receiving the accepted ballots of the postal
 electors, prepare a ballot box by showing it open and empty to the agents present
@@ -4362,9 +4373,6 @@ and, if any objection is made by any agent to his decision, he shall add the wor
 authenticated agrees with the numbers on the ballot paper envelope, the returning
 officer shall place the declaration in a separate receptacle (hereinafter referred to
 as “the receptacle for valid declaration of identity”) and the ballot paper envelope
-91
-
-Elections Law (2009 Revision)
 in another separate receptacle (hereinafter referred to as “the receptacle for valid
 ballot paper envelopes”).
 
@@ -4374,6 +4382,9 @@ has been opened under subrule (3) the returning officer shall-
 authenticated agrees with the number on the ballot paper, place
 the declaration in the receptacle for valid declarations of identity
 and the ballot paper in a ballot box referred to in subrule (1); and
+91
+
+Elections Law (2013 Revision)
 (b) if the number on the said declaration does not agree with the
 number on the ballot paper, mark the declaration “Vote rejected”,
 attach thereto the ballot paper and place it in the receptacle for
@@ -4410,9 +4421,6 @@ envelopes
 
 (2) Where a ballot paper envelope does not contain a ballot paper, he shall
 mark the envelope “Empty”.
-92
-
-Elections Law (2009 Revision)
 
 (3) Where the number on a ballot paper envelope agrees with the number
 on the ballot paper contained therein, he shall place the ballot paper in the ballot
@@ -4424,6 +4432,9 @@ the number on the ballot paper contained therein, he shall mark the ballot paper
 
 (5) He shall put into a separate packet the envelopes marked “Empty” and
 the ballot papers marked “rejected” under this rule and shall seal up such packet.
+92
+
+Elections Law (2013 Revision)
 23. The ballot box referred to in rule 20(1) and the ballot papers placed therein
 under rules 20 and 22 shall respectively be treated in all respects as a ballot box
 and ballot papers for the purposes of section 58.
@@ -4447,13 +4458,13 @@ returned as undelivered too late to be re-addressed, he shall put them unopened
 into a separate packet, seal up such packet and forward it at a subsequent date in
 the manner described in subrule (1).
 25. For the purposes of by-elections the form of ballot paper shall be as
-prescribed in Form 23 in the Law but that for the words “General Election”
+prescribed in Form 26 in the Law but that for the words “General Election”
 therein shall be prescribed in the word “By-Election”.
 Ballot paper for by-
 election
 93
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 APPENDIX
 FORM A
 APPOINTMENT OF REGISTRATION AGENT TO ENSURE
@@ -4474,7 +4485,7 @@ Declaration By Applicant
 I,                                                  of                                                        , whose
 name appears on the Register of Electors, temporarily absent from these Islands
 solemnly and sincerely declare that I am not disqualified from voting under the
-Elections Law (2009 Revision) and that-
+Elections Law (2013 Revision) and that-
 I desire to appoint                                                      of                                     to be
 my registration agent for the purpose of putting my name on the revised list of
 electors.
@@ -4484,7 +4495,7 @@ Witness_______________________________________
 
 94
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 Declaration By Registration Agent
 
 I,                                                                      of
@@ -4525,7 +4536,7 @@ Date____________________________, 20______.
 
 95
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 Declaration By Person Who Assists An Applicant
 (To be completed by a person who has assisted the applicant to complete the form
 or who has signed the form on behalf of the applicant, or both, where the
@@ -4563,12 +4574,12 @@ _________________________________________________________________
 Street address to be attended by mobile station____________________________
 96
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 _________________________________________________________________
 _________________________________________________________________
 Declaration By Applicant
 
-I,.
+I,
 
 
 
@@ -4600,7 +4611,7 @@ Date_________________________________________________, 20__.
 
 97
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM D
 (rule 8)
 DECLARATION OF IDENTITY
@@ -4640,7 +4651,7 @@ You must sign the declaration of identity in the presence of the witness.
 You may vote for only                                  candidate/s.
 98
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 4.
 You vote by marking the ballot paper on the right-hand side with a cross
 opposite the name of the candidate for whom you vote, thus X.
@@ -4671,7 +4682,7 @@ solemnly and sincerely declare that I will keep secret all matters coming to my
 knowledge in the course of such proceedings, and that I will not divulge them to
 any person in any manner whatever save as required by the due process of law,
 and I realise that any breach of secrecy under this declaration makes me liable to
-the penalties prescribed in rule 10(3) of the Elections Rules (2009 Revision).
+the penalties prescribed in rule 10(3) of the Elections Rules (2013 Revision).
 
 Signed__________________________________
 Witness _________________________________
@@ -4682,7 +4693,7 @@ Date ____________________20_____.
 
 99
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 FORM F
 (rule 3(2))
 CERTIFICATE OF REGISTERED HEALTH PRACTITIONER
@@ -4691,7 +4702,7 @@ I,                                  , being a health practitioner registered und
 Practice Law (2005 Revision) to practise in the health profession of medicine,
 hereby certify, that in my professional opinion,                           being an
 applicant to be treated as an absent elector for the purposes of the Elections Law
-(2009 Revision), is -
+(2013 Revision), is -
 unable/likely to be unable*
 by reason of -
 blindness/other physical incapacity (specify)*
@@ -4707,9 +4718,9 @@ Date ____________________20_____.
 *Delete as appropriate.
 100
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 
-FOURTH SCHEDULE
+SCHEDULE 4
 section 20(2)
 Procedure for the Issuing of Electors Registration Cards
 1.
@@ -4749,7 +4760,7 @@ so notify the Supervisor of Elections, and the Supervisor of Elections shall
 thereupon inform the elector of a date and time at which he may attend at the
 101
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 Elections Office in order that the procedures for the issue of such electors
 registration card may be carried out.
 7.
@@ -4764,19 +4775,20 @@ alteration.
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 16th day of June, 2009.
+Cabinet this 3rd day of September, 2013.
 
 
 
 Carmena Watler
-Clerk of Cabinet
+Acting Clerk of Cabinet
 
 102
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
 103
 
-Elections Law (2009 Revision)
+Elections Law (2013 Revision)
+104
 
 
 
@@ -4821,4 +4833,3 @@ Elections Law (2009 Revision)
 
 
 (Price $20.80)
-104
