@@ -1,17 +1,34 @@
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2013.
 
 ANIMALS LAW
-(2011 Revision)
+(2013 Revision)
 Law 8 of 1976 consolidated with Laws 3 of 1977, 1 of 1990, 2 of 1997, 4 of 1997
-(part), 20 of 1997, 3 of 2002, and 29 of 2010, and with the Animals (Sanctuaries)
-Regulations, 1980, the Animals (Sanctuaries) Regulations, 1982, the Animals
-(Sanctuaries) (Amendment) Regulations, 1988, the Animals (Protection)
+(part), 20 of 1997, 3 of 2002, 29 of 2010, 25 of 2012 and with the Animals
+(Sanctuaries) Regulations, 1980, the Animals (Sanctuaries) Regulations, 1982, the
+Animals (Sanctuaries) (Amendment) Regulations, 1988, the Animals (Protection)
 Regulations, 1989 (part) and the Animals (Sanctuaries) (Amendment)
 Regulations, 1993, and as amended by the Cayman Islands (Territorial Sea) Order
 1989 (U.K.S.I. 1989 No. 2397) and the Cayman Islands (Constitution)
 (Amendment) Order 2003 (U.K.S.I. 2003 No. 1515).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
+
+Animals Law (2013 Revision)
 
 Originally enacted-
 Law 8 of 1976-25th June, 1976
@@ -21,7 +38,8 @@ Law 2 of 1997-14th March, 1997
 Law 4 of 1997-24th March, 1997
 Law 20 of 1997-12th November, 1997
 Law 3 of 2002-18th March, 2002
-Law 29 of 2010-12th July, 2010.
+Law 29 of 2010-12th July, 2010
+Law 25 of 2012-15th November, 2012.
 
 Originally made-
 Regulations, 1980-12th December, 1979
@@ -32,17 +50,15 @@ Regulations, 1982-8th December, 1982
 U.K. Order, 1989-19th December, 1989
 U.K. Order, 2003-12th June, 2003.
 
-Consolidated and revised this 31st day of July, 2011.
+Consolidated and revised this 31st day of July, 2013.
 
-Note (not forming part of the Law): This revision replaces the 2003 Revision
+Note (not forming part of the Law): This revision replaces the 2011 Revision
 which should now be discarded.
-
-Animals Law (2011 Revision)
 2
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 ANIMALS LAW
-(2011 Revision)
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -86,7 +102,7 @@ PART V - Licensing of Dogs
 26. Dog found without a collar
 3
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 27. Identity of person keeping dog
 28. Regulations
 PART VI - Licensed Operations
@@ -130,7 +146,7 @@ PART VII - Nuisances by, and Control of, Animals
 65. Riding animals in public places
 4
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 PART VIII - Animal Welfare Advisory Committee
 66. Animal Advisory Welfare Committee
 67. Role of Committee
@@ -165,16 +181,16 @@ PART X - General
 
 5
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 6
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 ANIMALS LAW
 
-(2011 Revision)
+(2013 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Animals Law (2011 Revision).
+This Law may be cited as the Animals Law (2013 Revision).
 Short title
 2.
 In this Law-
@@ -208,7 +224,7 @@ under the authority of such owner;
 process of being tamed for serving some purpose for the use of mankind;
 7
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 “game bird” means any bird specified as such under section 81;
 “Governor” other than in the definition of “Crown land”, means Governor in
 Cabinet;
@@ -253,7 +269,7 @@ regulations;
 “sell” includes to offer or expose for sale;
 8
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 “specified town” means any town specified by the Governor to be such for the
 purpose of section 37;
 “stray” means an animal found in any public place, or on any premises other than
@@ -314,7 +330,7 @@ Import of dung, etc.,
 prohibited
 9
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 9.
 Application for licence to import an animal, carcass or biological product of
 any animal may be made in writing to the C.A.V.O. giving particulars of the
@@ -368,7 +384,7 @@ area. Such order shall be valid for three days after the date of publication and
 Standstill orders
 10
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 thereafter be renewed by the Governor for such further period as to the Governor
 may appear desirable.
 
@@ -421,7 +437,7 @@ supervision of slaughterhouses and slaughtermen; and
 Agriculture.
 11
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 22. The importation of semen into the Islands otherwise than under licence from
 the C.A.V.O. is prohibited.
 Importation of semen
@@ -470,7 +486,7 @@ address of the applicant and, if the dog is not kept at that address, the addres
 which it is kept.
 12
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 (4) A dog licence shall be in a form determined by the C.A.V.O. but shall
 be numbered and accompanied by an identification tag which shall bear the same
 number as that on the licence and which shall be suitable for attachment to a
@@ -487,10 +503,10 @@ bearing licence number attached thereto.
 Dog found without a
 collar
 27. A person-
-Identity of person
-keeping dog
 (a) in whose custody, charge or possession, or in whose house a dog
 is found or is seen; or
+Identity of person
+keeping dog
 (b) in whose name a dog licence is issued,
 is deemed to be the person who keeps such dog unless the contrary is proved.
 28. The Governor may make regulations prescribing the forms of licence
@@ -500,10 +516,10 @@ identifications tags.
 Regulations
 Part VI – Licensed Operations
 29. (1) A person shall not-
-Licences for
-professional operations
 (a) keep pet animals belonging to another person for which a charge
 is made;
+Licences for
+professional operations
 (b) breed pet animals;
 (c) sell a pet animal or act as broker in relation to the sale or transfer
 of animals;
@@ -516,7 +532,7 @@ unless he holds an operating licence.
 shall apply to the C.A.V.O. for an operating licence.
 13
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 (3)  The C.A.V.O. may, subject to this section, issue an operating licence
 under this section to a person who applies to him under subsection (2) (“an
@@ -564,7 +580,7 @@ Responsibility for
 trespass by animals
 14
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 any injury or damage caused or done by the animal when so trespassing or
 straying.
 34. (1) No person in occupation of land abutting on a public road shall be
@@ -621,7 +637,7 @@ of control injures any person, the owner and, if different, the person for the t
 being in control of the dog, commits an aggravated offence.
 15
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 (3) In proceedings for an offence under subsection (1) or (2) against a
 person who is the owner of a dog but who was not, at the material time, in charge
@@ -635,9 +651,9 @@ permitted to be and while it is there it injures any person or there are grounds
 reasonable apprehension that it will do so, he commits an offence, or, if the dog
 injures any person, an aggravated offence under this section.
 
-(5) A person guilty of an offence under subsection (1), (2) or (4) other than
-an aggravated offence is liable on summary conviction to imprisonment for six
-months and to a fine of four thousand dollars; and a person guilty of an
+(5) A person who commits an offence under subsection (1), (2) or (4) other
+than an aggravated offence is liable on summary conviction to imprisonment for
+six months and to a fine of four thousand dollars; and a person who commits an
 aggravated offence under any of those subsections is liable -
 (a) on summary conviction, to a fine of four thousand dollars or to
 imprisonment for six months; or
@@ -673,7 +689,7 @@ the destruction of the dog.
 prevented from carrying out an order of the court made under subsection (1) (b)
 16
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 (i) shall pay a fine of forty dollars in respect of each day the carrying out of the
 order remains in abeyance through his default
 42. In this Law-
@@ -721,7 +737,7 @@ dog for sale or exchange;
 such a dog as a gift;
 17
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 (d) allow such a dog of which he is the owner or of which he is for
 the time being in charge in a public place without being muzzled
 and kept on a lead; or
@@ -768,7 +784,7 @@ custody of a dog for such period as is specified in the order.
 virtue of an order made under subsection (8) may, at any time after the end of the
 18
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 period of one year beginning with the date of the order, apply to the court for a
 direction terminating the disqualification.
 
@@ -814,7 +830,7 @@ Finders of stray dogs
 (b) hand the dog over to the police.
 19
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 (2) If the finder retains the dog in his possession he shall hand the dog
 over to any person who can show himself to be the owner thereof and makes
@@ -872,7 +888,7 @@ reasonable dispatch, convey the same to the nearest pound and the poundkeeper
 Impounding
 20
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 shall, at any time between 6 a.m. and 6 p.m., receive the said animal into the
 pound.
 58. The distrainer shall be entitled to receive a seizure fee in accordance with
@@ -926,7 +942,7 @@ implementation of this Law.
 Regulations
 21
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 65. (1) The Governor may, by Order, prohibit the riding or driving of any
 animal in any public place either absolutely or at such times or subject to such
 conditions as are specified in the Order.
@@ -972,13 +988,13 @@ determine.
 Disqualification of
 members
 (a) resigns his office;
-(b) is guilty of serious misconduct in relation to his duties;
+(b) commits serious misconduct in relation to his duties;
 (c) is absent, without leave of the chairman of the Committee, from
 three consecutive meetings of the Committee; or
 (d) fails to comply with his obligations under this Law.
 22
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 (2) The Minister, at his discretion, may terminate the appointment of any
 member and select a new member in accordance with the requirements set out in
@@ -998,11 +1014,11 @@ chairman shall, in addition, have a casting vote.
 the members.
 PART IX - Protection of Animals and Wild Life
 70. (1) A person who-
-Cruelty to animals an
-offence
 (a) beats, ill-treats, over-rides, over-drives, overloads, tortures,
 infuriates or terrifies an animal or causes or procures, or, being
 the owner, permits any animal to be so used;
+Cruelty to animals an
+offence
 (b) by wantonly or unreasonably doing or omitting to do any act, or
 causing or procuring the commission or omission of any act,
 causes any unnecessary suffering or, being the owner, permits
@@ -1027,7 +1043,7 @@ commits an offence of cruelty and is liable on summary conviction to fine of fou
 thousand dollars and to imprisonment for one year.
 23
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 (2) A person who, being the owner or having charge or control of any
 animal, without reasonable cause or excuse, abandons it, whether permanently or
@@ -1074,7 +1090,7 @@ where such is found to be necessary in the interests of public health, public sa
 or agriculture, or the preservation of other animals, domestic or wild, or for the
 24
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 purpose of manuring the land, and that he took all necessary precautions to
 prevent injury to any other animal or to any person.
 
@@ -1129,7 +1145,7 @@ Destruction of an injured
 animal
 25
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 committed, whether or not any person alleged to have committed the offence is
 held in custody, and the court may make such order as to the care or disposal of
 the animal as may be deemed to be appropriate, including an order for the
@@ -1156,11 +1172,11 @@ under sections 70 to 75
 penalties prescribed therein, be ordered to pay the expenses incurred in the care,
 maintenance, destruction and removal of the animal or the carcass thereof.
 
-(3) If the owner of any animal is guilty of cruelty to the animal within the
-meaning of this Law, the court, upon his conviction, may, if it thinks fit, in
-addition to any other punishment, deprive the convicted person of the ownership
-of the animal and disqualify that person from having custody of any animal for
-such period as is specified in the order.
+(3) If the owner of any animal commits the offence of cruelty to the animal
+within the meaning of this Law, the court, upon his conviction, may, if it thinks
+fit, in addition to any other punishment, deprive the convicted person of the
+ownership of the animal and disqualify that person from having custody of any
+animal for such period as is specified in the order.
 
 (4) No order shall be made under subsection (3), unless it is shown by
 evidence as to a previous conviction, or as to the character of the owner, or
@@ -1175,7 +1191,7 @@ direction terminating the disqualification.
 (6) On an application under subsection (5), the court may-
 26
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 (a) having regard to the applicant’s character, his conduct since the
 disqualification was imposed and any other circumstances of the
 case, grant or refuse the application; and
@@ -1221,7 +1237,7 @@ northern and eastern sides of the pond. The southern limit is defined by the pub
 road which runs from Bodden Town east to the Breakers.
 27
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 
 Colliers Bay Pond
 
@@ -1233,13 +1249,6 @@ lies within the grid squares 490000ME, 2137000MN and also 490000ME and
 inland from the high water mark of the pond which will follow the southern,
 western and northern sides of the pond. The eastern limit is defined by the public
 road running from Gun Bay Village north to the Tortuga Club.
-
-Dennis Point Pond
-
-The pond is located in the Cayman Brac West Registration Section, Block 95C
-Parcel No. 36 situated north of the public road and east of Dennis Point. The said
-area is bordered red on Boundary Plan No. 47 which is deposited at the offices of
-the Chief Surveyor, Grand Cayman and the District Commissioner, Cayman Brac.
 
 Booby Pond and Rookery
 
@@ -1261,15 +1270,15 @@ Banks Road where it intersects the eastern boundary of Block 83A parcel 10.
 Thence north-westerly along the eastern boundary of Block 83A parcel 10, and
 again north-westerly along the southern boundary of Block 83A parcel 13, to
 intersect at the southern boundary of the pond, Block 80A parcel 45.
-28
-
-Animals Law (2011 Revision)
 Thence along the northern boundary of the Southern Cross Club, Block 83A
 parcel 10 to reach the north-eastern corner of Block 83A parcel 9.
 Thence south-easterly to Guy Banks Road, thence south-westerly along the
 northern boundary of Guy Banks Road and through Block 83A parcels 9, 8, 141,
 140, 6, 5, 4, 3, 2, 41 and 40 and Block 80A parcels 75, 74, 73, 72, 71 and 69,
 respectively to intersect the eastern boundary of Block 80A parcel 122.
+28
+
+Animals Law (2013 Revision)
 Thence north-westerly along the eastern boundary of Block 80A parcel 122 to
 intersect with the southern boundary of the pond, Block 80A parcel 45.
 Thence south-westerly along the southern boundary of the pond, Block 80A
@@ -1302,9 +1311,6 @@ animal or intending to take any nest or egg;
 (d) is accompanied by any dog;
 (e) carries any gun, catapult or other weapon capable of being used to
 hunt animals;
-29
-
-Animals Law (2011 Revision)
 (f)
 deposits any litter; or
 (g) disturbs any natural feature or any vegetable or animal life,
@@ -1313,6 +1319,9 @@ commits an offence.
 (2) Any person found in a sanctuary in possession of any animal, nest or
 egg shall be deemed to have hunted such animal or taken such nest or egg unless
 the contrary is proved.
+29
+
+Animals Law (2013 Revision)
 84. The Governor shall appoint animal welfare officers for carrying out the
 provisions of this Law and such animal welfare officers shall hold office at the
 pleasure of the Governor.
@@ -1351,9 +1360,6 @@ officer is about to exercise, is exercising or has exercised a power under this 
 
 (5) A certificate appearing to have been provided under subsection (3) is,
 without proof of the signature of the person who signed it or that person’s
-30
-
-Animals Law (2011 Revision)
 authority to sign it, evidence of the appointment to which the certificate appears
 to relate.
 
@@ -1364,6 +1370,9 @@ reasonably suspects to have committed an arrestable offence.
 (7) An animal welfare officer may, in any public place, on any Crown
 lands, search any person whom he has reasonable cause to suspect of having
 contravened this Law or any regulation, and may stop and search any vehicle,
+30
+
+Animals Law (2013 Revision)
 boat or other conveyance in or upon which he has cause to suspect that there is
 any animal in respect of which any offence against this Law or any regulation has
 been committed or in or upon which he has reasonable cause to suspect that there
@@ -1399,9 +1408,6 @@ in captivity;
 (f)
 limit the number of game animals which may be taken by any one
 person in any one day;
-31
-
-Animals Law (2011 Revision)
 (g) require persons to render returns containing such information as
 may be prescribed;
 (h) prescribe the form and make provision for the issue of licences
@@ -1414,6 +1420,9 @@ Islands as a whole or any part thereof; and
 (j)
 control the quality of animal feeding stuffs imported into the
 Islands or offered for sale to the public.
+31
+
+Animals Law (2013 Revision)
 87. Any offence against this Law committed at sea within twelve miles of the
 shore of any of the Islands shall be deemed to have been committed in any place
 adjoining such sea and may be tried and punished accordingly.
@@ -1452,9 +1461,6 @@ General offence
 
 (2) Where no punishment is specifically prescribed, a person who
 contravenes this Law or any regulations commits an offence and is liable on
-32
-
-Animals Law (2011 Revision)
 summary conviction to a fine of five hundred dollars and to imprisonment for
 three months.
 93. In carrying out his duties under this Law the C.A.V.O is subject to the
@@ -1464,22 +1470,25 @@ directions
 
 
 
+32
+
+Animals Law (2013 Revision)
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 18th day of October, 2011.
+Cabinet this 3rd day of September, 2013.
 
 
 
-Kim Bullings
-Clerk of Cabinet
+Carmena Watler
+Acting Clerk of Cabinet
 33
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 34
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 35
 
-Animals Law (2011 Revision)
+Animals Law (2013 Revision)
 36
 
 
