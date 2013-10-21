@@ -1,4 +1,17 @@
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
 
 
 
@@ -6,23 +19,24 @@ Tax Information Authority Law (2009 Revision)
 
 
 TAX INFORMATION AUTHORITY LAW
-(2009 Revision)
-
+(2013 Revision)
 
 Law 1 of 2005 consolidated with Law 20 of 2008 and with the Tax Information
 Authority (Scheduled Countries) Order, 2009, the Tax Information Authority
-(Scheduled Countries) (No.2) Order, 2009 and the Tax Information Authority
-(Scheduled Countries) (No. 3) Order, 2009.
-
+(Scheduled Countries) (No.2) Order, 2009, the Tax Information Authority
+(Scheduled Countries) (No. 3) Order, 2009 and 11 of 2012.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
+
+Tax Information Authority Law (2013 Revision)
 
 
 Originally enacted -
 
 Law 1 of 2005-11th February, 2005
-Law 20 of 2008-18th December, 2008.
+Law 20 of 2008-18th December, 2008
+Law 11 of 2012-29th August, 2012.
 
 
 
@@ -38,17 +52,16 @@ Order (No. 3) 2009-27th March, 2009.
 
 
 
-Consolidated and revised this 16th day of June, 2009.
+Consolidated and revised this 31st day of July, 2013.
 
 
-Tax Information Authority Law (2009 Revision)
-
-
+Note (not forming part of the Law): This revision replaces the 2009 Revision
+which should now be discarded.
 2
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
 TAX INFORMATION AUTHORITY LAW
-(2009 Revision)
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -82,31 +95,36 @@ Jurisdiction
 PART V - General
 16. Authentication of official documents
 17. Notification
-18. Protection of persons disclosing confidential information.
+18. Protection of persons disclosing confidential information
 19. Restriction on application of Confidential Relationships (Preservation) Law
-(2009 Revision).
-20. Confidentially with regard to a request.
-21. Restriction on use of information.
-22. Interviews and examinations with consent.
-23. Service of notices and documents.
-24. Enforcement.
+(2009 Revision)
+20. Confidentially with regard to a request
+21. Restriction on use of information
+22. Interviews and examinations with consent
+23. Service of notices and documents
+24. Enforcement
 3
 
-Tax Information Authority Law (2009 Revision)
-25. Regulations.
-26. Immunity.
-Schedule: Agreement between the Government of the United States of America
-and the Government of the United Kingdom of Great Britain and Northern
-Ireland, including the Government of the Cayman Islands, for the exchange of
-information relating to taxes
+Tax Information Authority Law (2013 Revision)
+25. Regulations
+26. Immunity
+
+Schedule 1: Agreement between the Government of the United States of
+America and the Government of the United Kingdom of Great Britain and
+Northern Ireland, including the Government of the Cayman Islands, for the
+exchange of information relating to taxes
+
+Schedule 2: Scheduled countries specifying the Competent Authority, the
+relevant tax matter, the operative dates and the scope of assistance available
+to each such country
 4
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
 TAX INFORMATION AUTHORITY LAW
-(2009 Revision)
+(2013 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Tax Information Authority Law (2009
+This Law may be cited as the Tax Information Authority Law (2013
 Revision).
 Short title
 2.
@@ -120,7 +138,7 @@ electromagnetic, or similar capabilities, whether digital, analogue or otherwise
 means;
 “Governor” means the Governor in Cabinet;
 “information” means any fact, statement, document or record in whatever form;
-and includes -
+.and includes -
 (a) any fact, statement, document or record held by banks, other
 financial institutions, or any persons, including nominees and
 trustees, acting in an agency or fiduciary capacity; and
@@ -133,29 +151,6 @@ shares, units and other interests; and
 
 (ii) in the case of trusts, information on settlors, trustees and
 beneficiaries;
-“items subject to legal privilege” means -
-(a) communications between an attorney-at-law and his client or any
-person representing his client made in connection with the giving
-of legal advice to the client;
-(b) communications between an attorney-at-law and his client or any
-person representing his client or between such attorney-at-law or
-his client or any such representative and any other person made
-in connection with or in contemplation of legal proceedings and
-for the purposes of such proceedings; and
-(c) items enclosed with or referred to in such communications and
-made -
-5
-
-Tax Information Authority Law (2009 Revision)
-
-(i) in connection with the giving of legal advice; or
-
-(ii) in connection with or in contemplation of legal proceedings
-and for the purposes of such proceedings,
-when they are in the possession of a person who is entitled to
-possession of them;
-but items held with the intention of furthering a criminal purpose are not subject
-to legal privilege;
 “Judge” means the Chief Justice acting alone and in an administrative capacity, or
 any other judge of the Grand Court so acting and designated under subsection (3);
 “Party” means a party to a scheduled Agreement;
@@ -165,6 +160,9 @@ scheduled Agreement or a request made by a scheduled competent authority
 under Part IV;
 “requesting Party” means a Party making a request and includes a scheduled
 country, as the context may require;
+5
+
+Tax Information Authority Law (2013 Revision)
 “scheduled Agreement” means an agreement for the provision of information in
 taxation matters, being an agreement which has legal effect in the Islands and
 which is more particularly set out in a relevant Schedule to this Law;
@@ -176,9 +174,10 @@ section 3(6)(a)(i); and
 assessment of a tax referred to in a scheduled Agreement or specified in a
 Schedule to this Law under section 3(6)(a)(iii) or matters incidental thereto.
 
-(2) In the Agreement set out in the Schedule, any reference to the Cayman
+(2) In the Agreement set out in Schedule 1, any reference to the Cayman
 Tax Co-operation Authority shall be construed as a reference to the Tax
 Information Authority designated under section 4.
+Schedule 1
 
 (3) The Chief Justice may, in writing, designate any judge of the Grand
 Court to act on his behalf under this Law.
@@ -189,48 +188,28 @@ Implementation
 provision of information in taxation matters; and
 (b) for the purpose of the provision of information in taxation matters
 on request to a scheduled Country under Part IV,
-6
-
-Tax Information Authority Law (2009 Revision)
 including for the purposes of any proceedings taken by Parties or scheduled
 Countries, as the case may be, or by any persons acting on their behalf, connected
 with, arising from, related to, or resulting from taxation matters.
 
-(2) Nothing in this Law shall require the provision of information
-under a scheduled Agreement, or under Part IV, in relation to any taxation matter
-that arose prior to the date of entry into force stipulated in the respective
-Agreement or the operative date specified in relation to a scheduled Country or, in
-any event, prior to the 1st day of September, 2005; except that, in the case of the
-scheduled Agreement set out in the First Schedule, nothing in this Law shall
-require the provision of information under that Agreement in relation to taxation
-matters that arose prior to the respective dates stipulated, in Article 12(1) of that
-Agreement, as the dates upon which the provisions of that Agreement shall have
-effect.
+(2) Nothing in this Law shall require the provision of information under a
+scheduled Agreement, or under Part IV, in relation to a taxation matter that
+arose prior to the date of commencement of this Law, except where the terms of
+a scheduled Agreement otherwise so provide.
 
 (3) A scheduled Agreement shall, for such period as is specified in the
 Agreement, have legal effect in the Islands.
 
-(4) Nothing in this Law or any scheduled Agreement shall be taken to
-require the provision of information to a requesting Party otherwise than -
-(a) with respect to a tax of the jurisdiction of the requesting Party that
-is covered in the relevant scheduled Agreement or a tax of a
-scheduled Country that is specified in a Schedule to this Law
-under section 3(6)(a)(iii) in relation to that Country; or
-(b) with respect to -
-
-(i) a person who is subject or potentially subject to such tax;
-and
-
-(ii) an interest, if any, which is relevant to the determination or
-calculation in relation to such person of such tax, and which
-such person may have in an entity not subject or potentially
-subject to such tax.
+(4) Repealed by section 3 of Law 11 of 2012.
 
 (5) The Governor may by order subject to affirmative resolution -
 (a) add a Schedule to this Law for the purpose of setting out and
 giving effect to an agreement for the provision of information in
 taxation matters; or
 (b) amend, revoke or replace any such Schedule.
+6
+
+Tax Information Authority Law (2013 Revision)
 
 (6) The Governor may by order -
 (a) add a Schedule to this Law for the purpose of specifying -
@@ -239,9 +218,6 @@ taxation matters; or
 information under Part IV;
 
 (ii) the competent authority of each such country;
-7
-
-Tax Information Authority Law (2009 Revision)
 
 (iii) the taxation matters to which the requests of each such
 country may relate;
@@ -288,6 +264,9 @@ Part IV;
 agreement for the provision of information in tax matters, any
 matter touching upon or relating thereto, and any other related
 matter at the request of the Governor;
+7
+
+Tax Information Authority Law (2013 Revision)
 (d) making determinations under the terms of any scheduled
 Agreement or Part IV as to any costs and the apportionment of
 such costs relating to or arising from any request;
@@ -295,17 +274,14 @@ such costs relating to or arising from any request;
 scheduled Agreements on matters relating to the operation thereof
 or issuing operating procedures to scheduled competent
 authorities; and
-8
-
-Tax Information Authority Law (2009 Revision)
 (f)
 performing such other functions as may be prescribed under this
 or any other law.
 6.
 (1) Without prejudice to section 5, the Authority may, in its discretion or
-shall where in its opinion there are issues of public policy, notify the Attorney-
+shall where in its opinion there are issues of public policy, notify the Attorney
 General of any request received by the Authority, with particulars thereof; and the
-Attorney-General shall be entitled, in a manner analogous to amicus curiae, to
+Attorney General shall be entitled, in a manner analogous to amicus curiae, to
 appear or to take part in any proceedings in the Islands, whether judicial or
 administrative, arising directly or indirectly from a request received by the
 Authority.
@@ -314,7 +290,7 @@ policy determination
 
 (2) The Authority shall deny a request, in accordance with the relevant
 provisions of a scheduled Agreement or, in the case of a request from a scheduled
-Country, in accordance with Part IV, where the Attorney-General has issued a
+Country, in accordance with Part IV, where the Attorney General has issued a
 certificate to the effect that the execution of the request is contrary to the public
 policy of the Islands.
 PART III - Execution of Requests
@@ -339,6 +315,9 @@ taken into account by the Judge pursuant to an application under section 8(4)(a)
 (4) Notwithstanding any other law, if the execution of any request requires
 the service of any document or order or the seizure of any article in pursuance of
 any order or directions by a Judge or the Grand Court, any constable of the rank
+8
+
+Tax Information Authority Law (2013 Revision)
 of Inspector or above, if so required by the Judge or the Grand Court, shall assist
 in such service or seizure.
 8.
@@ -349,9 +328,6 @@ shall be provided to the competent authority of the requesting Party.
 Powers of Judge to
 compel witness or for
 production of evidence
-9
-
-Tax Information Authority Law (2009 Revision)
 
 (2) The Judge may, in pursuance of an application under subsection (1),
 issue a subpoena, take evidence under oath and exercise any other power which
@@ -391,9 +367,12 @@ subject to legal privilege; and
 (b) shall have effect notwithstanding any obligation as to
 confidentiality or other restriction upon the disclosure of
 information whether imposed by the Confidential Relationships
+2009 Revision
+9
+
+Tax Information Authority Law (2013 Revision)
 (Preservation) Law (2009 Revision), any other law or the
 common law.
-2009 Revision
 
 (7) If, on an application under subsection (4)(a), the Judge is satisfied that
 the conditions in subsection (9) are fulfilled, he may make an order that the
@@ -401,9 +380,6 @@ person who appears to him to be in possession or control of the information to
 which the application relates shall-
 (a) produce it to a constable to take away; or
 (b) give a constable access to it,
-10
-
-Tax Information Authority Law (2009 Revision)
 within such period as the order may specify.
 
 (8) The period to be specified in an order under subsection (7) shall be
@@ -439,19 +415,19 @@ subsection (7); and
 (12) Where the information to which an order under subsection (7) or a
 notice under subsection (4)(b) relates consists of information maintained as an
 electronic record, such information shall be produced in a form in which it can be
+10
+
+Tax Information Authority Law (2013 Revision)
 taken away and in which it is visible and legible or in a form in which it is visible
 and legible, as the case may be.
 
 (13) Where, pursuant to a request concerning criminal proceedings or
 investigations, an order under subsection (7) has been made or has been applied
-for, and has not been refused, or a warrant under section 24(3) has been issued,
-whoever, knowing or suspecting that a request has been made, or that an
+for, and has not been refused, or a warrant under section 24(3) has been issued, a
+person who, knowing or suspecting that a request has been made, or that an
 investigation into any matter to which a request relates is taking place, makes any
 disclosure which is likely to prejudice the proceedings or the investigation to
-11
-
-Tax Information Authority Law (2009 Revision)
-which the request may relate, is guilty of an offence and liable on summary
+which the request may relate, commits an offence and is liable on summary
 conviction to a fine of ten thousand dollars and to imprisonment for five years.
 
 (14) In proceedings against a person for an offence under subsection (13), it
@@ -484,6 +460,9 @@ relation to such persons.
 (2) Information shall be provided in accordance with this Law -
 (a) notwithstanding that the Islands may not need such information
 for its own tax purposes; and
+11
+
+Tax Information Authority Law (2013 Revision)
 (b) without regard to whether the conduct being investigated would
 constitute a crime under the laws of the Islands if it had occurred
 in the Islands.
@@ -494,13 +473,10 @@ competent authority shall be of the types specified in sections 5(2)(a) and 22.
 received from a scheduled competent authority is present within the Islands, or in
 the possession or control of a person subject to the jurisdiction of the Islands, such
 information shall be provided by the Authority in accordance with this Law
-Jurisdiction
-12
-
-Tax Information Authority Law (2009 Revision)
 without regard to whether the person to whom the information relates is, or
 whether the information is held by, a resident or national of the Islands or the
 scheduled Country.
+Jurisdiction
 11. (1) The Authority shall in accordance with this Law provide, upon request
 by a scheduled competent authority made under this Part, information for the
 purposes referred to in section 9(1).
@@ -531,6 +507,9 @@ by that scheduled Country under its laws in similar circumstances
 for its own tax purposes; and
 (h) an undertaking that there will be compliance with sections 13(3)
 and 21.
+12
+
+Tax Information Authority Law (2013 Revision)
 
 (4) If the Authority is unable to provide the information requested within a
 reasonable period relative to the nature of the request, or if obstacles are
@@ -543,9 +522,6 @@ Declining requests
 (b) where the scheduled Country has not pursued all means available
 in its own territory, except where recourse to such means would
 give rise to disproportionate difficulty; or
-13
-
-Tax Information Authority Law (2009 Revision)
 (c) where the disclosure of the information requested would be
 contrary to the public policy of the Islands.
 
@@ -578,6 +554,9 @@ disclosed in public court proceedings or in judicial proceedings.
 
 (3) Information provided to a scheduled Country shall not be disclosed to
 any third party.
+13
+
+Tax Information Authority Law (2013 Revision)
 14. A scheduled Country shall reimburse the Authority for direct out of pocket
 costs of executing a request (including direct out of pocket costs of any litigation
 that may arise directly relating to a request), on a basis agreed between the
@@ -588,33 +567,29 @@ for the Authority, either as a result of the number or the complexity of request
 the Authority shall consult with the relevant scheduled competent authority with a
 view to resolving the difficulty.
 Consultation procedure
-
-14
-
-Tax Information Authority Law (2009 Revision)
 PART V - General
 16. Any person may be authorised by the Financial Secretary for the purpose of
 the authentication of any official documents or records of the Islands.
 Authentication of
 official documents
-17. (1) Subject to subsection (2), a person who is the subject of a request for
+17. (1) Subject to subsection (2), an individual is the subject of a request for
 information solely in relation to a matter which is not a criminal matter or an
 alleged criminal matter, shall if his whereabouts or address is made known to the
 Authority, be served with a notice by the Authority advising of the existence of a
-request specifying that person, the jurisdiction making the request and the general
-nature of the information sought; and any person so notified may within fifteen
-days from the date of receipt of the notice, make a written submission to the
-Authority specifying any grounds which he wishes the Authority to consider in
-making its determination as to whether or not the request is in compliance with
-the provisions of the relevant scheduled Agreement or Part IV, as the case may
-be, including any assertions that the information requested is subject to legal
-privilege.
+request specifying that individual, the jurisdiction making the request and the
+general nature of the information sought; and any individual so notified may
+within fifteen days from the date of receipt of the notice, make a written
+submission to the Authority specifying any grounds which he wishes the
+Authority to consider in making its determination as to whether or not the request
+is in compliance with the provisions of the relevant scheduled Agreement or Part
+IV, as the case may be, including any assertions that the information requested is
+subject to legal privilege.
 Notification
 
 (2) The Authority shall consider any written submission made in
 compliance with subsection (1), but shall not be obliged to permit or consider any
-oral submission by or on behalf of any person who is the subject of a request for
-information.
+oral submission by or on behalf of any individual who is the subject of a request
+for information.
 
 (3) Save as expressly provided in this Law, the Authority shall hold all
 information received as confidential, and the proceedings and deliberations of the
@@ -622,12 +597,16 @@ Authority shall accordingly be closed to all persons not specifically authorised
 the Authority or by this Law to be present at such proceedings or deliberations.
 
 (4) Nothing in this Law shall require the Authority to search for or conduct
-enquiries into the address or whereabouts of any person who is the subject of a
+enquiries into the address or whereabouts of any individual who is the subject of a
 request in order to serve a notice to that person pursuant to subsection (1).
 
-(5) For the purposes of subsection (1), the date of receipt of notice from
-the Authority is deemed to be fifteen days from the date of issuance indicated on
-the notice.
+(5) The requirement in subsection (1) for the Authority to give notice
+shall not apply where a requesting Party makes a request in urgent cases or in
+14
+
+Tax Information Authority Law (2013 Revision)
+cases where notification is likely to undermine the success of the investigation in
+the jurisdiction of the requesting party.
 18. A person who divulges any confidential information or gives any testimony
 in conformity with an order or notice issued pursuant to a request shall be deemed
 not to commit any offence under the Confidential Relationships (Preservation)
@@ -636,26 +615,23 @@ Islands, by reason only of such disclosure or the giving of such testimony; and
 such disclosure or testimony shall be deemed not to be a breach of any
 confidential relationship between that person and any other person, and no civil
 claim or action whatsoever shall lie against the person making such disclosure or
+giving such testimony or against such person’s principal or employer by reason of
+such disclosure or testimony.
 Protection of persons
 disclosing confidential
 information
 
 2009 Revision
-15
-
-Tax Information Authority Law (2009 Revision)
-giving such testimony or against such person’s principal or employer by reason of
-such disclosure or testimony.
+19. Section 4 of the Confidential Relationships (Preservation) Law (2009
+Revision) shall be deemed not to apply to confidential information given by any
+person in conformity with an order or notice issued in pursuance of a request
+under this Law.
 Restriction on
 application of
 Confidential
 Relationships
 (Preservation) Law
 (2009 Revision)
-19. Section 4 of the Confidential Relationships (Preservation) Law (2009
-Revision) shall be deemed not to apply to confidential information given by any
-person in conformity with an order or notice issued in pursuance of a request
-under this Law.
 20. (1) Without prejudice to section 8(13), if so instructed by the Authority,
 the particulars of and all matters relating to a request shall be treated as
 confidential, and no person who is notified of a request, or is required to take any
@@ -668,17 +644,25 @@ be notified by the Authority.
 Confidentially with
 regard to a request
 
+(1A) Subject to section 17, all information provided and received by the
+Authority and any scheduled competent authority in relation to a request made
+under a scheduled Agreement shall be kept confidential.
+
 (2) This section shall be binding on the attorney-at-law of any person to
 whom subsection (1) applies as if he were that person.
 21. (1) The requesting Party shall not, without the prior written consent of the
 Authority, transmit or use information or evidence provided under this Law for
-purposes, investigations or proceedings other than those stated in the request.
+purposes, investigations or proceedings other than those within the scope of a
+scheduled Agreement or Part IV.
 Restriction on use of
 information
 
 (2) Before the Authority gives consent under subsection (1) in relation to
 testimony provided or an order issued under section 8, the Authority shall apply
 to a Judge for directions.
+15
+
+Tax Information Authority Law (2013 Revision)
 22. (1) Where, under the terms of a scheduled Agreement or Part IV, as the
 case may be, the competent authority of a requesting Party requests permission
 for its representative to enter the Islands for the purposes of interviewing and
@@ -698,9 +682,6 @@ representative may -
 extracts from, any record.
 
 (3) A representative shall not have the power-
-16
-
-Tax Information Authority Law (2009 Revision)
 (a) to compel a specified person to answer any question;
 (b) to compel a specified person to remain in any place for the
 purpose of an interview;
@@ -730,26 +711,26 @@ of any document shall be sufficient if delivered by hand or posted by registered
 post to the registered or other office of the addressee or to his last known address.
 Service of notices and
 documents
+16
+
+Tax Information Authority Law (2013 Revision)
 
 (2) Affidavit testimony of delivery of the notice or document by hand or
 supporting the registration certificate shall be deemed sufficient proof of such
 service.
-24. (1) Whoever, having been required under this Law to produce any
-information which is in his possession or under his control –
+24. (1) A person who, having been required under this Law to produce any
+information which is in his possession or under his control -
 Enforcement
 (a) without lawful excuse fails so to do, within such time as may be
 specified by a Judge by order, or by the Authority by notice; or
 (b) alters, destroys, mutilates, defaces, hides or removes any
 information,
-is guilty of an offence and liable on summary conviction to a fine of ten thousand
+commits an offence and is liable on summary conviction to a fine of ten thousand
 dollars and to imprisonment for two years.
 
-(2) Whoever, contrary to section 20, informs any person, other than his
-attorney-at-law, of the fact of the issue of a request or of any communication
-relevant to the matter to which the request relates, is guilty of an offence and
-17
-
-Tax Information Authority Law (2009 Revision)
+(2) A person who, contrary to section 20, informs any person, other than
+his attorney-at-law, of the fact of the issue of a request or of any communication
+relevant to the matter to which the request relates, commits an offence and is
 liable on summary conviction to a fine of one thousand dollars and to
 imprisonment for six months.
 
@@ -780,29 +761,30 @@ to the premises on which the information is situated; or
 (iii) the request for the purposes of which the application is made
 might be seriously prejudiced unless a constable could
 secure immediate access to the information.
+17
 
-(5) Any  information seized under a warrant issued under subsection (4)
+Tax Information Authority Law (2013 Revision)
+
+(5) Any information seized under a warrant issued under subsection (4)
 shall be brought immediately to the Authority to be dealt with according to law.
 
-(6) Whoever, when required so to do in accordance with the instructions
-given by a Judge pursuant to section 8, or any subpoena served upon him, refuses
-to attend as required or to provide testimony in response to a request, is guilty of
-an offence and liable on summary conviction to a fine of five thousand dollars
-and to imprisonment for one year.
+(6) A person who, when required so to do in accordance with the
+instructions given by a Judge pursuant to section 8, or any subpoena served upon
+him, refuses to attend as required or to provide testimony in response to a request,
+commits an offence and is liable on summary conviction to a fine of five thousand
+dollars and to imprisonment for one year.
 25. The Governor may make regulations for carrying the purposes and
 provisions of this Law into effect including making regulations prescribing the
 forms to be used for the purposes of this Law.
 Regulations
 26. Neither the Authority nor any person designated under section 4 to act on his
 behalf, shall be liable in damages for anything done or omitted in the discharge of
-Immunity
-18
-
-Tax Information Authority Law (2009 Revision)
 their functions under this Law unless it is shown that the act or omission was in
 bad faith.
-FIRST SCHEDULE
-(section 3)
+Immunity
+
+SCHEDULE 1
+section 3
 AGREEMENT BETWEEN THE GOVERNMENT OF THE UNITED
 STATES OF AMERICA AND THE GOVERNMENT OF THE UNITED
 KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND,
@@ -819,6 +801,9 @@ exchange of information relating to the administration and enforcement of the
 domestic laws of the parties concerning the taxes and the tax matters covered by
 this Agreement, including information that may be relevant to the determination,
 assessment, verification, enforcement or collection of tax claims with respect to
+18
+
+Tax Information Authority Law (2013 Revision)
 persons subject to such taxes, or to the investigation or prosecution of criminal tax
 evasion in relation to such persons. The territorial scope of this Agreement, in
 respect of the United Kingdom, is the territory of the Cayman Islands.
@@ -830,9 +815,6 @@ requested party:
 (a) without regard to whether the person to whom the information
 relates is, or whether the information is held by, a resident or
 national of a party; and
-19
-
-Tax Information Authority Law (2009 Revision)
 (b) provided that the information is present within the territory, or in
 the possession or control of a person subject to the jurisdiction, of
 the requested party.
@@ -854,6 +836,9 @@ persons;
 provide or has provided information in response to a request;
 “requesting party” means the party to this Agreement submitting a request for or
 having received information from the requested party;
+19
+
+Tax Information Authority Law (2013 Revision)
 “information gathering measures” means judicial, regulatory or administrative
 procedures enabling a requested party to obtain and provide the information
 requested;
@@ -867,9 +852,6 @@ client or any person representing his client or between such an
 adviser or his client or any such representative and any other
 person made in connection with or in contemplation of legal
 proceedings and for the purposes of such proceedings; and
-20
-
-Tax Information Authority Law (2009 Revision)
 (c) items enclosed with or referred to in such communications and
 made -
 
@@ -899,6 +881,9 @@ had occurred in the territory of the requested party.
 2.
 If the information in the possession of the competent authority of the
 requested party is not sufficient to enable it to comply with the request for
+20
+
+Tax Information Authority Law (2013 Revision)
 information, the requested party shall take all relevant information gathering
 measures to provide the requesting party with the information requested,
 notwithstanding that the requested party may not, at that time, need such
@@ -911,9 +896,6 @@ depositions of witnesses and authenticated copies of original records.
 4.
 Each party shall ensure that its competent authority, for the purposes of this
 Agreement, has the authority to obtain and provide upon request
-21
-
-Tax Information Authority Law (2009 Revision)
 (a) information held by banks, other financial institutions, and any
 person, including nominees and trustees, acting in an agency or
 fiduciary capacity;
@@ -947,6 +929,9 @@ The competent authority of the requested party shall forward the requested
 information as promptly as possible to the competent authority of the requesting
 party. To ensure a prompt response, the competent authority of the requested
 party shall:
+21
+
+Tax Information Authority Law (2013 Revision)
 (a) confirm receipt of a request in writing to the competent authority
 of the requesting party, and shall notify the competent authority
 of the requesting party of any deficiencies in the request within
@@ -959,9 +944,6 @@ competent authority of the requested party refuses to provide the
 information, it shall immediately inform the competent authority
 of the requesting party to explain the reasons for its inability or
 the obstacles or its refusal.
-22
-
-Tax Information Authority Law (2009 Revision)
 Article 6
 Tax Examinations (or Investigations) Abroad
 1.
@@ -989,6 +971,9 @@ Article 7
 Possibility of Declining a Request
 1.
 The competent authority of the requested party may decline to assist
+22
+
+Tax Information Authority Law (2013 Revision)
 (a) where the request is not made in conformity with this Agreement;
 (b) where the requesting party has not pursued all means available in
 its own territory, except where recourse to such means would
@@ -1003,9 +988,6 @@ not by reason of that fact alone constitute such a secret or process.
 3.
 A request for information shall not be refused on the ground that the tax
 liability giving rise to the request is disputed by the taxpayer.
-23
-
-Tax Information Authority Law (2009 Revision)
 4.
 The requested party shall not be required to obtain and provide information
 which the requesting party would be unable to obtain in similar circumstances
@@ -1030,6 +1012,11 @@ disclosed in public court proceedings or in judicial proceedings.
 4.
 Information provided to a requesting party under this Agreement may not be
 disclosed to any third party.
+
+
+23
+
+Tax Information Authority Law (2013 Revision)
 Article 9
 Safeguards
 Nothing in this Agreement shall affect the rights and safeguards secured to
@@ -1042,9 +1029,6 @@ Administration Costs or Difficulties
 The requesting party shall reimburse the requested party for direct out of
 pocket costs of processing each request (including direct out of pocket costs of
 litigation directly relating to such request), as agreed by the parties.
-24
-
-Tax Information Authority Law (2009 Revision)
 2.
 In the event that compliance with the obligations under this Agreement
 occasions undue difficulty for either party, either as a result of the number or
@@ -1066,6 +1050,9 @@ on 1 January 2006.
 2.
 Upon entry into force, the provisions of the Agreement shall have effect
 with respect to criminal tax evasion for taxable periods commencing from 2004,
+24
+
+Tax Information Authority Law (2013 Revision)
 and shall have effect with respect to all other matters for taxable periods
 commencing from 2006.
 Article 13
@@ -1081,9 +1068,6 @@ notice of termination by the other party.
 A party which terminates this Agreement shall remain bound by the
 provisions of Article 8 with respect to any information obtained under this
 Agreement.
-25
-
-Tax Information Authority Law (2009 Revision)
 IN WITNESS WHEREOF, the undersigned, being duly authorised in that behalf
 by the respective parties, have signed this Agreement.
 
@@ -1133,10 +1117,18 @@ PETER J. SMITH
 
 
 
-26
+25
 
-Tax Information Authority Law (2009 Revision)
-SECOND SCHEDULE
+Tax Information Authority Law (2013 Revision)
+SCHEDULE 2
+SCHEDULE
+COUNTRIES
+SPECIFYING
+THE
+COMPETENT
+AUTHORITY, THE RELEVANT TAX MATTERS, THE OPERATIVE
+DATES AND THE SCOPE OF ASSISTANCE AVAILABLE TO EACH
+SUCH COUNTRY
 Country
 Competent
 Authority
@@ -1255,13 +1247,6 @@ Government
 of the Grand
 Duchy
 of
-Luxembourg
-on
-income,
-profit
-and
-capital,
-and
 Taxable
 periods
 beginning
@@ -1270,12 +1255,6 @@ May,
 2009
 or,
 where
-there is no
-taxable
-period,
-for
-all
-charges
 Civil
 and
 administrative
@@ -1283,15 +1262,28 @@ tax matters
 
 Criminal tax
 matters
-27
+26
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
+Luxembourg
+on
+income,
+profit
+and
+capital,
+and
 such
 other
 taxes as the
 competent
 authorities
 may agree
+there is no
+taxable
+period,
+for
+all
+charges
 to tax arising
 on or after 1
 May, 2009
@@ -1399,12 +1391,6 @@ Kingdom
 of
 Belgium
 on
-income, profit
-and
-capital,
-and
-such
-other taxes as
 Taxable
 periods
 beginning
@@ -1414,12 +1400,6 @@ May,
 or,
 where
 there is no
-taxable
-period,
-for
-all
-charges
-to tax arising
 Civil
 and
 administrative
@@ -1427,12 +1407,24 @@ tax matters
 
 Criminal tax
 matters
-28
+27
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
+income, profit
+and
+capital,
+and
+such
+other taxes as
 the competent
 authorities
 may agree
+taxable
+period,
+for
+all
+charges
+to tax arising
 on or after 1
 May, 2009
 Kingdom of
@@ -1545,7 +1537,6 @@ for the South
 African
 Revenue
 Service
-
 Taxes
 imposed
 by
@@ -1553,6 +1544,22 @@ the
 Government
 of
 the
+Taxable
+periods
+beginning
+on or after 1
+May,
+2009
+Civil
+and
+administrative
+tax matters
+
+Criminal tax
+28
+
+Tax Information Authority Law (2013 Revision)
+
 Republic
 of
 South Africa
@@ -1560,28 +1567,6 @@ on
 income,
 profit
 and
-Taxable
-periods
-beginning
-on or after 1
-May,
-2009
-or,
-where
-there is no
-taxable
-period,
-for
-Civil
-and
-administrative
-tax matters
-
-Criminal tax
-matters”.
-29
-
-Tax Information Authority Law (2009 Revision)
 capital,
 and
 such
@@ -1590,11 +1575,18 @@ taxes as the
 competent
 authorities
 may agree
+or,
+where
+there is no
+taxable
+period,
+for
 all
 charges
 to tax arising
 on or after 1
 May, 2009
+matters”.
 Slovak
 Republic
 Tax
@@ -1706,33 +1698,26 @@ by
 the
 Government
 of the United
-Kingdom
-of
-Great Britain
-and Northern
-Ireland
-on
 Taxable
 periods
 beginning
 on or after 1
 May,
 2009
-or,
-where
-there is no
-taxable
-period,
-for
 Civil and
 administrative
 tax matters
 
 Criminal tax
-matters
-30
+29
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
+Kingdom
+of
+Great Britain
+and Northern
+Ireland
+on
 income, profit
 and
 capital,
@@ -1742,46 +1727,58 @@ other taxes as
 the competent
 authorities
 may agree
+or,
+where
+there is no
+taxable
+period,
+for
 all
 charges
 to tax arising
 on or after 1
 May, 2009
+matters
+
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 16th day of June, 2009
+Cabinet this 17th day of September, 2013.
 
 Carmena Watler
-Clerk of Cabinet
+Acting Clerk of Cabinet
 
 
 Note: Regulation 2 of the Tax Information Authority (Scheduled Countries) (Nos.
 1, 2 and 3) Orders, 2009 specifies that-
 (a) for the purpose of section 3(6)(a)(i) of the Law, each of the
-countries specified in the first column of the Second Schedule is a
-country that is entitled to make requests for information pursuant
-to Part IV of the Law;
+countries specified in the first column of Schedule 2 is a country
+that is entitled to make requests for information pursuant to Part
+IV of the Law;
 (b) for the purpose of section 3(6)(a)(ii) of the Law, the competent
-authority specified in the second column of the Second Schedule
-opposite the name of a scheduled Country is the competent
-authority of each such Country;
+authority specified in the second column of Schedule 2 opposite
+the name of a scheduled Country is the competent authority of
+each such Country;
 (c) for the purpose of section 3(6)(a)(iii) of the Law, the taxation
-matters specified in the third column of the Second Schedule
-opposite the name of a scheduled Country are the taxation matters
-to which the requests of each such Country may relate;
+matters specified in the third column of Schedule 2 opposite the
+name of a scheduled Country are the taxation matters to which
+the requests of each such Country may relate;
 (d) for the purpose of section 3(6)(a)(iv) of the Law, the operative
-dates specified in the fourth column of the Second Schedule
-opposite the name of a scheduled Country are the operative dates
-of the Law in relation to each such Country for the taxable
-periods specified in that column and for all charges to tax which
-arise as specified in that column; and
+dates specified in the fourth column of Schedule 2 opposite the
+name of a scheduled Country are the operative dates of the Law
+in relation to each such Country for the taxable periods specified
+in that column and for all charges to tax which arise as specified
+in that column; and
+30
+
+Tax Information Authority Law (2013 Revision)
 (e) for the purpose of section 3(6)(a)(v) of the Law, the scope of
-assistance specified in the fifth column of the Second Schedule
-opposite the name of a scheduled Country is the scope of
-assistance which is available to each such Country.
+assistance specified in the fifth column of Schedule 2 opposite the
+name of a scheduled Country is the scope of assistance which is
+available to each such Country.
 31
 
-Tax Information Authority Law (2009 Revision)
+Tax Information Authority Law (2013 Revision)
+32
 
 
 
@@ -1826,4 +1823,3 @@ Tax Information Authority Law (2009 Revision)
 
 
 (Price $ 6.40)
-32
