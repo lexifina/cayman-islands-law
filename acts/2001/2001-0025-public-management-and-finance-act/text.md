@@ -1,4 +1,4 @@
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 
 
 
@@ -15,38 +15,40 @@ CAYMAN ISLANDS
 
 
 PUBLIC MANAGEMENT AND FINANCE LAW
-(2012 REVISION)
+(2013 REVISION)
 Law 25 of 2001 consolidated with Laws 18 of 2002, 4 of 2004, 23 of 2004, 9 of
-2009, 23 of 2009, 14 of 2010, and 19 of 2011 and as amended by the Cayman
-Islands (Constitution) (Amendment) Order 2003 (U.K.S.I. 2003 No. 1515) and
-the Cayman Islands Constitution Order 2009 (U.K.S.I. 2009 No. 1379).
+2009, 23 of 2009, 14 of 2010, 19 of 2011 and 23 of 2012 and as amended by the
+Cayman Islands (Constitution) (Amendment) Order 2003 (U.K.S.I. 2003 No.
+1515) and the Cayman Islands Constitution Order 2009 (U.K.S.I. 2009 No.
+1379).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 Originally enacted -
 Law 25 of 2001-26th September, 2001
 Law 18 of 2002-7th November, 2002
-Law 4 of 2004-17th March, 2004
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
+Law 4 of 2004-17th March, 2004
 Law 23 of 2004-29th October, 2004
 Law 9 of 2009-20th March, 2009
 Law 23 of 2009-15th October, 2009
 Law 14 of 2010-28th April, 2010
-Law 19 of 2011-3rd August, 2011.
+Law 19 of 2011-3rd August, 2011
+Law 23 of 2012-15th November, 2012.
 
 Originally made -
 U.K. Order-12th June, 2003
 U.K. Order-7th July, 2009.
 
-Consolidated and revised this 31st day of July, 2012.
+Consolidated and revised this 31st day of July, 2013.
 
-Note (not forming part of the Law): This revision replaces the 2010 Revision
+Note (not forming part of the Law): This revision replaces the 2012 Revision
 which should now be discarded.
 2
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 PUBLIC MANAGEMENT AND FINANCE LAW
-(2012 Revision)
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - Introductory
 1.
@@ -76,6 +78,7 @@ PART III - Governor in Cabinet
 Powers and duties of the Governor in Cabinet
 13. Emergency expenditure
 14. Responsible financial management
+14A. Compliance with the Framework
 15. Shareholding arrangements for government companies
 16. Governor in Cabinet’s power to direct
 Government budgeting
@@ -84,10 +87,10 @@ Government budgeting
 19. Detailed planning and budgeting phase
 20. Governor in Cabinet collective review phase
 21. Legislative Assembly review phase
-22. Documentation phase
 3
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
+22. Documentation phase
 23. Strategic policy statement
 24. Annual plan and estimates
 25. Supplementary annual plan and estimates
@@ -121,7 +124,7 @@ Performance specification and reporting
 45A. Application of Part IV to Office of the Information Commissioner
 4
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 PART V - Statutory Authorities and Government Companies
 Duties and powers of statutory authorities and government companies
 46. Duties of statutory authorities and government companies.
@@ -156,7 +159,7 @@ Accountability arrangements in relation to Audit Office
 69. Annual report of Audit Office
 5
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 PART VIII - General Provisions
 Trust assets
 70. Trust assets to be separately accounted for
@@ -170,7 +173,8 @@ Offences
 77. Offences by corporation
 Miscellaneous provisions
 78. Law not to affect independence of Governor
-79. Law not to affect constitutional independence of Attorney General
+79. Law not to affect constitutional independence of Attorney General or
+Director of Public Prosecutions
 80. Law not to affect constitutional independence of Judiciary
 81. Law not to affect constitutional independence of Complaints Commissioner
 81A Law not to affect independence of the Information Commissioner
@@ -187,14 +191,17 @@ Schedule 3:  Repealed
 Schedule 4:  Annual financial statements
 
 Schedule 5:  Ownership performance measures
+
+Schedule 6:  Cayman Islands Government: Framework for Fiscal
+Responsibility
 6
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 PUBLIC MANAGEMENT AND FINANCE LAW
-(2012 Revision)
+(2013 Revision)
 PART I - Introductory
 1.
-This Law may be cited as the Public Management and Finance Law, (2012
+This Law may be cited as the Public Management and Finance Law, (2013
 Revision).
 Short title
 2.
@@ -230,7 +237,7 @@ the such public officer in the Portfolio as may be designated
 by the Governor;
 7
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 
 (ii) in the case of the Portfolio of Legal Affairs, such public
 officer in the Ministry as may be designated by the
@@ -257,6 +264,7 @@ coercive power of the state and for which no direct exchange of service occurs;
 Islands Constitution Order 2009;
 UKSI
 2009 No. 1379
+Schedule 2
 “core government” means the Legislative Assembly, the Governor in Cabinet,
 ministries, portfolios, the Office of the Complaints Commissioner, the Office of
 the Information Commissioner and the Audit Office and includes the equity
@@ -277,7 +285,7 @@ of that entity or allocated or transferred by him to another entity by regulatio
 made under section 35;
 8
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 “entity expenses”, in relation to a ministry, portfolio, statutory authority,
 government company, the Office of the Complaints Commissioner, the Office of
 the Information Commissioner or the Audit Office, means expenses incurred by
@@ -319,7 +327,7 @@ a timescale that makes compliance with the procedure established
 by section 12 impractical;
 9
 
-Public Management and Finance Law (2012 Revision)
+Public Management and Finance Law (2013 Revision)
 “executive assets” means all assets of the core government other than entity
 assets, and includes the equity investments of the Government in ministries,
 portfolios, statutory authorities, government companies, the Office of the
@@ -343,6 +351,11 @@ for another person;
 “financial year” in relation to any entity required to report under this Law, means
 a year ending on the 30th June or, in the case of a statutory authority or
 government company, such other date as the Governor in Cabinet may determine;
+“Framework” means the Framework for Fiscal Responsibility providing the
+directives and guidelines for prudent fiscal management, contained in an
+agreement between the Governments of the Cayman Islands and the United
+Kingdom dated 23rd November, 2011, the terms of which are set out in
+Schedule 6.
 “generally accepted accounting practice” means -
 (a) International Public Sector Accounting Standards issued by the
 International Federation of Accountants;
@@ -353,13 +366,13 @@ Standards Committee; or
 paragraphs (a) and (b), accounting practice that is generally
 accepted within the accounting profession in the United Kingdom
 as appropriate for reporting by the national governments, regional
+10
+
+Public Management and Finance Law (2013 Revision)
 governments, local governments and related governmental
 entities such as agencies, boards, commissions and enterprises;
 “Government” means the Government of the Islands;
 “government company” means -
-10
-
-Public Management and Finance Law (2012 Revision)
 (a) a company in which the core government has a controlling
 interest; and
 (b) in respect of each such company, includes all subsidiary entities
@@ -392,14 +405,14 @@ its staff and physical resources, of which the chief officer is the Complaints
 Commissioner;”;
 “official member” means a member of the Governor in Cabinet who is not a
 minister;
+11
+
+Public Management and Finance Law (2013 Revision)
 “outcomes” means the impacts on, or the consequences for, the community of the
 outputs or activities of the entire public sector, the core government, an entity or
 other person;
 “outputs” means the goods or services that are produced by an entity or other
 person;
-11
-
-Public Management and Finance Law (2012 Revision)
 “output group” means a grouping of outputs having a similar nature;
 “ownership performance” means, in relation to an entity, the performance that an
 ordinary person who was the owner of that entity would expect of that entity;
@@ -432,6 +445,9 @@ behalf of any person, and includes any such assets -
 (a) to be held pending the completion of a transaction or dispute; or
 (b) that belong or are due to any person and are collected under any
 agreement with that person.
+12
+
+Public Management and Finance Law (2013 Revision)
 3.
 In this Law, the terms “asset”, “liability”, “revenue” and “expense” have the
 meanings accorded to them by generally accepted accounting practice.
@@ -442,9 +458,6 @@ All financial information required by this Law shall be prepared on an
 accrual accounting basis and in accordance with generally accepted accounting
 practice.
 Accrual accounting
-12
-
-Public Management and Finance Law (2012 Revision)
 5.
 For the purposes of this Law, the core government has a controlling interest
 in a company if it has power by the exercise of voting rights to carry a resolution
@@ -484,20 +497,20 @@ comes into operation providing for the collection of coercive revenue or varying
 or abolishing any coercive revenue, any money paid in pursuance of the
 resolution shall be paid or made good, and any deduction made in pursuance of
 the resolution shall be deemed for all purposes to be an unauthorised deduction.
+13
+
+Public Management and Finance Law (2013 Revision)
 
 (5) Where the rate of any customs duty is altered by any resolution under
 subsection (2), and any Bill which has been introduced into the Legislative
 Assembly to give effect to that resolution provides for an alteration of the rate of
 drawback to be allowed in respect of that rate of customs duty then, so long as the
 resolution continues to have statutory effect, drawback under section 44 of the
-Customs Law (2011 Revision) shall be allowed in accordance with the rate
-2011 Revision
-13
-
-Public Management and Finance Law (2012 Revision)
+Customs Law (2012 Revision) shall be allowed in accordance with the rate
 provided in the Bill, subject to any necessary adjustment in case the rate of
 drawback as enacted by the Legislative Assembly differs from the rate provided
 in the Bill.
+2012 Revision
 7.
 Except as provided in sections 12 and 13 -
 Appropriations required
@@ -542,15 +555,15 @@ of transfer payment to be made by the Governor in Cabinet;
 loans which may be authorised by the Governor in Cabinet;
 (d) each category of any other executive expenses which may be
 authorised by the Governor in Cabinet;
+14
+
+Public Management and Finance Law (2013 Revision)
 (e) the amount of each equity investment which may be authorised
 by the Governor in Cabinet;
 (f)
 the capital cost of each acquisition or creation of executive assets
 (other than equity investments) which may be authorised by the
 Governor in Cabinet;
-14
-
-Public Management and Finance Law (2012 Revision)
 (g) the amount of each category of loan which may be authorised by
 the Governor in Cabinet; and
 (h) the amount which may be borrowed by the Minister of Finance.
@@ -574,8 +587,8 @@ judiciary and the magistracy;
 (c) the employees’ and employer’s contributions to -
 
 (i) the Public Service Pensions Fund established under the
-Public Service Pensions Law (2011 Revision); and
-2011 Revision
+Public Service Pensions Law (2013 Revision); and
+2013 Revision
 
 (ii) a pension fund established in accordance with an Order
 made by the Governor under the Judges’ Emoluments and
@@ -584,7 +597,7 @@ Allowances Law (2006 Revision);
 (d) the core government’s contributions to -
 
 (i) the Public Service Pensions Fund established under the
-Public Service Pensions Law (2004 Revision); and
+Public Service Pensions Law (2013 Revision); and
 
 (ii) a pension fund established in accordance with an Order
 made by the Governor under the Judges’ Emoluments and
@@ -593,23 +606,23 @@ for past service liability;
 (e) pension payments in accordance with -
 
 (i) the pension plan established by the Public Service Pensions
-Law (2004 Revision);
+Law (2013 Revision);
 2010 Revision
 
 (ii) the Parliamentary Pensions Law (2010 Revision);
 
 (iii) the provisions for ex-gratia allowances in regulations made
-under the Public Service Pensions Law (2004 Revision);
+under the Public Service Pensions Law (2013 Revision);
 and
+15
+
+Public Management and Finance Law (2013 Revision)
 
 (iv) an Order made by the Governor under the Judges’
 Emoluments and Allowances Law (2006 Revision); and
 (f)
 the executive expense relating to borrowings authorised by the
 Governor in Cabinet in accordance with this Law.
-15
-
-Public Management and Finance Law (2012 Revision)
 
 (3) The estimated amount of executive expense for each of the items
 referred to in subsection (2) for each financial year shall be reported in the annual
@@ -649,13 +662,13 @@ budgeted executive revenue for the financial year.
 
 (6) Where the Governor in Cabinet has authorised executive financial
 transactions in accordance with subsection (5) -
+16
+
+Public Management and Finance Law (2013 Revision)
 (a) a member of the Cabinet appointed by the Governor in Cabinet to
 do so on his behalf shall, at the next sitting of the Legislative
 Assembly after the exceptional circumstance has occurred, make
 a statement to the Legislative Assembly advising of -
-16
-
-Public Management and Finance Law (2012 Revision)
 
 (i) the exceptional circumstance, its nature, and how it
 complies with the definition of the term “exceptional
@@ -695,17 +708,17 @@ Powers and Duties of the Governor in Cabinet
 emergency is proclaimed under the Emergency Powers Law (2006 Revision) the
 Governor in Cabinet may approve such executive financial transactions to meet
 the emergency as it thinks fit, whether or not those transactions have been
-authorised by an appropriation, and those transactions may be entered into
-accordingly.
 Emergency expenditure
 2006 Revision
+17
+
+Public Management and Finance Law (2013 Revision)
+authorised by an appropriation, and those transactions may be entered into
+accordingly.
 
 (2) Without affecting the validity of any executive financial transactions
 entered into under this section, a statement of such of those transactions that have
 not been appropriated, but (apart from this section) are required to be
-17
-
-Public Management and Finance Law (2012 Revision)
 appropriated, shall be included in the first Government annual report under
 section 29 after those transactions have been entered into, and the cost of those
 transactions shall be included in the first Appropriation Bill introduced to the
@@ -746,15 +759,15 @@ financial performance and position shall be measured using accrual accounting.
 
 (3) The principles of responsible financial management referred to in
 subsection (2) are -
+18
+
+Public Management and Finance Law (2013 Revision)
 (a) total core government revenue less total core government
 expenses (measured using generally accepted accounting
 practice) should be positive;
 (b) total core government assets less total core government liabilities
 (measured using generally accepted accounting practice) should
 be positive;
-18
-
-Public Management and Finance Law (2012 Revision)
 (c) borrowing should not exceed an amount for which the sum of
 interest, other debt servicing expenses and principal repayments
 for a financial year are more than ten per cent of core government
@@ -795,18 +808,27 @@ responsible financial management for a limited period if the Governor in Cabinet
 specifies in a paper laid before the Legislative Assembly for its information
 (which may be included in a relevant document required by this Law) -
 (a) the reasons for the departure;
+19
+
+Public Management and Finance Law (2013 Revision)
 (b) the approach that the Governor in Cabinet intends to take in order
 to return to those principles; and
 (c) the period of time that the Governor in Cabinet expects to take to
 return to those principles.
+14A. (1) The Government shall comply with the principles outlined in the
+Framework to ensure effective medium-term planning, obtain value for money,
+effectively manage risk and deliver improved accountability.
+Compliance with the
+Framework
+
+(2) Where an interpretation dispute arises between the provisions
+of the Framework and those of the remainder of this Law, the former shall have
+precedence over the latter.
 15. (1) All shares held in a government company by the core government shall
 be held in the name “the Government of the Cayman Islands”.
 Shareholding
 arrangements for
 government companies
-19
-
-Public Management and Finance Law (2012 Revision)
 
 (2) All the rights and powers attaching to the shares in a government
 company, including the power of sale or disposition, held by the core government
@@ -834,6 +856,10 @@ direction is to relate.
 (3) In the event of any inconsistency between of subsection (1) and the
 operation of any other law, subsection (1) shall prevail to the extent of the
 inconsistency.
+
+20
+
+Public Management and Finance Law (2013 Revision)
 Government Budgeting
 17. (1) No later than the 1st October in each year, the Governor in Cabinet, in
 accordance with the advice of the Minister of Finance given under section 32(c),
@@ -851,9 +877,6 @@ Strategic phase
 financial years -
 
 (i) its broad outcome objectives;
-20
-
-Public Management and Finance Law (2012 Revision)
 
 (ii) its specific outcome objectives;
 
@@ -887,6 +910,9 @@ the strategic policy statement under section 23; and
 
 (i) a draft annual budget statement has been prepared for his
 ministry or portfolio in accordance with section 42;
+21
+
+Public Management and Finance Law (2013 Revision)
 
 (ii) a draft purchase agreement has been prepared for each
 statutory
@@ -912,9 +938,6 @@ equity investments and legislative measures that each minister or
 official member proposes to pursue in the next financial year;
 (b) review the annual budget statements, purchase agreements and
 ownership agreements prepared in accordance with sections 30,
-21
-
-Public Management and Finance Law (2012 Revision)
 42 and 49 and ensure that they are consistent with the decisions
 made under paragraph (a);
 (c) arrange for the preparation of the annual plan and estimates in
@@ -945,6 +968,9 @@ executive financial transactions referred to in section 9; and
 Government.
 22. During the documentation phase, the Governor in Cabinet shall agree -
 Documentation phase
+22
+
+Public Management and Finance Law (2013 Revision)
 (a) a finalised annual budget statement with each chief officer of a
 ministry or portfolio in accordance with section 42;
 (b) a finalised purchase agreement with each statutory authority,
@@ -960,13 +986,10 @@ accordance with section 21.
 presented to the Legislative Assembly by a member of the Governor in Cabinet
 appointed by the Governor in Cabinet to do so on their behalf not later than the
 1st December in each year for approval within two months, and if the Legislative
-Strategic policy
-statement
-22
-
-Public Management and Finance Law (2012 Revision)
 Assembly has not within that period resolved to approve, amend or reject the
 statement it shall be deemed to be approved.
+Strategic policy
+statement
 
 (2) The strategic policy statement shall include -
 (a) a summary of the broad outcomes, the specific outcomes, and the
@@ -976,6 +999,7 @@ two financial years;
 (b) economic forecasts for that financial year and for the next two
 financial years, which shall contain the information set out in
 Schedule 1;
+Schedule 1
 (c) the date on which the economic forecasts referred to in paragraph
 (b) were made;
 (d) a total financial target for the core government for the next
@@ -997,6 +1021,9 @@ operating revenue and total operating expenses;
 financing activities;
 (e) an explanation of how the financial targets referred to in
 paragraph (d) accord with the principles of responsible financial
+23
+
+Public Management and Finance Law (2013 Revision)
 management set out in section 14(3) and, if those targets depart
 from those principles, the information required by section 14(4);
 (f)
@@ -1014,9 +1041,6 @@ Assembly it shall be a public document, and the chief officer (Public Finance) o
 the ministry responsible for finance shall provide a copy to any person requesting
 one on payment of a copying charge prescribed by regulations made by the
 Minister of Finance.
-23
-
-Public Management and Finance Law (2012 Revision)
 24. (1) Unless authorisation has been provided in advance of appropriation in
 accordance with section 12, the annual plan and estimates for the next financial
 year shall be presented by the Minister of Finance on behalf of the Governor in
@@ -1044,6 +1068,9 @@ the entire public sector for the budget year which shall contain
 the statements and information set out in Schedule 2;
 (e) explain how the core government forecast financial statements
 accord with -
+24
+
+Public Management and Finance Law (2013 Revision)
 
 (i) the financial targets contained in the most recently
 published strategic policy statement and the Legislative
@@ -1065,9 +1092,6 @@ expenditure, categorised appropriately.
 providing for appropriations in accordance with section 9 consistent with the
 contents of the annual plan and estimates at the same time as the annual plan and
 estimates are presented to the Legislative Assembly.
-24
-
-Public Management and Finance Law (2012 Revision)
 
 (5) At the same time that he introduces the Bill under subsection (4), the
 Minister of Finance shall, where relevant -
@@ -1093,6 +1117,9 @@ Appropriation Bill.
 
 (3) A supplementary annual plan and estimates for a financial year shall
 include -
+25
+
+Public Management and Finance Law (2013 Revision)
 (a) the information referred to in section 24 insofar as it differs from
 that in the annual plan and estimates for that year, together with
 an explanation of the differences; and
@@ -1107,18 +1134,15 @@ any person requesting them on payment of a copying charge prescribed by
 regulations made by the Minister of Finance.
 26. (1) Subject to subsection (4), not more than forty-two days, nor less than
 twenty-eight days before the day specified in a writ issued by the Governor under
-the Elections Law (2009 Revision) as the date for a general election, the chief
+the Elections Law (2013 Revision) as the date for a general election, the chief
 officer (Public Finance) of the ministry responsible for finance shall gazette a
 pre-election economic and financial update.
 Pre-election economic
 and financial update
 
-2009 Revision
+2013 Revision
 
 (2) A pre-election economic and financial update shall include -
-25
-
-Public Management and Finance Law (2012 Revision)
 (a) economic forecasts for the current financial year and for the next
 two financial years, which shall contain the information set out in
 Schedule 1;
@@ -1142,7 +1166,10 @@ of Finance.
 (4) A pre-election economic and financial update shall not be required if
 an annual plan and estimates has been presented to the Legislative Assembly less
 than three months before the date specified for a general election in a writ issued
-by the Governor under the Elections Law (2009 Revision).
+by the Governor under the Elections Law (2013 Revision).
+26
+
+Public Management and Finance Law (2013 Revision)
 27. (1) Subject to subsection (2), the economic forecasts required by section
 26 and the forecast financial statements required by sections 24 and 26 shall
 include the economic and financial impact of all Governor in Cabinet decisions
@@ -1161,11 +1188,6 @@ litigation or commercial activity; or
 Government Reporting
 28. Repealed by section 3 of Law 19 of 2011.
 Repealed
-
-
-26
-
-Public Management and Finance Law (2012 Revision)
 29. (1) No later than five months and two weeks after the end of each
 financial year, the Governor in Cabinet shall gazette a Government annual report
 for that financial year.
@@ -1189,6 +1211,7 @@ which shall be prepared on a basis consistent with the forecast
 financial statements in the annual plan and estimates for that year,
 and contain the statements and information set out in Schedule 4;
 and
+Schedule 4
 (b) for the financial years -
 
 (i) 2004/5 to 2007/8, the unaudited annual schedule of
@@ -1199,6 +1222,9 @@ appropriations, used for the year compared with the
 appropriations granted under the Appropriation Law
 (together with any supplementary Appropriation Law) for
 the financial year.
+27
+
+Public Management and Finance Law (2013 Revision)
 
 (3) The annual consolidated financial statements and the annual schedule
 of appropriations referred to in subsection (2) shall be prepared within four
@@ -1218,9 +1244,6 @@ Legislative Assembly to review.
 (5) As soon as the Government annual report is published it shall be a
 public document, and the chief officer (Public Finance) of the ministry
 responsible for finance shall provide a copy to any person requesting one on
-27
-
-Public Management and Finance Law (2012 Revision)
 payment of a copying charge prescribed by regulations made by the Minister of
 Finance.
 Agreeing Output and Ownership Performance
@@ -1247,6 +1270,9 @@ Governor in Cabinet collective review phase of the budget
 process in accordance with section 20;
 (c) presented to the Legislative Assembly by the relevant minister or
 official member at the same time as the annual plan and estimates
+28
+
+Public Management and Finance Law (2013 Revision)
 for the financial year are presented in accordance with section
 24(1);
 (d) finalised immediately the Legislative Assembly review phase of
@@ -1264,9 +1290,6 @@ on the next sitting day after it has been signed.
 (4) A purchase agreement with a non-governmental output supplier
 entered into under subsection (2) may be amended at any time by agreement
 between the non-governmental output supplier and the Governor in Cabinet.
-28
-
-Public Management and Finance Law (2012 Revision)
 
 (5) All amendments to a purchase agreement shall be in writing and
 presented, within a period of sixty days after it has been signed, to the Legislative
@@ -1296,6 +1319,9 @@ Powers and Duties of Minister of Finance
 and the entire public sector;
 Duties of Minister of
 Finance
+29
+
+Public Management and Finance Law (2013 Revision)
 (b) undertake the financial transactions specified in section 34;
 (c) advise the Governor in Cabinet on the budget process for the
 following financial year to be established in accordance with
@@ -1314,9 +1340,6 @@ established by section 29 are complied with; and
 (g) prior to the commencement of the detailed planning and
 budgeting phase of the budget process required by section 17, set
 the capital charge rate for the next financial year.
-29
-
-Public Management and Finance Law (2012 Revision)
 33. (1) Where a power or duty is expressed or imposed on the Minister of
 Finance under this Law, the Minister of Finance may authorise a member of the
 Governor in Cabinet or a public officer, by signed instrument in writing, to
@@ -1346,6 +1369,9 @@ on such terms and conditions as the Governor in Cabinet may determine.
 
 (2) Subject to section 33, no person other than the Minister of Finance
 may enter into any transaction of a kind referred to in subsection (1).
+30
+
+Public Management and Finance Law (2013 Revision)
 
 (3) The Minister of Finance shall not -
 (a) borrow money on behalf of the Governor in Cabinet, unless the
@@ -1368,9 +1394,6 @@ of responsible financial management specified in section
 (ii) is consistent with the statement of loans included in the
 annual plan and estimates or supplementary annual plan and
 estimates for that financial year; or
-30
-
-Public Management and Finance Law (2012 Revision)
 (c) give a guarantee, unless the guarantee has been authorised by
 resolution of the Legislative Assembly.
 35. The Governor in Cabinet on the advice of the Minister of Finance may make
@@ -1398,6 +1421,9 @@ Commissioner and the Audit Office under section 41(5);
 (g) regulating the financial management practices of ministries,
 portfolios, the Office of the Complaints Commissioner, the office
 of the Information Commissioner and the Audit Office;
+31
+
+Public Management and Finance Law (2013 Revision)
 (h) providing for competitive tendering in connection with contracts
 to be entered into by or on behalf of the core government,
 statutory authorities or government companies;
@@ -1421,13 +1447,10 @@ Finance for carrying out or giving effect to this Law.
 36. (1) Subject to subsection (2), the chief officer of a ministry, a portfolio,
 the Office of the Complaints Commissioner, the office of the Information
 Commissioner or the Audit Office shall comply with any direction given by the
-Power to direct over
-ownership matters
-31
-
-Public Management and Finance Law (2012 Revision)
 Minister of Finance, expressed to be under this section, which he considers
 necessary to protect the core government’s financial interests.
+Power to direct over
+ownership matters
 
 (2) The Minister of Finance shall not give a direction under subsection (1)
 that prevents the chief officer of a ministry, a portfolio, the Office of the
@@ -1447,14 +1470,19 @@ continues to fail to so comply during the next three months.
 
 (3) Before giving a direction under subsection (1), the Minister of Finance
 shall consult the entity concerned.
+
+
+32
+
+Public Management and Finance Law (2013 Revision)
 PART IV-Ministries and Portfolios
 Duties of Ministries, Portfolios and Chief Officers
 37. (1) Subject to subsection (2), a ministry or portfolio shall -
-Duties of ministries and
-portfolios
 (a) supply the outputs that it has agreed in the annual budget
 statement with the Governor in Cabinet under section 42 that it
 will deliver during the year, including -
+Duties of ministries and
+portfolios
 
 (i) policy advice on the specific outcomes and the mix of
 outputs, transfer payments, other executive expenses, equity
@@ -1483,9 +1511,6 @@ agreements with statutory authorities and government
 companies; and
 
 (v) other outputs agreed with the Governor in Cabinet;
-32
-
-Public Management and Finance Law (2012 Revision)
 (b) supply outputs to entities or individuals other than the Governor
 in Cabinet for payment and in accordance with agreements with
 those entities or individuals under section 39; and
@@ -1508,6 +1533,9 @@ inconsistency.
 ministry or portfolio -
 Duties of chief officer of
 a ministry or portfolio
+33
+
+Public Management and Finance Law (2013 Revision)
 (a) complies with its duties under section 37;
 (b) delivers the outputs specified in his annual budget statement
 prepared in accordance with section 42;
@@ -1531,9 +1559,6 @@ produced by a ministry or portfolio unless the production of those outputs has
 been agreed by the Governor in Cabinet in the relevant annual budget statement.
 Powers of chief officer
 of a ministry or portfolio
-33
-
-Public Management and Finance Law (2012 Revision)
 
 (2)  It is the responsibility of the chief officer to determine and acquire the
 inputs required to produce the outputs specified in his finalised annual budget
@@ -1553,6 +1578,9 @@ amounts to be specified in the agreements;
 section 35, purchase, and incur entity expenses in relation to,
 inputs on such terms and conditions as its chief officer may
 authorise;
+34
+
+Public Management and Finance Law (2013 Revision)
 (d) subject to regulations made by the Governor in Cabinet on the
 advice of the Minister of Finance under section 35, acquire entity
 assets on such terms and conditions as its chief officer may
@@ -1581,9 +1609,6 @@ duties or powers could have been delegated under subsection (1).
 (3) A delegation under this section may be made to a specified person or
 person of a specified group or to the holder or holders for the time being of a
 specified office or offices.
-34
-
-Public Management and Finance Law (2012 Revision)
 
 (4) A delegation under this section -
 (a) shall be in writing;
@@ -1601,19 +1626,22 @@ delegation.
 (6) No delegation under this section shall affect or prevent the
 performance of any of the duties and powers of the delegant, nor shall any such
 delegation affect the responsibility of that person for the actions of the delegate.
+35
+
+Public Management and Finance Law (2013 Revision)
 
 (7) Any delegation under this section, until it is revoked, shall continue in
 force, notwithstanding that the delegant has ceased to hold office as such, and
 shall continue to have effect as if made by the successor or successors of the
 delegant.
 41. (1) A ministry or portfolio shall not -
-(a) do anything that is inconsistent with its annual budget statement
-under section 42 or any direction given to it by the Minister of
-Finance under section 36;
 Further duties and
 powers of, and
 prohibitions on,
 ministries and portfolios
+(a) do anything that is inconsistent with its annual budget statement
+under section 42 or any direction given to it by the Minister of
+Finance under section 36;
 (b) incur, in any financial year, entity expenses exceeding in total its
 entity revenue in that year, unless otherwise agreed in writing by
 the Minister of Finance;
@@ -1632,9 +1660,6 @@ Financial Secretary.
 (a)
 subject to paragraph (c), may only use the centralised banking
 system;
-35
-
-Public Management and Finance Law (2012 Revision)
 (b) as part of the centralised banking system, may establish and
 operate one or more accounts -
 
@@ -1654,6 +1679,9 @@ subsection (3).
 (5) A ministry or portfolio shall pay to the ministry responsible for finance
 for each financial year a charge for the use of the equity invested by the Governor
 in Cabinet in the entity.
+36
+
+Public Management and Finance Law (2013 Revision)
 
 (6) The capital charge shall be the amount arrived at by applying the
 capital charge rate determined by the Minister of Finance under section 32(g) to
@@ -1682,9 +1710,6 @@ output-
 (i) a description of the output to be purchased;
 
 (ii) the quantity of each output to be purchased;
-36
-
-Public Management and Finance Law (2012 Revision)
 
 (iii) the quality of each output to be purchased;
 
@@ -1710,6 +1735,10 @@ for that year and the following two years;
 (iii) ownership performance targets of the ministry or portfolio
 for the year, including the targets for those aspects of
 ownership performance set out in Schedule 5; and
+37
+
+Public Management and Finance Law (2013 Revision)
+Schedule 5
 
 (iv) forecast financial statements of the ministry or portfolio for
 the year, which shall -
@@ -1738,9 +1767,6 @@ for that financial year are presented in accordance with section
 (4) The finalised annual budget statement shall be -
 (a) prepared immediately the legislative review phase of the budget
 process has been completed in accordance with section 21;
-37
-
-Public Management and Finance Law (2012 Revision)
 (b) signed by the chief officer and by the following persons on behalf
 of the Governor in Cabinet -
 
@@ -1762,6 +1788,9 @@ budget statement is presented to the Legislative Assembly it shall be a public
 document, and the relevant chief officer shall provide a copy to any person
 requesting one on payment of a copying charge prescribed by regulations made
 by the Minister of Finance.
+38
+
+Public Management and Finance Law (2013 Revision)
 
 (6) An annual budget statement may be amended by the Governor in
 Cabinet during the financial year to which it relates provided that the price to be
@@ -1789,9 +1818,6 @@ financial statements,
 which shall be prepared on a basis consistent with the forecast financial
 statements in the annual budget statement for that financial year and contain the
 statements and information set out in Schedule 4.
-38
-
-Public Management and Finance Law (2012 Revision)
 
 (3) The financial statements referred to in subsection (2) shall be prepared
 within two months of the end of the financial year.
@@ -1809,6 +1835,9 @@ statements for audit in accordance with subsection (3).
 the relevant minister or official member to the Legislative Assembly to review at
 the same time as the Government annual report is presented in accordance with
 section 29.
+39
+
+Public Management and Finance Law (2013 Revision)
 
 (6) As soon as the ministry or portfolio annual report has been presented
 to the Legislative Assembly it shall be a public document, and the relevant chief
@@ -1837,9 +1866,6 @@ Office of the Complaints Commissioner, or if no such committee exists, the
 Speaker, shall -
 (a) be granted the appropriations relating to the Office of the
 Complaints Commissioner;
-39
-
-Public Management and Finance Law (2012 Revision)
 (b) in respect of the Office of the Complaints Commissioner,
 undertake the duties assigned to the Governor in Cabinet or a
 minister under sections 19, 20(a) and (b), 22(a), 30 and 31;
@@ -1858,6 +1884,9 @@ Legislative Assembly responsible for overseeing the performance of the Office of
 the Complaints Commissioner, or if no such committee exists, the Speaker shall -
 (a) make its decisions in accordance with the budget process
 established by the Governor in Cabinet under section 17; and
+40
+
+Public Management and Finance Law (2013 Revision)
 (b) ensure that its decisions are consistent with the principles of
 responsible financial management set out in section 14(3).
 45A. (1) The Information Commissioner shall, in accordance with section 36(2)
@@ -1888,9 +1917,6 @@ Information Commissioner;
 (b) in respect of the Office of the Information Commissioner,
 undertake the duties assigned to the Governor in Cabinet or a
 minister under sections 19, 20(a) and (b), 22(a), 30 and 31;
-40
-
-Public Management and Finance Law (2012 Revision)
 (c) provide the Minister of Finance with the necessary information in
 relation to the Office of the Information Commissioner to be
 included in the annual plan and estimates and the Appropriation
@@ -1908,6 +1934,9 @@ the Information Commissioner, or if no such committee exists, the Speaker shall 
 established by the Governor in Cabinet under section 17; and
 (b) ensure that its decisions are consistent with the principles of
 responsible financial management set out in section 14(3).
+41
+
+Public Management and Finance Law (2013 Revision)
 PART V - Statutory Authorities and Government Companies
 Duties and Powers of Statutory Authorities and Government Companies
 46. (1) Subject to subsection (2), a statutory authority or government company
@@ -1932,9 +1961,6 @@ company; and
 (b) the Governor in Cabinet, or another entity or person has, by way
 of formal agreement, agreed to pay for the full cost of the output
 to be produced.
-41
-
-Public Management and Finance Law (2012 Revision)
 
 (3) In the event of any inconsistency between subsection (2) and the
 operation of any other law, subsection (2) shall prevail to the extent of the
@@ -1954,6 +1980,9 @@ performance of, a chief officer.
 (3) The board shall delegate to the chief officer, on such terms and
 conditions as it thinks fit, the power to manage the statutory authority or
 government company.
+42
+
+Public Management and Finance Law (2013 Revision)
 48. A government company or a subsidiary of a government company may not
 form, acquire shares in or participate in any other transaction that will result in, a
 body corporate becoming a subsidiary of the company, unless it has been
@@ -1981,9 +2010,6 @@ the price to be paid for the output to be purchased;
 (g) the evidence of delivery to be provided for the output to be
 purchased; and
 (h) the payment schedule.
-42
-
-Public Management and Finance Law (2012 Revision)
 
 (3) The draft purchase agreement for a financial year shall be -
 (a) prepared in accordance with the timetable established each year
@@ -2002,6 +2028,9 @@ process has been completed in accordance with section 21;
 (b) signed by a member of the Governor in Cabinet on behalf of the
 Governor in Cabinet and by the chairman on behalf of the board,
 no later than the beginning of the financial year; and
+43
+
+Public Management and Finance Law (2013 Revision)
 (c) presented to the Legislative Assembly by the relevant minister or
 official member on the next sitting day after it has been signed.
 
@@ -2028,9 +2057,6 @@ agreement
 authority or company during that financial year;
 (b) the strategic goals and objectives of the authority or company for
 that financial year and the following two financial years;
-43
-
-Public Management and Finance Law (2012 Revision)
 (c) ownership performance targets of the authority or company for
 the financial year, including the targets for those aspects of
 ownership performance set out in Schedule 5;
@@ -2053,6 +2079,9 @@ year;
 by the authority or company during the financial year;
 (h) details of any loans to the authority or company proposed to be
 made by the Governor in Cabinet during the financial year; and
+44
+
+Public Management and Finance Law (2013 Revision)
 (i)
 details of any guarantees relating to the authority or company
 proposed to be made by the Governor in Cabinet during the
@@ -2077,9 +2106,6 @@ Governor in Cabinet and by the chairman on behalf of the board,
 no later than the beginning of the financial year; and
 (c) presented to the Legislative Assembly by the relevant minister or
 official member on the next sitting day after it has been signed.
-44
-
-Public Management and Finance Law (2012 Revision)
 
 (5) As soon as the draft ownership agreement or the finalised ownership
 agreement is presented to the Legislative Assembly it shall be a public document,
@@ -2101,6 +2127,9 @@ government company shall prepare an annual report.
 Statutory authority or
 government company
 annual report
+45
+
+Public Management and Finance Law (2013 Revision)
 
 (2) An annual report shall report the performance of the authority or
 company and compare it with that proposed in the ownership agreement for that
@@ -2128,9 +2157,6 @@ Cabinet in the authority or company during the financial year;
 (f)
 the amount of any capital withdrawals made by the Governor in
 Cabinet from the authority or company during the financial year;
-45
-
-Public Management and Finance Law (2012 Revision)
 (g) the amount of any dividends or profit distributions paid by the
 authority or company during the financial year;
 (h) the amount of any loans to the authority or company by the
@@ -2152,6 +2178,9 @@ financial year.
 
 (5) The annual report of each authority or company shall be presented to
 the Legislative Assembly four months and two weeks after the end of the
+46
+
+Public Management and Finance Law (2013 Revision)
 financial year or on the first sitting day thereafter by the relevant minister or
 official member.
 
@@ -2167,9 +2196,9 @@ commercially sensitive
 matters
 PART VI - Ministry Responsible for Finance
 54. The Ministry responsible for finance shall -
+(a) prepare the economic forecasts required by sections 23 and 26;
 Duties of  ministry
 responsible for finance
-(a) prepare the economic forecasts required by sections 23 and 26;
 (b) co-ordinate the Government’s budget process established under
 section 17;
 (c) co-ordinate the preparation of the strategic policy statement
@@ -2178,9 +2207,6 @@ which is to be prepared in accordance with section 18;
 required by section 20;
 (e) prepare the pre-election economic and financial update required
 by section 26;
-46
-
-Public Management and Finance Law (2012 Revision)
 (f)
 prepare the forecast financial statements for the core government
 and the entire public sector required by sections 24(2) and 26(2);
@@ -2210,6 +2236,9 @@ the
 Complaints
 Commissioner, the Office of the Information Commissioner, the
 Audit Office, statutory authorities and government companies;
+47
+
+Public Management and Finance Law (2013 Revision)
 (n) review the management systems operated by ministries,
 portfolios, statutory authorities and government companies for
 compliance with the requirements of this Law and regulations;
@@ -2234,9 +2263,6 @@ of the ministry responsible for finance.
 
 (2) Money received or paid in respect of executive financial transactions
 shall be paid into or out of the executive bank account.
-47
-
-Public Management and Finance Law (2012 Revision)
 44
 (3) Trust assets consisting of money, and money received or paid in
 respect of entity financial transactions, may not be paid into or out of the
@@ -2256,11 +2282,14 @@ Commissioner, the Audit Office, statutory authorities, government companies or
 any non-government entity receiving money from the Governor in Cabinet, such
 relevant information as the chief officer (Public Finance) of the ministry
 responsible for finance may need to prepare those budgets or reports, and the
-person or entity concerned shall supply the information requested by the date and
-in the format requested by the Minister of Finance.
 Power to request
 information for
 Government reporting
+48
+
+Public Management and Finance Law (2013 Revision)
+person or entity concerned shall supply the information requested by the date and
+in the format requested by the Minister of Finance.
 
 (2) For the purposes of this section, whether information is relevant or not
 shall be determined by the Governor.
@@ -2285,9 +2314,6 @@ Commissioner or the Audit Office.
 
 (2) The Director of Internal Audit may direct in writing a public officer or
 an employee of a statutory authority or government company that is subject to
-48
-
-Public Management and Finance Law (2012 Revision)
 review to provide information to the Director of Internal Audit within the time
 and in the manner specified in the direction.
 
@@ -2299,6 +2325,12 @@ subsection, “health care facility” and “Chief Executive Officer” have th
 respective meanings assigned to those expressions in section 2 of the Health
 Services Authority Law (2010 Revision).
 2010 Revision
+
+
+
+49
+
+Public Management and Finance Law (2013 Revision)
 PART VII - Audit Office
 Auditor General
 58. (1) In the performance of his duties or exercise of his powers under this or
@@ -2328,11 +2360,6 @@ the duties of his office during any period for any reason, the Governor shall
 appoint another person to act as the Auditor General during that period.
 Appointment of acting
 Auditor General
-
-
-49
-
-Public Management and Finance Law (2012 Revision)
 Powers and Duties of Auditor General
 60. (1) The Auditor General shall -
 Powers and duties of
@@ -2355,6 +2382,9 @@ in section 29(2)(b)(ii);;
 (c) on his own initiative or at the request of the Legislative Assembly
 or of any of its committees or subcommittees, conduct
 investigations and value for money audits, into -
+50
+
+Public Management and Finance Law (2013 Revision)
 
 (i) the management of executive financial transactions;
 
@@ -2393,9 +2423,6 @@ compliance audit.
 (3) In performing the risk assessment under subsection (2), the Auditor
 General shall consult with the Financial Secretary and Chief Officers to identify
 areas for consideration.
-50
-
-Public Management and Finance Law (2012 Revision)
 
 (4) For the purposes of subsection (2), the objective of a compliance audit
 shall be to enable the Auditor General to report on the audited entity's compliance
@@ -2414,6 +2441,9 @@ section 60(a) and (b); and
 
 (ii) in relation to each audit referred to in subparagraph (i) a
 summary of the issues resulting from each audit that he
+51
+
+Public Management and Finance Law (2013 Revision)
 wishes to bring to the attention of the entity whose financial
 statements, summary, schedule or statement have been
 audited; and
@@ -2453,9 +2483,6 @@ would be contrary to the public interest.
 63. The Auditor General shall ensure that -
 Obligations of Auditor
 General
-51
-
-Public Management and Finance Law (2012 Revision)
 (a) all audits and investigations carried out by him, or on his behalf,
 are carried out -
 
@@ -2472,6 +2499,9 @@ Investigatory powers of
 Auditor General
 (a) the right of access to all information held by any public officer or
 employee of a statutory authority or government company;
+52
+
+Public Management and Finance Law (2013 Revision)
 (b) the right to take copies of any information referred to in
 paragraph (a);
 (c) the right to require explanations from officers or employees of
@@ -2503,9 +2533,6 @@ Legislative Assembly.
 Auditor General may permit, the Auditor General may apply to a court of
 summary jurisdiction for an order requiring the person to comply with the
 requirement or direction.
-52
-
-Public Management and Finance Law (2012 Revision)
 
 (5) Where, in connection with a direction given under subsection (3), the
 Auditor General considers it necessary to examine a person on oath, the Auditor
@@ -2518,6 +2545,9 @@ the results of the examination to the Auditor General.
 
 (7) Where a person complies with a direction under subsection (3), an
 order under subsection (4) or gives evidence under subsection (5), such
+53
+
+Public Management and Finance Law (2013 Revision)
 compliance shall not be treated as a breach of any restriction upon disclosure of
 information by or under any law and shall not give rise to any civil liability.
 
@@ -2550,9 +2580,6 @@ those subsections to a chief officer were a reference to the Auditor General.
 Accountability Arrangements in Relation to Audit Office
 66. (1) The Auditor General shall be the chief officer of the Audit Office.
 Audit Office
-53
-
-Public Management and Finance Law (2012 Revision)
 
 (2) The Auditor General shall be accountable to the Legislative Assembly
 for the performance of the Audit Office.
@@ -2567,6 +2594,9 @@ Office.
 
 (2) Notwithstanding sections 9, 19, 20, 22, 30 and 31, the Public Accounts
 Committee shall -
+54
+
+Public Management and Finance Law (2013 Revision)
 (a) be granted the appropriations relating to the Audit Office;
 (b) in respect of the Audit Office, undertake the duties assigned to
 the Governor in Cabinet or a minister under sections 19, 20(a)
@@ -2600,9 +2630,6 @@ for by Governor in Cabinet;
 (b) the Legislative Assembly for audits, investigations or assistance
 and advice requested or agreed by it under section 60(c) and (d);
 and
-54
-
-Public Management and Finance Law (2012 Revision)
 (c) the persons, companies or bodies investigated under section 60(e)
 for the investigations conducted, where paragraph (a)(ii) does not
 apply.
@@ -2616,6 +2643,9 @@ be a fair price.
 (a) the amount for which the output would be purchased and sold
 between knowledgeable and willing parties in an arm’s length
 transaction; or
+55
+
+Public Management and Finance Law (2013 Revision)
 (b) where an amount cannot be determined under paragraph (a), the
 cost of producing that output calculated on the basis of a
 complete allocation of input costs to outputs.
@@ -2645,11 +2675,6 @@ independent auditor shall have -
 (5) Section 44 shall apply in respect of the Audit Office as if every
 reference in that section to the Auditor General were a reference to the
 independent auditor.
-
-
-55
-
-Public Management and Finance Law (2012 Revision)
 PART VIII - General Provisions
 Trust Assets
 70. (1) All trust assets shall be accounted for separately from executive assets
@@ -2665,6 +2690,9 @@ necessary for this purpose.
 Complaints Commissioner, the Office of the Information Commissioner or the
 Audit Office shall be immediately transferred to the chief officer (Public Finance)
 of the ministry responsible for finance.
+56
+
+Public Management and Finance Law (2013 Revision)
 
 (4) The chief officer (Public Finance) of the ministry responsible for
 finance may charge fees in accordance with a scale prescribed by regulations for
@@ -2693,12 +2721,9 @@ finance in respect of any deposit or non-deposit of any trust assets consisting 
 money.
 73. When any trust asset is returned to a beneficiary by the chief officer (Public
 Finance) of the ministry responsible for finance, the amount of income, if any,
-Transfer of trust assets
-56
-
-Public Management and Finance Law (2012 Revision)
 certified by the chief officer (Public Finance) of the ministry responsible for
 finance to have been earned thereon shall be added to the trust asset.
+Transfer of trust assets
 74. (1) Any trust asset that shall be unclaimed for a period of six years after
 having become transferable to any person entitled to the asset shall, together with
 any income payable in respect of the asset, be treated as an unclaimed trust asset.
@@ -2714,6 +2739,9 @@ subsection (2), that amount, together with such interest, if any, as the chief o
 (Public Finance) of the ministry responsible for finance may approve, shall be
 paid to the claimant and recorded as an executive expense without further
 appropriation than this section.
+57
+
+Public Management and Finance Law (2013 Revision)
 
 (4) Where any money paid to any claimant under subsection (3) is
 afterwards claimed by any other person, neither the Government, the Minister of
@@ -2740,9 +2768,6 @@ Bona vacantia
 vacantia, and establishes a claim to the satisfaction of the Minister of Finance (or
 any entity appointed by him under subsection (1)), the asset shall be transferred to
 that person without further appropriation.
-57
-
-Public Management and Finance Law (2012 Revision)
 
 (3) Where any asset transferred to any claimant under subsection (2) is
 afterwards claimed by any other person, neither the Government, nor the Minister
@@ -2761,21 +2786,24 @@ or under that person’s control;
 (iii) provide answers or explanations,
 when required to do so by or by regulations made under this Law;
 or
+58
+
+Public Management and Finance Law (2013 Revision)
 (b) makes any statement or gives any information required by, or by
 regulations made under, this Law, knowing it to be false or
 misleading,
-is guilty of an offence and liable on summary conviction to a fine of ten thousand
+commits an offence and is liable on summary conviction to a fine of ten thousand
 dollars and to imprisonment for six months, or on conviction on indictment to a
 fine of one hundred thousand dollars and to imprisonment for five years, and if
-the offence of which he is convicted is continued after conviction he is guilty of a
-further offence and liable to a fine of ten thousand dollars for every day on which
-the offence is so continued.
+the offence of which he is convicted is continued after conviction he commits a
+further offence and is liable to a fine of ten thousand dollars for every day on
+which the offence is so continued.
 77. (1) Where an offence under, or under any regulation made under, this Law
 which has been committed by a body corporate is proved to have been committed
 with the consent or connivance of, or to be attributable to any neglect on the part
 of, any director, manager, secretary or other similar officer of the body corporate,
 or any person who was purporting to act in any such capacity, he as well as the
-body corporate is guilty of that offence and is liable to be proceeded against and
+body corporate commits that offence and is liable to be proceeded against and
 punished accordingly.
 Offences by
 corporations
@@ -2787,16 +2815,13 @@ corporate.
 Miscellaneous Provisions
 78. (1) Nothing in this Law shall affect the constitutional functions or
 independence of the Governor, his office or support staff.
-Law not to affect the
-independence of
-Governor
-58
-
-Public Management and Finance Law (2012 Revision)
 
 (2) Nothing in this Law shall be construed so as to define the Governor as
 a ministry or portfolio or to require him to comply with any of the provisions of
 Parts III, IV or V.
+Law not to affect the
+independence of
+Governor
 
 (3) The Office of the Governor shall not be required to comply with
 sections 42 and 44, but the outputs and ownership performance of the Office of
@@ -2808,47 +2833,52 @@ accordance with those sections.
 Internal and External Affairs shall not be accountable, or deemed to be
 accountable, for the activities or the financial performance of the office of the
 Governor.
+59
+
+Public Management and Finance Law (2013 Revision)
 79. (1) Nothing in this Law shall affect the constitutional functions or
-constitutional independence of the Attorney General.
+constitutional independence of the Attorney General or Director of Public
+Prosecutions.
 Law not to affect
 constitutional
 independence of
-Attorney General
+Attorney General or
+Director of Public
+Prosecutions
 
 (2) This Law shall apply to the Portfolio of Legal Affairs, except that -
 (a) in the annual budget statement -
 
 (i) in relation to the outputs of the Portfolio that relate to the
-functions of the Attorney General specified in the
-Constitution, the specifications set out in section 42(2)(a)(i)
-to (iv) shall be contained in the annual budget statement but
-shall be subject to agreement with the Attorney General;
+functions of the Attorney General or Director of Public
+Prosecutions specified in the Constitution, the specifications
+set out in section 42(2)(a)(i) to (iv) shall be contained in the
+annual budget statement but shall be subject to agreement
+with the Attorney General or Director of Public
+Prosecutions;
 
 (ii) in relation to the outputs of the Portfolio that relate to the
-functions of the Attorney General specified in the
-Constitution, the specifications set out in section 42(2)(a)(v)
-to (viii) shall be contained in the annual budget statement
-but shall be subject to agreement with the Governor in
-Cabinet; and
+functions of the Attorney General or Director of Public
+Prosecutions specified in the Constitution, the specifications
+set out in section 42(2)(a)(v) to (viii) shall be contained in
+the annual budget statement but shall be subject to
+agreement with the Governor in Cabinet; and
 
 (iii) in relation to the other outputs of the Portfolio, the
 specifications set out in section 42(2)(a) shall be contained
 in the annual budget statement and shall be subject to
 agreement with the Governor in Cabinet; and
-(b) the chief officer shall be accountable to the Attorney General for
-the delivery of the specifications provided for in paragraph (a)(i)
-and shall be accountable to the Governor in Cabinet for the
-delivery of the specifications provided for in paragraph (a)(ii) and
-(iii).
+(b) the chief officer shall be accountable to the Attorney General or
+Director of Public Prosecutions for the delivery of the
+specifications provided for in paragraph (a)(i) and shall be
+accountable to the Governor in Cabinet for the delivery of the
+specifications provided for in paragraph (a)(ii) and (iii).
 80. (1) Nothing in this Law shall affect the constitutional functions or
 constitutional independence of -
 Law not to affect
 constitutional
 independence of
 Judiciary
-59
-
-Public Management and Finance Law (2012 Revision)
 (a) the President or any Judge of the Court of Appeal; or
 (b) the Chief Justice or any Judge of the Grand Court.
 
@@ -2860,6 +2890,14 @@ outputs and the details of the ownership performance specified in the annual
 budget statement of the judicial administration shall be specified so as to ensure
 that they do not impinge on the constitutional functions or constitutional
 independence of the judiciary.
+60
+
+Public Management and Finance Law (2013 Revision)
+81. Nothing in this Law shall affect the constitutional functions or constitutional
+independence of the Complaints Commissioner.
+
+81A. Nothing in this Law shall affect the independence of the Information
+Commissioner as set out in the Freedom of Information Law, 2007.
 Law not to affect
 constitutional
 independence of
@@ -2870,11 +2908,6 @@ Law not to affect
 independence of
 Information
 Commissioner
-81. Nothing in this Law shall affect the constitutional functions or constitutional
-independence of the Complaints Commissioner.
-
-81A. Nothing in this Law shall affect the independence of the Information
-Commissioner as set out in the Freedom of Information Law, 2007.
 Transitional Arrangements, Repeals and Consequential Amendments
 Law 10 of 2007
 82. (1) The following bank accounts existing and operated by the Treasury
@@ -2907,9 +2940,6 @@ representative;
 (c) the bank accounts operated by the Department of Tourism
 overseas offices; and
 (d) the bank accounts of the London shipping office.
-60
-
-Public Management and Finance Law (2012 Revision)
 
 (3) The balance of each imprest account recorded by the Treasury at the
 7th April, 2003 shall be recorded as a cash balance in the opening balance sheet
@@ -2922,6 +2952,9 @@ recoverable and arrears of revenue recorded by the Treasury at the 7th April,
 generally accepted accounting practice to the executive balance sheet or the
 balance sheet of the relevant ministry, portfolio, statutory authority or
 government company.
+61
+
+Public Management and Finance Law (2013 Revision)
 
 (5) All physical assets of the core government and any financial assets or
 liabilities of the core government not referred to in subsections (1) to (4) that
@@ -2953,9 +2986,6 @@ financial year;
 (as defined in section 14(3)(b)) is increased each financial year
 by the amount specified in subsection (2) until the level defined
 by section 14(3)(b) is achieved;
-61
-
-Public Management and Finance Law (2012 Revision)
 (c) core government borrowing is decreased each financial year by
 the amount specified in subsection (3) until the level defined by
 section 14(3)(c) is achieved; and
@@ -2970,6 +3000,9 @@ section 14(3)(b).
 
 (3) The amount by which borrowing shall be decreased under subsection
 (1)(c) shall be at least an amount equal to one-eighth of the difference between
+62
+
+Public Management and Finance Law (2013 Revision)
 the level of borrowing at the commencement of section 14 and the level defined
 in section 14(3)(c).
 
@@ -3000,9 +3033,6 @@ Current account position of the balance of payments.
 5.
 A statement of all significant assumptions underlying the above.
 
-62
-
-Public Management and Finance Law (2012 Revision)
 SCHEDULE 2
 sections 24, 26, 42 and 50
 FORECAST FINANCIAL STATEMENTS
@@ -3012,6 +3042,9 @@ Forecast financial statements shall include -
 (b) a statement of financial position;
 (c) a forecast statement of changes in net worth;
 (d) a forecast statement of cash flows;
+63
+
+Public Management and Finance Law (2013 Revision)
 (e) such other statements as may be required fairly to reflect financial
 performance and position;
 (f)
@@ -3048,9 +3081,6 @@ Every statement of responsibility required by this Schedule shall -
 sector forecast financial statements, the Minister of Finance
 and a member of the Governor in Cabinet appointed by the
 Governor in Cabinet to do so on their behalf;
-63
-
-Public Management and Finance Law (2012 Revision)
 
 (ii) in the case of forecast financial statements of a ministry,
 portfolio, the Office of the Complaints Commissioner, the
@@ -3064,6 +3094,9 @@ of the board;
 
 (i) a statement acknowledging responsibility for the accuracy
 of the information in the forecast financial statements; and
+64
+
+Public Management and Finance Law (2013 Revision)
 
 (ii) a statement that the forecast financial statements fairly
 reflect the forecast financial position and performance of the
@@ -3074,7 +3107,7 @@ statements include all policy decisions that have or may have a
 material effect on the economic or financial forecasts.
 
 SCHEDULE 3
-Repealed by Section 15 of Law 19 of 2011.
+Repealed by section 15 of Law 19 of 2011.
 
 SCHEDULE 4
 sections 29, 44 and 52
@@ -3091,9 +3124,6 @@ performance and position;
 a statement of commitments;
 (g) a statement of contingent liabilities;
 (h) a statement of accounting policies;
-64
-
-Public Management and Finance Law (2012 Revision)
 (i)
 a statement of responsibility prepared in accordance with
 paragraph 4; and
@@ -3110,6 +3140,9 @@ forecast figures,
 
 except that paragraphs (b) to (g) shall not apply for the financial years
 2004/5 to 2007/8.
+65
+
+Public Management and Finance Law (2013 Revision)
 2.
 Annual financial statements for the core government and the entire public
 sector shall also include -
@@ -3147,9 +3180,6 @@ of the information in the annual financial statements;
 
 (ii) a statement acknowledging responsibility for establishing
 and maintaining a system of internal controls designed to
-65
-
-Public Management and Finance Law (2012 Revision)
 provide reasonable assurance that the transactions recorded
 in the financial statements are authorised by law and
 properly record the financial transactions of the entity; and
@@ -3158,6 +3188,10 @@ properly record the financial transactions of the entity; and
 financial position and performance of the entity for the
 financial year concerned.
 
+
+66
+
+Public Management and Finance Law (2013 Revision)
 SCHEDULE 5
 sections 42 and 50
 OWNERSHIP PERFORMANCE MEASURES
@@ -3192,9 +3226,6 @@ Capital Maintenance
 (b) staff turnover;
 (c) average length of service; and
 (d) significant changes to personnel management system.
-66
-
-Public Management and Finance Law (2012 Revision)
 (2) Details of physical capital, including -
 (a) value of total physical assets;
 (b) asset replacements as a percentage of total assets;
@@ -3203,6 +3234,9 @@ depreciated assets;
 (d) ratio of depreciation to cash flow on asset purchases; and
 (e) any changes in asset management policies and systems.
 (3) Details of capital expenditure, including -
+67
+
+Public Management and Finance Law (2013 Revision)
 (a) description and amount of major new capital expenditure
 projects; and
 (b) description and amount of existing major capital expenditure
@@ -3223,28 +3257,832 @@ Details of key risks to the activities of the entity, including -
 (c) financial quantification of each risk.
 
 
+SCHEDULE 6
+
+CAYMAN ISLANDS GOVERNMENT:
+FRAMEWORK FOR FISCAL RESPONSIBILITY
+
+1. The Cayman Islands Government remains fully committed to deliver on
+the promises it has made to the people of the Cayman Islands. These
+include:
+
+ Creating a vibrant and sustainable economy;
+ Enhancing tourism and financial services as the twin pillars of the
+economy; and
+ Creating opportunities for Caymanians.
+
+2. Restoring prudent fiscal management is central to achieving these
+objectives, and will help create an environment in which people and
+businesses can plan for the future with confidence. The Cayman Islands
+Government’s fiscal strategy consists of the following five components:
+
+ Controlling Government expenditure;
+ Limiting new borrowings;
+68
+
+Public Management and Finance Law (2013 Revision)
+ Re-aligning the revenue base;
+ Improving the performance of Statutory Authorities and
+Government Companies; and
+ Reducing costs by working in partnership with the private sector.
+
+3. The Cayman Islands Government’s approach will continue to be open
+and transparent, consistent with the highest standards of governance and
+democracy. That is why the Cayman Islands Government published its
+Cayman Islands Government 3 Year Budget Forecast (2010/2011 to
+2012/13) (“three year plan”) in June 2010, and is committed to
+strengthening its Public Management and Finance Law (PMFL).
+
+4. This Framework (“the Framework”) sets out the key principles that will
+be encapsulated in the revised PMFL which will also specify the detailed
+requirements necessary to deliver the principles in practice.  Subject to
+the agreement of the Legislative Assembly, the revised PMFL will enter
+into force by 1 July 2012.
+
+5. The Cayman Islands Government and the United Kingdom Government
+reaffirm their commitment to work in partnership and to respect the
+rights and responsibilities specified in the Framework and the revised
+PMFL.
+
+POLICY PRINCIPLES
+
+6. The Cayman Islands Government is committed to the following
+principles:
+
+a.
+Effective medium-term planning, to ensure that the full
+impact of fiscal decisions is understood;
+b.
+Putting value for money considerations at the heart of the
+decision making process;
+c.
+Effective management of risk; and
+d.
+Delivering improved accountability in all public sector
+operations.
+
+69
+
+Public Management and Finance Law (2013 Revision)
+IMPROVING MEDIUM TERM PLANNING
+
+Strategic Policy Statement
+
+7. The Cayman Islands Government will assess the impact of all proposals
+and decisions on expenditure, revenues, and borrowing in the context of
+a Strategic Policy Statement (SPS) covering a period of at least three
+fiscal years.
+
+8. The SPS will include, as a minimum, the information defined in
+paragraph 14 of Annex A.
+
+Transparency
+
+9. The SPS will be updated and published annually. The budget that is
+presented for the forthcoming fiscal year will be consistent with the SPS.
+
+Measurement
+
+10. The collection of accurate internal and external economic, business and
+social data is fundamental to effective medium term fiscal planning.
+
+11. The Cayman Islands Government will assess any gaps in information
+that is required and  take steps to improve inputs to the SPS, by:
+
+ publishing and delivering a plan to improve the quality and
+independence of statistical data gathered from both the public
+and private sectors in order to measure accurately key national
+data including economic growth, inflation, and employment;
+ developing robust econometric models to assist with forecasting
+coercive revenue; and
+ developing a reporting framework to ensure that the Cayman
+Islands Government receives information about in-year
+developments in expenditure, performance against objectives
+and developing risks (whether or not quantifiable) from
+70
+
+Public Management and Finance Law (2013 Revision)
+government departments and other bodies in receipt of public
+funds.
+
+DELIVERING VALUE FOR MONEY
+
+12. The Cayman Islands Government recognises that achieving value for
+money is central to the appropriate use of public funds. Central
+government and other public sector bodies will therefore ensure that
+effective processes are in place to provide confidence and ensure
+suitability, effectiveness, prudence, quality, good value and avoidance of
+error and other waste.
+
+Projects
+
+13.  There are five key stages that  will be undertaken by the Cayman
+Islands Government in the planning, development and execution of a
+project:
+
+a.
+appraisal and business case;
+b. procurement;
+c.
+contract management;
+d. delivery; and
+e.
+evaluation.
+
+Appraisal and business case
+
+14. The Cayman Islands Government will ensure that all projects, whether
+funded from recurrent surpluses, conventional borrowing or all
+alternative financing transactions,  are suitably appraised before the
+procurement stage to ensure value for money and that a robust cost-
+benefit analysis has been carried out.
+
+15. For projects with a lifetime value above CI$10m and for those where the
+use of Public Private Partnerships (PPPs) or any other form of
+alternative financing is being considered, the Cayman Islands
+Government will also retain independent accounting, legal, financial,
+71
+
+Public Management and Finance Law (2013 Revision)
+economic, environmental and other technical advice as appropriate to
+ensure robust investment appraisals are produced.
+
+16. For all projects, the business case which results from the appraisal
+process should: demonstrate the economic need for the project; include a
+fully argued and costed risk and impact assessment; and specify the
+benefits the project is designed to deliver to ensure that an informed
+decision can be made on whether or not to proceed to the procurement
+stage.
+
+17. PPPs or any other form of  alternative financing will only be considered:
+
+a.
+where there is a sound appraisal underpinning the proposed
+project before the financing means has been determined;
+b. where a financial appraisal demonstrates improved value
+for money against a conventionally financed alternative;
+c.
+where the long term affordability case has been assessed
+and agreed by the appropriate technical experts retained by
+the Cayman Islands Government; and
+d. where an independent opinion has been received from a
+qualified accountant of good standing on the correct
+accounting treatment in the Cayman Islands Government’s
+accounts.
+
+18. PPPs or any other form of alternative financing will not be considered by
+the Cayman Islands Government for:
+
+a.
+projects with a lifetime value of less than CI$15 million
+and therefore too small to justify the transaction costs; or
+b. projects where the fast pace of change in the sector makes
+it difficult to effectively define the outputs it requires in a
+long
+term
+contract
+(such
+as
+Information
+and
+Communication Technology projects).
+
+72
+
+Public Management and Finance Law (2013 Revision)
+19. All proposed capital projects with an expected lifetime value of CI$10
+million or more will be incorporated in the published SPS, and
+appraisals will be published for public consultation prior to procurement.
+
+Procurement
+
+20. Procurement processes will be open, transparent and competitive. The
+Cayman Islands Government will adhere to agreed statutory tender
+processes. For projects with a lifetime value above CI$10m and for those
+where the Public Private Partnerships (PPPs) or any other form of
+alternative financing is used, the Cayman Islands Government will retain
+independent accounting, legal, financial, economic, environmental, and
+other technical advice as appropriate to ensure value for money.
+
+Contract management
+
+21. The Cayman Islands Government will retain sufficient expert advice,
+whether internal or external, to ensure that it is an “intelligent customer”
+of services or other arrangements agreed with private sector suppliers.
+
+Delivery
+
+22. The Cayman Islands Government will put together sufficiently
+competent teams to manage all projects and ensure receipt of high
+quality services and products as agreed at the procurement stage.
+
+Evaluation
+
+23. For projects with an expected lifetime value of more than CI$10 million,
+the Cayman Islands Government will undertake an evaluation of project
+performance within a reasonable timescale. This evaluation will be made
+publicly available. This will ensure that the lessons learned will
+strengthen the decision-making process and overall project performance.
+
+
+
+73
+
+Public Management and Finance Law (2013 Revision)
+Processes
+
+24. The Cayman Islands Government will establish and maintain robust
+processes to:
+
+a.
+measure the performance of government departments and
+other bodies in receipt of public funds;
+b. allocate expense budgets, profile expenses and monitor
+actual results against profile budget in a timely manner;
+c.
+determine revenue targets, profile receipts and monitor
+actual results against budget on a timely basis;
+d. track and quantify developing risks to determine the value
+of actual and contingent liabilities to assess calls on current
+expenditure budgets and, in exceptional cases, the reserves;
+e.
+report total public sector debt, profile debt repayments and
+determine debt service costs;
+f.
+undertake timely internal and external audits and act on the
+findings.
+
+MANAGING RISKS
+
+Contingent and actual liabilities
+
+25. The Cayman Islands Government is committed to managing risks and
+ensuring that contingent and actual liabilities which accrue are consistent
+with sustainable public finances.
+
+26. The Cayman Islands Government will make contingent and actual
+liabilities, including (but not limited to) pensions and healthcare
+schemes, subject to actuarial assessments at least every three years.
+Actuarial assessments will be published within three months of receipt.
+The Government will publish its proposals to address the results of the
+assessments no later than the budget following the receipt of the
+actuarial assessment.
+
+74
+
+Public Management and Finance Law (2013 Revision)
+27. The Cayman Islands Government will set out in the SPS its strategy for
+managing contingent and actual liabilities and report on progress in
+delivering the strategy.
+
+
+Debt
+
+28. Unless in exceptional circumstances different arrangements are agreed in
+writing by the Cayman Islands Government and the Secretary of State,
+the Cayman Islands Government will borrow only to fund capital
+expenditure where:
+a.
+The proposed project is forecast to yield sufficient
+revenues to fund the additional debt service costs; or
+b. The Government can demonstrate that it has sufficient
+surplus operating cash flows to fund the additional debt
+service costs which arise from borrowing to finance such
+capital expenditure.
+
+29. The Cayman Islands Government will give preference to borrowing
+from concessional lenders which should ensure that the lender’s
+expertise is brought to projects.
+
+30. To ensure that the level of debt is affordable and consistent with the
+delivery of macroeconomic and fiscal sustainability and financial
+stability in the short, medium and long term, the Cayman Islands
+Government will:
+
+a. comply with the borrowing limits defined in Annex A by no
+later than the dates specified in Annex D;
+b. remain in compliance with the borrowing limits subsequent
+to the dates specified in Annex D or such earlier date by
+which compliance is achieved; and
+c. put in place arrangements to repay loan principal.
+
+31. The repayment of principal will be achieved either through:
+
+75
+
+Public Management and Finance Law (2013 Revision)
+a. agreeing a fully amortized structure with the lending
+institution; or
+b. establishing a dedicated sinking fund with a binding
+contribution schedule capable of offsetting the outstanding
+principal repayment on maturity of the debt.
+
+ACCOUNTABILITY
+
+32. The Cayman Islands Government is committed to delivering improved
+accountability mechanisms through the transparency delivered by the
+Framework and subsequently the revised PMFL and by ensuring that
+public accounts are:
+
+a. prepared on a timely basis in line with International
+Financial Reporting Standards and International Public
+Sector Accounting Standards; and
+b. subject to an annual external audit - the results of which will
+be subject to the Public Accounts Committee’s scrutiny
+and publications.
+
+PARTNERSHIP WITH THE UK
+
+33. In support of the commitments to deliver fiscal responsibility made by
+the Cayman Islands Government, the United Kingdom Government will:
+
+a. undertake an annual assessment of the economy of the
+Cayman Islands, including the state of the public finances;
+b. provide technical assistance by monitoring compliance with
+the Framework and the revised PMFL;
+c. provide support in identifying sources of expertise at the
+request of the Cayman Islands Government;
+d. consider requests for technical support made by the Cayman
+Islands Government where any such requests are
+accompanied by a business case and specific terms of
+reference.
+
+76
+
+Public Management and Finance Law (2013 Revision)
+Exchange of information
+
+34. The Cayman Islands Government will submit the information specified
+in Annex C to the person(s) from time to time specified by the United
+Kingdom Government.
+
+35. The Cayman Islands Government will supply the United Kingdom
+Government with such other information it may request, including
+further information on:
+
+a. any aspect of the SPS, including specific capital investment
+projects and proposed borrowing; and
+b. the draft budget.
+36. All information will be submitted by the Cayman Islands Government
+within the timescales specified in Annex C unless, in exceptional
+circumstances, different timescales are agreed in writing by the Cayman
+Islands Government and the United Kingdom Government.
+
+Consideration of representations
+
+37. The Cayman Islands Government will consider fully any representations
+made by the Secretary of State on the information provided.
+
+38. The Cayman Islands Government will not proceed with any project on
+which the Secretary of State has made representations until fifteen
+working days after a full written response has been received by the
+Secretary of State to those representations.
+
+Approvals Process
+
+39. Where the Cayman Islands Government is not in compliance with the
+Framework, the Cayman Islands Government will present, for the
+approval of the Secretary of State, a plan that is consistent with the SPS
+to remedy the breach. The maximum period which may be permitted to
+rectify a breach is three fiscal years from the point at which the breach
+occurred or, in exceptional circumstances, such other period that may be
+77
+
+Public Management and Finance Law (2013 Revision)
+agreed in writing between the Cayman Islands Government and the
+Secretary of State.
+
+40. In the event of any non-compliance by the Cayman Islands Government
+in the respect of the Framework and until the breach has been rectified
+the Cayman Islands Government  will obtain, on an annual basis, written
+approval from the Secretary of State before:
+
+a. the SPS is finalised;
+b. any public borrowing or any refinancing of public
+borrowing is undertaken;
+c. proceeding with any project with a lifetime value of more
+than CI$10 million;
+d. using public assets as collateral as part of any arrangement
+with a party external to Cayman Islands Government;
+e. the hypothecation of any revenue stream; or
+f. the divestment of public assets.
+
+41. For the avoidance of doubt, any failure to comply with the borrowing
+limits or forecast failure to comply within the lifetime of the SPS will be
+deemed a failure to comply with the Framework.
+
+42. In exceptional cases, the Cayman Islands Government may request the
+Secretary of State’s approval to make in-year changes to the approach
+set out in the SPS. In such cases, the Cayman Islands Government will
+supply the  Secretary of State with:
+
+a. a written request to make the changes, to be received no
+later than two months before such changes are considered
+to be required by the Cayman Islands Government unless a
+shorter period is agreed in writing by the Cayman Islands
+Government and the United Kingdom Government;
+b. a compelling evidence based business case to support the
+request for approval; and
+c. a revised SPS, which sets out the measures the Cayman
+Islands Government intends to take to return to the course
+78
+
+Public Management and Finance Law (2013 Revision)
+set previously. If approval is granted, the Cayman Islands
+Government will publish the revised SPS.
+
+
+Signed:
+                                                                                W. McKeeva Bush
+Date:
+23rd Nov. 2011………………
+
+Premier, Cayman Islands
+
+
+Signed:
+                                                                                Henry   Bellingham
+Date:
+23rd Nov. 2011
+
+Minister for Overseas Territories, Foreign and Commonwealth Office
+
+ANNEX A: DEFINITIONS
+
+1.
+Expenditure, unless otherwise specified, refers to all public
+expenditure (inclusive of grants, capital and recurrent expenditure).
+
+2.
+Public accounts include all the accounts of the Cayman Islands
+Government and of all Statutory Authorities/Government Companies.
+
+3. Public borrowing includes:
+
+
+conventional borrowing from commercial and concessional
+institutions;
+
+the capitalised value of all alternative financing transactions
+(including PFI/PPP arrangements) that will place future financial
+obligations (in terms of increased expenditure or reduced
+revenue) on the Cayman Islands Government;
+
+the risk weighted debts and PPP/PFI arrangements of statutory
+authorities, government corporations and companies;
+
+borrowing that is contracted by the Cayman Islands Government,
+but then on-lent; and
+
+any other debt guaranteed by the Cayman Islands Government.
+
+79
+
+Public Management and Finance Law (2013 Revision)
+4. Public borrowing taken out to clear “informal debt” or debt owed by one
+public sector entity or another (including arrears of such debts) will be
+treated as new debt.
+
+5. The risk weighting attached to debts and PPP/PFI arrangements of
+Statutory Authorities/Government Companies will be agreed with the
+Secretary of State according to the following criteria:
+
+Risk-weighting
+Description
+
+
+
+
+
+
+100%
+Outstanding contractual commitments to PFI or PPP arrangements of any form,
+agencies with a consistent demand for grants
+80%
+A high likelihood of grants being required
+50%
+Moderate likelihood of grants being required
+20%
+No grants required in the last three years
+
+6. A list of Statutory Authorities/Government Companies with assigned
+risk-weights is attached at Annex B.  Risk-weights can be updated to
+reflect recent financial performance at the request of either the Cayman
+Islands Government or the Secretary of State.
+
+7. The Cayman Islands Government and the Secretary of State will agree
+risk-weights for new Statutory Authorities/Government Companies
+before any such Statutory Authority/Government Company can take on
+debt.
+
+8. Borrowing limits mean the following:
+
+Net
+Debt
+80%
+maximum of
+operating
+revenue
+Debt
+Service
+10%
+maximum of
+operating
+revenue
+Liquid
+Assets
+At least 25%
+of operating
+expenses
+
+80
+
+Public Management and Finance Law (2013 Revision)
+9. Operating Revenue consists of coercive and non coercive revenue as
+defined in the PMFL.
+
+10. Net Debt is defined as the total outstanding value of public borrowing
+minus liquid assets.
+
+11. Debt service is defined as annual payments resulting from public
+borrowing commitments and finance leases or any other form of
+borrowing.
+
+12. Liquid Assets are defined as the lowest balance of liquid funds at the
+disposal of the Cayman Islands Government during the fiscal years,
+which shall be forecast in the Strategic Policy Statement. These funds
+should not be pledged against budgeted expenses or liabilities of any
+form.
+
+13. Past fiscal performance, unless otherwise specified, should be assessed
+on the basis of audited financial statements for the previous financial
+year, where available. In the event that such statements are unavailable,
+the summary Operating Statement with associated variance analysis to
+original budget should be used.
+
+14. Lifetime value is defined as the discounted net present value of
+financing obligations calculated using a discount rate of 3.5% - which
+shall be subject to periodic review to assess its appropriateness.
+
+15. Strategic Policy Statement means a document which, at a minimum,
+sets out:
+
+
+A statement of the Cayman Islands Government’s economic and
+fiscal objectives;
+
+A summary of the broad outcomes, the specific outcomes, and the
+links between them, that the Cayman Islands Government intends
+to achieve in the next financial year and for at least the following
+two financial years;
+
+A summary of recent economic statistics, trends and forecasts;
+81
+
+Public Management and Finance Law (2013 Revision)
+
+A statement of the prior two years fiscal performance, and
+analysis of variance from previous budgets and plans;
+
+A statement of existing public sector borrowing, including
+Statutory
+Authorities/Government
+Companies
+(whether
+guaranteed by government or not). For each loan this should
+include quantum, currency, date and origin of issue, maturity, and
+interest rate structure;
+
+The Accounts Receivable Aging Summary of the Cayman Islands
+Government and the associated Bad Debt Summary;
+
+The detailed breakdown of forecast operating revenue and
+expenses for the current and next three financial years;
+
+A statement detailing the actual and contingent liabilities of the
+Cayman Islands Government and an explanation of how each will
+be managed/financed, progress to date and intended financing for
+the current and next three financial years;
+
+A capital investment plan for the next financial year and for each
+of the following two financial years. This should include details
+of new and continuing projects which are anticipated to have a
+lifetime value of over CI$10m for the next financial year and for
+each of the following two financial years;
+
+Anticipated revenue and expense measures and actions for the
+next financial year and for each of the following two financial
+years;
+
+A statement of the current position and forecasts for the next
+three financial years for each of the following:
+o
+Forecast summary Operating Statement;
+o
+Forecast summary Balance Sheet;
+o
+Forecast summary Statement of Cash Flows;
+o
+Operating expenses performance by Ministry/Portfolio;
+o
+Operating Revenue performance by Ministry and Portfolio;
+o
+Reserve levels for each month;
+o
+Borrowing;
+o
+Performance against borrowing limits;
+o
+Surplus or deficit, being the difference between total
+operating revenue and total operating expenses;
+82
+
+Public Management and Finance Law (2013 Revision)
+o
+Net worth;
+o
+Net cash flows for each of its operating, investing and
+financing activities;
+o
+The anticipated impact of any proposals to refinance
+existing debt;
+o
+The value of contingent and actual liabilities, including
+pensions and healthcare schemes, and the steps taken to
+mitigate these liabilities;
+o
+The approximate amount of executive expenses allocated
+to each minister, official member, the Office of the
+Complaints Commissioner, the Office of the Information
+Commissioner and the Audit Office for each financial
+year,.
+
+
+
+
+ANNEX
+B:
+STATUTORY
+AUTHORITY
+AND
+GOVERNMENT
+COMPANY RISK-WEIGHTS
+
+Statutory Agency/Government Company
+Risk Weight
+Cayman Airways Ltd
+80%
+National Housing Development Trust
+80%
+Tourism  Attractions Board
+80%
+Cayman Turtle Farm (1983) Ltd
+80%
+Cayman Islands Development Bank
+50%
+Cayman Islands Airports Authority
+20%
+University College of the Cayman Islands
+20%
+Port Authority
+20%
+Water Authority
+20%
+Civil Aviation Authority
+20%
+
+
+
+
+
+83
+
+Public Management and Finance Law (2013 Revision)
+ANNEX C: MONITORING
+
+The Cayman Islands Government will provide the following information to the
+United Kingdom Government:
+
+Triennially:
+Actuarial reviews of contingent and actual liabilities,
+including healthcare and pensions provisions.
+
+Annually:
+(i) Annual audit reports for the Cayman Islands
+Government and Statutory Authorities/Government
+Companies.
+
+ (ii) Debt and PPP/PFI breakdown for Cayman Islands
+Government and Statutory Authorities/Government
+Companies.
+
+ (iii) Annual updates on GDP figures, employment, and
+the performance of key sectors to the extent that this is
+not separately identified in budget documentation or
+the SPS.
+
+(iv)
+The
+Cayman
+Islands
+Government’s
+SPS,
+accompanied by a written request for any approvals
+that may be necessary over the course of the next fiscal
+year owing to the Cayman Islands Government failing
+to comply with the Framework. Both should be
+submitted to the United Kingdom Government no later
+than three weeks before the SPS is due to be published.
+
+(v) The Cayman Islands Government budget in draft
+no less than three weeks before it is due to be
+presented, and when finalised.
+
+Monthly:
+ (i) Liquid Assets fund balances and variance analysis.
+
+84
+
+Public Management and Finance Law (2013 Revision)
+(ii) Revenue and capital and operating expenses, actual
+performance and forecast reports with accompanying
+variance analysis.
+
+On request:
+(i) Details of the stock and composition of debt,
+currency, date and origin of issue, maturity, and
+interest rate structure.
+
+(ii) Updates on capital project progress.
+
+(iii) Details of proposed capital investments, PFI, PPP
+and
+alternative
+forms
+of
+private
+finance,
+an
+independent
+accounting
+opinion
+on
+the
+IFRS
+accounting treatment and the capitalised value of the
+arrangement, and implications for public expenditure
+prepared and signed off by appropriate independent
+professionals.
+
+(iv) Completed investment appraisals.
+
+(v) Such other information as may reasonably be
+requested.
+
+
+ANNEX D: TRANSITIONAL PROVISIONS
+
+1. The unprecedented global financial crisis has forced the Cayman Islands
+Government to operate beyond the borrowing limits defined in Annex A.
+
+2. The Cayman Islands Government will return to compliance with the
+borrowing limits by the following dates:
+
+
+Net debt: by no later than the end of the Cayman Islands
+Government financial year 2015-16;
+
+Debt service: by no later than the end of the Cayman
+Islands Government financial year 2015-16; and
+85
+
+Public Management and Finance Law (2013 Revision)
+
+Liquid assets: by no later than the end of the Cayman
+Islands Government financial year 2015-16.
+
+
+
 
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 18th day of September, 2012.
+Cabinet this 17th day of September, 2013.
 
-Kim Bullings
-Clerk of Cabinet
-
-
-67
-
-Public Management and Finance Law (2012 Revision)
-68
+Carmena Watler
+Acting Clerk of Cabinet
 
 
 
 
 
+86
 
+Public Management and Finance Law (2013 Revision)
+87
 
-
+Public Management and Finance Law (2013 Revision)
+88
 
 
 
@@ -3279,4 +4117,12 @@ Public Management and Finance Law (2012 Revision)
 
 
 
-(Price $ 13.60)
+
+
+
+
+
+
+
+
+(Price $ 17.60)
