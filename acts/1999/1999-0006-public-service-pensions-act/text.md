@@ -1,37 +1,48 @@
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
 
 
 PUBLIC SERVICE PENSIONS LAW
-
-(2011 Revision)
-
+(2013 Revision)
 
 Law 6 of 1999 consolidated with Laws 1 of 2000, 12 of 2002, 19 of 2004 and 18
-of 2010.
+of 2010 and 17 of 2012.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
 
 Originally enacted-
 Law 6 of 1999-14th April, 1999
 Law 1 of 2000-13th April, 2000
 Law 12 of 2002-15th July, 2002
+
+Public Service Pensions Law (2013 Revision)
 Law 19 of 2004-29th July, 2004
-Law 18 of 2010-28th June, 2010.
+Law 18 of 2010-28th June, 2010
+Law 17 of 2013-31st August, 2012.
 
 
-Consolidated and revised this 31st day of July, 2011.
+Consolidated and revised this 31st day of July, 2013.
 
 
-Note (not forming part of the Law):  This revision replaces the 2004 Revision
+Note (not forming part of the Law):  This revision replaces the 2011 Revision
 which should now be discarded.
-
-Public Service Pensions Law (2011 Revision)
 2
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 PUBLIC SERVICE PENSIONS LAW
-(2011 Revision)
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 PART I - General
 Introductory
@@ -73,7 +84,7 @@ Miscellaneous
 23. Participation upon re-employment after retirement
 3
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 24. Participant rights
 25. Pensions not to be assignable
 26. Non-resident non-Caymanians
@@ -108,7 +119,7 @@ Applicability and Eligibility
 
 4
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 Accounts
 48. Maintenance of accounts
 49. Transfer of assets into Fund from an approved plan
@@ -140,16 +151,16 @@ Director
 Schedule 2: Approved Investments
 5
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 6
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 PUBLIC SERVICE PENSIONS LAW
-(2011 Revision)
+(2013 Revision)
 PART I - General
 Introductory
 1.
-This Law may be cited as the Public Service Pensions Law (2011 Revision).
+This Law may be cited as the Public Service Pensions Law (2013 Revision).
 Short title
 2.
 On and after the 14th April, 1999, the pension rights of all participants shall
@@ -186,10 +197,10 @@ acting appointment;
 (i) has qualified as an actuary by examination of the Institute of
 Actuaries in England, the Faculty of Actuaries in Scotland,
 the Societies of Actuaries in the United States of America or
-the Canadian Institute of Actuaries in Canada and who is a
 7
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
+the Canadian Institute of Actuaries in Canada and who is a
 current member in good standing of one of those
 professional associations; or
 
@@ -202,6 +213,7 @@ the Auditor General) as the actuary for the Plan;
 the Plan or any other person authorised by the Board to act on behalf of such
 employee;
 “approved investment” means an investment listed in Schedule 2;
+Schedule 2
 “approved plan” means the Plan and any plan registered with the Superintendent
 of Pensions within the Islands;
 “basic salary” means a salaried participant’s full monthly salary for such
@@ -231,7 +243,7 @@ lump sum payment of a portion of the present value of his accrued benefit and a
 reduced pension equal in value to the remainder of his accrued benefit after
 8
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 deducting the lump sum payment, determined in accordance with rules prescribed
 by regulations;
 “contracted officer’s supplement” means the supplement paid to employees of the
@@ -276,7 +288,7 @@ allowance cannot be paid;
 early retirement age but before attaining normal retirement age;
 9
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 “early retirement age” means any age between ages fifty and fifty-nine inclusive,
 provided that the participant has completed at least ten years of qualifying
 service;
@@ -316,11 +328,13 @@ Public Service Pensions Fund established under section 5 of the prior law;
 and
 (b) in respect of each such company, includes all subsidiary entities
 of the company.
+
 10
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 “Governor”, other than in section 54(2) and in Schedule 1 means Governor in
 Cabinet;
+Schedule 1
 “investment grade” means a grade given to any security or other obligation by any
 two or more internationally recognised credit rating agencies to indicate that the
 security or other obligation is eligible for investment and it has at least an
@@ -362,7 +376,7 @@ age of 18 while employed in Service (whichever date
 is later) until 31st December 1989; and
 11
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 (B) specified in a schedule maintained by the Board
 pursuant to section 6(1)(ha); and
 (iii)  the interest credited in accordance with rules prescribed by
@@ -404,7 +418,7 @@ receiving pension benefits under this Law;
 Service as provided under this Law;
 12
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 “Service” means Public Service and Other Public Service;
 “special retirement” means retirement under special circumstances under section
 37 or 54;
@@ -450,17 +464,17 @@ Board
 Schedule 1.
 13
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 (1B)  The directors shall be responsible for the policy and general
 administration of the affairs and business of the Board.
 
 (1C) The directors in carrying out their duties under this Law shall also
-comply with the provisions of the Public Management and Finance Law (2010
+comply with the provisions of the Public Management and Finance Law (2013
 Revision) and where there is any conflict between the provisions of this Law and
-the Public Management and Finance Law (2010 Revision) the provisions of the
+the Public Management and Finance Law (2013 Revision) the provisions of the
 latter Law shall prevail to the extent of the inconsistency.
-2010 Revision
+2013 Revision
 
 (2) The Board may employ a person to serve as Administrator, a person to
 serve as Managing Director, Public Service Pensions (who may be the same
@@ -506,7 +520,7 @@ this Law;
 section 12; and
 14
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 (vii) the sale of investments as necessary to meet immediate
 liabilities and needs, and for reinvestment;
@@ -562,7 +576,7 @@ in administering
 pensions
 15
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 pension from being paid or that has resulted in the incorrect calculation of the
 amount of a pension.
 10. The Board shall provide in writing to each participant or beneficiary-
@@ -612,7 +626,7 @@ practicable after he receives it, and such report of the Board shall be gazetted
 
 16
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 12. (1) On the coming into force of this Law, and at such other times
 thereafter as it deems appropriate, but in no event later than the three-year
 anniversary of the latest review, the Board shall cause a review to be carried out
@@ -658,7 +672,7 @@ corroborated.
 
 17
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 Funding and Investments
 13. The Public Service Pensions Fund established under the prior law shall be
 continued under this Law.
@@ -708,7 +722,7 @@ of the Fund that persons of ordinary prudence would exercise in dealing with the
 property of another.
 18
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 17. (1) Participants shall contribute to the Fund at the rate prescribed by
 regulations, and in default of such prescription, at the rate of six per cent of their
 pensionable earnings.
@@ -755,7 +769,7 @@ under subsection (3).
 the Fund on the day on which he ceases to be employed in the Service.
 19
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 (8) Contributions shall be assessed, and deductions shall be made, based
 on the pensionable earnings paid to a participant for the period for which the
@@ -807,7 +821,7 @@ certified by the Chief Medical Officer, on his eighteenth birthday,
 the date on which the child is capable of employment.
 20
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 22. (1) Notwithstanding any other provisions of this Law, pensions in payment
 shall be adjusted for inflation on an annual basis as of the first day of each
 calendar year as follows-
@@ -846,10 +860,10 @@ any offence.
 attachment or any other process in respect of any debt or claim of a creditor,
 except for the purposes specified in paragraph (a)(i) and (ii) of section 25.
 25. A pension provided under this Law shall not be-
-Pensions not to be
-assignable
 (a) transferable or assignable by a participant or beneficiary, except
 for the purpose of satisfying-
+Pensions not to be
+assignable
 
 (i) a debt due to the Government; or
 
@@ -859,7 +873,7 @@ spouse or minor child of the participant to whom the
 pension has been granted; or
 21
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 (b) subject to, or available to, the creditors of a participant prior to
 payment thereof.
 26. (1) Notwithstanding any provision to the contrary, a retired or deferred
@@ -868,9 +882,9 @@ Non-resident non-
 Caymanians
 
 
-2011 Revision
+2013 Revision
 (a) is not the holder of Caymanian status as defined in section 20 of
-the Immigration Law (2011 Revision); and
+the Immigration Law (2013 Revision); and
 (b) ceases to reside in the Islands,
 may, upon such cessation in residency, elect to receive the present value of the
 remainder of his accrued benefit (actuarially adjusted to take into account any
@@ -881,7 +895,7 @@ ceases to be resident in the Islands.
 
 (2) The Administrator shall exempt from the coverage of the Plan any non-
 resident of the Islands who is not the holder of Caymanian status as defined in
-section 20 of the Immigration Law (2011 Revision) if the non-resident, non-
+section 20 of the Immigration Law (2013 Revision) if the non-resident, non-
 Caymanian requests such exemption and can demonstrate to the satisfaction of the
 Administrator that he is a current participant in another pension plan.
 
@@ -906,7 +920,7 @@ schedule of benefits adopted and maintained by the Board pursuant to section
 6(1)(h) and
 22
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 (i) in the case of an employee specified in paragraph (a), such
 pension benefits shall in no event be less than the benefits
@@ -918,16 +932,16 @@ former Law; and
 (b), such pension benefits shall in no event be less than the
 minimum pension set out in section 39 or less than the
 minimum ex-gratia pension payable under the Public
-Service Pensions (Ex-gratia Pensions) Regulations (2011
+Service Pensions (Ex-gratia Pensions) Regulations (2012
 Revision), whichever is the greater.
-2011 Revision
-Defined benefit
-eligibility
+2012 Revision
 28. (1) An active participant under the prior plan on the 13th April, 1999 shall
 become an active defined benefit participant under this Plan on the 14th April,
 1999 and the participant shall be entitled to benefits under this Plan which shall
 not be lesser in value than the benefits he would have been entitled to under the
 prior plan on the 13th April, 1999.
+Defined benefit
+eligibility
 
 (2) An employee in the Service who does not fall within either paragraph
 (a) or (b) of section 27(2) shall be ineligible to participate in the defined benefit
@@ -959,7 +973,7 @@ Participant contribution
 account
 23
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 27(2), and for any beneficiary of a deceased defined benefit participant, for so
 long as the Plan maintains an obligation to pay to or on behalf of such participant
 or beneficiary a benefit under this Law, a participant contribution account.
@@ -1007,7 +1021,7 @@ Service prior to
 retirement
 24
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 subject to the limitations prescribed in subsection (2), an amount equal to the
 greater of-
 (a) the participant contribution account balance of a participant; or
@@ -1053,7 +1067,7 @@ dissimilar to the office he held immediately prior to the onset of permanent
 disability, section 23 shall apply to the participant.
 25
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 36. (1) The pension payable under section 35 shall be determined in the same
 manner as the participant’s normal retirement benefit, except that his pensionable
 service and final average pensionable earnings shall be determined on his actual
@@ -1100,7 +1114,7 @@ shall, prior to commutation, exceed, when added to the amount of any such
 pension or pensions drawn in respect of Other Public Service, a monthly amount
 26
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 equal to two-thirds of the highest pensionable earnings drawn by him during any
 full calendar month of his Service, except as provided in section 39.
 
@@ -1146,7 +1160,7 @@ Minimum pension
 payments
 27
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 apply to benefits payable to a surviving spouse or child upon the death of the
 participant.
 
@@ -1192,7 +1206,7 @@ actuarial tables of the benefits, if any, payable to the participant’s benefic
 accordance with section 42 and regulations.
 28
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 (2) If the deceased participant failed to designate a beneficiary, or if his
 designated beneficiary has predeceased him and there is no new designated
@@ -1238,7 +1252,7 @@ this Law-
 Maintenance of accounts
 29
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 (a) a participant contribution account;
 (b) an employer contribution account; and
 (c) such other accounts and sub-accounts which the Administrator
@@ -1286,7 +1300,7 @@ participant.
 Late retirement
 30
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 52. (1) An active defined contribution participant who becomes permanently
 disabled shall be eligible to retire from Service with an immediate pension,
 effective on the date of his permanent disability, provided such permanent
@@ -1335,7 +1349,7 @@ Retirement under special
 circumstances
 31
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 Service with an immediate pension equal to his accrued benefit determined on his
 benefit commencement date and distributed in accordance with section 58.
 
@@ -1387,7 +1401,7 @@ participant contribution
 account balance
 32
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 the participant at the time of the first to occur of retirement or death. In the event
 that the total amount of benefits paid to or on behalf of a defined contribution
 participant is less than the participant contribution account balance on the date of
@@ -1438,7 +1452,7 @@ but prior to benefit
 commencement date
 33
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 34
 63. Upon the death of a retired defined contribution participant after the
 participant’s benefit commencement date, the designated beneficiary of the
@@ -1474,22 +1488,21 @@ Payment of ex-gratia
 allowances under prior
 law
 67. Notwithstanding anything in this Law or in the Public Service Management
-(Amendment) Law, 2010, in any case where pursuant to the Public Service
-Management (Amendment) Law, 2010 there has been a temporary reduction in a
+Law (2013 Revision), in any case where pursuant to the Public Service
+Management Law (2013 Revision), there has been a temporary reduction in a
 participant’s salary or wages, the pension of the participant that is based on his
 salary or wages shall be calculated on the salary or wages that would, but for the
-Public Service Management (Amendment) Law, 2010, have been payable to that
-participant.
+temporary reduction in his salary or wages, have been payable to that participant.
 Calculation of pension
 in cases of temporary
 reduction of salary or
 wages
-Law 17 of 2010
+2013 Revision
 
 
 
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 SCHEDULE 1
 section 5
 PART 1 - Constitution and Procedure of Board
@@ -1534,7 +1547,7 @@ of the receipt of such resignation by the Governor.
 The Board shall meet at least once in every three calendar months.
 35
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 7.
 Repealed by section 13 of Law 18 of 2010.
 8.
@@ -1578,15 +1591,15 @@ stock exchanges, including open-end and closed-end mutual or pooled funds
 which invest in investment grade bonds, mortgages or equities.
 36
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 1st day of November, 2011.
+Cabinet this 3rd day of September , 2013.
 
 
-Kim Bullings
-Clerk of Cabinet
+Carmena Watler
+Acting Clerk of Cabinet
 
 
 Note: Law 1 of 2000 contained certain validation and consequential provisions
@@ -1603,27 +1616,27 @@ transfer
 1999 Revision
 B.
 Where, after the 14th April, 1999 and before the 4th July, 2000-
+(a) there was a failure to make an employee in Service a defined
+contribution participant, and to deduct and make contributions in
+accordance with Part III of the Public Service Pensions Law,
+1999 and regulations made thereunder; and
 Validation of failure to
 treat as defined
 contribution participant
 
 
 Law 6 of 1999
-(a) there was a failure to make an employee in Service a defined
-contribution participant, and to deduct and make contributions in
-accordance with Part III of the Public Service Pensions Law,
-1999 and regulations made thereunder; and
 (b) contributions were made and deducted in respect of the employee
 referred to in paragraph (a) as though he were a defined benefit
 participant,
 the failure to treat the employee as a defined contribution participant is validated
 and the employee shall lawfully remain a defined benefit participant under the
-Public Service Pensions Law (2011 Revision).
-2011 Revision
+Public Service Pensions Law (2013 Revision).
+2013 Revision
 C.
 Where, between the 14th April, 1999 and the 4th July, 2000, there has been
 a failure to treat an employee in Service who is entitled to a contracted officer’s
-supplement, as defined in section 3 of the Public Service Pensions Law (2011
+supplement, as defined in section 3 of the Public Service Pensions Law (2013
 Revision), as a participant contrary to that Law, such failure is validated and the
 employee shall continue in all respects as though he were exempted from the
 coverage of the Plan from the 14th April, 1999.
@@ -1632,7 +1645,7 @@ include contracted
 officers in the Plan
 37
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 D.
 Sections A, B and C shall have effect for the purposes of any proceedings
 begun on or after the 14th April, 1999, whether before or after the 4th July, 2000,
@@ -1641,10 +1654,10 @@ Effect of sections A, B
 and C  on proceedings
 38
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 39
 
-Public Service Pensions Law (2011 Revision)
+Public Service Pensions Law (2013 Revision)
 40
 
 
