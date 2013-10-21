@@ -1,47 +1,48 @@
-Health Practice Law (2005 Revision)
+Health Practice Law (2013 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
 
 
 
 
 
 HEALTH PRACTICE LAW
+(2013 Revision)
 
-(2005 Revision)
-
-Law 25 of 2002 consolidated with Laws 12 of 2004 and 22 of 2004.
+Law 25 of 2002 consolidated with Laws 12 of 2004, 22 of 2004, 5 of 2011 and 13
+of 2013.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
-
 
 Originally enacted-
 
 Law 25 of 2002-5th December, 2002
 Law 12 of 2004-11th June, 2004
 Law 22 of 2004-29th October, 2004
+Law 5 of 2011-14th January, 2011
+
+Health Practice Law (2013 Revision)
+Law 13 of 2013-25th March, 2013.
+
+Consolidated and revised this 31st day of July, 2013.
 
 
-
-
-
-Consolidated and revised this 12th day of July, 2005.
-
-Errata:  Subscribers should note that this supplement, was originally
-inadvertently dated “July 2005”.  The date should read “8th August, 2005” as
-now shown.
-
-
-Health Practice Law (2005 Revision)
-
-
+Note (not forming part of the Law): This revision replaces the 2005 Revision
+which now should be discarded.
 
 2
 
-Health Practice Law (2005 Revision)
+Health Practice Law (2013 Revision)
 HEALTH PRACTICE LAW
-
-(2005 Revision)
-
+(2013 Revision)
 ARRANGEMENT OF SECTIONS
 Introductory
 1.
@@ -61,6 +62,7 @@ Certification of health care facilities
 Duration of certificate
 7.
 Renewal of certificate
+7A. Medical tourism services
 8.
 Management of a health care facility
 9.
@@ -77,69 +79,80 @@ Clinical trials
 19. Provisions supplementary to sections 17 and 18
 20
 Appeal against improvement or prohibition notice
-Councils and registration of practitioners
+Councils, registration and licensing of practitioners
 21. Councils
 22. Appointment of a registrar
 23. Establishment and maintenance of registers
 24. Full registration
-25. Provisional registration
 3
 
-Health Practice Law (2005 Revision)
-26. Overseas list
+Health Practice Law (2013 Revision)
+24A. Institutional registration
+25. Provisional registration
+26. Repealed
 27. Specialists
-General provisions concerning registration
+27A. Practising licence
+General provisions concerning registration and licensing
 28. Power to make regulations with respect to the registers
-29. Access to the registers, etc.
+29. Access to the registers and lists, etc.
 30. Removal of names and frauds or errors in relation to registration
-31. Registration fees
+31. Registration and licensing fees
 Professional education and qualifications
 32
 Promotion of professional education and development
 33. Approval of courses and qualifications
 34. Post registration education
 Standards of professional practice, professional conduct and fitness to
-practice
+practise
 35
 Codes of standards of professional practice
 36. Censure, suspension, striking off, etc.
 37. Proceedings as to unprofessional conduct, etc.
 Offences
 38. Offences relating to registration, etc.
+38A. Emergencies
 Miscellaneous and supplemental
 39. Power to extend or restrict application of Law
 40. Default powers of the Governor in Cabinet
+40A. Immunity
 41. Service of documents
 42. Regulations, etc.
+42A. Directions to Councils
 43. Payment of fees
 44. Savings and validation
 45. Binding of the Crown
-First Schedule: Health Practice Commission-Composition
-Second Schedule: Health Appeals Tribunal-Composition
-Third Schedule: Constitution and general proceedings, etc. of the Councils
-Fourth Schedule: Professions of medicine and dentistry
-Fifth Schedule: Professions of nursing and midwifery
-Sixth Schedule: Professions allied with medicine
-
+Schedule 1: Health Practice Commission-Composition
+Schedule 2: Health Appeals Tribunal-Composition
+Schedule 3: Constitution and general proceedings, etc. of the Councils
+Schedule 4: Professions of medicine and dentistry
+Schedule 5: Professions of nursing and midwifery
 4
 
-Health Practice Law (2005 Revision)
-HEALTH PRACTICE LAW
+Health Practice Law (2013 Revision)
+Schedule 6: Professions allied with medicine
+Schedule 7: Pharmacy
 
-(2005 Revision)
+5
+
+Health Practice Law (2013 Revision)
+6
+
+Health Practice Law (2013 Revision)
+HEALTH PRACTICE LAW
+(2013 Revision)
 Introductory
 1.
-This Law may be cited as the Health Practice Law (2005 Revision).
+This Law may be cited as the Health Practice Law (2013 Revision).
 Short title
 2.
 In this Law-
-Definitions
 “Appeals Tribunal” means the Health Appeals Tribunal established under section
 4;
+Definitions
 “authorised insurer” means-
-(a) an insurer licensed under the Insurance Law (2004 Revision) to
-carry on insurance business within the meaning of that Law; or
-2004 Revision
+(a) an insurer licensed under the Insurance Law, 2010 to carry on
+insurance business within the meaning of that Law; or
+Law 32 of 2010
 (b) any other person or organisation approved by the Commission to
 provide medical or any other type of indemnity cover in the
 Islands;
@@ -148,38 +161,39 @@ Islands;
 investigations consisting of the administration of one or more
 medicinal products or of one or more treatments of a particular
 description -
-(i)
-by or under the direction of a registered practitioner to one
+
+(i) by or under the direction of a registered practitioner to one
 or more of his patients; or
 
 (ii) by or under the direction of two or more registered
 practitioners, each product being administered by or under
 the direction of one or other of those registered practitioners
 to one or more of his patients,
-where (in any such case) there is evidence that medicinal
-products or treatments of that description have effects which may
-be beneficial to the patient or patients in question and the
+where (in any such case) there is evidence that medicinal products
+or treatments of that description have effects which may be
+beneficial to the patient or patients in question and the
 administration of the product or treatment is for the purpose of
 ascertaining whether, or to what extent, the product or treatment
-have those or any other effects, whether beneficial or harmful;
-but
-(b) a clinical trial dos not include-
-(i)
-the administration of any medicinal product in respect of
+have those or any other effects, whether beneficial or harmful; but
+(b) a clinical trial does not include-
+
+(i) the administration of any medicinal product in respect of
 which there is a product licence in force in the United
 Kingdom, provided that administration is carried out in
 accordance with the conditions of the licence;
-5
 
-Health Practice Law (2005 Revision)
 (ii) the administration of any medicinal product in respect of
 which a licence equivalent to that referred to in
+7
+
+Health Practice Law (2013 Revision)
 subparagraph (i) has been issued by the appropriate
 authority in the United States of America, Canada or
 Jamaica and is in force and that administration is carried out
 in accordance with the conditions of that licence; or
-(iii) the administration of any medicinal product approved by
-the World Health organisation.
+
+(iii) the administration of any medicinal product approved by the
+World Health organisation.
 “Commission” means the Health Practice Commission established under section
 3;
 “Council” means a Council established under section 21;
@@ -189,10 +203,17 @@ Cabinet of the Islands;
 registered practitioner;
 “health services” include clinical examination, nursing care, dental care, the
 provision of blood and blood products, diagnostic procedures, the provision of
-medical and surgical services, provision of pharmaceuticals, advice or
-counselling and any such other service as is provided by a registered practitioner
-under this Law;
+medical and surgical services, provision of pharmaceuticals, advice or counselling
+and any such other service as is provided by a registered practitioner  under this
+Law;
 “manager” in relation to a health care facility, includes owner;
+“medical tourism facility” means a health care facility designated by the Governor
+under section 7A(2);
+“medical tourism provider” means a person designated by the Governor under
+section 7A(1);
+“medical tourism services” includes inpatient and ambulatory medical and
+surgical services provided to individuals who have travelled to the Islands for the
+purposes of obtaining health care;”
 “medicinal product” means any substance, article or device (including any
 instrument, apparatus or appliance) which is manufactured, sold, supplied or
 imported for use wholly or mainly in either or both of the following ways-
@@ -206,24 +227,25 @@ or animal for a medicinal purpose;
 (b) diagnosing disease or ascertaining the existence, degree or extent
 of a physiological condition;
 (c) contraception;
+8
+
+Health Practice Law (2013 Revision)
 (d) anaesthesia;
 (e) investigation, replacement or modification of the anatomy or of a
 physiological process;
 (f)
-otherwise preventing or interfering with the normal operation of
-a physiological function, whether permanently or temporarily and
-6
-
-Health Practice Law (2005 Revision)
+otherwise preventing or interfering with the normal operation of a
+physiological function, whether permanently or temporarily and
 whether by way of terminating, reducing, postponing, increasing
 or accelerating the operation of that function or in any other way;
 “Minister” means the Minister responsible for health;
+“practising licence” means a licence issued pursuant to section 27A(1);
 “register” means the register of practitioners kept by each Council under this
 Law;
 “registered practitioner” means any person qualified to practise any of the
 professions specified in this Law and registered under this Law;
-“registrar” means a person in the public service appointed by the Governor,
-acting in his discretion, to carry out the duties specified under this Law;
+“registrar” means a person in the public service appointed by the Governor, acting
+in his discretion, to carry out the duties specified under this Law;
 “regulations” mean regulations made under this Law; and
 “treatment” in relation to disease, includes anything done or provided for a
 medicinal purpose.
@@ -241,38 +263,43 @@ performance in order to ensure consistency in their practices;
 (c) advising the Director of Planning on applications for the
 development of health care facilities;
 (d) the certification and inspection of health care facilities; and
-(e) such other purposes provided in this Law or as the Governor
-may, from time to time, determine.
-(2) The First Schedule has effect with respect to the constitution and
-procedure of the Commission.
+(e) such other purposes provided in this Law or as the Governor may,
+from time to time, determine.
+
+(2) Schedule 1 has effect with respect to the constitution and procedure of
+the Commission.
+Schedule 1
 
 (3) In carrying out its functions under this Law, the Commission may -
 (a) collaborate with such persons as it considers necessary in the
 collection, compilation and publication of statistics relating to the
 provision of health services in the Islands;
+9
+
+Health Practice Law (2013 Revision)
 (b) with the approval of the Governor, enter into arrangements with
 any department of the Government for the use of the personnel,
 facilities and services of that department to any extent not
 incompatible with that department’s operation; and
 (c) may act by sub-committee and may delegate any of its functions
-and duties, from time to time, to such sub-committees or to one
-7
-
-Health Practice Law (2005 Revision)
-or more of the members of the Commission except that where the
+and duties, from time to time, to such sub-committees or to one or
+more of the members of the Commission except that where the
 Commission sets up a sub-committee which consists of members
 other than members of the Commission, it may only act or
 delegate its functions or duties to such sub-committee with the
 approval of the Governor.
+
 (4) The delegation by the Commission under subsection (1)(c)-
 (a) shall not preclude the Commission from exercising or performing
 at any time any of the functions or duties so delegated;
 (b) may be conditional, qualified or limited in such manner as the
 Commission may think fit; and
 (c) may be amended at any time by the Commission.
+
 (5) No publication of statistics under subsection (3) shall contain any
 particulars so arranged as to enable any person to identify any particulars relating
 to any individual person.
+
 (6) The Governor may make regulations-
 (a) requiring particulars and information to be supplied at prescribed
 times by persons in prescribed areas for prescribed periods; and
@@ -283,8 +310,10 @@ Health Appeals Tribunal
 (1) There is established a Health Appeals Tribunal for the purpose of
 hearing appeals from decisions of the Commission and the Councils.
 Health Appeals Tribunal
-(2) The Second Schedule has effect with respect to the constitution and
-procedure of the Health Appeals Tribunal.
+
+(2) Schedule 2 has effect with respect to the constitution and procedure of
+the Health Appeals Tribunal.
+Schedule 2
 Health care facilities
 5.
 (1) The Commission may, upon an application being made to it, issue a
@@ -294,13 +323,13 @@ care facilities
 
 (2) The Commission shall issue a certificate subject to the provisions of
 this Law and to such other terms and conditions as it considers appropriate.
+10
 
-(3) An application for a certificate shall be made in writing in such
-manner and in such form as the Commission shall determine from time to time
-and shall be accompanied by the prescribed fee.
-8
+Health Practice Law (2013 Revision)
 
-Health Practice Law (2005 Revision)
+(3) An application for a certificate shall be made in writing in such manner
+and in such form as the Commission shall determine from time to time and shall
+be accompanied by the prescribed fee.
 
 (4) An applicant shall provide the Commission with any further
 information that the Commission requires in considering his application.
@@ -331,6 +360,45 @@ the certificate is due to expire, the certificate continues in force until the
 application for renewal is dealt with and any renewal in such a case shall be taken
 to have commenced from the day when the certificate would have expired but for
 the renewal.
+7A. (1) Where the Governor deems it to be in the national interest, the
+Governor may by Order published in the Gazette designate any person as a
+medical tourism provider, upon such terms and conditions (if any) as may be
+specified in the Order; and, upon such designation, the medical tourism provider
+may provide medical tourism services at any health care facility designated in the
+Order, in accordance with this Law, any other relevant Law, any relevant
+Regulations and any terms and conditions specified in the Order.
+Medical tourism services
+
+
+(2)  Where the Governor deems it to be in the national interest, the
+Governor may by Order published in the Gazette designate any health care
+facility as a facility at which medical tourism services may be provided, upon
+such terms and conditions (if any) as may be specified in the Order; and, upon
+such designation -
+11
+
+Health Practice Law (2013 Revision)
+(a) medical tourism services may be provided at the health care
+facility so designated, to individuals who have travelled to the
+Islands for the purposes of obtaining health care; and
+(b) medical and surgical services may be provided at the health care
+facility so designated, to individuals who are normally resident in
+the Islands,
+in accordance with this Law, any other relevant Law, any relevant Regulations
+and any terms and conditions specified in the Order.
+
+(3) The provisions of this Law relating to health care facilities apply to
+medical tourism facilities, and a medical tourism provider shall not operate a
+medical tourism facility without a certificate issued under this Law authorising
+the operation of the health care facility at which the relevant medical tourism
+services are provided.
+
+(4) No person other than a medical tourism provider shall operate a
+medical tourism facility.
+
+(5) A person who operates a medical tourism facility in contravention of
+subsection (3) or (4) is commits offence and is liable on summary conviction to a
+fine of twenty-five thousand dollars.
 8.
 Clinical services at every health care facility shall be managed by a person
 who is a registered practitioner in the principal list of a Council.
@@ -338,23 +406,26 @@ Management of a health
 care facility
 9.
 (1) The manager of a health care facility shall not permit any person to
-carry out clinical trials in a health care facility without the prior written consent
-of the Commission.
+carry out clinical trials in a health care facility without the prior written consent of
+the Commission.
 Clinical trials
 
-(2) A manager who contravenes subsection (1), is guilty of an offence and
-is liable on summary conviction to a fine of ten thousand dollars.
+(2) A manager who contravenes subsection (1), commits an offence and is
+liable on summary conviction to a fine of ten thousand dollars.
 10. (1) The manager of a health care facility shall display, in a prominent part
-of the health care facility, a list of the fees charged by the facility for each health
-service provided there.
+of the health care facility, a notice stating that there is available, on request, a
+list of the fees charged by the facility for each health service provided there.
 Health fees
-9
 
-Health Practice Law (2005 Revision)
+(2) Where a manager fails -
+(a) to display such notice in accordance with subsection (1); or
+(b) to make such list available to a person requesting it under
+subsection (1),
+he commits an offence and is liable on summary conviction to a fine of one
+thousand dollars.
+12
 
-(2) Where a manager fails to display such list in accordance with
-subsection (1) he is guilty of an offence and liable on summary conviction to a
-fine of one thousand dollars.
+Health Practice Law (2013 Revision)
 11. (1) Where the Commission is considering the refusal of an application for
 a certificate or the grant of a certificate subject to the attachment of a term,
 limitation or condition that is adverse to the applicant or is inconsistent with the
@@ -365,7 +436,7 @@ a decision on the application.
 Refusal of certificate
 
 (2) Written representations made under this section shall be made by the
-applicant within thirty days after being informed under subsection (1).
+applicant within twenty one days after being informed under subsection (1).
 
 (3) The Commission shall have regard to any representations made by the
 applicant before making its decision.
@@ -374,15 +445,14 @@ body corporate, then if at any time a change occurs-
 Certificate to a body
 corporate
 (a) in the persons who are directors of that body corporate; or
-(b) in the persons in accordance with whose directions or
-instructions the directors of that body corporate are accustomed
-to act,
+(b) in the persons in accordance with whose directions or instructions
+the directors of that body corporate are accustomed to act,
 the secretary or other assigned person of the body corporate shall, no later than
 fourteen days after that time, serve on the Commission a notice giving particulars
 of the change.
 
-(2) A body corporate which fails to comply with subsection (1) is guilty of
-an offence and liable on summary conviction to a fine of ten thousand dollars.
+(2) A body corporate which fails to comply with subsection (1) commits
+an offence and is liable on summary conviction to a fine of ten thousand dollars.
 13. (1) The Commission may revoke a certificate to operate a health care
 facility-
 Revocation of a
@@ -394,11 +464,8 @@ found that the premises remain unfit for the purposes for which it
 is certified;
 (b) on any ground that would entitle the Commission to refuse an
 application for the grant of the certificate;
-(c) on the ground that the prescribed licence or renewal fee is due or
-unpaid;
-10
-
-Health Practice Law (2005 Revision)
+(c) on the ground that the prescribed certificate or renewal fee is due
+or unpaid;
 (d) in the case where the only holder of the certificate is a registered
 practitioner, on any of the grounds specified in section 36; or
 (e) on the ground that any condition attached to the holder’s
@@ -407,6 +474,9 @@ complied with.
 
 (2) If the Commission proposes to revoke a person’s certificate to operate
 a health care facility, the Commission shall give to the person notice in writing of
+13
+
+Health Practice Law (2013 Revision)
 the proposal and the Commission’s reasons for the proposal and shall invite the
 person to show cause why the Commission should not proceed as proposed.
 
@@ -423,29 +493,27 @@ operation pending its determination or order the closure of the facility within 
 period of time as it considers just.
 Closure of  health care
 facility
-15. (1) Whoever operates a health care facility without a certificate is guilty of
-an offence and liable on summary conviction to a fine of fifty thousand dollars
-and a further fine of ten thousand dollars for every day during which the facility
-is operated without a certificate.
+15. (1) A person who operates a health care facility without a certificate
+commits an offence and is liable on summary conviction to a fine of fifty
+thousand dollars and a further fine of ten thousand dollars for every day during
+which the facility is operated without a certificate.
 Offences
-(2) Whoever operates a health care facility shall -
-(a) provide malpractice insurance or indemnity cover approved by
-the Commission for the registered practitioners employed by the
-health care facility;
-(b)  ensure that the health care facility is covered with adequate
+
+(2) A person who operates a health care facility shall -
+(a) ensure that the registered practitioners practising at the health
+care facility have malpractice insurance or indemnity cover
+approved by the Commission;
+(b) ensure that the health care facility is covered with adequate
 liability insurance;  and
-(c)  ensure that persons who work at the facility under a contract of
+(c) ensure that persons who work at the facility under a contract of
 services with the health care facility have adequate malpractice
 and other relevant insurance,
-and such malpractice insurance, liability insurance, indemnity cover and any
-other relevant insurance shall be obtained from an authorised insurer.
-11
+and such malpractice insurance, liability insurance, indemnity cover and any other
+relevant insurance shall be obtained from an authorised insurer.
 
-Health Practice Law (2005 Revision)
-
-(3) Whoever operates a health care facility in contravention of subsection
-(2) is guilty of an offence and liable on summary conviction to a fine of twenty-
-five thousand dollars.
+(3) A person who operates a health care facility in contravention of
+subsection (2) commits an offence and is liable on summary conviction to a fine
+of twenty-five thousand dollars.
 16. (1) The Governor, acting in his discretion, may appoint as inspectors such
 persons having suitable qualifications as he thinks necessary for carrying into
 effect the powers and duties set out in subsection (5).
@@ -455,22 +523,26 @@ facilities
 (2) Each inspector shall be provided by Government with an identification
 card indicating that he is an inspector under this Law and bearing a photograph of
 the inspector.
+14
+
+Health Practice Law (2013 Revision)
 
 (3) An inspector shall, if requested to do so, produce that identification
 card for inspection to any person in relation to whom the inspector is about to
 exercise, is exercising or has exercised a power under this Law.
 
 (4) An inspector who intends to inspect any premises in accordance with
-this section shall, except in cases of emergency, give at least seven days’ notice
-of his intention to do so to the manager of the premises.
+this section shall, except in cases of emergency, give at least seven days’ notice of
+his intention to do so to the manager of the premises.
 
 (5) An inspector shall be empowered to-
-(a) at any reasonable time, enter, inspect and examine any health
-care facility in order to ensure that the premises are being kept in
-accordance with the standards set by the Commission relating to
-physical facilities, equipment, personnel and procedures which
-standards shall accord with relevant guidelines or codes in the
-United Kingdom, Canada or the United States of America;
+(a) at any reasonable time, (or, in cases of emergency, at any time)
+enter, inspect and examine any health care facility in order to
+ensure that the premises are being kept in accordance with the
+standards set by the Commission relating to physical facilities,
+equipment, personnel and procedures which standards shall
+accord with relevant guidelines or codes in the United Kingdom,
+Canada or the United States of America;
 (b) when entering such premises, take with him such equipment and
 material as is considered necessary for the purpose of inspection
 and examination;
@@ -481,28 +553,29 @@ with respect to any matters or things within that person’s control
 or in relation to which that person has responsibilities as are
 necessary to enable the inspector to exercise any of the powers
 conferred on him by this section.
+
 (6) An inspector, when exercising a power under this section, may be
 accompanied by any other person whose assistance the inspector considers
 necessary, and that person may do such things as are reasonably necessary to
 assist the inspector in the performance of his functions.
-
-12
-
-Health Practice Law (2005 Revision)
 17. (1) If an inspector is of the opinion that the premises which were inspected
 are in an unsatisfactory condition, he shall notify the manager in writing setting
 out his findings and giving the manager such period of time as the inspector
 considers necessary to remedy the situation.
 Improvement notices
+
 (2) Where the manager fails to comply with the notice under subsection
-(1) within the period of time set out in the notice, the inspector shall make a
-report to the Commission to that effect and the Commission, or in the case of an
+(1) within the period of time set out in the notice, the inspector shall make a report
+to the Commission to that effect and the Commission, or in the case of an
 emergency, the chairman, may, if it or he agrees with the report, serve on the
 manager of the premises a notice (“an improvement notice”) stating that the
 Commission is of that opinion, giving particulars of the reasons why it is of that
 opinion, and requiring that person to remedy the situation within such period
-ending not earlier than the period within which an appeal against the notice can
-be brought under section 20 as may be specified in the notice.
+15
+
+Health Practice Law (2013 Revision)
+ending not earlier than the period within which an appeal against the notice can be
+brought under section 20 as may be specified in the notice.
 18. (1) If, as regards any activities carried out on the premises, the inspector is
 of the opinion that, as carried on or likely to be carried on by or under the control
 of the person in question, the activities involve a risk of serious injury or harm to
@@ -511,13 +584,15 @@ Commission or, in the case of an emergency, to the chairman of the Commission
 and the Commission or the chairman may, if it or he agrees with the report, serve
 on the manager of the premises a prohibition notice.
 Prohibition notices
+
 (2) A prohibition notice shall-
-(a) set out the findings of the inspectors;
-(b) specify the matters which, in the opinion of the inspectors and the
+(a) set out the findings of the inspector;
+(b) specify the matters which, in the opinion of the inspector and the
 Commission, will give rise to the risk; and
 (c) direct that the activities to which the notice relates shall not be
 carried on at the premises unless the matters specified in the
 notice in under paragraph (b) have been remedied.
+
 (3) A direction contained in a prohibition notice under subsection (2) (c)
 shall take effect-
 (a) at the end of the period specified in the notice; or
@@ -530,9 +605,6 @@ remedying the contravention or matter.
 Provisions
 supplementary to
 sections 17 and 18
-13
-
-Health Practice Law (2005 Revision)
 20. (1) In this section-
 Appeal against
 improvement or
@@ -549,41 +621,48 @@ Tribunal may in the circumstances think fit.
 the period allowed under subsection (2), then-
 (a) in the case of an improvement notice, the bringing of the appeal
 shall have the effect of suspending the operation of the notice
+16
+
+Health Practice Law (2013 Revision)
 until the appeal is finally disposed of or, if the appeal is
 withdrawn, until the withdrawal of the appeal; and
 (b) in the case of a prohibition notice, the bringing of the appeal shall
 have the same effect as in paragraph (a) only where the appellant
 so applies and the Appeals Tribunal so directs.
-Councils and registration of practitioners
+Councils, registration and licensing of practitioners
 21. (1) For each of the following groups of professions-
 Councils
-(a) medicine and dentistry specified in the Fourth Schedule;
-(b) nursing and midwifery specified in the Fifth Schedule;
-(c) pharmacy; and
-(d) professions allied with medicine specified in the Sixth Schedule,
+Schedule 4, 5, 6 & 7
+(a) medicine and dentistry specified in Schedule 4;
+(b) nursing and midwifery specified in Schedule 5;
+(c) pharmacy specified in Schedule 7; and
+(d) professions allied with medicine specified in Schedule 6,
 there is a Council which shall -
-(i)
-register practitioners in accordance with this Law;
+
+(i) register and license practitioners in accordance with this
+Law;
+
 (ii) regulate the professional conduct and discipline of
 registered practitioners;
+
 (iii) regulate the training requirements of registered practitioners
 in the Islands;
+
 (iv) have the general function of promoting high standards of
 professional conduct and performance of registered
 practitioners; and
+
 (v) have such other duties and powers as are set out in the
 following provisions of this Law.
 
 (2) The Councils shall be respectively known as the Medical and Dental
 Council, the Nursing and Midwifery Council, the Pharmacy Council and the
 Council for Professions Allied with Medicine.
-14
-
-Health Practice Law (2005 Revision)
 
 (3) Each of the Councils shall have such other functions as are conferred
-by this Law or regulations, and the Third Schedule shall have effect with respect
-to matters including the constitution and general proceedings of the Councils.
+by this Law or regulations, and Schedule 3 shall have effect with respect to
+matters including the constitution and general proceedings of the Councils.
+Schedule 3
 
 (4) At the request of the chairman of any of the Councils, the Governor
 may by written directions to the Councils make such provisions with respect to
@@ -594,10 +673,13 @@ Governor considers appropriate.
 for, or as an addition to, that made by regulations.
 22. (1) The Governor, acting in his discretion, may appoint and employ at
 such remuneration and on such terms and conditions as he thinks fit a registrar
-and such other officers and servants as are necessary for the proper carrying out
-of this Law.
 Appointment of a
 registrar
+17
+
+Health Practice Law (2013 Revision)
+and such other officers and servants as are necessary for the proper carrying out
+of this Law.
 
 (2) Notwithstanding subsection (1), in carrying out its functions under this
 Law a Council may, with the approval of the Governor, enter into arrangements
@@ -616,39 +698,35 @@ respect of a profession if his name is on the register maintained under this Law
 the Council for that profession;
 
 (3) Each register established by a Council under subsection (1) shall
-consist of four lists-
+consist of three lists-
 (a) the principal list;
-(b) the visiting practitioners list;
-(c) the overseas list; and
-(d) the provisional list.
+(b) the institutional registration list; and
+(c) the provisional list.
 
 (4) Each register of a profession maintained by a Council shall contain-
 (a) in the principal list, the names of persons who are registered
-under section 24 as fully registered practitioners and who are
-practising in the Islands for a period exceeding ninety
-consecutive days in any one year;
-15
+under section 24 as fully registered practitioners;
+(b) in the institutional registration list, the names of persons who
+are registered under section 24A as registered practitioners who
+are institutionally registered to practise in the Islands on the
+terms specified in that section; and
+(c) in the provisional list, the names and other prescribed data of
+persons who are registered to work under supervision in posts
+approved by the Councils under section 25 as part of the
+completion of their training and recognised by the relevant
+institution.
 
-Health Practice Law (2005 Revision)
-(b) in the visiting practitioners list, the names of persons who are
-registered under section 24 as fully registered practitioners who
-practise in the Islands for any period not exceeding ninety
-consecutive days in any one year;
-(c) in the overseas list, the names of persons who are registered
-under sections 24 and are not practising in the Islands;
-(d) in the provisional list, the names of persons who are registered to
-work under supervision in posts approved by the Councils under
-section 25 as part of the completion of their training and
-recognised by the relevant institution.
 (5) Where a person is registered in accordance with this Law, the Council
 shall issue to that person a certificate of registration in the form prescribed by
 regulations; and, in the period before any regulations are made, a Council may
 issue certificates of registration under section 44 (3).
 24. (1) Subject to this Law, a person who satisfies the conditions mentioned in
 subsection (2) shall be registered by the relevant Council as a fully registered
-practitioner in the principal list, the visiting practitioners list or the overseas list
-under section 23.
+practitioner in the principal list under section 23.
 Full registration
+18
+
+Health Practice Law (2013 Revision)
 
 (2) The conditions are that the application is made in the prescribed form
 and manner and that the applicant-
@@ -661,44 +739,107 @@ interest; and
 (f)
 has paid the prescribed fees.
 
-(3) Registration under this section shall be for a period of one year and a
-practitioner wishing to renew his registration shall apply for such renewal not less
-than sixty days prior to the expiration of his registration.
+(3) Repealed by section 12 of Law 13 of 2013.
 
-(4) In cases of emergency, the chairman of a Council may approve the
+(4) In cases of emergency, the chairman of a Council, or in his absence the
+deputy chairman, may approve the registration of an applicant for a period not
+exceeding ninety days.
+24A. (1) Subject to this Law, a person who satisfies the relevant Council of the
+matters specified in section 24(2) may apply to be institutionally registered under
+this section, and that person shall be registered by the Council as a registered
+practitioner in the institutional registration list.
+Institutional registration
+
+(2) The Governor may by Order published in the Gazette designate a
+health care facility as a facility at which persons institutionally registered under
+this section may be employed, whether or not together with any other registered
+practitioners.
+
+(3) A person institutionally registered under this section may practise at
+the health care facility specified in the person’s application (being a facility
+designated under subsection (2)) but not otherwise.
+
+(4) Registration under this section shall be for a period of two years, and
+may be renewed for only two consecutive periods of two years, and a practitioner
+wishing to renew his registration shall apply for such renewal not less than sixty
+days prior to the expiration of his registration.
+
+(5) In cases of emergency, the chairman of a Council may approve the
 registration of an applicant for a period not exceeding ninety days.
-25. (1) Subject to this Law, any person who satisfies the Council of the
-matters specified in section 24(2)(a), (b), (c), (e) and (f) may apply to be
-registered provisionally under this section, and that person shall be so registered.
+25. (1) Subject to this Law, any person who -
 Provisional registration
+(a) satisfies the Council of the matters specified in section
+24(2)(a), (b), (c), (e) and (f);
+(b) has, or is working towards, a relevant qualification recognized by
+the Council; or
+(c) is enrolled in an institution recognized by the Council,
+19
+
+Health Practice Law (2013 Revision)
+may apply to be registered provisionally under this section, and that person shall
+be so registered.
 
 (2) A person provisionally registered under this section may engage in
 employment as an intern in a health care facility in the Islands approved by the
 Councils and recognised by relevant universities or such other institutions.
-16
-
-Health Practice Law (2005 Revision)
 
 (3) References to employment as an intern shall be construed as references
 to employment which enables a person to complete his training and employment
 only in an approved post and for a specified duration under the direction and
 supervision of a fully registered practitioner.
-26. (1) The registrar may, upon the written application of a person in the
-overseas list of a Council, issue to that person a notice stating that that person is
-listed in the overseas list of a Council and that that person is not practising in the
-Islands.
-Overseas list
 
-(2) A person who is listed in the overseas list of a Council under this
-section may, upon written application to the Council, be fully registered in the
-principal list or the visiting practitioners list of the Council provided that he
-continues to satisfy all the conditions of section 24(2) and meets the requirements
-of section 34.
+(4) Registration under this section shall be for a period not exceeding two
+years and a person who is provisionally registered under this section and who
+wishes to renew his registration shall apply for such renewal not less than sixty
+days prior to the expiration of his registration.
+26. Repealed by Law 13 of 2013.
+Repealed
 27. Each of the Councils may approve any registered practitioner as a specialist
 if the Council is satisfied that the practitioner meets the requirements to be a
 specialist in accordance with rules provided under section 28 (2) (j).
 Specialists
-General provisions concerning registration
+27A. (1) A registered practitioner shall only practise as a practitioner while he
+is in possession of a valid practising licence, issued to him by the Council in
+the prescribed form on payment of the prescribed fee to the registrar.
+Practising licence
+
+(2) A practising licence shall be valid for a period of two years
+commencing on the date of its issue, or re-issue, as the case may be.
+
+(3) The Council may, upon the recommendation of the Governor, waive
+the prescribed fee payable by a registered practitioner who is in full-time
+employment in the Government service, if the Council is satisfied that the
+registered practitioner is not also engaged in private practice.
+
+(4) A practising licence shall not be issued to a registered practitioner
+unless the Council is satisfied that the registered practitioner has adequate
+malpractice insurance, liability insurance, other relevant insurance or indemnity
+cover obtained from an authorised insurer and approved by the Commission.
+
+(5) If the name of a registered practitioner is removed from the register,
+any practising licence issued to him shall cease to be in force.
+
+(6) If, for a period of not less than five consecutive years, a registered
+practitioner ceases to be in possession of a practising licence, the name of the
+20
+
+Health Practice Law (2013 Revision)
+registered practitioner shall be removed from the register, unless he applies to the
+relevant Council to be retained on the register and pays the prescribed fee.
+
+(7) A person who -
+(a) practises in contravention of subsection (1); or
+(b) being a registered practitioner, practices without having adequate
+malpractice
+insurance,
+liability
+insurance,
+other
+relevant
+insurance or indemnity cover approved by the Commission,
+commits an offence and is liable on summary conviction to a fine of twenty-five
+thousand dollars.
+General provisions concerning registration and licensing
 28. (1) The Governor may, after consultation with the Councils, make
 regulations respecting registration and the registers maintained by a Council.
 Power to make
@@ -706,11 +847,12 @@ regulations with respect
 to the registers
 
 (2) The regulations may, in particular, make provision as to-
-(a) the form and keeping of the register;
-(b) the form and manner in which applications for registration are to
-be made;
+(a) the form and keeping of the register and the list of licensed
+practitioners;
+(b) the form and manner in which applications for registration and
+licensing are to be made;
 (c) the documentary and other evidence which is to accompany
-applications for registration;
+applications for registration and licensing;
 (d) the manner and procedure by which a Council is to satisfy itself
 as to the good character and competence of any person applying
 for registration;
@@ -718,43 +860,43 @@ for registration;
 the person concerned in the case of an application for provisional
 registration;
 (f)
-the making, periodic renewal and removal of entries in the
-register;
-(g) the giving of reasons for any removal of, or refusal to renew, an
+the making, periodic revision, updating and removal of entries in
+the register;
+(g) the giving of reasons for any removal of, or refusal to add, an
 entry in the register;
 (h) any failure on the part of a registered person to comply with
-conditions subject to which his registration has effect, including
-17
-
-Health Practice Law (2005 Revision)
-provisions for the Council to refuse to renew his registration or
-remove his name from the register;
+conditions subject to which his registration or practice licence
+has effect, including provisions for the Council to refuse to
+renew his practice licence or remove his name from the lists
+of licensed practitioners;
 (i)
 the content, assessment and conduct of any test of competence
 required by section 34;
+21
+
+Health Practice Law (2013 Revision)
 (j)
 the rules or tests of competence by which a Council shall
-determine whether a practitioner may be registered as a
-specialist; and
-(k) the minimum cover of insurance that a registered practitioner is
-required to have.
-29. (1) The registrar shall make each Council’s registers of practitioners
-available for inspection by members of the public at all reasonable times.
-Access to the registers,
-etc.
+determine whether a practitioner may be registered as a specialist;
+and
+(k) the minimum cover of insurance that a registered or licensed
+practitioner is required to have.
+29. (1) The registrar shall make each Council’s registers and lists of licensed
+practitioners available for inspection by members of the public at all reasonable
+times.
+Access to the registers
+and lists, etc.
 
 (2) The registrar shall, at least once in every year, publish in the Gazette
 the names and registered addresses of the practitioners appearing in the Councils’
-registers and the names of practitioners who have been approved by the Councils
-as being specialists.
+lists of licensed practitioners and the names of practitioners who have been
+approved by the Councils as being specialists.
 
 (3) A publication by a Council under this section may also contain, in
-respect of each registered practitioner, such other information derived from the
-registers as the Council may determine is appropriate for publication.
+respect of each licensed practitioner, such other information derived from the lists
+as the Council may determine is appropriate for publication.
 
-(4) Any practitioner whose registration has been suspended shall, for the
-period of his suspension, cease to be a registered practitioner for the purposes of
-subsections (1) and (2).
+(4) Repealed by section 19 of Law 13 of 2013.
 
 (5) A certificate purporting to be signed by the registrar certifying that a
 person-
@@ -768,20 +910,19 @@ during a specified period; or
 (e) has never been registered by the Council,
 shall be evidence of the matters certified.
 30. (1) The registrar shall remove from the registers of a Council the name of
-a registered practitioner who is deceased, has otherwise ceased to maintain the
-requirements of registration or has ceased to practise in the profession in respect
-of which he is registered.
+a registered practitioner who is deceased or has otherwise ceased to maintain the
+requirements of registration.
 Removal of names and
 frauds or errors in
 relation to registration
-18
-
-Health Practice Law (2005 Revision)
 
 (2) The registrar shall investigate any allegation that an entry in a register
 has been fraudulently procured or incorrectly made, and at any time during such
-an investigation the relevant Council may suspend the registration in question if it
-is satisfied that it is necessary to do so in order to protect members of the public.
+an investigation the relevant Council may suspend the licence in question if it is
+satisfied that it is necessary to do so in order to protect members of the public.
+22
+
+Health Practice Law (2013 Revision)
 
 (3) If, having considered the findings of an investigation under subsection
 (2), the Council is satisfied that the entry in question has been fraudulently
@@ -792,58 +933,59 @@ procured or incorrectly made it shall without delay notify the person whose entr
 has been removed of that fact and of the right of appeal to the Appeals Tribunal.
 
 (5) The registrar may, by letter addressed to any registered practitioner at
-his address on the register, inquire whether the registered practitioner has
-changed his address and, if no answer is received to the inquiry within six months
-from the date of the posting of the letter, the registrar may erase from the register
-any entry relating to that person.
+his address on the register, inquire whether the registered practitioner has changed
+his address and, if no answer is received to the inquiry within six months from the
+date of the posting of the letter, the registrar may erase from the register any entry
+relating to that person.
 
 (6) A registered practitioner shall notify the Council of-
-(a) any change relating to his address or name;
-(b) any change in his registration in any other country;
-(c) any conviction in any other country of criminal charges or any
+(a) any change relating to his contact information or contact details;
+(b) any change in his registration or licensure in any other
+jurisdiction;
+(c) any conviction in any other jurisdiction of criminal charges or any
 proceedings relating to professional misconduct pending in
-relation to that person in the Islands or in any other country
-occurring after registration; or
-(d)  any other material particular as the Council may require,
+relation to that person in the Islands or in any other jurisdiction
+occurring after registration;
+(d) any other material particular as the Council may require; or
+(e) any change in the scope of practice in the profession in respect of
+which he is registered,
 within such period as the Council determines but not less than fourteen days after
 the person has received notice of such matter, and the registrar shall, with regard
 to any change under paragraph (a), (b) or (d), amend the register accordingly.
 31. (1) Subject to this Law, the Governor may make regulations with respect
 to the charging of fees in connection with the making of entries in the register of
 practitioners, and in particular-
-Registration fees
+Registration and
+licensing fees
 (a) prescribing a fee to be charged on the entry of a name or
 qualification in the register or on the restoration of any entry to
 the register;
-(b) prescribing an annual fee to be charged in respect of the retention
-in the register of the name of a person in any year subsequent to
-the year beginning with the date on which he was first registered;
-and
+(b) prescribing a fee to be charged for the issue and, as the case may
+be, the renewal of a practising licence; and
 (c) authorising the registrar, notwithstanding anything in this Law, to
-refuse to make an entry in, or restore any entry to, the register or
-19
+refuse to make an entry in, or restore any entry to, the register or a
+particular list in it until a fee prescribed by regulations under this
+section has been paid.
+23
 
-Health Practice Law (2005 Revision)
-a particular list in it until a fee prescribed by regulations under
-this section has been paid.
+Health Practice Law (2013 Revision)
 
-(2) Regulations under this section may authorise the registrar to erase
-from the register the name of-
+(2) Regulations under this section may authorise the suspension of the
+practising licence of-
 (a) any person who, after such notices and warnings as may be
 prescribed by the regulations, fails to pay a fee prescribed under
 the regulations; or
 (b) any person who, in the manner prescribed by the regulations,
-applies for his name to be erased from the register on the ground
-that he does not wish to pay or continue to pay fees prescribed
-under subsection (1) (b).
+applies for the suspension on the ground that he does not wish to
+pay or continue to pay fees prescribed under subsection (1) (b).
 
-(3) If a person whose name has been erased from the register in
-accordance with regulations made under subsection (2) at any time pays-
-(a) such penalty (if any) as may be prescribed for the purposes of
-this subsection by regulations under this section; and
-(b) the fee (if any) which, if his name had not been erased, would be
-due from him in respect of the current year,
-his name shall be restored to the register.
+(3) If a person whose practising licence has been suspended in accordance
+with regulations made under subsection (2) at any time pays -
+(a) such penalty (if any) as may be prescribed for the purposes of this
+subsection by regulations under this section; and
+(b) the fee (if any) which, if the practising licence had not been
+suspended, would be due from him in respect of the current year,
+the suspension of the practising licence shall cease.
 
 (4) Regulations under this section prescribing fees may provide for the
 charging of different fees in different cases and may provide that fees shall not be
@@ -860,32 +1002,32 @@ and development
 Approval of courses and
 qualifications
 
-(a) any course of training or secondment which the Council
-considers is designed to confer on persons completing it
-sufficient knowledge and skill for the competent and safe
-practice of that profession; and
+(a) any course of training or secondment which the Council considers
+is designed to confer on persons completing it sufficient
+knowledge and skill for the competent and safe practice of that
+profession; and
 (b) any qualification which, as the result of an examination taken in
 conjunction with a course of training approved by the Council
 under this section, is granted to candidates reaching a standard at
 the examination indicating, in the opinion of the Council, that the
 candidates have sufficient knowledge and skill to practise or
 specialise in that profession.
-20
-
-Health Practice Law (2005 Revision)
 34. (1) Each of the Councils shall determine that the practitioners registered in
 any one or more of the lists of a register that the Council maintains shall be
 required to undertake such continuing professional education as the Council may
 determine is in the interests of protecting the health of the public.
 Post registration
 education
+24
+
+Health Practice Law (2013 Revision)
 
 (2) Where a Council requires any continuing professional education to be
 undertaken under subsection (1) it shall determine the period within which it is
 required to be undertaken.
 
 (3) A determination as to continuing professional education made under
-this section may provide that the registration of practitioners who fail to comply
+this section may provide that the licensing of practitioners who fail to comply
 with any requirement of the continuing professional education shall cease to have
 effect, by virtue of that failure, on the expiration of the period within which the
 continuing professional education is to be undertaken.
@@ -895,7 +1037,7 @@ such steps as are reasonably practicable to consult the registered practitioners
 that Council who will be required by the determination to undertake continuing
 professional education.
 Standards of professional practice, professional conduct and fitness to
-practice
+practise
 35. (1) Each of the Councils shall prepare and from time to time publish a
 code of standards of professional practice (“the code”) for the members of the
 professions who are required to register with the Council.
@@ -910,51 +1052,53 @@ members of the profession; and
 (c) provide the conditions of practice and supervision for registered
 practitioners.
 
-(3) The Councils shall keep under review the code it has prepared and
-vary the provisions of such a code whenever they consider it appropriate to do so.
+(3) The Councils shall keep under review the code it has prepared and vary
+the provisions of such a code whenever they consider it appropriate to do so.
 
 (4) Before preparing or varying a code a Council may consult registered
 members of the profession concerned.
 
-(5) Where any registered practitioner is alleged to have failed to comply
-with any provision of a code prepared by a Council under this section, that
-failure-
-21
-
-Health Practice Law (2005 Revision)
-(a) may only be taken to constitute unprofessional conduct on his
-part after he has been advised by the Council to comply with
-such provision and he continues to fail to comply; and
-(b) shall be taken into account in any proceedings against him under
-this Law.
+(5) A registered practitioner shall comply with the provisions of a code
+prepared by a Council under this section.
 36. (1) If any registered practitioner is found upon enquiry by the Council in
 which he is registered-
 Censure, suspension,
 striking off, etc.
-(a) to be suffering from any habit or any mental or physical
-condition rendering him unfit to practise medicine;
+(a) to be suffering from any habit or any mental or physical condition
+rendering him unfit to practise;
+25
+
+Health Practice Law (2013 Revision)
 (b) to have procured his registration under this Law as a result of any
 misleading, false or fraudulent misrepresentation;
 (c) to have been convicted of a criminal offence; or
 (d) to be guilty of dishonesty, negligence or incompetence in the
 performance of his functions as a registered practitioner or of
-conduct which otherwise contravenes the standards of
+conduct
+which
+otherwise
+contravenes
+the
+standards
+of
 professional conduct and practice set out in the code,
 the Council may, if it thinks fit-
-(i)
-censure him
+
+(i) censure him
+
 (ii) impose, for a specified period, conditions on the registered
-practitioner’s registration with which he must comply while
+practitioner’s licence with which he must comply while
 practising as a member of his registered profession;
-(iii) suspend his registration for a period not exceeding two
-years; or
+
+(iii) suspend his licence for a period not exceeding two years; or
+
 (iv) direct the registrar to remove his name from the register.
 
 (2) A Council may at any time, if it thinks just, direct the registrar to
 restore to the register any name removed therefrom under subsection (1).
 
 (3) A Council shall, as soon as practicable after-
-(a) the registration of any registered practitioner has been suspended;
+(a) the licence of any registered practitioner has been suspended;
 (b) the name of any registered practitioner has been removed from
 the register; or
 (c) the name of any registered practitioner which was so removed is
@@ -966,70 +1110,89 @@ Council may in writing require that person to return to the registrar his certif
 of registration and that person shall comply with that requirement.
 
 (5) A registered practitioner aggrieved by a decision of a Council to
-censure him, impose conditions on his registration, suspend his registration or to
-22
-
-Health Practice Law (2005 Revision)
-cause his name to be removed from the register may, before the end of the period
-of twenty-eight days beginning with the date on which notice of the decision is
-sent to him, appeal against the decision to the Appeals Tribunal.
-37. The Third Schedule sets out the procedure to be followed in any
-proceedings before a Council to censure a registered practitioner, impose
-conditions, suspend his registration or to cause his name to be removed from the
-register.
+censure him, impose conditions on his licence, suspend his licence or to cause his
+name to be removed from the register may, before the end of the period of
+twenty-eight days beginning with the date on which notice of the decision is sent
+to him, appeal against the decision to the Appeals Tribunal.
+37. Schedule 3 sets out the procedure to be followed in any proceedings before a
+Council to censure a registered practitioner, impose conditions, suspend his
+registration or to cause his name to be removed from the register.
 Proceedings as to
 unprofessional conduct,
 etc.
+
+26
+
+Health Practice Law (2013 Revision)
 Offences
-38. (1) Whoever wilfully and falsely pretends to be or takes or uses the name
-or title of physician, doctor of medicine, licentiate in medicine or surgery,
+38. (1) A person who wilfully and falsely pretends to be or takes or uses the
+name or title of physician, doctor of medicine, licentiate in medicine or surgery,
 bachelor of medicine, pharmacist, surgeon, general practitioner, dentist, nurse or
 any other name, title, addition or description implying that he is registered under
-this Law is guilty of an offence unless he is so registered.
+this Law commits an offence unless he is so registered.
 Offences relating to
 registration, etc.
 
-(2) Whoever, without reasonable excuse, fails to comply with any
+(2) A person who, without reasonable excuse, fails to comply with any
 requirement lawfully imposed by a Council-
 (a) for his attendance before the Council;
 (b) for the giving of evidence; or
 (c) for the production of documents,
-is guilty of an offence.
+commits an offence.
 
-(3) Whoever procures or attempts to procure the entry of any name on a
-register established under this Law by wilfully making or producing or causing to
-be made or produced, either verbally or in writing, any declaration, certificate or
-representation which he knows to be false or fraudulent is guilty of an offence.
+(3) A person who procures or attempts to procure the entry of any name on
+a register established under this Law by wilfully making or producing or causing
+to be made or produced, either verbally or in writing, any declaration, certificate
+or representation which he knows to be false or fraudulent commits an offence.
 
-(4) Whoever is guilty of an offence under subsection (1), (2) or (3) is
+(4) A person who commits an offence under subsection (1), (2) or (3) is
 liable on summary conviction to a fine of ten thousand dollars and where the
 offence of which the person is convicted is an offence under subsection (1) or (2)
-and the offence is continued after conviction that person is guilty of a further
+and the offence is continued after conviction that person commits a further
 offence and is liable to a fine of two thousand dollars for every day on which the
 offence is so continued.
+38A. Notwithstanding any provision of this Law, where any person meets with
+an accident or is taken suddenly ill and no person licensed under this Law is
+immediately available, it shall not be an offence under this Law if any person
+present having knowledge of first-aid conveys or causes to be conveyed the
+injured or sick person from any place of immediate danger and protects such
+person from shock and from excessive loss of blood.
+Emergencies
 Miscellaneous and supplemental
 39. The Governor may, by order, amend any Schedule where he considers it
 necessary to do so.
 Power to extend or
 restrict application of
 Law
-
-23
-
-Health Practice Law (2005 Revision)
 40. (1) If at any time it appears to the Governor that a Council has failed,
-either generally or in a particular case, to perform any duty, exercise any power
-or do any act or thing imposed on, vested in or authorised to be done by the
-Council, the Governor may direct the Council to perform that duty or (as the case
-may be) exercise that power or do that act or thing within such period of time as
-the Governor shall specify.
+either generally or in a particular case, to perform any duty, exercise any power or
+do any act or thing imposed on, vested in or authorised to be done by the Council,
+the Governor may direct the Council to perform that duty or (as the case may be)
 Default powers of the
 Governor
+27
+
+Health Practice Law (2013 Revision)
+exercise that power or do that act or thing within such period of time as the
+Governor shall specify.
 
 (2) If a Council fails to comply with any directions of the Governor under
 subsection (1), the Governor may give effect to those directions, and for that
 purpose the Governor may exercise any power vested in the Council or do any act
 or thing authorised to be done by that Council.
+40A. The following persons and entities shall not be liable in damages for
+anything done or omitted in the discharge or purported discharge of their
+respective functions, responsibilities, powers and duties under this Law, unless
+it is shown that the act or omission was in bad faith -
+Immunity
+(a) the registrar;
+(b) an inspector appointed under section 16;
+(c) the Commission;
+(d) the Appeals Tribunal;
+(e) a Council; and
+(f)
+any member of the Commission, the Appeals Tribunal or a
+Council.
 41. (1)  Any notice or other document authorised or required to be served
 under this Law may be served on a person either by delivering it to him, by
 leaving it at his proper address or by sending it by registered post.
@@ -1041,8 +1204,8 @@ registration such a document relates shall be his address on the relevant regist
 1995 Revision
 42. (1) The Governor may, by regulations, make provision prescribing or
 determining anything required or permitted to be prescribed or determined under
-this Law and it may, where it considers it necessary, consult with the
-Commission and the Councils prior to making any such regulations.
+this Law and it may, where it considers it necessary, consult with the Commission
+and the Councils prior to making any such regulations.
 Regulations, etc.
 
 (2) In making regulations under this section, the Governor shall have
@@ -1061,40 +1224,46 @@ incidental,
 consequential
 or
 transitional provisions, and
+28
+
+Health Practice Law (2013 Revision)
 (c) to impose fees or to provide for the waiver of fees in certain
 circumstances,
 as the Governor considers necessary.
-(3) Regulations may provide that the contravention of any provision
-constitutes an offence and may prescribe penalties for any such offence not
-24
 
-Health Practice Law (2005 Revision)
-exceeding the maximum fine and term of imprisonment prescribed in this Law
-for any offence under this Law.
+(4) Regulations may provide that the contravention of any provision
+constitutes an offence and may prescribe penalties for any such offence not
+exceeding the maximum fine and term of imprisonment prescribed in this Law for
+any offence under this Law.
+42A. The Governor may, from time to time, issue policy directions to the
+Councils, for their guidance in the exercise of their respective powers, duties and
+functions under this Law, and it shall be the duty of the Councils to put into effect
+and to carry out such directions.
+Directions to Councils
+
 43. Any fees paid in relation to any matter for which fees are prescribed under
 this Law shall be paid into General Revenue of the Islands.
 Payment of fees
 44. (1) Every form issued or approved for use under the repealed Health
-Practitioners’ Law (1995 Revision) is to be regarded as issued or approved for
-use under this Law until another form is issued or approved under regulations
-made under this Law in place of that form.
+Practitioners’ Law (1995 Revision) is to be regarded as issued or approved for use
+under this Law until another form is issued or approved under regulations made
+under this Law in place of that form.
 Savings and validation
 1995 Revision
 
-(2) Where, apart from this section, anything done under or for the
-purposes of the repealed Health Practitioner’s Law (1995 Revision) would cease
-to have effect by virtue of the repeal of that law it shall have effect as if it had
-been done under and for the purposes of the corresponding provisions of this
-Law.
+(2) Where, apart from this section, anything done under or for the purposes
+of the repealed Health Practitioners’ Law (1995 Revision) would cease to have
+effect by virtue of the repeal of that law it shall have effect as if it had been done
+under and for the purposes of the corresponding provisions of this Law.
 
 (3) References in any enactment, instrument or other document passed or
-made before the repeal of the repealed Health Practitioners’ Law, (1995
-Revision) to-
+made before the repeal of the repealed Health Practitioners’ Law, (1995 Revision)
+to-
 (a) that law; or
 (b) the register of Health Practitioners maintained under that law,
-shall, after the repeal of that law, be construed respectively as
-references to this Law and to the appropriate lists of the registers
-established and maintained under this Law.
+shall, after the repeal of that law, be construed respectively as references to this
+Law and to the appropriate lists of the registers established and maintained under
+this Law.
 
 (4) References to a health practitioner registered under the repealed Health
 Practitioners’ Law (1995 Revision) in any enactment, instrument or other
@@ -1104,41 +1273,52 @@ maintained by a Council under this Law for that person’s profession.
 
 (5) Where, as an alternative to providing the malpractice insurance
 required by section 15, an operator of a health care facility before the 28th
+29
+
+Health Practice Law (2013 Revision)
 November, 2004, provided instead indemnity cover of any type approved by the
 Commission, such provision is declared to have been lawfully done and is
 validated.
 45. This Law binds the Crown.
 Binding of the Crown
-25
 
-Health Practice Law (2005 Revision)
-FIRST SCHEDULE
-Section 3
+SCHEDULE 1
+section 3
 HEALTH PRACTICE COMMISSION
 Composition of Commission
 1.
-(1) The Commission consists of an assignee of the Attorney-General and
-four members appointed by the Governor.
+(1) The Commission consists of-
+(a) the chairman of each of the Councils;
+(b) an assignee of the Attorney General;
+(c) an assignee of the Director of Planning;
+(d) two persons representing health care facilities; and
+(e) the registrar,
+appointed by the Governor.
 
 (2) The chairman and deputy chairman of the Commission shall be
 appointed by the Governor.
 
-(3) The Governor may appoint a secretary to the Commission who shall
-record and keep all minutes of the meetings, proceedings and decisions of the
-Commission and such secretary shall have no right to vote.
+(3) The registrar shall be the secretary to the Commission and shall record
+and keep, or cause to be recorded and kept, all minutes of the meetings,
+proceedings and decisions of the Commission but shall have no right to vote.
 
 (4) The members of the Commission shall hold and vacate office in
 accordance with the terms of their appointment.
 
-(5) The members of the Commission shall be appointed for a term of two
-years and the Governor shall cause notice of such appointment to be published in
-the Gazette.
+(5) A member of the Commission shall be appointed for a term of two
+years or such shorter term as may be specified in the instrument by which the
+member is appointed, and the Governor shall cause notice of such appointment to
+be published in the Gazette.
 
-(6) A member of the Commission shall be eligible for reappointment.
+(6) A member of the Commission shall be eligible for reappointment
+for only two consecutive terms of two years.
 
 (7) The Governor may terminate a person's appointment as a member of
 the Commission if he is satisfied that-
 (a) he has been adjudged bankrupt;
+30
+
+Health Practice Law (2013 Revision)
 (b) he is incapacitated by reason of physical or mental illness;
 (c) he has been absent from three consecutive meetings of the
 Commission without the consent of the chairman of the
@@ -1149,21 +1329,21 @@ member of the Commission.
 (8) Where any member ceases to be a member before the normal
 expiration of his office the Governor in accordance with this Law, may appoint
 another person to hold that office until the time that the member’s office would
-have expired
-
-26
-
-Health Practice Law (2005 Revision)
+have expired.
 Procedure of Commission
 2.
-(1) The Commission shall meet at least once every three months and it
-may decide its own procedures, except so far as its procedures are prescribed by
+(1) The Commission shall meet at least once every five months and it may
+decide its own procedures, except so far as its procedures are prescribed by
 regulations or this Law.
 
 (2) At every meeting of the Commission a quorum shall consist of three
 members including the chairman, and decisions shall be adopted by a simple
 majority of the votes of the members present and voting except that in the case of
 an equality of votes the chairman shall in addition have a casting vote.
+
+(2A) In the absence of the chairman and the deputy chairman at any
+meeting, the chairman shall designate another member to act as chairman at that
+meeting.
 
 (3) The Commission may act notwithstanding that a vacancy exists among
 the members.
@@ -1182,6 +1362,10 @@ vote on any question with respect thereto.
 (6) Minutes of each meeting shall be kept in a proper form and shall be
 confirmed by the chairman as soon as practicable at a subsequent meeting. A
 copy of the minutes as confirmed by the chairman shall be sent to the Minister.
+31
+
+Health Practice Law (2013 Revision)
+
 Remuneration of members
 3.
 Each of the members of the Commission (who are not in the public service)
@@ -1190,32 +1374,46 @@ chairman and deputy chairman (who are not in the public service) shall receive
 such additional remuneration, as may be determined, from time to time, by the
 Governor.
 
-
-
-27
-
-Health Practice Law (2005 Revision)
-SECOND SCHEDULE
-Section 4
+SCHEDULE 2
+section 4
 HEALTH APPEALS TRIBUNAL
 Composition of Tribunal
 1.
-(1) The Appeals Tribunal consists of a chairman and two other members
-all of whom shall be appointed by and hold office at the pleasure of the Governor.
+(1) The Appeals Tribunal consists of -
+(a) three registered practitioners, not being members of a Council,
+from each of the following groups of professions -
 
-(2) The chairman of the Appeals Tribunal shall be an attorney-at-law of at
-least seven years call to the bar and at least one of the other members of the
-Appeals Tribunal shall be a registered practitioner.
+(i) medicine and dentistry specified in Schedule 4;
+
+(ii) nursing and midwifery specified in Schedule 5
+
+(iii) pharmacy specified in Schedule 7
+
+(iv) professions allied with medicine specified in Schedule 6;
+(b) two attorneys-at-law; and
+(c) two other members neither of whom shall be qualified to
+practise any of the professions specified in this Law,
+all of whom shall be appointed by and hold office at the pleasure of the
+Governor.
+
+(2) The chairman and the deputy chairman of the Appeals Tribunal shall
+be attorneys-at-law of at least seven years’ call to the bar and they shall be
+appointed by and hold office at the pleasure of the Governor.
 
 (3) The Governor may appoint a secretary to the Appeals Tribunal who
 shall record and keep all minutes of the meetings, proceedings and decisions of
 the Appeals Tribunal and such secretary shall have no right to vote.
 
-(4) The members of the Appeals Tribunal shall be appointed for a term of
-two years and the Governor shall cause notice of such appointment to be
-published in the Gazette.
+(4) A member of the Appeals Tribunal shall be appointed for a term of
+two years or such shorter term as may be specified in the instrument by which
+32
 
-(5) A member of the Appeals Tribunal shall be eligible for reappointment.
+Health Practice Law (2013 Revision)
+the member is appointed, and the Governor shall cause notice of such
+appointment to be published in the Gazette.
+
+(5) A member of the Appeals Tribunal shall be eligible for reappointment
+for only two consecutive terms of two years.
 
 (6) The Governor may terminate a person's appointment as a member of
 the Appeals Tribunal if he is satisfied that-
@@ -1231,16 +1429,14 @@ member of the Appeals Tribunal.
 expiration of his office the Governor in accordance with this Law, may appoint
 another person to hold that office until the time that the member’s office would
 have expired.
-28
-
-Health Practice Law (2005 Revision)
 Meetings of Appeals Tribunal
 2.
 (1) The Appeals Tribunal shall meet upon such occasions as, in the
 opinion of the chairman, are necessary or desirable in the public interest.
 
-(2) No decision shall be made by the Appeals Tribunal unless all of the
-members are present and voting, and the Appeals Tribunal shall reach its
+(2) No decision shall be made by the Appeals Tribunal unless at least three
+of the members (including the chairman or deputy chairman and a registered
+practitioner) are present and voting, and the Appeals Tribunal shall reach its
 decisions by majority vote.
 
 (3) If a member of the Appeals Tribunal has any personal or pecuniary
@@ -1253,11 +1449,15 @@ as is appropriate to deal with such matter.
 
 (4) Subject to subparagraphs (1) to (3), the Appeals Tribunal shall have
 power to regulate its own procedure.
+
+33
+
+Health Practice Law (2013 Revision)
 Conduct of appeals from decision of the Commission and Councils
 3.
 (1) Where-
 (a) a registered practitioner;
-(b) an applicant for registration under this Law;
+(b) an applicant for registration or a licence under this Law;
 (c) a manager of a health care facility; or
 (d) an applicant for a certificate to operate a health care facility,
 is aggrieved by a decision of a Council or of the Commission from which an
@@ -1275,9 +1475,6 @@ representative.
 
 (3) On receipt of the notice of appeal, the Appeals Tribunal shall, if the
 appellant has applied to be heard personally or by a representative, fix a time and
-29
-
-Health Practice Law (2005 Revision)
 a date for such hearing and notify the appellant and the Council or the
 Commission as the case may be.
 
@@ -1288,8 +1485,8 @@ Commission, as the case may be, shall be heard in answer in that behalf. The
 Appellate Tribunal may, in its absolute discretion, call upon either party or any
 relevant witness to address it further.
 
-(5) Representatives appearing on behalf of either party need not be
-persons having legal qualifications.
+(5) Representatives appearing on behalf of either party need not be persons
+having legal qualifications.
 
 (6) The decision of the Appeals Tribunal shall be notified to the parties to
 the proceedings with the least possible delay in accordance with this Law.
@@ -1297,6 +1494,9 @@ Decisions of Appeals Tribunal
 4.
 (1) On an appeal the Appeals Tribunal may make such order (including
 any order for costs or damages) as it thinks just and it may either confirm, modify
+34
+
+Health Practice Law (2013 Revision)
 or reverse the decision against which the appeal is made, or any part of such
 decision.
 
@@ -1311,13 +1511,10 @@ take effect from the date on which the decision was made.
 Tribunal.
 
 (5) An appeal to the Appeals Tribunal or to the court against a decision to
-close a health care facility under section 14 shall not have the effect of
-suspending the execution of the decision of the Commission unless the Appeals
-Tribunal or the court so orders.
-30
-
-Health Practice Law (2005 Revision)
-
+close a health care facility under section 14 shall not have the effect of suspending
+the execution of the decision of the Commission unless the Appeals Tribunal or
+the court so orders.
+Rules relating to appeals
 Rules relating to appeals
 5.
 The Chief Justice may make rules relating to the procedure and forms to be
@@ -1329,40 +1526,56 @@ The members of the Appeals Tribunal (who are not in the public service)
 shall receive such remuneration in respect of each meeting attended, and the
 chairman (who is not in the public service) shall receive such additional
 remuneration as may be determined, from time to time, by the Governor.
-THIRD SCHEDULE
-Section 21
+35
+
+Health Practice Law (2013 Revision)
+SCHEDULE 3
+section 21(3)
 CONSTITUTION AND GENERAL PROCEEDINGS, ETC. OF THE
 COUNCILS
 Constitution of Councils
 1.
-(1) Each of the Councils shall consist of five members appointed by the
-Governor.
+(1) Each of the Councils, other than the Council for Professions allied
+with Medicine, shall consist of the registrar by virtue of office and five other
+members, appointed by the Governor.
+
 (2) Of the five members of the Medical and Dental Council, the Nursing
 and Midwifery Council and the Pharmacy Council -
 (a) at least three members shall be registered practitioners in the
 principal list of each of those Councils;
 (b) at least one member of the Medical and Dental Council shall be
 recommended by the Cayman Islands Medical and Dental
-Society;
-(c) at least one member of the Nursing and Midwifery Council shall
-be recommended by the Cayman Islands Nurses Association;
+Society, and one member shall be a dentist;
+(c) one member of the Nursing and Midwifery Council shall be a
+registered nurse, one shall be a midwife and one shall be a
+representative of the Cayman Islands Nurses Association;
 (d) at least one member of the Pharmacy Council shall be
 recommended by the Cayman Pharmacists Association; and
 (e) at least one member of each Council shall be a person who is not
 a registered practitioner.
-(3) Of the five members of the Council for Professions allied with
-Medicine, at least three shall be shall be registered practitioners in the principal
-31
 
-Health Practice Law (2005 Revision)
-list of the Council specified in the Sixth Schedule and at least one member shall
-be a person who is not a registered practitioner.
+(3) The Council for Professions allied with Medicine shall consist of -
+(a) the registrar by virtue of office;
+(b) six members, being registered practitioners in any of the
+professions specified in Schedule 6; and
+(c) one member who is not qualified to practise any of the
+professions specified in this Law,
+appointed by the Governor.
 
 (4) The chairman and the deputy chairman of each Council shall be
 appointed by the Governor.
 
-(5) The members of each Council shall be appointed for a term of two
-years and shall be eligible for re-appointment.
+(5) A member of a Council shall be appointed for a term of two years or
+such shorter term as may be specified in the instrument by which the member is
+appointed, and a member of a Council shall be eligible for reappointment for
+only two consecutive terms of two years.
+36
+
+Health Practice Law (2013 Revision)
+
+(6) The registrar shall be the secretary to each Council and shall record
+and keep, or cause to be recorded and kept, all minutes of the meetings,
+proceedings and decisions of each Council but shall have no right to vote.
 2.
 (1) Subject to this paragraph, members of each Council shall hold and
 vacate office in accordance with the terms of their appointment.
@@ -1376,9 +1589,9 @@ Governor, resign his membership.
 (4) The Governor, after consultation with or on the advice of the relevant
 Council, may terminate a person’s appointment as member of a Council if he is
 satisfied that-
-(a) he has been absent from any two out of five consecutive
-meetings of the Council without the prior written consent of the
-chairman of the Council;
+(a) he has been absent from any two out of five consecutive meetings
+of the Council without the prior written consent of the chairman
+of the Council;
 (b) he has been adjudged bankrupt;
 (c) he is incapacitated by reason of physical or mental illness; or
 (d) he is otherwise unable or unfit to discharge the functions of a
@@ -1388,20 +1601,23 @@ member of the Council.
 expiration of his office, the Governor may appoint another person qualifying for
 that appointment to hold that office until the time that member’s office would
 have expired.
+
+(5A) In the absence of the chairman and the deputy chairman at any
+meeting, the chairman shall designate another member to act as chairman at that
+meeting.
 Funding of Councils
 3.
 The funds available for the purpose of enabling the Councils to perform
 their functions under this Law shall consist of such sums as may be provided for
 those purposes in the estimates of revenue and expenditure of the Islands for the
 purpose and approved by the Legislative Assembly.
-
-32
-
-Health Practice Law (2005 Revision)
 Proceedings of Councils Generally
 4.
 (1) Where a member of a Council is in any way directly or indirectly
 interested in an application for registration made to the Council or in any other
+37
+
+Health Practice Law (2013 Revision)
 matter which is to be determined by the Council, he shall disclose the nature of
 his interest at a meeting of the Council as soon as possible after the relevant
 circumstances have come to his knowledge.
@@ -1440,20 +1656,20 @@ that period of twenty-one days.
 6.
 (1) A Council shall meet as often as it considers necessary but not less
 than once every three months.
-33
-
-Health Practice Law (2005 Revision)
 
 (2) Subject to this Schedule, the quorum of the Councils shall be a simple
 majority and procedure of each Council shall be determined by such Council.
 
 (3) The chairman of a Council shall call a meeting of the Council if so
 directed by the Minister or by the Commission or if requested to do so in writing
+38
+
+Health Practice Law (2013 Revision)
 by two members, and such a direction or request must include a statement of the
 agenda proposed for the meeting.
 
-(4) Each of the Councils shall reach its decisions by a majority of the
-votes of the members present and voting at the meeting.
+(4) Each of the Councils shall reach its decisions by a majority of the votes
+of the members present and voting at the meeting.
 
 (5) The chairman or other member presiding at the meeting shall be
 entitled to vote only in the event of an equality of votes, when he shall have a
@@ -1463,42 +1679,41 @@ casting (but not original) vote.
 confirmed by the chairman as soon as practicable at a subsequent meeting. A
 copy of the minutes as confirmed by the chairman shall be sent to the Minister
 and the chairman of the Commission.
-
-7. The Councils shall provide the Governor and the Chairman of the
+7.
+The Councils shall provide the Governor and the Chairman of the
 Commission with such information as he may, from time to time, require with
 respect to the activities or proposed activities of the Council, but a requirement
 imposed under this paragraph shall not impose upon a Council the duty of
 providing the Governor with information the Council does not possess and cannot
 reasonably be expected to obtain.
-
-8. The validity of any proceedings of a Council shall not be affected by
-any vacancy among the members of the Council or by any defect in the
-appointment or any disqualification of any of the members of the Council.
-
-9. The members of the Councils and persons co-opted under paragraph 5
-(who are not in the public service) shall receive such remuneration in respect of
-each meeting attended, and the chairman and deputy-chairman (who are not in
-the public service) shall receive such additional remuneration as may be
-determined, from time to time, by the Governor.
+8.
+The validity of any proceedings of a Council shall not be affected by any
+vacancy among the members of the Council or by any defect in the appointment
+or any disqualification of any of the members of the Council.
+9.
+The members of the Councils and persons co-opted under paragraph 5 (who
+are not in the public service) shall receive such remuneration in respect of each
+meeting attended, and the chairman and deputy-chairman (who are not in the
+public service) shall receive such additional remuneration as may be determined,
+from time to time, by the Governor.
 10. (1) All documents issued by a Council and all decisions of the Council
 shall be signed by the chairman or the registrar.
 
-(2) Any document purporting to be issued by the Council, and to be
-signed on behalf of the Council in accordance with this paragraph, shall be
-received in evidence and shall be deemed to be such a document without further
-proof unless the contrary is shown.
-
-34
-
-Health Practice Law (2005 Revision)
+(2) Any document purporting to be issued by the Council, and to be signed
+on behalf of the Council in accordance with this paragraph, shall be received in
+evidence and shall be deemed to be such a document without further proof unless
+the contrary is shown.
 Statistics
 11. For the purpose of enabling each of the Councils to compile or assist in the
 compilation of statistics relating to the professions respectively regulated by the
 Councils and the health care services provided by those professions, each of the
-Councils may, from time, to time issue to persons registered by the Council
-requests for information on matters which in the opinion of the Council
-concerned are relevant for that purpose.
-Proceedings Relating to hearing of Allegations, Etc.
+39
+
+Health Practice Law (2013 Revision)
+Councils may, from time to time issue to persons registered by the Council
+requests for information on matters which in the opinion of the Council concerned
+are relevant for that purpose.
+Proceedings Relating to Hearing of Allegations, Etc.
 Investigating procedures
 12. (1) Each Council shall carry out investigations of cases where it is alleged
 that a registered practitioner-
@@ -1506,10 +1721,16 @@ that a registered practitioner-
 rendering him unfit to practise medicine;
 (b) has procured his registration under this Law as a result of any
 misleading, false or fraudulent misrepresentation;
-(c) has been convicted of a criminal offence;
-(d) is guilty of dishonesty, negligence or incompetence in the
+(c) has been convicted of a criminal offence; or
+(d) commits an act of dishonesty, negligence or incompetence in the
 performance of his functions as a registered practitioner or of
-conduct which otherwise contravenes the standards of
+conduct
+which
+otherwise
+contravenes
+the
+standards
+of
 professional conduct and practice set out in the code,
 
 (2) When considering how cases shall be investigated, a Council shall
@@ -1522,28 +1743,28 @@ notice of a Council, the Council may invite the registered practitioner concerne
 to furnish any written statement or explanation which he may desire to offer.
 
 (4) The Council shall consider the matter and obtain such reports as it
-considers necessary and may ask the person who has made the allegation to
-verify the allegation by way of affidavit, and any such affidavit shall state the
+considers necessary and may ask the person who has made the allegation to verify
+the allegation by way of affidavit, and any such affidavit shall state the
 description of the deponent and grounds for his belief in the truth of any fact
 declared which is within his personal knowledge.
 
 (5) A Council may decline to proceed with the investigation of any
 allegation against a registered practitioner where it is of the opinion that the
 allegation made is without merit or because the allegation does not deal with a
-35
-
-Health Practice Law (2005 Revision)
 matter falling within the jurisdiction of the Council, and the Council shall give
 reasons for its decision.
 
 (6) In every case where a Council decides to proceed with the
 investigation of an allegation against a registered practitioner, the Council shall
-consider whether to suspend the registration of the practitioner under this Law to
+40
+
+Health Practice Law (2013 Revision)
+consider whether to suspend the licence of the practitioner under this Law to
 protect members of the public.
 
 (7) Before a Council decides whether or not to proceed any further with an
 investigation against a registered practitioner it shall seek legal advice on the
-matter from the Attorney-General, or in the case of registered practitioner who is
+matter from the Attorney General, or in the case of registered practitioner who is
 employed by Government, an independent legal adviser.
 13. Where a Council-
 (a) has decided to proceed with an allegation against a registered
@@ -1573,13 +1794,16 @@ allegation against the registered practitioner or by the registered practitioner
 removed from the register-
 (a) may appear at the hearing in person;
 (b) may be represented at the hearing by an attorney-at-law; and
-36
-
-Health Practice Law (2005 Revision)
 (c) may examine and cross-examine witnesses and otherwise offer
 evidence.
+
+
+
+41
+
+Health Practice Law (2013 Revision)
 Legal Advisers
-15. (1) The Attorney-General shall, at the request of a Council, assign a legal
+15. (1) The Attorney General shall, at the request of a Council, assign a legal
 adviser to advise the Council on any legal issue arising in relation to proceedings
 under this Law.
 
@@ -1601,24 +1825,25 @@ evidence as has a magistrate in a court of summary jurisdiction.
 (2) Each witness shall be examined by the Council through the chairman
 and may be examined by the registered practitioner or his attorney-at-law.
 Hearing and Charge
-17. (1) Sub-paragraph (2) applies where the registered practitioner who is
-liable to have his name removed from the register in consequence of the
-proceedings does not appear before the hearing.
+17. (1) Subparagraph (2) applies where the registered practitioner who is liable
+to have his name removed from the register in consequence of the proceedings
+does not appear before the hearing.
 
 (2) The Council shall ask the legal adviser to satisfy the Council that the
-notice was received by the registered practitioner concerned; if the notice does
-not appear to have been so received the Council may nevertheless proceed with
-the hearing if it is satisfied that all reasonable efforts have been made to serve the
+notice was received by the registered practitioner concerned; if the notice does not
+appear to have been so received the Council may nevertheless proceed with the
+hearing if it is satisfied that all reasonable efforts have been made to serve the
 notice on the registered practitioner.
 
 (3) The allegation against a registered practitioner shall be read by the
 chairman in the presence of the parties to the proceedings; if a registered
 practitioner concerned in the allegation does not appear but the Council
-37
-
-Health Practice Law (2005 Revision)
 nevertheless decides that the hearing should proceed, the allegation shall be read
 in his absence.
+
+42
+
+Health Practice Law (2013 Revision)
 Procedure where conviction is alleged
 18. (1) In cases relating to the alleged criminal conviction of a registered
 practitioner by a court in the Islands a certificate from a competent officer of the
@@ -1648,8 +1873,7 @@ offence of which he was convicted.
 invite the parties to address the Council as to the circumstances leading to the
 conviction and to make representations as to those circumstances.
 Procedure where there is more than one respondent
-9.
-(1) A Council may hold one hearing in respect of charges against two or
+19. (1) A Council may hold one hearing in respect of charges against two or
 more registered practitioners where it considers the circumstances justify the
 procedure.
 
@@ -1658,20 +1882,20 @@ Schedule shall apply subject to any necessary modifications.
 
 (3) On the advice of the legal adviser the Council may direct the order in
 which proceedings shall be taken in relation to the several practitioners.
-38
-
-Health Practice Law (2005 Revision)
 
 (4) Any of the rights ensured to a registered practitioner under paragraphs
 14, 16, 17 and 18 shall be exercised separately by each of the practitioners who
 may desire to invoke any of those rights.
+43
+
+Health Practice Law (2013 Revision)
 Hearing and adjournment
 20. (1) The Council may hear evidence in public if it thinks it is in the public
 interest to do so or upon the request of the registered practitioner against whom
 the allegations are made.
 
-(2) The Council, having heard the evidence, shall consider that evidence
-in private and communicate its decision to the parties to the proceedings with the
+(2) The Council, having heard the evidence, shall consider that evidence in
+private and communicate its decision to the parties to the proceedings with the
 least possible delay.
 
 (3) The Council may, if it thinks it is in the public interest to do so, make
@@ -1685,7 +1909,7 @@ chairman, shall vote for or against the motion.
 Professional Conduct and Health Committee to recommend to a Council-
 (a) the removal of a practitioner’s name from a register or list in a
 register;
-(b) the suspension of a practitioner’s registration; or
+(b) the suspension of a practitioner’s licence; or
 (c) the imposition or variation of conditions on a practitioner’s
 registration,
 
@@ -1694,85 +1918,107 @@ the question shall be deemed to have been resolved in favour of the practitioner
 (3) Where the votes are equal on any motion put to the vote of a Council
 relating to the restoration of a practitioner’s name to a register or list in a register,
 the question shall be deemed to have been resolved against the practitioner.
+44
 
-
-
-39
-
-Health Practice Law (2005 Revision)
-FOURTH SCHEDULE
+Health Practice Law (2013 Revision)
+SCHEDULE 4
+section 21(1)
 Professions of Medicine and Dentistry
 Medical doctors
 Dentists
+Dental assistants
 Dental hygienists
-Dental surgical assistants
 Dental therapists
 Dental technicians
 Osteopaths (trained in the United States of America)
-Physician assistants
 Podiatrists
-FIFTH SCHEDULE
+SCHEDULE 5
+section 21(1)
 Professions of Nursing and Midwifery
-Clinical nurse specialists
-Midwives
-Nurse practitioners
-Nurse anaesthetists
-Practical nurses
-Public health nurses
-Registered nurses
-Registered mental health nurses
-40
+Registered General Nurse
+Advanced Practice Nurse
+Registered Nursing Assistant
+Registered Midwife
+Registered Nurse
 
-Health Practice Law (2005 Revision)
-SIXTH SCHEDULE
+SCHEDULE 6
+section 21(1)
 Professions allied with Medicine
 Acupuncturists
 Audiologists
+45
+
+Health Practice Law (2013 Revision)
+Biomedical Scientists
 Chiropodists
 Chiropractors
-Clinical psychologists
+Counselors/Therapists
+Cytotechnologists
+Dialysis Technologists/Therapists
 Dieticians
-Emergency medical technicians
+Emergency Medical Dispatchers
+Emergency Medical Responders
+Emergency Medical Technicians - Basic
+Emergency Medical Technicians - Intermediate
+Forensic Scientists
+Histotechnologists
 Homeopaths
-Medical herbalists
-Medical laboratory technicians
-Medical technologists
-Mental health counsellors
+Hyperbaric Medicine Technicians/Technologists
+Kinesiotherapists
+Laser Technicians
+Massage Therapists
+Medical Aestheticians
+Medical Herbalists
+Medical Laboratory Technicians
+Medical Laboratory Technologists
+Naturopathic Doctors
+Nuclear Medicine Technologists
 Nutritionists
-Occupational therapists
+Occupational Therapists
+Opthalmology Assistants/Technicians
 Opticians
 Optometrists
 Orthoptists
 Osteopaths (not trained in the United States of America)
 Paramedics
+Phlebotomists
 Physiotherapists
-41
-
-Health Practice Law (2005 Revision)
-Psychotherapists
+Polysomnographic Technologists
+Psychologists - Doctorate Level
+Psychologists - Master Level
 Radiographers
-Respiratory therapists
-Speech therapists
-Substance abuse counsellors.
-Therapeutic massage practitioners
+Respiratory Therapists
+Social Workers
+Speech Therapists
+Surgical Technicians/Technologists
+Ultrasound Technicians
+Vascular Scientists/Technologists
+46
+
+Health Practice Law (2013 Revision)
+
+SCHEDULE 7
+section 21(1)
+Pharmacy
+Pharmacists
+Pharmacy Technicians
+
 
 
 Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 12th day of July, 2005.
+Cabinet this 17th day of September, 2013.
 
 
 
 Carmena Watler
-Clerk of Cabinet
-42
-
-Health Practice Law (2005 Revision)
-43
-
-Health Practice Law (2005 Revision)
+Acting Clerk of Cabinet
 
 
 
+47
+
+Health Practice Law (2013 Revision)
+48
 
 
 
@@ -1813,5 +2059,7 @@ Health Practice Law (2005 Revision)
 
 
 
-(Price $ 8.80)
-44
+
+
+
+(Price $ 9.60)
