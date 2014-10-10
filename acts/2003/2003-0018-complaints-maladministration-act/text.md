@@ -1,14 +1,24 @@
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2014.
 
 COMPLAINTS COMMISSIONER LAW
+(2014 Revision)
 
-(2006 Revision)
-
-
-
-
-Law 18 of 2003 consolidated with Law 29 of 2005.
+Law 18 of 2003 consolidated with Law 29 of 2005 and 19 of 2012.
 
 
 Revised under the authority of the Law Revision Law (1999 Revision).
@@ -16,22 +26,19 @@ Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted-
 Law 18 of 2003-1st  October, 2003
-Law 29 of 2005-9th November, 2005.
 
+Complaints Commissioner Law (2014 Revision)
+Law 29 of 2005-9th November, 2005
+Law 19 of 2012-31st August, 2012.
 
-
-Consolidated and revised this 30th day of May, 2006.
-
-Complaints Commissioner Law (2006 Revision)
-
+Consolidated and revised this 31st day of July, 2014.
 
 2
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 COMPLAINTS COMMISSIONER LAW
-(2006 Revision)
+(2014 Revision)
 ARRANGEMENT OF SECTIONS
-
 1.
 Short title
 2.
@@ -65,20 +72,19 @@ Government entities subject to investigation
 22. Privileged communications
 23. Regulations
 24. Expenses
-First Schedule:  Oath of office
-Second Schedule:  Matters not subject to investigation
+Schedule 1: Oath of office
+Schedule 2: Matters not subject to investigation
 3
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 4
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 COMPLAINTS COMMISSIONER LAW
-(2006 Revision)
-
+(2014 Revision)
 1.
-This Law may be cited as the Complaints Commissioner Law (2006
+This Law may be cited as the Complaints Commissioner Law (2014
 Revision).
 Short title
 2.
@@ -86,7 +92,7 @@ Short title
 Definitions
 “Commissioner” means the Complaints Commissioner;
 “complaint” means a complaint made under this Law;
- “government entity” includes a government Ministry, government company,
+“government entity” includes a government Ministry, government company,
 government department, government portfolio, statutory board or authority;
 “government company” means-
 (a) a company in which the Government has a controlling interest;
@@ -95,10 +101,10 @@ and
 of the company;
 “Governor” means the person for the time being holding the office of Governor
 of the Islands, and includes any person for the time being lawfully performing the
-functions of that office under section 1 of Schedule 2 to the Cayman Islands
-(Constitution) Orders 1972 to 2004, and to the extent to which a Deputy
-appointed under section 4 of Schedule 2 to the Cayman Islands (Constitution)
-Orders 1972 to 2004 is authorised to act, that Deputy;
+functions of that office under section 31 of Schedule 2 to the Cayman Islands
+Constitution Order 2009, and to the extent to which a Deputy appointed under
+section 34 of Schedule 2 to the Cayman Islands Constitution Order 2009 is
+authorised to act, that Deputy;
 “investigation” means an investigation under this Law;
 “maladministration” means inefficient, bad or improper administration and
 includes-
@@ -115,20 +121,20 @@ improperly
 discriminatory or which is in accordance with a practice
 which is or may be unreasonable, unjust, oppressive or
 improperly discriminatory; or
-(ii)  was based wholly or partly on a mistake of law or fact; and
-(c)  unreasonable, unjust, oppressive or improperly discriminatory
+(ii) was based wholly or partly on a mistake of law or fact; and
+(c) unreasonable, unjust, oppressive or improperly discriminatory
 procedures;
- “person” includes any corporation, either aggregate or sole, and any club,
-society, association or other body, of one or more persons;
+“person” includes any corporation, either aggregate or sole, and any club, society,
+association or other body, of one or more persons;
 5
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 “person aggrieved” means the person who claims or is alleged to have sustained
-an injustice  in consequence of maladministration in connection with any action
+an injustice in consequence of maladministration in connection with any action
 taken by any government entity to which this Law applies;
 “prescribed” means prescribed by regulations made under this Law; and
 “qualified person” means a person who satisfies the requirements set out in
-section 49N of the Constitution.
+section 120 of the Constitution.
 
 (2) Nothing in this Law authorises or requires the Commissioner to
 question the merits of a decision taken without maladministration by a
@@ -149,7 +155,7 @@ Commissioner
 years and is eligible for re-appointment.
 4.
 The Commissioner shall not enter upon the duties of his office until he has
-taken and subscribed the oath of office set out in the First Schedule.
+taken and subscribed the oath of office set out in Schedule 1.
 Oath of office
 5.
 (1) There shall be paid to the Commissioner a salary at such annual rate
@@ -162,24 +168,24 @@ provisions as the Governor may consider necessary for the purpose of the order.
 (3) The salary and emoluments of the Commissioner shall not be altered
 to his disadvantage during the period of his appointment.
 6.
- (1) Any function of the Commissioner under this Law may be performed
+(1) Any function of the Commissioner under this Law may be performed
 by any officer of the Commissioner authorised by him for that purpose.
 Administrative
 provisions
 
 (2) The officers of the Commissioner shall be public officers appointed by
-the Commissioner in accordance with the Public Service Management Law,
-2005.
-Law 27 of 2005
+the Commissioner in accordance with the Public Service Management Law (2013
+Revision).
+2013 Revision
 6
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 (3) The Commissioner may, by order, charge such fees in connection with
-his functions in such amounts and subject to such conditions as the Governor in
-Cabinet may prescribe, and such fees shall be published in the Gazette.
+his functions in such amounts and subject to such conditions as the Cabinet may
+prescribe, and such fees shall be published in the Gazette.
 
-(4)  Any fees received by the Commissioner under subsection (3) shall be
+(4) Any fees received by the Commissioner under subsection (3) shall be
 paid into the revenue of the Islands.
 7.
 (1) Where the office of Commissioner becomes vacant, the Governor,
@@ -210,7 +216,7 @@ mediators
 performance of his functions.
 
 (2) Persons appointed under subsection (1) shall be paid such fees as the
-Governor in Cabinet may approve.
+Cabinet may approve.
 9.
 (1) Subject as herein, this Law applies to all government entities.
 Government entities
@@ -226,17 +232,21 @@ this Law.
 Powers of investigation
 7
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
+
 (2) In investigating any matter leading to, resulting from or connected
 with a decision of a Minister, the Commissioner shall not inquire into or question
 the policy of the Minister in accordance with which the decision was made.
+
 (3) The Commissioner may investigate any course of conduct or anything
 done or omitted by any person in the exercise of administrative functions
 respecting any business of the government not being functions concerned with
-any action or matter set out in the Second Schedule.
-(4) The Governor in Cabinet may, by notice published in the Gazette,
-amend the Second Schedule so as to exclude from that Schedule such actions and
-matters as may be described in the notice.
+any action or matter set out in Schedule 2.
+
+(4) The Cabinet may, by notice published in the Gazette, amend Schedule
+2 so as to exclude from that Schedule such actions and matters as may be
+described in the notice.
+
 (5) An investigation by the Commissioner shall not be prevented by any
 enactment other than the Constitution to the effect, howsoever expressed, that any
 matter or thing shall be final and conclusive or shall not be disputed, reviewed or
@@ -271,7 +281,7 @@ that it is trivial, that the complaint is frivolous or vexatious or not made in 
 faith or that the complainant has not a sufficient interest therein.
 8
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 (6) If any question arises whether the Commissioner is empowered to
 make an investigation or to exercise any power under this Law, the
@@ -315,13 +325,13 @@ and no evidence in respect of the mediation may be given against any person.
 (8) Nothing in this section prevents a complaint from being dealt with
 otherwise than in accordance with this section.
 13. (1) A complaint may be made by any person but not a person who is-
-Provisions relating to
-complaints
 (a) a body constituted for purposes of the public service or of
 government or for the purposes of carrying on under national
+Provisions relating to
+complaints
 9
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 ownership any industry or undertaking or part of an industry or
 undertaking; or
 (b) any other authority or body whose members are appointed by the
@@ -334,7 +344,7 @@ the personal representative of his estate or by a member of his family or other
 individual suitable to represent him, but except as provided in this Law a
 complaint shall not be entertained unless made by the person aggrieved himself.
 
- (3) A complaint shall not be entertained unless it is properly made not
+(3) A complaint shall not be entertained unless it is properly made not
 later than twelve months from the day on which the person aggrieved first had
 notice of the matters alleged in the complaint, but the Commissioner may conduct
 an investigation pursuant to a complaint not made within that period if he
@@ -369,7 +379,7 @@ the investigation.
 Commissioner except in the manner provided herein.
 10
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 (4) The Commissioner may, if he thinks fit, pay to the person by whom
 the complaint was made and to any other person who attends or furnishes
@@ -382,11 +392,11 @@ in such amounts and subject to such conditions as may be prescribed.
 government entity concerned, or any power or duty of that government entity, to
 take further action with respect to any matters subject to the investigation; but
 where the person aggrieved has been removed from the Islands under the
-Immigration Law (2006 Revision) or other enabling legislation he shall, if the
+Immigration Law (2014 Revision) or other enabling legislation he shall, if the
 Commissioner so directs, be permitted to re-enter and remain in the Islands,
 subject to such conditions as the Governor may direct, for the purposes of the
 investigation.
-2006 Revision
+2014 Revision
 15. (1) For the purposes of an investigation, the Commissioner may require
 any Minister, officer or member of the government entity concerned, or any other
 person who, in his opinion, is able to furnish information or produce documents
@@ -394,7 +404,7 @@ relevant to the investigation to furnish any such information or produce any suc
 document.
 Evidence
 
- (2) Subject as herein, for the purposes of any such investigation the
+(2) Subject as herein, for the purposes of any such investigation the
 Commissioner shall have the same powers as the Grand Court in respect of the
 attendance and examination of witnesses (including the administration of oaths or
 affirmations and the examination of witnesses abroad) and in respect of the
@@ -418,7 +428,7 @@ issued by the Governor and certifying that any information, question, document
 or part of a document so relates shall be conclusive.
 11
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 (5) Subject to subsection (3), no person shall be compelled for the
 purposes of an investigation under this Law to give any evidence or produce any
@@ -467,7 +477,7 @@ inquire into the matter and, after hearing any witnesses who may be produced
 against or on behalf of the person charged with the offence, and after hearing any
 12
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 statement that may be offered in defence, deal with him in any manner in which
 the Grand Court could deal with him if he had committed a contempt of the court.
 18. (1) After conducting an investigation, the Commissioner shall inform the
@@ -515,7 +525,7 @@ or pursuant to a resolution of the Legislative Assembly he shall make a report
 thereupon to the Legislative Assembly.
 13
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 19. If the Commissioner finds, during the conduct of his investigations or on
 conclusion of such investigations, that there is evidence of a breach of duty,
 misconduct or a criminal offence on the part of an officer of any government
@@ -524,7 +534,7 @@ such disciplinary or other proceeding as may be appropriate against that officer
 and in all such cases shall lay a special report before the Legislative Assembly.
 Disciplinary actions
 against officers
-20.  (1) The Commissioner shall annually lay before the Legislative Assembly,
+20. (1) The Commissioner shall annually lay before the Legislative Assembly,
 a general report on the performance of his functions and may, from time to time,
 lay before the Legislative Assembly such other reports with respect to those
 functions as he thinks fit.
@@ -552,9 +562,8 @@ to be published by the Legislative Assembly; and
 the Legislative Assembly and the Speaker of the Legislative
 Assembly for the purposes of the Commissioner’s functions shall
 be deemed to be a proceeding of the Legislative Assembly.
-23. (1) The Governor in Cabinet may make regulations for the administration
-of this Law and for prescribing anything required to be prescribed under this
-Law.
+23. (1) The Cabinet may make regulations for the administration of this Law
+and for prescribing anything required to be prescribed under this Law.
 Regulations
 
 (2) Regulations shall be subject to affirmative resolution.
@@ -562,17 +571,18 @@ Regulations
 shall be defrayed out of moneys voted for the purpose by the Legislative
 Assembly.
 Expenses
+
 14
 
-Complaints Commissioner Law (2006 Revision)
-FIRST SCHEDULE
+Complaints Commissioner Law (2014 Revision)
+SCHEDULE 1
 OATH FOR THE DUE EXECUTION OF THE OFFICE OF
 COMMISSIONER
 section 4
 1.
 Oath
 I,                                       appointed Complaints Commissioner of the Cayman
-Islands in accordance with the Complaints Commissioner Law (2006 Revision),
+Islands in accordance with the Complaints Commissioner Law (2014 Revision),
 do swear that I will faithfully and impartially perform the duties of my office and
 that I will well and truly serve Her Majesty Queen Elizabeth the Second, Her
 Heirs and Successors in such office. So help me God.
@@ -581,7 +591,7 @@ Affirmation
 In the form above respectively set forth, for the word “swear” there shall be
 substituted the words “solemnly and sincerely affirm and declare”, and the words
 “So help me God” shall be omitted.
-SECOND SCHEDULE
+SCHEDULE 2
 section 9
 MATTERS NOT SUBJECT TO INVESTIGATION
 1.
@@ -592,18 +602,19 @@ Government or any international organisation of States or Governments.
 Action taken in matters certified by the Governor to affect defence,
 external affairs or internal security.
 3.
-Action taken by or with the authority of the Attorney-General, the
-Commissioner of Police, the Chief Immigration Officer or the Collector of
-Customs for the purposes of investigating crime or of protecting the
-security of the Islands, including action so taken with respect to passports.
+Action taken by or with the authority of the Director of Public
+Prosecutions, the Commissioner of Police, the Chief Immigration Officer
+or the Collector of Customs for the purposes of investigating crime or of
+protecting the security of the Islands, including action so taken with
+respect to passports.
 4.
 Action taken in connection with the Governor’s power of pardon under
-section 53 of the Constitution.
-5.
-The commencement or conduct of civil or criminal proceedings before any
+section 39 of the Constitution.
 15
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
+5.
+The commencement or conduct of civil or criminal proceedings before any
 court of law in the Islands.
 6.
 Action taken in respect of appointments or removals, pay, discipline, or
@@ -614,15 +625,15 @@ services, in respect of which power to take action, or to
 determine or approve the action to be taken, in such matters is
 vested in the Government.
 7.
-Action taken by the Attorney-General in connection with the exercise or
-possible exercise of his power under the Constitution to institute,
-undertake, take over, continue or discontinue criminal proceedings before
-any court of law in the Islands.
+Action taken by the Director of Public Prosecutions in connection with the
+exercise or possible exercise of his power under the Constitution to
+institute, undertake, take over, continue or discontinue criminal
+proceedings before any court of law in the Islands.
 8.
-Legal advice given by or on behalf of the Attorney-General to the
-Government or to any public body.
+Legal advice given by or on behalf of the Attorney General or the Director
+of Public Prosecutions to the Government or to any public body.
 9.
-Action taken by the Auditor-General in connection with the exercise or
+Action taken by the Auditor General in connection with the exercise or
 possible exercise of his power under the constitution or otherwise.
 10.
 Action taken by the appropriate authority in connection with the exercise
@@ -644,25 +655,26 @@ Any judicial function not specifically excluded by paragraphs 1 to 12.
 
 16
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 
 
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 30th day of May, 2006.
+Publication in consolidated and revised form authorised by the Cabinet this 16th
+day of September, 2014.
 
-Carmena Watler
+Kim Bullings
 Clerk of Cabinet
 
 
 17
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 18
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
 19
 
-Complaints Commissioner Law (2006 Revision)
+Complaints Commissioner Law (2014 Revision)
+20
 
 
 
@@ -707,4 +719,3 @@ Complaints Commissioner Law (2006 Revision)
 
 
 (Price $ 4.00)
-20
