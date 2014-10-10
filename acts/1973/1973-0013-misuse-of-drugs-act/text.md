@@ -1,15 +1,33 @@
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
+
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2014.
+
 MISUSE OF DRUGS LAW
-(2010 Revision)
+(2014 Revision)
 Law 13 of 1973 consolidated with Laws 6 of 1977, 11 of 1978, 10 of 1982, 14 of
 1983, 19 of 1985, 22 of 1985, 8 of 1986, 12 of 1987, 8 of 1988, 3 of 1989, 17 of
 1990 (part), 3 of 1992, 8 of 1992, 3 of 1995, 3 of 1996, 17 of 1997 (part), 13 of
-1999, 10 of 2008 (part) and 18 of 2009.
+1999, 10 of 2008 (part), 18 of 2009 and 19 of 2012.
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted-
 Law 13 of 1973 – 12th December, 1973
 Law 6 of 1977 – 5th April, 1977
+
+Misuse Of Drugs Law (2014 Revision)
 Law 11 of 1978 – 22nd June, 1978
 Law 10 of 1982 – 10th February, 1982
 Law 14 of 1983 – 21st June, 1983
@@ -27,19 +45,18 @@ Law 3 of 1996-20th March, 1996
 Law 17 of 1997-28th August, 1997
 Law 13 of 1999-28th June, 1999
 Law 10 of 2008-30th June, 2008
-Law18 of 2009-23rd November, 2009.
+Law18 of 2009-23rd November, 2009
+Law 19 of 2012-31st August, 2012.
 
-Consolidated and revised this 19th day of October, 2010.
+Consolidated and revised this 31st day of July, 2014.
 
-Note (not forming part of the Law): This revision replaces the 2009 Revision
+Note (not forming part of the Law): This revision replaces the 2010 Revision
 which should now be discarded.
-
-Misuse Of Drugs Law (2010 Revision)
 2
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 MISUSE OF DRUGS LAW
-(2010 Revision)
+(2014 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -89,9 +106,9 @@ cash
 35. Registration of external confiscation orders
 3
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 36. Time within which proceedings may be brought
-37. Probation of Offenders Law, etc., not applicable
+37. Avoidance or mitigation of sentencing
 38. Community service order in respect of convicted person
 39. Obligations of person subject to community service order
 40. Breach of requirements of community service order
@@ -102,21 +119,21 @@ Misuse Of Drugs Law (2010 Revision)
 45. Procedure in respect of certain offences
 46. No derogation from Rehabilitation of Offenders Law (1998 Revision)
 
-First Schedule: Controlled drugs
+Schedule 1: Controlled drugs
 
-Second Schedule: Offences contrary to s.3(1) and sentences
+Schedule 2: Offences contrary to s.3(1) and sentences
 
-Third Schedule: Substances for manufacturing controlled drugs
+Schedule 3: Substances for manufacturing controlled drugs
 
-Fourth Schedule: Enforcement powers in respect of ships
+Schedule 4: Enforcement powers in respect of ships
 
 4
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 MISUSE OF DRUGS LAW
-(2010 Revision)
+(2014 Revision)
 1.
-This Law may be cited as the Misuse of Drugs Law (2010 Revision).
+This Law may be cited as the Misuse of Drugs Law (2014 Revision).
 Short title
 2.
 (1) In this Law-
@@ -146,15 +163,15 @@ distribution of any substance;
 “consume” includes eat, drink, smoke, sniff, inhale, absorb, suck, chew, inject,
 use and destroy;
 “contravene” and its grammatical derivations include “fail to comply”;
-“controlled drug” means a drug listed in the First Schedule;
+“controlled drug” means a drug listed in Schedule 1;
 “Convention state” means a state that is a party to the Vienna Convention;
 “corresponding law” has the meaning assigned to it by subsection (2);
-“customs officer” means a person appointed by the Governor to be an officer of
-the Customs under section 6(1) of the Customs Law (2010 Revision);
-2010 Revision
+“customs officer” means a person appointed by the Cabinet to be an officer of the
+Customs under section 6(1) of the Customs Law (2012 Revision);
+2012 Revision
 5
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 “designated country” means a country or territory outside the Islands designated
 by an Order made under section 34(1);
 “drug trafficking” means doing or being concerned in any of the following,
@@ -172,13 +189,14 @@ meaning of section 4 where the manufacture or supply is an
 offence under that section,
 and includes a person doing the following (whether on the Islands or elsewhere),
 that is, entering into or being otherwise concerned in an arrangement whereby-
-(e) the retention of control by or on behalf of another person of the
-other person’s proceeds of drug trafficking is facilitated; or
-(f)
-the proceeds of drug trafficking by another person are used to
-secure that funds are placed at the other person’s disposal or are
-used for the other person’s benefit to acquire property by way of
-investment;
+(i)
+the retention of control by or on behalf of another person of
+the other person’s proceeds of drug trafficking is facilitated;
+or
+(ii) the proceeds of drug trafficking by another person are used
+to secure that funds are placed at the other person’s disposal
+or are used for the other person’s benefit to acquire property
+by way of investment;
 “drug trafficking offence” means any of the following -
 (a) an offence under paragraph (c), (f) or (m) of section 3(1);
 (b) an offence under section 3(1) of attempting any of the matters
@@ -190,18 +208,17 @@ outside the Islands of an offence punishable under a
 corresponding law);
 (e) an offence under section 19 (using ship for illicit trafficking);
 (f)
-an offence under section 12(1) of the Customs Law (2010
+an offence under section 12(1) of the Customs Law (2012
 Revision), in connection with a prohibition on importation or
 exportation having effect by virtue of section 3;
-2010 Revision
-(g) an offence under section 321 of the Penal Code (2010 Revision)
+(g) an offence under section 321 of the Penal Code (2013 Revision)
 of conspiracy to commit any of the offences in paragraph (a), (c),
 (d), (e), or (f);
-2010 Revision
+2013 Revision
 6
 
-Misuse Of Drugs Law (2010 Revision)
-(h) an offence under section 319 of the Penal Code (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
+(h) an offence under section 319 of the Penal Code (2013 Revision)
 of attempting to commit any of the offences in paragraph (a), (c),
 (d), (e) or (f);
 (i)
@@ -209,15 +226,13 @@ any offence at common law of inciting another to commit any of
 the offences in paragraph (a),(c), (d), (e) or (f);or
 (j)
 aiding, abetting, counselling or procuring the commission of any
-of the offences in paragraph (a), (c), (d), (e) or (f); or
+of the offences in paragraph (a), (c), (d), (e) or (f);
 “exported”, in relation to any cash, includes its being brought to a place in the
 Islands for the purpose of being exported;
 “external confiscation order” means an order made by a court in a designated
 country for the purpose of recovering payments or other rewards received in
 connection with drug trafficking or their value;
-“Governor” means the Governor in Cabinet;
-“hard drug” means any substance or product specified in Part I of the First
-Schedule;
+“hard drug” means any substance or product specified in Part I of Schedule 1;
 “lawful administration” with respect to a drug means administration of the same
 by any person to himself or another in accordance with a prescription issued by a
 practitioner authorised in that behalf;
@@ -233,18 +248,18 @@ administration of any drug;
 drug trafficking offence; and
 (b) another person to whom that person has directly or indirectly
 made a gift that is tainted within the meaning of section 70 of the
-Proceeds of Crime Law, 2008.
-Law 10 of 2008
+Proceeds of Crime Law (2014 Revision).
+2014 Revision
 Provided that property is not realisable property if an order under section 30
 is in force in respect of the property;
-“scheduled substance” means a substance specified in the Third Schedule;
+“scheduled substance” means a substance specified in Schedule 3;
 “ship” includes any vessel used in navigation;
-7
-
-Misuse Of Drugs Law (2010 Revision)
 “to produce” with reference to any drug includes to prepare, manufacture, refine,
 process or cultivate such drug or any harmful or potentially harmful ingredient
 thereof;
+7
+
+Misuse Of Drugs Law (2014 Revision)
 “vessel” includes any ship, aircraft, hovercraft, vehicle or thing in which anything
 may be carried, stored or secreted; and
 “Vienna Convention” means the United Nations Convention against Illicit Traffic
@@ -288,15 +303,15 @@ unless authorised
 (f)
 supplies;
 (g) distributes;
-8
-
-Misuse Of Drugs Law (2010 Revision)
 (h) dispenses;
 (i)
 issues a prescription for;
 (j)
 administers;
 (k) possesses, constructively or otherwise;
+8
+
+Misuse Of Drugs Law (2014 Revision)
 (l)
 consumes; or
 (m) has in his possession, whether lawfully or not, with intent that it
@@ -305,9 +320,9 @@ whether in the Islands or elsewhere to another person in
 contravention of this subsection,
 any controlled drug, pipe, utensil or thing used in the preparation or consumption
 of any controlled drug, or who attempts, assists or is concerned in any of such
-matters is guilty of an offence.
+matters commits an offence.
 
-(2) A person is guilty of an offence if, without lawful excuse or without
+(2) A person commits an offence if, without lawful excuse or without
 being authorised in that behalf -
 (a) being the occupier or concerned in the management of any
 premises, he permits or suffers any of the following activities to
@@ -341,12 +356,12 @@ product was that controlled drug, the accused person -
 (a) shall not be acquitted by reason only of proving that he neither
 knew, suspected nor had reason to suspect that such substance or
 product was the particular controlled drug alleged; but
-9
-
-Misuse Of Drugs Law (2010 Revision)
 (b) shall be acquitted if he proves that he neither believed, suspected
 nor had reason to suspect that the substance or product was a
 controlled drug.
+9
+
+Misuse Of Drugs Law (2014 Revision)
 
 (6) Nothing in subsection (4) or (5) shall prejudice any defence which it is
 open to a person charged with an offence under this section to raise apart from
@@ -358,15 +373,15 @@ of scheduled substances
 (a) manufactures a scheduled substance; or
 (b) supplies a scheduled substance to another person,
 knowing or suspecting that the scheduled substance is to be used in or for the
-production of a controlled drug contrary to paragraph (c) of section 3(1) is guilty
-of an offence and liable-
+production of a controlled drug contrary to paragraph (c) of section 3(1) commits
+an offence and is liable-
 (i)
 on summary conviction, to a fine of ten thousand dollars and to
 imprisonment for five years; or
 (ii) on conviction on indictment, to a fine and to imprisonment for
 fourteen years.
 
-(2) The Governor may make regulations-
+(2) The Cabinet may make regulations-
 (a) imposing requirements as to the documentation of transactions
 involving scheduled substances;
 (b) requiring the keeping of records and the furnishing of
@@ -377,36 +392,37 @@ information with respect to scheduled substances;
 (3) Regulations made under paragraph (b) of subsection (2) may, in
 particular, require-
 (a) the notification of the proposed exportation of substances
-specified in Table I in the Third Schedule to such countries as
-may be specified in the regulations; and
+specified in Table I in Schedule 3 to such countries as may be
+specified in the regulations; and
 (b) the production, in such circumstances as may be so specified, of
 evidence that the required notification has been given,
-and for the purposes of section 12 of the Customs Law (2010 Revision)
+and for the purposes of section 12 of the Customs Law (2012 Revision)
 (prohibited or restricted goods) any such substance is to be taken to have been
 exported contrary to a restriction for the time being in force with respect to it
 under this Law if it is exported without the requisite notification having been
 given.
-2010 Revision
+2012 Revision
 
 (4) Regulations under this section may make different provisions in
-relation to the substances specified in Tables I and II in the Third Schedule and in
-relation to different cases or circumstances.
-10
-
-Misuse Of Drugs Law (2010 Revision)
+relation to the substances specified in Tables I and II in Schedule 3 and in relation
+to different cases or circumstances.
 
 (5) A person who-
+10
+
+Misuse Of Drugs Law (2014 Revision)
 (a) fails to comply with a requirement imposed by regulations under
 this section; or
 (b) in purported compliance with a requirement imposed by
 regulations under this section, furnishes information which he
 knows to be false in a material particular or recklessly furnishes
 information which is false in a material particular,
-is guilty of an offence and liable-
-(c) on summary conviction to a fine of three thousand dollars and to
-imprisonment for twelve months; or
-(d) on conviction on indictment to a fine and to imprisonment for
-two years.
+commits an offence and is liable-
+(i)
+on summary conviction to a fine of three thousand dollars
+and to imprisonment for twelve months; or
+(ii) on conviction on indictment to a fine and to imprisonment
+for two years.
 
 (6) Information obtained pursuant to regulations made under this section
 shall not be disclosed except in criminal proceedings or proceedings under this
@@ -420,13 +436,13 @@ Powers of arrest
 (2) A person who has been arrested-
 (a) under subsection (1); or
 (b) in respect of an offence under section 242 (robbery), 243
-(burglary) or 244 (aggravated burglary) of the Penal Code (2010
+(burglary) or 244 (aggravated burglary) of the Penal Code (2013
 Revision),
-2010 Revision
+2013 Revision
 may, while at a police station, hospital or other convenient place, be required by a
 constable or customs officer to provide a specimen of his urine for a laboratory
 test and, if such person, without reasonable excuse, fails to provide such a
-specimen he is guilty of an offence.
+specimen he commits an offence.
 
 (3) When requesting any person to provide a specimen for the purpose of
 subsection (2) the constable or customs officer shall warn such person of the
@@ -439,12 +455,12 @@ of the specimen for examination by his own medical adviser.
 any person is in possession of a controlled drug or scheduled substance in
 contravention of this Law he may, without warrant, detain and search such person
 and whether or not any person is detained or searched may, without warrant,
+break open and search any premises, vessel or thing whatsoever in which he has
+reasonable grounds to suspect that any such drug or substance may be concealed.
 Powers of search
 11
 
-Misuse Of Drugs Law (2010 Revision)
-break open and search any premises, vessel or thing whatsoever in which he has
-reasonable grounds to suspect that any such drug or substance may be concealed.
+Misuse Of Drugs Law (2014 Revision)
 
 (2) No person shall, in exercise of the powers conferred by subsection (1),
 conduct a personal search of a person not of the same sex.
@@ -465,7 +481,7 @@ Evidence
 
 (2) Notwithstanding any other law, a certificate purporting to be under the
 hand of the C.M.O., a qualified chemist, a qualified medical laboratory technician
-or any other person appointed by the Governor in that behalf either specially or
+or any other person appointed by the Cabinet in that behalf either specially or
 generally, stating or certifying that a given substance has been analysed or
 examined and stating the result of such analysis or examination, shall be
 admissible in evidence on any prosecution under this Law and, in the absence of
@@ -485,30 +501,30 @@ evidence on oath.
 
 (5) If, in proceedings under this Law, a question arises whether a country
 or territory is a state or is a party to the Vienna Convention, a certificate issued by
-the Governor is conclusive evidence on that question.
-12
-
-Misuse Of Drugs Law (2010 Revision)
+the Cabinet is conclusive evidence on that question.
 8.
 The court may, at its discretion, in any proceedings in which an accused
 person has been charged with an offence against this Law, on the application of
 the prosecution and after giving the accused person the opportunity of being
-heard, at any time order the destruction of any controlled drug which has been or
-is intended to be produced, in whole or in part, as evidence in such proceedings:
 Destruction of evidence
 pending prosecution
+12
+
+Misuse Of Drugs Law (2014 Revision)
+heard, at any time order the destruction of any controlled drug which has been or
+is intended to be produced, in whole or in part, as evidence in such proceedings:
 Provided that such quantity of such controlled drug as the court may direct
 shall not be ordered to be destroyed and shall be produced in such proceedings.
 9.
 (1) Without prejudice to any other provision of this Law-
-Presumption of
-possession and
-knowledge of controlled
-drug
 (a) where it is proved beyond reasonable doubt that a person
 imported anything containing a controlled drug, it shall be
 presumed, until the contrary is proved, that such person knew
 that such drug was contained in such thing;
+Presumption of
+possession and
+knowledge of controlled
+drug
 (b) where it is proved beyond reasonable doubt that a person had in
 his possession or custody or under his control anything
 containing a controlled drug, it shall be presumed, until the
@@ -536,17 +552,17 @@ drug.
 (2) The presumptions provided by subsection (1) shall not-
 (a) be rebutted by proof that a person never had physical possession
 of the controlled drug; nor
-13
-
-Misuse Of Drugs Law (2010 Revision)
 (b) be construed as requiring the prosecution to prove any fact
 which, by virtue of any other provision of this Law, it does not
 have to prove.
 10. Any controlled drug found in the course of a search under section 6 or
 otherwise coming into the hand of any constable shall be held in police custody
+Seizure and forfeiture
+13
+
+Misuse Of Drugs Law (2014 Revision)
 and, unless claimed within fifteen days by a person found to be authorised to be
 in possession of the same, shall be forfeited to the Crown.
-Seizure and forfeiture
 11. A person shall not, in the Islands, assist in or induce the commission in a
 place outside the Islands of an offence punishable under a corresponding law in
 force in that place.
@@ -559,12 +575,12 @@ corresponding law
 been committed, the consent, connivance or negligence of any director or officer,
 howsoever designated, of such body corporate may be presumed unless he proves
 the contrary to the satisfaction of the court, and such person as well as the body
-corporate shall be guilty of that offence.
+corporate commits that offence.
 Offence by corporation
-13. The Governor may make regulations -
+13. The Cabinet may make regulations -
 Regulations
-(a) amending the First or Third Schedule (whether by addition or
-deletion, or by transfer from one Table in a Schedule to another);
+(a) amending Schedule 1 or 3 (whether by addition or deletion, or by
+transfer from one Table in a Schedule to another);
 (b) for the control of the import, export, transport and storage of
 controlled drugs; and
 (c) prescribing anything required to be prescribed under this Law or
@@ -584,25 +600,25 @@ Rules
 15. A person who resists any lawful arrest or search or gives to any constable,
 customs officer or the C.M.O. any information of a kind required to be given
 under this Law in the truth of which he does not believe (the onus of proof of his
-belief being upon him) is guilty of an offence.
+belief being upon him) commits an offence.
 Resisting arrest or
 search or giving false
 information
-14
-
-Misuse Of Drugs Law (2010 Revision)
-16. (1) Subject to subsections (2), (3) and (4), a person who is guilty of an
+16. (1) Subject to subsections (2), (3) and (4), a person who commits an
 offence contrary to section 3(1) or (2) is liable on summary conviction to a fine of
 three thousand dollars and to imprisonment with hard labour for three years, and,
 in the case of a third or subsequent conviction, to a fine of ten thousand dollars
 and to imprisonment with hard labour for ten years.
 Penalties for offences
 under section 3
+14
 
-(2) Notwithstanding subsection (1), a person who is guilty of an offence
-that -
+Misuse Of Drugs Law (2014 Revision)
+
+(2) Notwithstanding subsection (1), a person who commits an offence
+that-
 (a) is contrary to section 3(1);
-(b) is specified in Part A of the Second Schedule; and
+(b) is specified in Part A of Schedule 2; and
 (c) is in relation to a controlled drug that-
 (i)
 is not a hard drug; and
@@ -612,10 +628,10 @@ imprisonment with hard labour for seven years and, in the case of a second or
 subsequent conviction for any such offence, to a fine of twenty thousand dollars
 and to imprisonment with hard labour for ten years.
 
-(3) Notwithstanding subsection (1), a person who is guilty of an offence
-that -
+(3) Notwithstanding subsection (1), a person who commits an offence
+that-
 (a) is contrary to section 3(1);
-(b) is specified in Part A of the Second Schedule; and
+(b) is specified in Part A of Schedule 2; and
 (c) is in relation to a controlled drug that -
 (i)
 is not a hard drug; and
@@ -624,7 +640,8 @@ is, on summary conviction, liable to a fine of twenty thousand dollars and to
 imprisonment with hard labour for seven years and , in the case of a second or
 subsequent conviction for any such offence, to a fine and to imprisonment with
 hard labour for fifteen years.
-(4) Notwithstanding subsection (1), a person who is guilty of an offence
+
+(4) Notwithstanding subsection (1), a person who commits an offence
 that-
 (a) is contrary to section 3(1); and
 (b) is in relation to a controlled drug that-
@@ -635,28 +652,28 @@ is a hard drug; and
 consume or possess any such drug,
 is, on summary conviction, liable in the case of a first conviction for such an
 offence to a fine of ten thousand dollars and to imprisonment for seven years; and
-15
-
-Misuse Of Drugs Law (2010 Revision)
 in the case of a second or subsequent conviction for any such offence to a fine of
 twenty thousand dollars and to imprisonment for fifteen years.
 
-(5) Notwithstanding subsection (1), a person who is guilty of an offence
+(5) Notwithstanding subsection (1), a person who commits an offence
 that-
 (a) is contrary to any provision of this Law;
-(b) is specified in Part B of the Second Schedule; and
+(b) is specified in Part B of Schedule 2; and
+15
+
+Misuse Of Drugs Law (2014 Revision)
 (c) is in relation to a controlled drug that is a hard drug,
 is, on summary conviction, liable to imprisonment and a fine in accordance with
-Part B of the Second Schedule.
+Part B of Schedule 2.
 
 (6) Where a person who has attained the age of seventeen years is
 convicted of an offence punishable under subsection (1), (2), (3) or (4), the court
-before whom he is convicted may, with the consent of the person convicted and
+before which he is convicted may, with the consent of the person convicted and
 subject to sections 38 to 41, in addition to or instead of dealing with him in any
 other way, make a community service order.
 
 (7) Where a person is convicted of an offence punishable under subsection
-(1), (2), (3) or (4), the court before whom he is convicted may, in addition to or
+(1), (2), (3) or (4), the court before which he is convicted may, in addition to or
 instead of dealing with him in any other way, make an attendance order under
 sections 42 to 44.
 
@@ -682,15 +699,15 @@ searched under section 6(1); or
 (c) finds anything in the course of a search of such vessel under
 section 6(1) which gives such captain or person reasonable cause
 to suspect that an offence under this Law has been committed,
-16
-
-Misuse Of Drugs Law (2010 Revision)
 he shall, as soon as practicable, hand over such vessel, thing or person to a
 constable or take it or him to a police station.
 18. Anything which would constitute a drug trafficking offence if done on land
 in the Islands constitutes that offence if done on a Cayman ship.
 Offences on Cayman
 ships
+16
+
+Misuse Of Drugs Law (2014 Revision)
 19. (1) This section applies to-
 Ships used for illicit
 traffic
@@ -706,7 +723,7 @@ who-
 controlled drug on the ship,
 knowing or having reasonable grounds to suspect that the drug is intended to be
 imported or has been exported contrary to section 3(1) or the law of any state
-other than the Islands is guilty of an offence and liable-
+other than the Islands commits an offence and is liable-
 (i)
 if the controlled drug is a hard drug -
 (A) on summary conviction to a fine of twenty thousand
@@ -722,48 +739,46 @@ imprisonment for fourteen years.
 (3) A certificate purporting to be issued by or on behalf of the government
 of a state to the effect that the import or export of a controlled drug is prohibited
 by the law of that state is evidence of the matter stated.
-20. (1) The powers conferred on an enforcement officer by the Fourth
-Schedule are exercisable in relation to a ship to which section 18 or 19 applies for
-detecting and taking appropriate action in respect of the offences mentioned in
-those sections.
+20. (1) The powers conferred on an enforcement officer by Schedule 4 are
+exercisable in relation to a ship to which section 18 or 19 applies for detecting
+and taking appropriate action in respect of the offences mentioned in those
+sections.
 Enforcement powers in
 respect of ships
 
 (2) The powers referred to in subsection (1) are not exercisable outside the
 landward limits of the territorial sea of the Islands in relation to a ship registered
-in a Convention state except with the authority of the Governor.
-17
+in a Convention state except with the authority of the Cabinet.
 
-Misuse Of Drugs Law (2010 Revision)
-
-(3) The Governor shall not give his authority under subsection (2) unless
+(3) The Cabinet shall not give it’s authority under subsection (2) unless
 the relevant state has, in relation to the ship-
 (a) requested the assistance of the Islands for the purpose mentioned
 in subsection (1); or
 (b) authorised the Islands to act for that purpose.
+17
 
-(4) In giving his authority pursuant to a request or authorisation from a
-Convention state, the Governor shall impose such conditions or limitations on the
+Misuse Of Drugs Law (2014 Revision)
+
+(4) In giving its authority pursuant to a request or authorisation from a
+Convention state, the Cabinet shall impose such conditions or limitations on the
 exercise of the powers as may be necessary to give effect to any conditions or
 limitations imposed by that state.
 
-(5) The Governor may, either of his own motion or in response to a
-request from a Convention state, authorise that state to exercise, in relation to a
-Cayman ship, powers corresponding to those conferred on enforcement officers
-by the Fourth Schedule but subject to such conditions or limitations, if any, as he
-may impose.
+(5) The Cabinet may, either of its own motion or in response to a request
+from a Convention state, authorise that state to exercise, in relation to a Cayman
+ship, powers corresponding to those conferred on enforcement officers by
+Schedule 4 but subject to such conditions or limitations, if any, as it may impose.
 
 (6) Subsection (5) is without prejudice to any agreement made, or which
 may be made, on behalf of the Islands whereby the Islands undertake not to
 object to the exercise by any other state in relation to a Cayman ship of powers
-corresponding to those conferred by the Fourth Schedule.
+corresponding to those conferred by Schedule 4.
 
-(7) The powers conferred by the Fourth Schedule are not exercised in the
-territorial sea of a state other than the Islands without the authority of the
-Governor.
+(7) The powers conferred by Schedule 4 are not exercised in the territorial
+sea of a state other than the Islands without the authority of the Cabinet.
 
-(8) The Governor shall not give his authority under subsection (7) unless
-the relevant state has consented to the exercise of those powers.
+(8) The Cabinet shall not give its authority under subsection (7) unless the
+relevant state has consented to the exercise of those powers.
 21. (1) Proceedings under this Law in respect of an offence on a ship are to be
 taken, and the offence is, for all incidental purposes, to be treated as having been
 committed in the Islands.
@@ -772,27 +787,27 @@ prosecutions in respect
 of ships
 
 (2) Proceedings referred to in subsection (1) shall not be instituted except
-by or with the consent of the Attorney General.
+by or with the consent of the Director of Public Prosecutions.
 
 (3) Without prejudice to subsection (2), proceedings for an offence under
 section 19 alleged to have been committed outside the landward limits of the
 territorial sea of the Islands on a ship registered in a Convention state shall not be
-instituted except with the authority of the Governor.
+instituted except with the authority of the Cabinet.
 22. (1) Subject to this section, a law enforcement official on board a law
 enforcement vessel of a designated Convention state may exercise in the internal
 waters and the territorial sea of the Islands the powers specified in paragraphs 2,
-3 and 4 of the Fourth Schedule in relation to-
+3 and 4 of Schedule 4 in relation to-
 Pursuit into territorial
 waters
-18
-
-Misuse Of Drugs Law (2010 Revision)
 (a) any ship, when so authorised by a law enforcement official of the
 Islands who is embarked on a law enforcement vessel of the
 designated Convention state;
 (b) a ship which is reasonably suspected of engaging in the
 commission of a drug trafficking offence outside the landward
 limits of the territorial sea and is pursued into the territorial sea of
+18
+
+Misuse Of Drugs Law (2014 Revision)
 the Islands by a law enforcement vessel of the designated
 Convention state; or
 (c) a ship (other than a Cayman ship) which is suspected of engaging
@@ -818,12 +833,11 @@ taken.
 
 (5) Where a law enforcement official of a Convention state exercises any
 of the powers conferred on him by this section-
-(a) paragraphs 5, 6, 7 and 8 of the Fourth Schedule shall apply to
-him; and
-(b) the Governor in Cabinet may waive the right of the Islands to its
-primary jurisdiction and may authorise the enforcement of the
-law of the designated Convention state against the ship, its cargo
-or any person on board the ship.
+(a) paragraphs 5, 6, 7 and 8 of Schedule 4 shall apply to him; and
+(b) the Cabinet may waive the right of the Islands to its primary
+jurisdiction and may authorise the enforcement of the law of the
+designated Convention state against the ship, its cargo or any
+person on board the ship.
 
 (6) An enforcement officer of the Islands may exercise in the territorial
 sea of a designated Convention state any of the powers given to a law
@@ -831,14 +845,14 @@ enforcement official under this section subject to the same conditions applicabl
 to the exercise of those powers by a law enforcement official.
 
 (7) In this section-
-19
-
-Misuse Of Drugs Law (2010 Revision)
 “designated Convention state” means a state which is a party to the Vienna
 Convention and which has been designated for the purposes of this Law by an
-order by the Governor in Cabinet;
+order by the Cabinet;
 “law enforcement official” means an official of a class selected by a designated
 Convention state to carry out the powers specified in this section; and
+19
+
+Misuse Of Drugs Law (2014 Revision)
 “law enforcement vessel” of a designated Convention state means a warship or
 other non-commercial ship of that state-
 (a) which is authorised to be in the government’s service of that state
@@ -848,7 +862,7 @@ and
 (c) which is clearly marked and identifiable as a law enforcement
 vessel,
 and includes any boat or aircraft embarked on that ship.
-23. (1) A person is guilty of an offence if he-
+23. (1) A person commits an offence if he-
 Offences relating to
 section 22
 (a) intentionally obstructs a law enforcement official in the
@@ -864,7 +878,7 @@ particular or recklessly makes a statement which is false in
 a material particular; or
 (ii) intentionally fails to disclose a material particular.
 
-(2) A person who is guilty of an offence under subsection (1) is liable on
+(2) A person who commits an offence under subsection (1) is liable on
 summary conviction to a fine of ten thousand dollars.
 24. A person who contravenes this Law or any rule or regulation pursuant
 thereto is, if no other penalty is specifically provided, liable on summary
@@ -877,9 +891,6 @@ such search reveals evidence that the vessel is being used for the commission of
 any such offence, seize and detain such vessel.
 Seizure and forfeiture of
 vessels
-20
-
-Misuse Of Drugs Law (2010 Revision)
 
 (2) Where a person is convicted of an offence against this Law, and the
 court by or before which he is convicted is satisfied that any vessel which was in
@@ -887,6 +898,9 @@ his possession or under his control at the time of his apprehension -
 (a) has been used in connection with or for the purpose of
 committing or facilitating the commission of such offence; or
 (b) was intended by him to be used for that purpose,
+20
+
+Misuse Of Drugs Law (2014 Revision)
 the court shall order the forfeiture to the Crown of such vessel.
 
 (3) Facilitating the commission of an offence shall be taken for the
@@ -898,14 +912,15 @@ of avoiding apprehension or detection.
 in the possession of a constable at the time of the making of the order, the vessel
 shall be taken into such possession with all reasonable despatch.
 
-(5) Part V of the Police Law (2006 Revision) shall not apply to any vessel
+(5) Part V of the Police Law (2014 Revision) shall not apply to any vessel
 which is the subject of an order under this section.
-2006 Revision
+2014 Revision
 
 (6) Where any vessel is ordered to be forfeited under subsection (2), the
 owner of such vessel may make within fourteen days of such order, and after
-having given not less than four days notice to the Attorney General, a claim to the
-court making such order of forfeiture for the vessel to be restored to him.
+having given not less than four days notice to the Director of Public Prosecutions,
+a claim to the court making such order of forfeiture for the vessel to be restored to
+him.
 
 (7) Where a claim is made to the court under subsection (6), the court
 may, subject to subsection (8), order that the vessel shall be restored to the owner
@@ -926,12 +941,12 @@ conveying any controlled drug in respect of which the
 offence was committed; or
 (b) has paid into court a redemption fee equivalent to seventy-five
 per cent of the value of the vessel:
-21
-
-Misuse Of Drugs Law (2010 Revision)
 Provided that no order under this section shall give rise to a claim based on
 the difference in value at the time of revesting from such value at the time of
 seizure.
+21
+
+Misuse Of Drugs Law (2014 Revision)
 26. (1) A constable or customs officer may seize and, in accordance with this
 section, detain cash which is being imported into or exported from the Islands if
 he has reasonable grounds for suspecting that it directly or indirectly represents a
@@ -944,7 +959,7 @@ cash
 
 (2) Cash seized by virtue of subsection (1) shall not be detained for more
 than forty-eight hours unless its continued detention is authorised by an order
-made by a Justice of the Peace
+made by a Justice of the Peace.
 
 (3) A Justice of the Peace shall not make an order under subsection (2)
 unless he is satisfied that -
@@ -969,19 +984,19 @@ and
 date of the order made under subsection (2).
 
 (6) Any application for an order under subsection (2) or (5) shall be made
-by the Attorney General.
+by the Director of Public Prosecutions.
 
 (7) At any time while cash is detained by virtue of this section a
 magistrate may direct its release if he is satisfied -
 (a) on an application made by the person from whom it was seized or
 a person by or on whose behalf it was being imported or
-22
-
-Misuse Of Drugs Law (2010 Revision)
 exported, that there are no grounds or are no longer any grounds
 for its detention, as mentioned in subsection (3); or
 (b) on an application made by any other person, that detention of the
 cash is not for that or any other reason justified.
+22
+
+Misuse Of Drugs Law (2014 Revision)
 
 (8) At any time while cash is detained by virtue of this section a constable
 or customs officer may release the cash -
@@ -1002,8 +1017,8 @@ person’s proceeds of drug trafficking or is intended by a person for use in dr
 trafficking.
 Forfeiture of cash
 
-(2) Any application under subsection (1) shall be made by the Attorney
-General.
+(2) Any application under subsection (1) shall be made by the Director of
+Public Prosecutions.
 
 (3) The standard of proof in proceedings on an application under
 subsection (1) is that applicable to civil proceedings.
@@ -1021,14 +1036,14 @@ Interest
 
 (2) Interest accruing on cash seized under section 26 shall be added to the
 cash on its forfeiture or release.
-23
-
-Misuse Of Drugs Law (2010 Revision)
 29. (1) An order under section 26(2) shall provide for notice to be given to
 persons affected by the order.
 Procedure
 
 (2) Provision may be made by rules of court-
+23
+
+Misuse Of Drugs Law (2014 Revision)
 (a) with respect to applications to a court under section 26 or 27;
 (b) for the giving of notice of such applications to persons affected;
 (c) for the joinder of such persons as parties; and
@@ -1051,9 +1066,9 @@ otherwise interested therein applies to be heard by the court within fourteen da
 of conviction, unless an opportunity has been given to him to show cause why the
 order should not be made.
 
-(3) Part V of the Police Law (2006 Revision) shall not apply to any
+(3) Part V of the Police Law (2014 Revision) shall not apply to any
 monies or other thing which is the subject of an order under subsection (1).
-2006 Revision
+2014 Revision
 31. (1) If proceedings are instituted against a person for a drug trafficking
 offence and either -
 Compensation
@@ -1071,19 +1086,19 @@ applicant.
 
 (2) The Grand Court shall not order compensation to be paid in any case
 unless the court is satisfied -
-24
-
-Misuse Of Drugs Law (2010 Revision)
 (a) that there has been some serious default on the part of a person
 concerned in the investigation or prosecution of the offence
 concerned and that, but for that default, the proceedings would
 not have been instituted or continued; and
+24
+
+Misuse Of Drugs Law (2014 Revision)
 (b) that the applicant has suffered substantial loss in consequence of
 anything done in relation to the property by or in pursuance of an
 order of the Grand Court under section 52 of the Proceeds of
-Crime Law, 2008 or any other provision of that Law
+Crime Law (2014 Revision) or any other provision of that Law
 empowering a court to restrict the use of property.
-Law 10 of 2008
+2014 Revision
 
 (3) The amount of compensation to be paid under this section shall be
 such as the Grand Court thinks just in all the circumstances of the case.
@@ -1120,12 +1135,12 @@ interest, having regard to -
 (i)
 the benefit likely to accrue to the investigation if the
 material is obtained; and
-25
-
-Misuse Of Drugs Law (2010 Revision)
 (ii) the circumstances under which the person in possession of
 the material holds it,
 that the material should be produced or that access to it should be given.
+25
+
+Misuse Of Drugs Law (2014 Revision)
 
 (5) Where the court makes an order under paragraph (b) of subsection (2)
 in relation to material on any premises it may, on the application of a constable,
@@ -1162,19 +1177,19 @@ Government.
 under subsection (2) has been made or has been applied for and has not been
 refused or a warrant under section 33 has been issued, a person who, knowing or
 suspecting that the investigation is taking place, makes any disclosure which is
-likely to prejudice the investigation is guilty of an offence.
+likely to prejudice the investigation commits an offence.
 
 (10) In proceedings against a person for an offence under this section, it is a
 defence to prove-
-26
-
-Misuse Of Drugs Law (2010 Revision)
 (a) that he did not know or suspect that the disclosure was likely to
 prejudice the investigation; or
 (b) that he had lawful authority or reasonable excuse for making the
 disclosure.
+26
 
-(11) A person who is guilty of an offence under subsection (9) is liable on
+Misuse Of Drugs Law (2014 Revision)
+
+(11) A person who commits an offence under subsection (9) is liable on
 conviction to a fine and to imprisonment for five years.
 33. (1) A constable may, for the purpose of an investigation into drug
 trafficking, apply to the Grand Court for a warrant under this section in relation to
@@ -1214,15 +1229,15 @@ trafficking which is likely to be of substantial value (whether by
 itself or together with other material) to the investigation for the
 purpose of which the application is made, but that the material
 cannot at the time of the application be particularised; and
-27
-
-Misuse Of Drugs Law (2010 Revision)
 (c) (i)
 it is not practicable to communicate with any person entitled
 
 to grant entry to the premises;
 (ii) entry to the premises will not be granted unless a warrant is
 produced; or
+27
+
+Misuse Of Drugs Law (2014 Revision)
 (ii) the investigation for the purpose of which the application is
 made might be seriously prejudiced unless a constable
 arriving at the premises could secure immediate entry to
@@ -1233,7 +1248,7 @@ issued under this section, he may seize and retain any material, other than item
 subject to legal privilege, which is likely to be of substantial value (whether by
 itself or together with other material) to the investigation for the purpose of which
 the warrant was issued.
-34. (1) The Governor may, by Order-
+34. (1) The Cabinet may, by Order-
 Enforcement of external
 confiscation orders
 (a) direct in relation to a designated country that, subject to such
@@ -1265,14 +1280,14 @@ cases or classes of case.
 modify (which expression includes to add to, to alter and to make omissions
 from) this Law in such a way as to confer power on a person to exercise a
 discretion.
-28
-
-Misuse Of Drugs Law (2010 Revision)
 35. (1) On an application made by or on behalf of the Government of a
 designated country, the Grand Court may register an external confiscation order
 made there if it is-
 Registration of external
 confiscation orders
+28
+
+Misuse Of Drugs Law (2014 Revision)
 (a) satisfied that at the time of registration the order is in force and
 not subject to appeal (which expression includes both any
 proceedings by way of discharging or setting aside a judgment or
@@ -1291,25 +1306,23 @@ imprisonment in default of payment, or by any other means.
 proceedings for an offence punishable on summary conviction may be
 commenced, any proceedings for an offence under this Law, may be commenced
 either within the time so prescribed or within three months from the date on
-which evidence sufficient in the opinion of the Attorney General to justify a
-prosecution for the offence comes to his knowledge, whichever time is the longer,
-and for the purposes of this section a certificate purporting to be signed by the
-Attorney General as to the date on which such evidence came to his knowledge
-shall be conclusive evidence thereof.
+which evidence sufficient in the opinion of the Director of Public Prosecutions to
+justify a prosecution for the offence comes to his knowledge, whichever time is
+the longer, and for the purposes of this section a certificate purporting to be
+signed by the Director of Public Prosecutions as to the date on which such
+evidence came to his knowledge shall be conclusive evidence thereof.
 Time within which
 proceedings may be
 brought
 37. (1) Subject to subsection (2), where a person is convicted of an offence
 under this Law and the powers of sentence for that offence are contained in
-section 16(2), (3) or (4), neither the Probation of Offenders Law (1999 Revision)
-nor sections 35 and 36 of the Penal Code (2010 Revision) nor section 75 of the
-Criminal Procedure Code (2010 Revision) shall apply for the purpose of avoiding
-or mitigating that sentence.
-Probation of Offenders
-Law, etc. not applicable
-1999 Revision
-2010 Revision
-2010 Revision
+section 16(2), (3) or (4), neither sections 35 and 36 of the Penal Code (2013
+Revision) nor section 75 of the Criminal Procedure Code (2014 Revision) shall
+apply for the purpose of avoiding or mitigating that sentence.
+Avoidance or mitigation
+of sentencing
+2013 Revision
+2014 Revision
 
 (2) Subsection (1) does not apply where a person is convicted of an
 offence under paragraphs (k) or (l) of section 3(1) in relation to a controlled drug
@@ -1319,9 +1332,6 @@ power of sentence for that offence is contained in section 16(2);
 or
 (b) is less that two ounces in weight and the power of sentence for
 that offence is contained in section 16(4).
-29
-
-Misuse Of Drugs Law (2010 Revision)
 38. (1) A community service order made under section 16(6) shall require the
 person convicted to perform unpaid work in accordance with the subsequent
 provisions of this Law for such number of hours (being in the aggregate not less
@@ -1329,10 +1339,13 @@ than forty nor more than two hundred and forty) as may be specified in the order
 Community service
 order in respect of
 convicted person
+29
+
+Misuse Of Drugs Law (2014 Revision)
 
 (2) A court shall not make a community service order in respect of any
 offender unless the offender consents and the court -
-(a) has been notified by the Governor that arrangements exist for
+(a) has been notified by the Cabinet that arrangements exist for
 persons to perform work under such orders; and
 (b) is satisfied -
 (i)
@@ -1365,12 +1378,9 @@ on the application either of the offender or of a probation officer.
 (6) The court by which a community service order is made shall forthwith
 give copies of the order to the offender and to the relevant officer.
 
-(7) The Governor may, by notice, direct that subsection (1) shall be
+(7) The Cabinet may, by notice, direct that subsection (1) shall be
 amended by substituting, for the maximum number of hours specified, such
 number of hours as may be specified in the notice.
-30
-
-Misuse Of Drugs Law (2010 Revision)
 
 (8) Nothing in subsection (1) shall be construed as preventing a court
 which makes a community service order in respect of any offence from making
@@ -1380,6 +1390,9 @@ shall-
 Obligations of person
 subject to community
 service order
+30
+
+Misuse Of Drugs Law (2014 Revision)
 (a) report to the relevant officer and subsequently from time to time
 notify him of any change of address; and
 (b) perform, for the number of hours specified in the order, such
@@ -1420,15 +1433,15 @@ further fine when added to the fine originally imposed, if any, or the further t
 of imprisonment when added to the term of imprisonment originally imposed, if
 any, to exceed the fine or term of imprisonment laid down in the section of the
 Law in respect of contravention of which the person convicted was originally
-31
-
-Misuse Of Drugs Law (2010 Revision)
 sentenced and where no fine or imprisonment has been imposed at the time of the
-original conviction then the court before whom the offender is brought under the
+original conviction then the court before which the offender is brought under the
 provisions of this subsection may impose such fine or imprisonment or both as
-could have been imposed by the court by whom the offender was originally
+could have been imposed by the court by which the offender was originally
 convicted, and in all such cases imprisonment shall be imprisonment with hard
 labour.
+31
+
+Misuse Of Drugs Law (2014 Revision)
 41. Where a community service order is in force in respect of any offender and,
 on the application of the offender or the relevant officer, it appears to the court
 that it would be in the interests of justice to do so having regard to circumstances
@@ -1446,7 +1459,7 @@ person
 
 (2) A court shall not make an attendance order in respect of any offender
 unless -
-(a) it has been notified by the Governor that a training centre or other
+(a) it has been notified by the Cabinet that a training centre or other
 suitable place exists in respect of which the order may be made;
 and
 (b) it is satisfied that arrangements can be made for his attendance at
@@ -1470,16 +1483,16 @@ of the person in charge of the centre.
 
 (5) Where a court makes attendance orders in respect of two or more
 offences of which the offender has been convicted by or before the court, the
-32
-
-Misuse Of Drugs Law (2010 Revision)
 court may direct that the orders shall be concurrent with or additional to those
 specified in any other of those orders.
 
 (6) The court by which an attendance order is made shall forthwith give
 copies of the order to the offender and to the relevant officer.
+32
 
-(7) The Governor may, by notice, direct that subsection (1) or (3) shall be
+Misuse Of Drugs Law (2014 Revision)
+
+(7) The Cabinet may, by notice, direct that subsection (1) or (3) shall be
 amended by substituting, for the maximum number of months or days specified,
 such number of months or days as may be specified in the notice.
 
@@ -1510,26 +1523,26 @@ not so as to cause the further fine when added to the fine originally imposed, i
 any, to exceed the fine or term of imprisonment laid down in the section of the
 Law in respect of contravention of which the person convicted was originally
 sentenced, and, where no fine or imprisonment has been imposed at the time of
-the original conviction, then the court before whom the offender is brought under
+the original conviction, then the court before which the offender is brought under
 this subsection may impose such fine or imprisonment, or both, as could have
-been imposed by the court by whom the offender was originally convicted, and in
+been imposed by the court by which the offender was originally convicted, and in
 all such cases imprisonment shall be imprisonment with hard labour.
 44. Where an attendance order is in force in respect of any offender and, on the
 application of the offender or the relevant officer, it appears to the court that it
 would be in the interests of justice to do so having regard to the circumstances
-Amendment of
-attendance order
-33
-
-Misuse Of Drugs Law (2010 Revision)
 which have arisen since the order was made, the court may extend, in relation to
 the order, the period of twelve months specified in section 42(1).
+Amendment of
+attendance order
 45. (1) Notwithstanding any other section of this Law or any other Law -
 Procedure in respect of
 certain offences
 (a) where a person is charged with -
 (i)
 importing;
+33
+
+Misuse Of Drugs Law (2014 Revision)
 (ii) exporting;
 (iii) producing;
 (iv) storing;
@@ -1538,12 +1551,11 @@ importing;
 (vii) administering; or
 (viii) attempting, assisting or being concerned in any matter
 specified in subparagraphs (i) to (vii),
-contrary to section 3(1) which relates to a controlled drug that is
-a hard drug, then such offence shall be deemed, for the purpose
-of determining the mode of trial, a category B offence in
-accordance with section 5 of the Criminal Procedure Code (2010
-Revision); and
-2010 Revision
+contrary to section 3(1) which relates to a controlled drug that is a hard drug, then
+such offence shall be deemed, for the purpose of determining the mode of trial, a
+category B offence in accordance with section 5 of the Criminal Procedure Code
+(2014 Revision); and
+2014 Revision
 (b) where a person is charged with -
 (i)
 selling;
@@ -1559,16 +1571,13 @@ specified in subparagraphs (i) to (viii),
 contrary to section 3(1) which relates to a controlled drug that is a hard drug, then
 such offence shall be deemed, for the purpose of determining the mode of trial, a
 category C offence in accordance with section 5 of the Criminal Procedure Code
-(2010 Revision).
+(2014 Revision).
 
 (2) Notwithstanding any other section of this Law or sections 6(2) and 8
-of the Criminal Procedure Code (2010 Revision) or any provision of any other
+of the Criminal Procedure Code (2014 Revision) or any provision of any other
 Law, where a person is convicted of an offence on trial upon indictment pursuant
 to subsection (1)(a), the Grand Court may impose a term of imprisonment and a
-fine in accordance with section 16(4) or Part B of the Second Schedule.
-34
-
-Misuse Of Drugs Law (2010 Revision)
+fine in accordance with section 16(4) or Part B of Schedule 2.
 46. For the avoidance of doubt, it is hereby declared that nothing in this Law
 derogates from the provisions of the Rehabilitation of Offenders Law (1998
 Revision).
@@ -1576,8 +1585,10 @@ No derogation from
 Rehabilitation of
 Offenders Law (1998
 Revision)
+34
 
-FIRST SCHEDULE
+Misuse Of Drugs Law (2014 Revision)
+SCHEDULE 1
 section 2(1)
 CONTROLLED DRUGS
 PART I
@@ -1636,9 +1647,6 @@ Cocaine
 Methyldihydromorphine (6-methyl-
 Desomorphi
    dihydromorphine)
-35
-
-Misuse Of Drugs Law (2010 Revision)
 Dextromoramide
 Metopon
 Diamorphine
@@ -1651,6 +1659,9 @@ Difenoxin (1-(3-cyano-3,
    oxide and other prevalent nitrogen
    3-diphenylpropyl)-4-phenylpiperidine-
    morphine derivatives
+35
+
+Misuse Of Drugs Law (2014 Revision)
    4 carboxylic acid)
 Myrophine
 Dihydrocodeinone O-carboxymethyloxime
@@ -1726,29 +1737,29 @@ Thebaine
 Tilidate
 
 
-36
-
-Misuse Of Drugs Law (2010 Revision)
 (b) any compound (not being a compound for the time being
-specified in sub-paragraph (a)) structurally derived from
+specified in subparagraph (a)) structurally derived from
 tryptamine or from a ring-hydroxy tryptamine by substitution at
 the nitrogen atom of the sidechain with one or more alkyl
 substituents but no other substituent;
+36
+
+Misuse Of Drugs Law (2014 Revision)
 (c) any compound (not being methoxyphenamine or a compound for
-the time being specified in sub-paragraph (a)) structurally derived
+the time being specified in subparagraph (a)) structurally derived
 from
 phenethylamine,
 an
 N-alkylphenethylamine,
 -
-methylphenethylamine,an N-alkyl--methylphenethylamine, -
+methylphenethylamine, an N-alkyl--methylphenethylamine, -
 ethylphenethylamine, or an N-alkyl-  -ethylphenethylamine by
 substitution in the ring to any extent with alkyl, alkoxy,
 alkylenedioxy or halide substituents, whether or not further
 substituted in the ring by one or more other univalent
 substituents;
 (d) any compound (not being a compound for the time being
-specified in sub-paragraph (a)) structurally derived from fentanyl
+specified in subparagraph (a)) structurally derived from fentanyl
 by modification in any of the following ways, that is to say-
 (i)
 by replacement of the phenyl portion of the phenethyl group
@@ -1766,9 +1777,8 @@ any alkoxycarbonyl or alkoxyalkyl or acyloxy group;
 (vi) by replacement of the N-propionyl group by another acyl
 group;
 (e) any compound (not being a compound for the time being
-specified in sub-paragraph (a)) structurally derived from
-pethidine by modification in any of the following ways, that is to
-say-
+specified in subparagraph (a)) structurally derived from pethidine
+by modification in any of the following ways, that is to say-
 (i)
 by replacement of the 1-methyl group by an acyl, alkyl
 whether or not unsaturated, benzyl or phenethyl group,
@@ -1778,15 +1788,15 @@ groups or with a propano bridge, whether or not further
 substituted;
 (iii) by substitution in the 4-phenyl ring with alkyl, alkoxy,
 aryloxy, halogeno or haloalkyl groups;
-37
-
-Misuse Of Drugs Law (2010 Revision)
 (iv) by replacement of the 4-ethoxycarbonyl by any other
 alkoxycarbonyl or any alkoxyalkyl or acyloxy group;
 (v) by formation of an N-oxide or of a quarternary base.
 2.
 Any stereoisomeric form of a substance for the time being specified in
 paragraph 1 not being dextromethorphan or dextrorphan.
+37
+
+Misuse Of Drugs Law (2014 Revision)
 3.
 Any ester or ether of a substance for the time being specified in paragraph 1
 or 2 not being a substance for the time being specified in Part II of this Schedule.
@@ -1794,7 +1804,7 @@ or 2 not being a substance for the time being specified in Part II of this Sched
 Any salt of a substance for the time being specified in any of paragraphs 1
 to 3.
 5
- Any preparation or other produce containing a substance or produce for the
+Any preparation or other produce containing a substance or produce for the
 time being specified in any of paragraphs 1 to 4.
 6.
 Any preparation designed for administration by injection which includes a
@@ -1836,13 +1846,14 @@ paragraph 1 of this Part of this Schedule.
 3.
 An salt of a substance for the time being specified in paragraph 1 or 2 of this
 Part of this Schedule.
-38
-
-Misuse Of Drugs Law (2010 Revision)
 4.
 Any preparation or other product containing a substance or produce for the
 time being specified in any of paragraphs 1 to 3 of this Part of this Schedule, not
 being a preparation falling within paragraph 6 of Part 1 of this Schedule.
+
+38
+
+Misuse Of Drugs Law (2014 Revision)
 PART III
 1. The following substances, namely-
 Alprazolam
@@ -1908,16 +1919,16 @@ N-Ethylamphetamine
 2.
 Any stereoisomeric form of a substance for the time being specified in
 paragraph 1 of this Part of this Schedule not being phenylpropanolamine.
-3
- Any salt of a substance for the time being specified in paragraph 1 or 2 of
+3.
+Any salt of a substance for the time being specified in paragraph 1 or 2 of
 this Part of this Schedule.
-39
-
-Misuse Of Drugs Law (2010 Revision)
 4.
 Any preparation of other produce containing a substance for the time being
 specified in any of paragraphs 1 to 3 of this Part of this Schedule not being
 phenylpropanolamine.
+39
+
+Misuse Of Drugs Law (2014 Revision)
 PART IV
 MEANING OF CERTAIN EXPRESSIONS USED IN THIS SCHEDULE
 For the purposes of this Schedule, the following expressions (which are not
@@ -1946,10 +1957,11 @@ other form, and whether it is or is not mixed with neutral substances;
 mowing;
 “raw opium” includes powdered or granulated opium but does not include
 medicinal opium.
+
 40
 
-Misuse Of Drugs Law (2010 Revision)
-SECOND SCHEDULE
+Misuse Of Drugs Law (2014 Revision)
+SCHEDULE 2
 section 16(2), (3) and (4)
 PART A
 LIST OF OFFENCES CONTRARY TO SECTION 4(1) RELATING TO A
@@ -2029,7 +2041,7 @@ limit as to
 amount
 41
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 
 
 
@@ -2109,8 +2121,8 @@ amount
 
 42
 
-Misuse Of Drugs Law (2010 Revision)
-THIRD SCHEDULE
+Misuse Of Drugs Law (2014 Revision)
+SCHEDULE 3
 section 4
 SUBSTANCES USEFUL FOR MANUFACTURING
 CONTROLLED DRUGS
@@ -2135,7 +2147,7 @@ Piperidine
 The salts of the substances listed in this Table whenever the existence of such
 salts is possible.
 
-FOURTH SCHEDULE
+SCHEDULE 4
 section 20
 ENFORCEMENT POWERS IN RESPECT OF SHIPS
 Preliminary
@@ -2146,9 +2158,9 @@ In this Schedule -
 (b) a customs officer; or
 43
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 (c) any other person of a description specified in an order made for
-the purposes of this Schedule by the Governor.
+the purposes of this Schedule by the Cabinet.
 “the ship” means the ship in relation to which the powers conferred by this
 Schedule are exercised.
 Power to stop, board, divert and detain
@@ -2158,7 +2170,7 @@ necessary for the exercise of his functions, require it to be taken to a port in
 Islands and detain it there.
 
 (2) Where an enforcement officer is exercising his powers with the
-authority of the Governor given under section 20(2) the officer may require the
+authority of the Cabinet given under section 20(2) the officer may require the
 ship to be taken to a port in the Convention state in question or, if that state has so
 requested in any other country or territory willing to receive it.
 
@@ -2188,14 +2200,14 @@ power to require.
 
 44
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 Powers in respect of suspected offence
 4.
 If an enforcement officer has reasonable grounds to suspect that an offence
 mentioned in section 18 or 19 has been committed on a ship to which that section
 applies he may -
 (a) arrest without warrant anyone whom he has reasonable grounds
-for suspecting to be guilty of the offence; and
+for suspecting to have committed the offence; and
 (b) seize and detain anything found on the ship which appears to him
 to be evidence of the offence.
 Assistants
@@ -2223,12 +2235,12 @@ if the court is satisfied that the act was done in good faith and that there wer
 reasonable grounds for doing it.
 Offences
 9.
-(1) A person is guilty of an offence if he -
+(1) A person commits an offence if he -
 (a) intentionally obstructs an enforcement officer in the performance
 of any of his functions under this Schedule;
 45
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 (b) fails without reasonable excuse to comply with a requirement
 made by an enforcement officer in the performance of those
 functions; or
@@ -2240,11 +2252,11 @@ particular or recklessly makes a statement which is false in
 a material particular; or
 (ii) intentionally fails to disclose a material particular.
 
-(2) A person guilty of an offence under this paragraph is liable on
+(2) A person who commits an offence under this paragraph is liable on
 summary conviction to a fine of ten thousand dollars.
 
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 19th day of October, 2010.
+Publication in consolidated and revised form authorised by the Cabinet this 16th
+day of September, 2014.
 
 Kim Bullings
 Clerk of Cabinet
@@ -2253,10 +2265,10 @@ Clerk of Cabinet
 
 46
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 47
 
-Misuse Of Drugs Law (2010 Revision)
+Misuse Of Drugs Law (2014 Revision)
 48
 
 
