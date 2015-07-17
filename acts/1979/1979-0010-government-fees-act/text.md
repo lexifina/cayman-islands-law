@@ -1,7 +1,21 @@
-Government Fees Law (2011 Revision)
+Government Fees Law (2015 Revision)
 
+
+
+
+
+
+
+
+CAYMAN ISLANDS
+
+
+
+
+
+2015.
 GOVERNMENT FEES LAW
-(2011 Revision)
+(2015 Revision)
 Law 10 of 1979 consolidated with the Government Fees Order, 1987, the
 Government Fees Order, 1989, the Government Fees Law Notice published in
 Gazette No. 18 of 1989, the Government Fees (No.2) Order, 1989, the
@@ -11,7 +25,11 @@ the Government Fees (No.2) Order, 1991, the Government Fees Law Notice
 published in Gazette No. 2 of 1992, the Government Fees Order, 1993, the
 Government Fees Order, 2002 and the Government Fees Order, 2006, the
 Government Fees Order, 2009, the Government Fees Order, 2010, the
-Government Fees (No. 2) Order, 2010 and with Law 12 of 2001.
+Government Fees (No. 2) Order, 2010, the Government Fees Order, 2014 and
+with Law 12 of 2001.
+
+Government Fees Law (2015 Revision)
+2
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -32,21 +50,20 @@ Order, 1993-18th May, 1993
 Order, 2002-10th January, 2002
 Order (No. 2), 2002-5th March, 2002
 Order, 2006-30th May, 2006
-
-Government Fees Law (2011 Revision)
 Order, 2009-1st December, 2009
 Order, 2010-22nd December, 2009
-Order (No. 2), 2010-9th February, 2010.
+Order (No. 2), 2010-9th February, 2010
+Order, 2014-28th August, 2014.
 
-Consolidated and revised this 31st day of July, 2011.
+Consolidated and revised this 2nd day of July, 2015.
 
-Note (not forming part of the Law):  This revision replaces the 2007 Revision
+Note (not forming part of the Law):  This revision replaces the 2011 Revision
 which should now be discarded.
-2
 
-Government Fees Law (2011 Revision)
+Government Fees Law (2015 Revision)
+3
 GOVERNMENT FEES LAW
-(2011 Revision)
+(2015 Revision)
 ARRANGEMENT OF SECTIONS
 1.
 Short title
@@ -59,32 +76,26 @@ Schedule: Administrative acts or duties
 
 Prescribed fees
 
-3
 
-Government Fees Law (2011 Revision)
-
+Government Fees Law (2015 Revision)
 4
 
-Government Fees Law (2011 Revision)
+
+Government Fees Law (2015 Revision)
+5
 GOVERNMENT FEES LAW
-(2011 Revision)
+(2015 Revision)
 1.
-This Law may be cited as the Government Fees Law (2011 Revision).
-Short title
+This Law may be cited as the Government Fees Law (2015 Revision).
 2.
 Where Government is asked or requested to perform any of the
-administrative acts or duties prescribed in the Schedule, the Governor in Cabinet
-shall estimate the cost to the revenue involved in such performance and require
-that a fee equivalent to that cost be charged to the individual benefiting
-therefrom, and such fee shall be enforceable as a civil debt.
-Government may charge
-fees for the performance
-of certain acts or duties
+administrative acts or duties prescribed in the Schedule, the Cabinet shall estimate
+the cost to the revenue involved in such performance and require that a fee
+equivalent to that cost be charged to the individual benefiting therefrom, and such
+fee shall be enforceable as a civil debt.
 3.
-The Governor in Cabinet may, from time to time, by Order amend, add to or
-revoke the Schedule.
-Schedule may be
-amended
+The Cabinet may, from time to time, by Order amend, add to or revoke the
+Schedule.
 SCHEDULE
 section 2
 Administrative Acts or Duties
@@ -110,23 +121,27 @@ $200
 per
 Apostille
 4.
-Tax concessions undertakings issued under section 6 of the Tax
-Concessions Law (2011 Revision).
-2011 Revision
+Tax concessions undertakings issued under section 6 of the Tax Concessions
+Law (2011 Revision).
 5.
 Trust undertakings issued under section 81 of the Trusts Law (2011
 Revision).
+Short title
+Government may charge
+fees for the performance
+of certain acts or duties
+Schedule may be
+amended
 2011 Revision
-5
+2011 Revision
 
-Government Fees Law (2011 Revision)
+Government Fees Law (2015 Revision)
+6
 6.
 Consular duties performed by the Immigration Department including the
 issuance of visas and entry clearance certificates.
 7.
-Services rendered under the Exempted Limited Partnership Law (2011
-Revision.
-2011 Revision
+Services rendered under the Exempted Limited Partnership Law, 2014.
 8.
 (a)
 Authenticating documents (Issue in two business
@@ -135,32 +150,27 @@ $75     per
 document
 
 (b)
-Authenticating
-documents
-(Express
-Service)
-(Issue in one business day).
+Authenticating documents (Express Service) (Issue
+in one business day).
 $100     per
 document
 9.
 Giving, granting or issuing a licence, consent or other approval where no fee
 is prescribed.
-10. Processing of an application for the grant of a licence under section 80 of
-the Companies Law (2011 Revision).
-2011 Revision
-11. Services rendered in relation to a company which has a licence under
-section 80 of the Companies Law (2011 Revision).
+10. Processing of an application for the grant of a licence under section 80 of the
+Companies Law (2013 Revision).
+11. Services rendered in relation to a company which has a licence under section
+80 of the Companies Law (2013 Revision).
 
 (i) Amendment to the Memorandum and Articles of Association;
 
 (ii) Change of name;
 
 (iii) Change of Directors.
+12. Services rendered under the Customs Tariff Law, 2012.
 Prescribed Fees
 section 2
 Item
-
-U.K. Act
 
 2. (a)
 Naturalisation under the British Nationality
@@ -188,16 +198,21 @@ Filing fee
 
 $625
 $200
+Law 5 of 2014
+2013 Revision
+Law 1 of 2012
+
+U.K. Act
+
+Government Fees Law (2015 Revision)
+7
     (c)
 Registration under the British Nationality Act
-
-
-6
-
-Government Fees Law (2011 Revision)
 (Minors).
 (i) Application fee
 (ii) Filing fee
+
+
 
 
 $250
@@ -225,8 +240,8 @@ Revision), a tax undertaking granted to an exempted trust
 under section 81 of the Trusts Law (2011 Revision) and a
 tax undertaking granted to an exempted limited
 partnership under section 17 of the Exempted Limited
-Partnership Law (2011 Revision) (including duplicates
-and renewals).
+Partnership Law, 2014 (including duplicates and
+renewals).
 $1,500 per
 undertaking,
 duplicate and
@@ -258,13 +273,13 @@ $15
 
 (ii)  entry clearance for a Dependency of the United
 Kingdom when the application was referred to
-the Dependency
 $10
 
+Government Fees Law (2015 Revision)
+8
+the Dependency
 
-7
 
-Government Fees Law (2011 Revision)
   (iii)  a Student Visa.
 $50
 
@@ -315,8 +330,8 @@ clearance from a national or citizen of that State.
 
 
 7. Inspection of the records and statements filed under
-section 9 of the Exempted Limited Partnership Law
-(2011 Revision).
+section 9 of the Exempted Limited Partnership Law,
+2014.
 $150
 
 
@@ -325,41 +340,48 @@ $50 each document
 
 
 9. (a) Processing of an application for the grant of a
-licence under section 80 of the Companies Law (2011
+licence under section 80 of the Companies Law (2013
 Revision).
 $1,000 per
 application
+
+Government Fees Law (2015 Revision)
+9
     (b) Services rendered in relation to a company which
 has a licence under section 80 of the Companies Law
-
-8
-
-Government Fees Law (2011 Revision)
-(2011 Revision).
+(2013 Revision).
 
 
-  (i)   Amendment to the Memorandum and Ariticles
-of Association
+
+  (i) Amendment to the Memorandum and Ariticles
+      of Association
 $500
-   (ii)   Change of name
+   (ii)  Change of name
 $500
-  (iii)   Change of Directors.
+  (iii)  Change of Directors.
 $500
 
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 18th day of October, 2011.
+10. Coding invoices with the appropriate tariff code, for
+the purposes of the Customs Tariff Law (2014 Revision).
+$5.00 per
+declaration
 
-Kim Bullings
-Clerk of Cabinet
-9
 
-Government Fees Law (2011 Revision)
+
+
+Publication in consolidated and revised form authorised by the Cabinet this 14th
+day of July, 2015.
+
+Meredith Hew
+Acting Clerk of Cabinet
+
+Government Fees Law (2015 Revision)
 10
 
-Government Fees Law (2011 Revision)
+Government Fees Law (2015 Revision)
 11
 
-Government Fees Law (2011 Revision)
+Government Fees Law (2015 Revision)
 12
 
 
