@@ -1,38 +1,47 @@
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
 
 
 
 
 
+
+
+
+CAYMAN ISLANDS
+
+
+
+2015.
 
 TERRORISM LAW
-(2011 Revision)
+(2015 Revision)
 
-
-Law 14 of 2003 consolidated with Law 10 of 2008 (part) and Law 10 of 2011.
+Law 14 of 2003 consolidated with Law 10 of 2008 (part), Law 10 of 2011 and
+Law 19 of 2012.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted -
+
+Terrorism Law (2015 Revision)
+2
 Law 14 of 2003-24th July, 2003
 Law 10 of 2008-30th June, 2008
-Law 10 of 2011-18th March, 2011.
+Law 10 of 2011-18th March, 2011
+Law 19 of 2012-31st August, 2012.
 
 
 
-Consolidated and revised this 31st day of July, 2011.
-
-Note (not forming part of the Law): This revision replaces the 2009 Revision
+Consolidated and revised this 2nd day of July, 2015.
+Note (not forming part of the Law): This revision replaces the 2011 Revision
 which should now be discarded.
 
-Terrorism Law (2011 Revision)
-2
-
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+3
 TERRORISM LAW
-(2011 Revision)
+(2015 Revision)
 ARRANGEMENT OF SECTIONS
-PART I - Introductory
+PART I - Preliminary
 1.
 Short title
 2.
@@ -73,9 +82,9 @@ PART III - Terrorist Property
 27. Penalties
 28. Forfeiture
 29. Forfeiture of terrorist cash
-3
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+4
 PART IIIA - Freezing of Funds and Designation by Governor, etc.
 29A. Freezing of terrorist funds
 PART IV - Account Monitoring Orders
@@ -112,10 +121,10 @@ PART VIII - Counter-Terrorist Powers
 54. Offences
 55. Power to intercept communications and the admissibility of intercepted
 communications
-56. Definitions in this Part
-4
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+5
+56. Definitions in this Part
 PART IX- General
 57. Police powers
 58. Powers to stop and search
@@ -152,73 +161,69 @@ Schedule 6: Detention
 
 
 
-5
-
-Terrorism Law (2011 Revision)
-
+Terrorism Law (2015 Revision)
 6
 
-Terrorism Law (2011 Revision)
+
+
+Terrorism Law (2015 Revision)
+7
 TERRORISM LAW
-(2011 Revision)
-PART I- Introductory
+(2015 Revision)
+PART I- Preliminary
 1.
-This Law may be cited as the Terrorism Law (2011 Revision).
-Short title
+This Law may be cited as the Terrorism Law (2015 Revision).
 2.
 In this Law-
-Definitions
 “act” and “action” includes omission;
 “Authority” means the Cayman Islands Monetary Authority established under
-section 5(1) of the Monetary Authority Law (2011 Revision) and includes any
+section 5(1) of the Monetary Authority Law (2013 Revision) and includes any
 employee of the Authority acting under the Authority’s authorisation;
-2011 Revision
 “constable” means any member of the Service, and includes a recruit constable;
 “court” means the Grand Court;
 “customs officer” means an officer appointed by the Governor under section 6 of
-the Customs Law (2011 Revision);
-2011 Revision
+the Customs Law (2012 Revision);
 “document” includes information recorded in any form and in relation to
 information recorded otherwise than in a legible form references to its production
 include references to producing a copy of the information in legible form;
-“dwelling” means a building or part of a building used as a dwelling, and a
-vehicle which is habitually stationary and which is used as a dwelling;
-“explosive” means a substance or combination of substances which are
-chemically or physically unstable or are kept in a manner by which they can
-readily be rendered unstable so that, upon the application of heat, detonation or
-other triggering agent or device they are liable violently to disintegrate,
-chemically or physically, with shattering destructive effect, and includes any such
-substance or substances declared to be an explosive by regulations made under
-the Explosives Law (2008 Revision);
-2008 Revision
+“dwelling” means a building or part of a building used as a dwelling, and a vehicle
+which is habitually stationary and which is used as a dwelling;
+“explosive” means a substance or combination of substances which are chemically
+or physically unstable or are kept in a manner by which they can readily be
+rendered unstable so that, upon the application of heat, detonation or other
+triggering agent or device they are liable violently to disintegrate, chemically or
+physically, with shattering destructive effect, and includes any such substance or
+substances declared to be an explosive by regulations made under the Explosives
+Law (2008 Revision);
 “firearm” means artillery, machine gun, sub-machine gun, rifle, shot gun, pistol,
 air gun, air pistol or any lethal barrelled weapon from which any shot, bullet or
 other missile can be discharged or noxious fumes can be emitted except any air
-rifle, air gun or air pistol of a type prescribed by the Governor under the Firearms
+rifle, air gun or air pistol of a type prescribed by the Cabinet under the Firearms
 Law (2008 Revision) and of a calibre so prescribed, and includes any component
 part of any such weapon and such accessory to any such weapon designed or
 adapted to diminish the noise or flash caused by firing the weapon, and includes
 any ammunition capable of being used in any firearm and any reloader which is
-capable of or designed for the reloading of shotgun cartridges or any other type of
+Short title
+Definitions
+2013 Revision
+2012 Revision
 2008 Revision
-7
+2008 Revision
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+8
+capable of or designed for the reloading of shotgun cartridges or any other type of
 ammunition;
-“Governor” means the person for the time being holding the office of Governor
-of the Islands, and includes any person for the time being lawfully performing the
-functions of that office under the Cayman Islands Constitution Order 2009, and
-to the extent to which a Deputy appointed under the Cayman Islands Constitution
+“Governor” means the person for the time being holding the office of Governor of
+the Islands, and includes any person for the time being lawfully performing the
+functions of that office under the Cayman Islands Constitution Order 2009, and to
+the extent to which a Deputy appointed under the Cayman Islands Constitution
 Order 2009 is authorised to act, that Deputy;
-UKSI 1379 of 2009
-“Governor in Cabinet” means the Governor acting in accordance with the advice
-of the Cabinet of the Islands;
 “Grand Court” means the Grand Court constituted under the Cayman Islands
 Constitution Order 2009;
 “immigration officer” means the Chief Immigration Officer and any other
 immigration officer holding office under section 3 (1) of the Immigration Law
-(2011 Revision);
-2011 Revision
+(2015 Revision);
 “organisation” includes any association or combination of persons;
 “premises” includes any place and in particular includes-
 (a) a vehicle; and
@@ -227,51 +232,49 @@ immigration officer holding office under section 3 (1) of the Immigration Law
 things in action and other intangible property;
 “public place” means any place to which the public has access as of right or upon
 payment or upon invitation express or implied;
-“regulated sector” means that part of the business community in the Islands
-which is regulated by any one or more of the following laws-
-(a) Banks and Trust Companies Law (2009 Revision);
-2009 Revision
-2010 Revision
-2003 Revision
-2001 Revision
-2008 Revision
-2010 Revision
-(b) Building Societies Law (2010 Revision);
+“regulated sector” means that part of the business community in the Islands which
+is regulated by any one or more of the following laws-
+(a) Banks and Trust Companies Law (2013 Revision);
+(b) Building Societies Law (2014 Revision);
 (c) Companies Management Law (2003 Revision);
 (d) Cooperative Societies Law (2001 Revision);
-(e) Insurance Law (2008 Revision);
+(e) Insurance Law, 2010;
 (f)
 Money Services Law (2010 Revision);
-(g) Mutual Funds Law (2009 Revision);
-2009 Revision
-2010 Revision
-
-2011 Revision
-(h) Securities Investment Business Law (2010 Revision); and
+(g) Mutual Funds Law (2013 Revision);
+(h) Securities Investment Business Law (2015 Revision); and
 (i)
-any other laws that may be prescribed by the Governor by
-regulations made under section 45 of the Monetary Authority
-Law (2011 Revision);
+any other laws that may be prescribed by the Cabinet by
+regulations made under section 45 of the Monetary Authority Law
+(2013 Revision);
 “Reporting Authority” means the Reporting Authority appointed under section 3
-of the Proceeds of Crime Law, 2008;
-Law 10 of 2008
+of the Proceeds of Crime Law (2014 Revision);
 “road” means any public place where a vehicle may be driven or parked and such
-areas adjacent thereto as may be prescribed under the Traffic Law (2003
+areas adjacent thereto as may be prescribed under the Traffic Law, 2011;
+UKSI 1379 of 2009
+2015 Revision
+2013 Revision
+2014 Revision
 2003 Revision
-8
+2001 Revision
+Law 32 of 2010
+2010 Revision
+2013 Revision
+2015 Revision
+2013 Revision
+2014 Revision
+Law 26 of 2011
 
-Terrorism Law (2011 Revision)
-Revision);
+Terrorism Law (2015 Revision)
+9
 “Service” means the Royal Cayman Islands Police Service referred to in section 3
-of the Police Law, 2010;
-Law 36 of 2010
+of the Police Law (2014 Revision;
 “service provider” means a person licensed under the Information and
 Communications Technology Authority Law (2011 Revision) to provide any
-information technology service, telecommunications service, electronic media
-and broadcast service, internet service, digital library and commercial
-information service, network-based information service and related specialised
-professional service provided by electronic means and any other similar service;
-2011 Revision
+information technology service, telecommunications service, electronic media and
+broadcast service, internet service, digital library and commercial information
+service, network-based information service and related specialised professional
+service provided by electronic means and any other similar service;
 “terrorism” means the use or threat of action where-
 (a) (i)
 the action falls within paragraph (b);
@@ -285,8 +288,8 @@ involves serious violence against a person;
 (ii) involves serious damage to property;
 (iii) endangers a person’s life, other than that of the person
 committing the action;
-(iv) creates a serious risk to the health or safety of the public or
-a section of the public; or
+(iv) creates a serious risk to the health or safety of the public or a
+section of the public; or
 (v) is designed seriously to interfere with or seriously to disrupt
 an electronic system;
 (c) the use or threat of action falling within paragraph (b) which
@@ -297,40 +300,42 @@ not paragraph (a)(ii) is satisfied;
 “action” includes action outside the Islands;
 (ii) a reference to any person or to property is a reference to any
 person, or to property, wherever situated; and
-(iii) a reference to the public includes a reference to the public
-of a territory or country other than that of the Islands; and
+(iii) a reference to the public includes a reference to the public of
+a territory or country other than that of the Islands; and
 “vehicle”, includes an aircraft, hovercraft, train or vessel.
 PART II - Terrorist Offences and Weapons of Mass Destruction
 3.
-(1) A person who commits an act of terrorism is commits an offence and
-is liable on conviction on indictment to imprisonment for life.
-Terrorism
+(1) A person who commits an act of terrorism is commits an offence and is
+liable on conviction on indictment to imprisonment for life.
 
 (2) A court by or before which a person is convicted of an offence under
-this section may order the forfeiture of anything which the court considers to
-9
+this section may order the forfeiture of anything which the court considers to have
 
-Terrorism Law (2011 Revision)
-have been in the person’s possession for purposes connected with the offence.
+2014 Revision
+2011 Revision
+Terrorism
+
+Terrorism Law (2015 Revision)
+10
+been in the person’s possession for purposes connected with the offence.
 4.
 (1) Subject to sections 8 and 9, a person commits an offence if he provides
 instruction or training in the making or use of-
-Weapons training
 (a) firearms;
 (b) explosives; or
 (c) chemical, biological or nuclear weapons.
 
-(2) A person commits an offence if he receives instruction or training in
-the making or use of-
+(2) A person commits an offence if he receives instruction or training in the
+making or use of-
 (a) firearms;
 (b) explosives; or
 (c) chemical, biological or nuclear weapons.
 
-(3) A person commits an offence if he invites another to receive
-instruction or training and the receipt-
+(3) A person commits an offence if he invites another to receive instruction
+or training and the receipt-
 (a) would constitute an offence under subsection (2); or
-(b) would constitute an offence under subsection (2) whether or not
-it takes place inside or outside of the Islands.
+(b) would constitute an offence under subsection (2) whether or not it
+takes place inside or outside of the Islands.
 
 (4) For the purpose of subsections (1) and (3)-
 (a) a reference to the provision of instruction includes a reference to
@@ -346,31 +351,28 @@ specified in those subsections.
 (6) A person who commits an offence under this section is liable-
 (a) on summary conviction, to a fine of four thousand dollars and to
 imprisonment for six months; or
-(b) on conviction on indictment, to a fine and to imprisonment for
-ten years.
+(b) on conviction on indictment, to a fine and to imprisonment for ten
+years.
 
 (7) A court by or before which a person is convicted of an offence under
-this section may order the forfeiture of anything which the court considers to
-have been in the person’s possession for purposes connected with the offence.
+this section may order the forfeiture of anything which the court considers to have
+been in the person’s possession for purposes connected with the offence.
 
 (8) Before making an order under subsection (7) a court shall give an
 opportunity to be heard to any person, other than the convicted person, who
 claims to be the owner of or otherwise interested in anything which can be
+Weapons training
+
+Terrorism Law (2015 Revision)
+11
 forfeited under that subsection.
-10
 
-Terrorism Law (2011 Revision)
-
-(9) An order under subsection (7) shall not come into force until there is
-no further possibility of it being varied, or set aside, on appeal (disregarding any
+(9) An order under subsection (7) shall not come into force until there is no
+further possibility of it being varied, or set aside, on appeal (disregarding any
 power of a court to grant leave to appeal out of time).
 5.
 (1) Subject to sections 8 and 9, a person shall not develop, produce,
 stockpile, acquire or retain-
-Restriction on
-development, etc. of
-certain biological
-weapons and toxins
 (a) any biological agent or toxin of a type and in a quantity that has
 no justification for prophylactic, protective or peaceful purposes;
 or
@@ -385,9 +387,8 @@ into an agreement to do so; or
 biological agent or toxin or enters into an agreement with a third
 person to do so,
 if the biological agent or toxin is likely to be kept or used (whether by the
-transferee or any other person) otherwise than for prophylactic, protective or
-other peaceful purposes and he knows or has reasons to believe that that is the
-case.
+transferee or any other person) otherwise than for prophylactic, protective or other
+peaceful purposes and he knows or has reasons to believe that that is the case.
 
 (3) This section applies to acts done inside or outside of the Islands.
 
@@ -399,7 +400,6 @@ having been committed in the Islands.
 conviction on indictment to imprisonment for life.
 6.
 (1) Subject to sections 8 and 9, a person who -
-Use of nuclear weapons
 (a) knowingly causes a nuclear weapons explosion;
 (b) develops or produces or participates in the development or
 production of a nuclear weapon;
@@ -407,15 +407,20 @@ production of a nuclear weapon;
 (d) participates in the transfer of a nuclear weapon; or
 (e) engages in military preparations or in preparation of a military
 nature intending to use or threaten to use a nuclear weapon,
-commits an offence.
-11
+Restriction on
+development, etc. of
+certain biological
+weapons and toxins
+Use of nuclear weapons
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+12
+commits an offence.
 
 (2) For the purposes of subsection (1)(b) a person participates in the
 development or production of a nuclear weapon if he does any act which-
-(a) facilitates the development by another of the capability to
-produce or use a nuclear weapon; or
+(a) facilitates the development by another of the capability to produce
+or use a nuclear weapon; or
 (b) facilitates the making by another of a nuclear weapon knowing or
 having reason to believe that his act has or will have that effect.
 
@@ -442,8 +447,6 @@ having been committed in the Islands.
 conviction on indictment to imprisonment for life.
 7.
 (1) Subject to sections 8 and 9, a person who-
-Use, etc. of chemical
-weapons
 (a) uses a chemical weapon;
 (b) develops or produces or participates in the development or
 production of a chemical weapon;
@@ -455,14 +458,15 @@ commits an offence.
 
 (2) For the purposes of subsection (1)(b) a person participates in the
 development or production of a chemical weapon if he does any act which-
-(a) facilitates the development by another of the capability to
-produce or use a chemical weapon; or
-12
+Use, etc. of chemical
+weapons
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+13
+(a) facilitates the development by another of the capability to produce
+or use a chemical weapon; or
 (b) facilitates the making by another of a chemical weapon knowing
-or having reason to believe that his act has or will have that
-effect.
+or having reason to believe that his act has or will have that effect.
 
 (3) For the purposes of subsection (1)(d) a person participates in the
 transfer of an object if-
@@ -488,7 +492,6 @@ having been committed in the Islands.
 conviction on indictment to imprisonment for life.
 8.
 (1) Nothing in section 4, 5, 6 or 7 applies-
-Exceptions
 (a) to an act which is authorised under subsection (2); or
 (b) to an act done in the course of an armed conflict in the defence of
 the Islands or for the purpose of preserving law and order in the
@@ -499,21 +502,21 @@ Islands.
 6 or 7 in such manner and on such terms as he thinks fit; and
 (b) withdraw or vary any authorisation given under this subsection.
 
-(3) Any question arising in proceedings for an offence under section 4, 5,
-6 or 7 as to whether anything was done in the course of an armed conflict shall be
+(3) Any question arising in proceedings for an offence under section 4, 5, 6
+or 7 as to whether anything was done in the course of an armed conflict shall be
 determined by the Governor.
 
 (4) A certificate purporting to set out any such determination and to be
 signed by the Governor shall be received in evidence in any such proceedings and
-shall be presumed to be so signed unless the contrary is shown.
-13
+Exceptions
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+14
+shall be presumed to be so signed unless the contrary is shown.
 9.
 (1) In proceedings for an offence under section 4, 5, 6 or 7 relating to an
 object it is a defence for the accused to show that he did not know and had no
 reason to believe that the object was a weapon for the purposes of those sections.
-Defences
 
 (2) Notwithstanding subsection (1), an accused person shall be taken to
 have shown that fact if-
@@ -525,27 +528,23 @@ doubt.
 (3) In proceedings for such an offence it is also a defence for the accused
 to show that he knew or believed that the object was a weapon but, as soon as
 reasonably practicable after he first knew or believed that fact, he took all
-reasonable steps to inform the Governor or a constable of his knowledge or
-belief.
+reasonable steps to inform the Governor or a constable of his knowledge or belief.
 10. Proceedings for an offence committed under section 4, 5, 6 or 7 outside the
 Islands may be taken, and the offence may for incidental purposes be treated as
 having been committed, in any part of the Islands.
-Extraterritorial
-application
 11. (1) If a Justice of the Peace is satisfied on information on oath that there
 are reasonable grounds for suspecting that evidence of the commission of an
 offence under section 4, 5, 6 or 7 is to be found on any premises he may issue a
 warrant authorising an authorised officer to enter the premises, if necessary by
 force, at any time within one month from the time of the issue of the warrant and
 to search the premises.
-Powers of entry
 
 (2) The powers of a person who enters the premises under the authority of
 the warrant include power-
-(a) to take with him such other persons and such equipment as
-appear to him to be necessary;
-(b) to inspect, seize and retain any substance, equipment or
-document found on the premises;
+(a) to take with him such other persons and such equipment as appear
+to him to be necessary;
+(b) to inspect, seize and retain any substance, equipment or document
+found on the premises;
 (c) to require any document or other information which is held in
 electronic form and is accessible from the premises to be
 produced in a form-
@@ -553,20 +552,24 @@ produced in a form-
 in which he can read and copy it; or
 (ii) from which it can readily be produced in a form in which he
 can read and copy it; and
+Defences
+Extraterritorial
+application
+Powers of entry
+
+Terrorism Law (2015 Revision)
+15
 (d) to copy any document which he has reasonable cause to believe
 may be required as evidence for the purposes of proceedings in
 respect of an offence under section 4, 5, 6 or 7.
-14
-
-Terrorism Law (2011 Revision)
 
 (3) A constable who enters premises under the authority of a warrant or
 under subsection (2)(a) may-
 (a) give such assistance as an authorised officer may request for the
 purpose of facilitating the exercise of any power under this
 section; and
-(b) search or cause to be searched any person on the premises who
-the constable has reasonable cause to believe may have in his
+(b) search or cause to be searched any person on the premises who the
+constable has reasonable cause to believe may have in his
 possession any document or other thing which may be required as
 evidence for the purposes of proceedings in respect of an offence
 under sections 4, 5, 6 or 7.
@@ -586,44 +589,42 @@ commits an offence.
 
 (7) A person who commits an offence under subsection (6) is liable-
 (a) on summary conviction, to a fine of four thousand dollars; and
-(b) on conviction on indictment to a fine and to imprisonment for
-two years.
+(b) on conviction on indictment to a fine and to imprisonment for two
+years.
 
 (8) In this section-
 “authorised officer” means an authorised officer appointed by the Governor.
 12. (1) Where an offence under section 4, 5, 6 or 7 committed by a body
 corporate is proved to have been committed with the consent or connivance of, or
 to be attributable to-
-Offences by body
-corporate
 (a) a director, manager, secretary or other similar officer of the body
 corporate; or
 (b) any person who was purporting to act in any such capacity,
+Offences by body
+corporate
+
+Terrorism Law (2015 Revision)
+16
 such person as well as the body corporate shall be guilty of that offence and shall
 be liable to be proceeded against and punished accordingly.
-15
-
-Terrorism Law (2011 Revision)
 
 (2) In subsection (1)-
 “director”, in relation to a body corporate whose affairs are managed by its
 members, means a member of the body corporate.
 13. (1) In this Part-
-Definitions in this Part
-“biological weapon” means any weapon, equipment or means of delivery
-designed to use biological agents or toxins for hostile purposes or in armed
-conflict;
+“biological weapon” means any weapon, equipment or means of delivery designed
+to use biological agents or toxins for hostile purposes or in armed conflict;
 “chemical weapon” means-
 (i)
 toxic chemicals and their precursors;
-(ii) munitions and other devices designed to cause death or
-harm through the toxic chemicals released by them;
+(ii) munitions and other devices designed to cause death or harm
+through the toxic chemicals released by them;
 (iii) equipment designed for use in connection with munitions
 and devices falling within paragraph (b); and
 “nuclear weapon” means a weapon which contains nuclear material within the
 meaning of Article 1(a) and (b) of the Convention on the Physical Protection of
-Nuclear Material opened for signature at Vienna and New York on the 3rd
-March, 1980.
+Nuclear Material opened for signature at Vienna and New York on the 3rd March,
+1980.
 
 (2) For the purposes of subsection (1), an object is not a biological or
 chemical weapon if the person uses the object only for permitted purposes; and in
@@ -638,34 +639,30 @@ objects shall be taken into account.
 
 (4) Legitimate military purposes are all military purposes except those
 which depend on the use of the toxic properties of chemicals as a method of
-warfare in circumstances where the main object is to cause death, permanent
-harm or temporary incapacity to humans or animals.
+warfare in circumstances where the main object is to cause death, permanent harm
+or temporary incapacity to humans or animals.
 
 (5) A toxic chemical is a chemical which through its chemical action on
-life processes can cause death, permanent harm or temporary incapacity to
-humans or animals; and the origin, method of production and place of production
-are immaterial.
+life processes can cause death, permanent harm or temporary incapacity to humans
+or animals; and the origin, method of production and place of production are
+immaterial.
+Definitions in this Part
+
+Terrorism Law (2015 Revision)
+17
 
 (6) A precursor is a chemical reactant which takes part at any stage in the
 production (by whatever method) of a toxic chemical.
-16
-
-Terrorism Law (2011 Revision)
 
 (7) References to an object include references to a substance.
-14. (1) A person commits an offence if he directs, at any level, the activities
-of an organisation which is concerned in the commission of acts of terrorism.
-Directing terrorist
-organisation
+14. (1) A person commits an offence if he directs, at any level, the activities of
+an organisation which is concerned in the commission of acts of terrorism.
 
 (2) A person who commits an offence under this section is liable on
 conviction on indictment to imprisonment for life.
-15. (1) A person commits an offence if he possesses an article in
-circumstances which give rise to a reasonable suspicion that his possession is for
-a purpose connected with the commission, preparation or instigation of an act of
-terrorism.
-Possession for terrorist
-purposes
+15. (1) A person commits an offence if he possesses an article in circumstances
+which give rise to a reasonable suspicion that his possession is for a purpose
+connected with the commission, preparation or instigation of an act of terrorism.
 
 (2) A person commits an offence if-
 (a) he collects or makes a record of information of a kind likely to be
@@ -688,28 +685,30 @@ had no control over it.
 (5) A person who commits an offence under this section is liable-
 (a) on summary conviction, to a fine of four thousand dollars and to
 imprisonment for six months; and
-(b) on conviction on indictment, to a fine and to imprisonment for
-ten years.
+(b) on conviction on indictment, to a fine and to imprisonment for ten
+years.
 
 (6) A court by or before which a person is convicted of an offence under
 this section may order the forfeiture of any article, document or record containing
 information of the kind mentioned in this section.
+Directing terrorist
+organisation
+Possession for terrorist
+purposes
+
+Terrorism Law (2015 Revision)
+18
 
 (7) Before making an order under subsection (6), a court shall give an
 opportunity to be heard to any person, other than the convicted person, who
-17
-
-Terrorism Law (2011 Revision)
 claims to be the owner of or otherwise interested in anything which can be
 forfeited under that subsection.
 
-(8) An order under subsection (6) shall not come into force until there is
-no further possibility of it being varied, or set aside, on appeal (disregarding any
+(8) An order under subsection (6) shall not come into force until there is no
+further possibility of it being varied, or set aside, on appeal (disregarding any
 power of a court to grant leave to appeal out of time).
 16. (1) A person commits an offence if he incites another person to commit an
 act of terrorism wholly or partly outside the Islands.
-Inciting terrorism
-overseas
 
 (2) For the purposes of subsection (1) it is immaterial whether or not the
 person incited is in the Islands at the time of the incitement.
@@ -717,16 +716,12 @@ person incited is in the Islands at the time of the incitement.
 (3) Nothing in this section imposes criminal liability on any person acting
 on behalf of the Government or a public officer acting in an official capacity.
 17. (1) A person who has any information which may be of assistance in-
-Duty to disclose
-information relating to
-offences and terrorist
-acts
 (a) preventing the commission by another person, of an act of
 terrorism; or
-(b) securing the arrest or prosecution of another person for an
-offence under this Law,
-shall, as soon as reasonably possible after receiving such information, disclose
-the information at a police station to a constable not below the rank of inspector.
+(b) securing the arrest or prosecution of another person for an offence
+under this Law,
+shall, as soon as reasonably possible after receiving such information, disclose the
+information at a police station to a constable not below the rank of inspector.
 
 (2) Nothing in subsection (1) requires the disclosure of any information
 which is protected by privilege.
@@ -739,20 +734,24 @@ and is liable on conviction on indictment to a fine and to imprisonment for ten
 years.
 PART III- Terrorist Property
 18. (1) In this Law-
-Terrorist property
 “terrorist property” means property which is likely to be used for the purposes of
 terrorism and proceeds from the commission of acts of terrorism.
+Inciting terrorism
+overseas
+Duty to disclose
+information relating to
+offences and terrorist
+acts
+Terrorist property
+
+Terrorism Law (2015 Revision)
+19
 
 (2) In subsection (1) a reference to proceeds of an act includes a reference
 to any property which wholly or partly, and directly or indirectly, represents the
-18
-
-Terrorism Law (2011 Revision)
 proceeds of the act (including payments or other rewards in connection with its
 commission).
 19. (1) A person commits an offence if he-
-Soliciting terrorist
-property
 (a) invites another to provide property; and
 (b) intends that it should be used, or has reasonable cause to suspect
 that it may be used, for the purposes of terrorism.
@@ -768,11 +767,9 @@ that it may be used, for the purposes of terrorism.
 used for the purposes of terrorism.
 
 (4) In this section, a reference to the provision of property is a reference to
-its being given, lent or otherwise made available, whether or not for
-consideration.
+its being given, lent or otherwise made available, whether or not for consideration.
 20. (1) A person commits an offence if he uses property for the purposes of
 terrorism.
-Use and possession
 
 (2) A person commits an offence if-
 (a) he uses property for the purpose of terrorism;
@@ -785,38 +782,37 @@ in the commission of an act of terrorism; or
 (d) acquires property as a result of or in connection with acts of
 terrorism.
 21. A person commits an offence if-
-Arranging for property
-to be used for terrorist
-purposes
 (a) he enters into or becomes concerned in an arrangement as a result
 of which property is made available or is to be made available to
 another; and
 (b) he knows or has reasonable cause to suspect that it will or may be
 used for the purposes of terrorism.
+Soliciting terrorist
+property
+Use and possession
+Arranging for property to
+be used for terrorist
+purposes
 
-19
-
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+20
 22. (1) A person commits an offence if he enters into or becomes concerned in
-an arrangement which facilitates the retention or control by or on behalf of
-another person of terrorist property by concealment, by removal from the
-jurisdiction or by transfer to nominees.
-Money laundering
+an arrangement which facilitates the retention or control by or on behalf of another
+person of terrorist property by concealment, by removal from the jurisdiction or
+by transfer to nominees.
 
 (2) It is a defence for a person charged with an offence under subsection
 (1) to prove that he did not know and had no reasonable cause to suspect that the
 arrangement related to terrorist property.
 23. (1) This section applies where a person-
-Disclosure of
-information: duty
-(a) believes or suspects that another person has committed an
-offence under sections 19 to 22; and
+(a) believes or suspects that another person has committed an offence
+under sections 19 to 22; and
 (b) bases his belief or suspicion on information which comes to his
 attention in the course of a trade, profession, business or
 employment.
 
-(2) This section does not apply if the information came to the person in
-the course of a business in the regulated sector.
+(2) This section does not apply if the information came to the person in the
+course of a business in the regulated sector.
 
 (3) A person commits an offence if he does not disclose to the Reporting
 Authority or to a constable as soon as is reasonably practicable his belief or
@@ -840,11 +836,14 @@ adviser of-
 privileged circumstances.
 
 (7) For the purpose of subsection (6), information is obtained by a
-professional legal adviser in privileged circumstances if it comes to him,
-otherwise than with a view to furthering a criminal purpose from-
-20
+professional legal adviser in privileged circumstances if it comes to him, otherwise
+than with a view to furthering a criminal purpose from-
+Money laundering
+Disclosure of
+information: duty
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+21
 (a) a client or a client’s representative, in connection with the
 provision of legal advice by the adviser to the client;
 (b) a person seeking legal advice from the adviser, or from the
@@ -856,17 +855,15 @@ proceedings.
 having committed an offence under sections 19 to 22 if-
 (a) he has taken an action or been in possession of a thing; and
 (b) he would have committed an offence under one of those sections
-if he had been in the Islands at the time when he took the action
-or was in possession of the thing.
+if he had been in the Islands at the time when he took the action or
+was in possession of the thing.
 
 (9) A person who commits an offence under this section is liable-
 (a) on summary conviction, to a fine of four thousand dollars and to
 imprisonment for six months; and
-(b) on conviction on indictment to a fine and to imprisonment for
-five years.
+(b) on conviction on indictment to a fine and to imprisonment for five
+years.
 24. (1) A person may disclose to the Reporting Authority or to a constable-
-Disclosure of
-information: permission.
 (a) a suspicion or belief that any property is terrorist property or is
 derived from terrorist property; or
 (b) any matter on which the suspicion or belief is based.
@@ -874,8 +871,8 @@ derived from terrorist property; or
 (2) A person may make a disclosure to the Reporting Authority or to a
 constable in the circumstances mentioned in section 23(1) and (2).
 
-(3) Subsections (1) and (2) shall have effect notwithstanding any
-restriction on the disclosure of information imposed by statute or otherwise.
+(3) Subsections (1) and (2) shall have effect notwithstanding any restriction
+on the disclosure of information imposed by statute or otherwise.
 
 (4) Where-
 (a) a person is employed by another person; and
@@ -888,20 +885,19 @@ reference to disclosure in accordance with the procedure.
 25. Schedule 1, which makes special provision for the disclosure of information
 by persons in the regulated and public sectors, shall have effect.
 Disclosure of
+information: permission.
+Disclosure of
 information: regulated
 and public sectors
-21
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+22
 26. (1) A person does not commit an offence under sections 19 to 22 if he is
 acting with the express consent of the Reporting Authority or of a constable.
-Co-operating with
-Reporting Authority and
-the police
 
-(2) Subject to subsections (3) and (4), a person does not commit an
-offence under sections 19 to 22 by involvement in a transaction or arrangement
-relating to property if he discloses to the Reporting Authority or to a constable-
+(2) Subject to subsections (3) and (4), a person does not commit an offence
+under sections 19 to 22 by involvement in a transaction or arrangement relating to
+property if he discloses to the Reporting Authority or to a constable-
 (a) his suspicion or belief that the property is terrorist property; and
 (b) the information on which his suspicion or belief is based.
 
@@ -931,17 +927,20 @@ disclosure in accordance with the procedure.
 (7) A reference in this section to a transaction or arrangement relating to
 property includes a reference to its use or possession.
 27. A person who commits an offence under sections 19 to 22 is liable-
-Penalties
 (a) on summary conviction, to a fine of four thousand dollars and to
 imprisonment for two years; and
 (b) on conviction on indictment, to a fine and to imprisonment for
 fourteen years.
 28. (1) The court by or before which a person is convicted of an offence under
 sections 19 to 22 may make a forfeiture order in accordance with this section.
+Co-operating with
+Reporting Authority and
+the police
+Penalties
 Forfeiture
-22
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+23
 
 (2) Where a person is convicted of an offence under section 19(1) or (2) or
 20, the court may order the forfeiture of any property-
@@ -950,8 +949,8 @@ under his control; and
 (b) which, at that time, he intended should be used, or had reasonable
 cause to suspect might be used, for the purposes of terrorism.
 
-(3) Where a person is convicted of an offence under section 19(3) the
-court may order the forfeiture of any property-
+(3) Where a person is convicted of an offence under section 19(3) the court
+may order the forfeiture of any property-
 (a) which, at the time of the offence, he had in his possession or
 under his control; and
 (b) which, at that time, he knew or had reasonable cause to suspect
@@ -960,17 +959,16 @@ would or might be used for the purposes of terrorism.
 (4) Where a person is convicted of an offence under section 21, the court
 may order the forfeiture of the property-
 (a) to which the arrangement in question related; and
-(b) which, at the time of the offence, he knew or had reasonable
-cause to suspect would or might be used for the purposes of
-terrorism.
+(b) which, at the time of the offence, he knew or had reasonable cause
+to suspect would or might be used for the purposes of terrorism.
 
 (5) Where a person is convicted of an offence under section 22, the court
 may order the forfeiture of the property to which the arrangement in question
 related.
 
 (6) Where a person is convicted of an offence under sections 19 to 22, the
-court may order the forfeiture of any property which wholly or partly, and
-directly or indirectly, is received by any person as a payment or other reward in
+court may order the forfeiture of any property which wholly or partly, and directly
+or indirectly, is received by any person as a payment or other reward in
 connection with the commission of the offence.
 
 (7) Where a person other than the convicted person claims to be the owner
@@ -981,36 +979,30 @@ order.
 (8) Schedule 2 which makes further provision in relation to forfeiture
 orders under this section shall have effect.
 29. (1) Schedule 3 which makes provision for enabling cash which-
-Forfeiture of terrorist
-cash
 (a) is intended to be used for the purposes of terrorism, or
 (b) is, or represents, property obtained through terrorism,
 to be forfeited in civil proceedings before a summary court shall have effect.
 
 (2) The powers conferred by Schedule 3 are exercisable in relation to any
-23
+Forfeiture of terrorist
+cash
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+24
 cash whether or not proceedings have been brought for an offence in connection
 with the cash.
 PART IIIA - Freezing of Funds and Designation by Governor, Etc.
 29A. Schedule 4A has effect for the purpose of empowering the Governor to-
-Freezing of terrorist
-funds
 (a) designate persons as being involved in terrorist activities; and
 (b) direct, as a result of such designation, the freezing of funds and
 economic sources of such persons.
 PART IV - Account Monitoring Orders
 30. Schedule 4 which makes provision for account monitoring orders shall have
 effect.
-Account monitoring
-orders
 PART V - Terrorist Finances Offences-Jurisdiction
 31. (1) A person who does anything outside the Islands and his action would
 have constituted the commission of an offence under sections 19 to 22 if it had
 been done in the Islands commits the offence.
-Terrorist finance- things
-done outside the Islands
 
 (2) For the purposes of subsection (1), section 22 (1)(b) shall be read as if
 for “the jurisdiction” there were substituted “a jurisdiction”.
@@ -1020,32 +1012,35 @@ Commissioner of Police may, on a request made by the appropriate authority of a
 foreign state, disclose to that authority, any information in its possession or in the
 possession of any other government department or agency relating to any of the
 following-
-Exchange of information
-relating to terrorist
-groups and terrorist acts
 (a) the actions and movements of terrorist groups suspected of
 involvement in the commission of terrorist acts;
-(b) the use of forged or falsified travel papers by persons suspected
-of involvement in the commission of terrorist acts;
+(b) the use of forged or falsified travel papers by persons suspected of
+involvement in the commission of terrorist acts;
 (c) traffic in weapons and sensitive materials by terrorist groups or
 persons suspected of involvement in the commission of terrorist
 acts; or
 (d) the use of communications technologies by terrorist groups.
 
 (2) A disclosure under subsection (1) may only be made-
-(a) if it is not prohibited by any other law;
-24
+Freezing of terrorist
+funds
+Account monitoring
+orders
+Terrorist finance- things
+done outside the Islands
+Exchange of information
+relating to terrorist
+groups and terrorist acts
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+25
+(a) if it is not prohibited by any other law;
 (b) subject to any other law regulating the procedure to be followed
 when making such a disclosure; and
-(c) if, in opinion of the Reporting Authority, after consulting with
-the Attorney General, and the Commissioner of Police, it would
-not be prejudicial to national security or public safety.
+(c) if, in opinion of the Reporting Authority, after consulting with the
+Attorney General, and the Commissioner of Police, it would not
+be prejudicial to national security or public safety.
 33. (1) Where-
-Counter-terrorism
-Convention to be used as
-basis for extradition
 (a) the United Kingdom becomes a party to a counter-terrorism
 Convention and it extends such Convention to the Islands; and
 (b) there is in force, an extradition arrangement between the United
@@ -1061,52 +1056,48 @@ Convention and it extends such Convention to the Islands; and
 (b) there is no extradition arrangement between the United Kingdom
 and another state which is a party to that counter-terrorism
 Convention,
-the Governor in Cabinet may, by order published in the Gazette, treat the counter-
-terrorism Convention for the purposes of giving effect to this Law, as an
-arrangement between the United Kingdom and that state for providing for
-extradition in respect offences falling within the scope of the counter-terrorism
-Convention.
+the Cabinet may, by order published in the Gazette, treat the counter- terrorism
+Convention for the purposes of giving effect to this Law, as an arrangement
+between the United Kingdom and that state for providing for extradition in respect
+offences falling within the scope of the counter-terrorism Convention.
 34. (1) Where-
-Counter-terrorism
-Convention to be used as
-basis for mutual
-assistance in criminal
-matters
 (a) the United Kingdom becomes party to a counter-terrorism
 Convention and it extends such Convention to the Islands; and
 (b) there is in force an arrangement between the United Kingdom and
-another state which is a party to that counter-terrorism
-Convention, for mutual assistance in criminal matters,
+another state which is a party to that counter-terrorism Convention,
+for mutual assistance in criminal matters,
 the arrangement shall be deemed for the purposes of mutual legal assistance
 legislation in the Islands to include provisions for mutual legal assistance in
 criminal matters falling within the scope of the counter-terrorism Convention.
 
 (2) Where-
+Counter-terrorism
+Convention to be used as
+basis for extradition
+Counter-terrorism
+Convention to be used as
+basis for mutual
+assistance in criminal
+matters
+
+Terrorism Law (2015 Revision)
+26
 (a) the United Kingdom becomes party to a counter-terrorism
 Convention and it extends such Convention to the Islands; and
-25
-
-Terrorism Law (2011 Revision)
 (b)  there is no arrangement between the United Kingdom and another
 state which is a party to that counter-terrorism Convention, for
 mutual assistance in criminal matters,
-the Governor in Cabinet may, by order published in the Gazette, treat the counter-
-terrorism Convention for the purposes of giving effect to this Law, as an
-arrangement between the United Kingdom and that state for providing for mutual
-legal assistance in criminal matters falling within the scope of the counter-
-terrorism Convention.
-Offences under this Law
-deemed not to be
-offences of a political
-character for purposes of
-extradition
+the Cabinet may, by order published in the Gazette, treat the counter-terrorism
+Convention for the purposes of giving effect to this Law, as an arrangement
+between the United Kingdom and that state for providing for mutual legal
+assistance in criminal matters falling within the scope of the counter-terrorism
+Convention.
 35. Notwithstanding any provision in any other Law in the Islands relating to
 extradition, an offence under this Law shall for the purposes of extradition be
-deemed not to be an offence of a political character or an offence connected with
-a political offence or an offence inspired by political motives.
+deemed not to be an offence of a political character or an offence connected with a
+political offence or an offence inspired by political motives.
 PART VII - Terrorist Investigations
 36. In this Part-
-Terrorist investigations
 “terrorist investigation” means an investigation of-
 (a) the commission, preparation or instigation of acts of terrorism;
 (b) an act which appears to have been done for the purposes of
@@ -1115,7 +1106,6 @@ terrorism; or
 this Law.
 37. (1) An area is a cordoned area for the purposes of this Part if it is
 designated under this section.
-Cordoned areas
 
 (2) A designation may be made only if the person making it considers it
 necessary for the purposes of a terrorist investigation.
@@ -1127,19 +1117,25 @@ writing as soon as is reasonably practicable.
 the cordoned area, so far as is reasonably practicable-
 (a) by means of tape marked with the word “police”; or
 (b) in such other manner as a constable considers appropriate.
+
+Offences under this Law
+deemed not to be
+offences of a political
+character for purposes of
+extradition
+Terrorist investigations
+Cordoned areas
+
+Terrorism Law (2015 Revision)
+27
 38. (1) Subject to subsection (2), a designation under section 37 may only be
 made by an officer who is of at least the rank of inspector.
-Power to designate
-cordoned areas
 
 (2) A constable who is not of the rank required by subsection (1) may
-26
-
-Terrorism Law (2011 Revision)
 make a designation if he considers it necessary by reason of urgency.
 
-(3) Where a constable makes a designation in reliance on subsection (2)
-he shall as soon as is reasonably practicable-
+(3) Where a constable makes a designation in reliance on subsection (2) he
+shall as soon as is reasonably practicable-
 (a) make a written record of the time at which the designation was
 made; and
 (b) ensure that a police officer of at least the rank of inspector is
@@ -1153,7 +1149,6 @@ time as he may direct; and
 cancellation and the reason for it.
 39. (1) A designation under section 37 has effect, subject to subsections (2) to
 (5), during the period-
-Duration
 (a) beginning at the time when it is made; and
 (b) ending with a date or at a time specified in the designation.
 
@@ -1174,15 +1169,18 @@ designation is to have effect.
 twenty-eight days beginning with the day on which it is made.
 40. (1) A constable in uniform or a constable who produces identification that
 he is a constable may-
+Power to designate
+cordoned areas
+Duration
 Police powers
+
+Terrorism Law (2015 Revision)
+28
 (a) order a person in a cordoned area to leave such area immediately;
-(b) order a person immediately to leave premises which are wholly
-or partly in or adjacent to a cordoned area;
+(b) order a person immediately to leave premises which are wholly or
+partly in or adjacent to a cordoned area;
 (c) order the driver or person in charge of a vehicle in a cordoned
 area to move it immediately from the area;
-27
-
-Terrorism Law (2011 Revision)
 (d) arrange for the removal of a vehicle from a cordoned area;
 (e) arrange for the movement of a vehicle within a cordoned area; or
 (f)
@@ -1197,12 +1195,9 @@ summary conviction to a fine of two thousand dollars and imprisonment for three
 months.
 41. Schedule 5 which deals with the power to obtain information shall have
 effect.
-Powers
-42. (1) Subsection (2) applies where a person knows or has reasonable cause
-to suspect that a constable is conducting or proposes to conduct a terrorist
+42. (1) Subsection (2) applies where a person knows or has reasonable cause to
+suspect that a constable is conducting or proposes to conduct a terrorist
 investigation.
-Disclosure of
-information, etc.
 
 (2) The person commits an offence if he-
 (a) discloses to another anything which is likely to prejudice the
@@ -1210,9 +1205,9 @@ investigation, or
 (b) interferes with material which is likely to be relevant to the
 investigation.
 
-(3) Subsection (4) applies where a person knows or has reasonable cause
-to suspect that a disclosure has been or will be made under sections 3 to 16 and
-19 to 22.
+(3) Subsection (4) applies where a person knows or has reasonable cause to
+suspect that a disclosure has been or will be made under sections 3 to 16 and 19 to
+22.
 
 (4) The person commits an offence if he-
 (a) discloses to another anything which is likely to prejudice an
@@ -1223,15 +1218,18 @@ investigation resulting from the disclosure under that section.
 (5) It is a defence for a person charged with an offence under subsection
 (2) or (4) to prove that he did not know and had no reasonable cause to suspect
 that the disclosure or interference was likely to affect a terrorist investigation.
+Powers
+Disclosure of
+information, etc.
 
-(6) Subsections (2) and (4) do not apply to a disclosure which is made by
-a professional legal adviser-
-(a) to his client or to his client’s representative in connection with
-the provision of legal advice by the adviser to the client and not
-with a view to furthering a criminal purpose; or
-28
+Terrorism Law (2015 Revision)
+29
 
-Terrorism Law (2011 Revision)
+(6) Subsections (2) and (4) do not apply to a disclosure which is made by a
+professional legal adviser-
+(a) to his client or to his client’s representative in connection with the
+provision of legal advice by the adviser to the client and not with
+a view to furthering a criminal purpose; or
 (b) to any person for the purpose of actual or contemplated legal
 proceedings and not with a view to furthering a criminal purpose.
 
@@ -1250,7 +1248,6 @@ destroys it or disposes of it, or if he causes or permits another to
 do any of those things.
 PART VIII - Counter-Terrorist Powers
 43. (1) In this Part-
-Terrorist: definition
 “terrorist” means a person who-
 (a) has committed an offence under sections 3 to 7, 14 to 16 and 19
 to 22; or
@@ -1262,21 +1259,22 @@ in the commission, preparation or instigation of acts of terrorism includes a
 reference to a person who has been, whether before or after the passing of this
 Law concerned in the commission, preparation or instigation of acts of terrorism
 within the meaning given by subsection (1).
-44. (1) A constable may arrest without a warrant a person whom he
-reasonably suspects to be a terrorist.
-Arrest without warrant
+44. (1) A constable may arrest without a warrant a person whom he reasonably
+suspects to be a terrorist.
 
 (2) Where a person is arrested under this section the provisions of
 Schedule 6, which deals with the detention and treatment of terrorist suspects,
+Terrorist: definition
+Arrest without warrant
+
+Terrorism Law (2015 Revision)
+30
 shall apply.
 
 (3) Subject to subsections (4) to (7), a person detained under this section
 shall, unless detained under any other power, be released not later than the end of
 the period of forty-eight hours beginning with the time of his arrest under this
 section.
-29
-
-Terrorism Law (2011 Revision)
 
 (4) If on a review of a person’s detention under Part III of Schedule 6 the
 review officer does not authorise continued detention, the person shall, unless
@@ -1300,9 +1298,8 @@ paragraph 22 or 29 of Schedule 6 shall not prevent his continued detention in
 accordance with this section.
 45. (1) A Justice of the Peace may, on the application of a constable, issue a
 warrant in relation to specified premises if he is satisfied that there are reasonable
-grounds for suspecting that a person whom the constable reasonably suspects to
-be a person falling within section 43 is to be found there.
-Search of premises
+grounds for suspecting that a person whom the constable reasonably suspects to be
+a person falling within section 43 is to be found there.
 
 (2) A warrant under this section shall authorise any constable to enter and
 search the specified premises for the purpose of arresting the person referred to in
@@ -1310,26 +1307,25 @@ section 44 (1)
 46. (1) A constable may stop and search a person whom he reasonably
 suspects to be a terrorist to discover whether he has in his possession anything
 which may constitute evidence that he is a terrorist.
-Search of person
 
 (2) A constable may search a person arrested under section 44 to discover
-whether he has in his possession anything which may constitute evidence that he
-is a terrorist.
+whether he has in his possession anything which may constitute evidence that he is
+a terrorist.
+Search of premises
+Search of person
+
+Terrorism Law (2015 Revision)
+31
 
 (3) A search of a person under this section shall be carried out by someone
 of the same gender.
 
 (4) A constable may seize and retain anything which he discovers in the
-course of a search of a person under subsection (1) or (2) and which he
-reasonably suspects may constitute evidence that the person is a terrorist.
-30
-
-Terrorism Law (2011 Revision)
+course of a search of a person under subsection (1) or (2) and which he reasonably
+suspects may constitute evidence that the person is a terrorist.
 47. (1) An authorisation under this subsection authorises any constable in
 uniform to stop a vehicle in an area or at a place specified in the authorisation and
 to search-
-Authorisations- power to
-stop and search
 (a) the vehicle;
 (b) the driver of the vehicle;
 (c) a passenger in the vehicle; or
@@ -1349,7 +1345,6 @@ rank of inspector of police.
 (5) If an authorisation is given orally, the person giving it shall confirm it
 in writing as soon as is reasonably practicable.
 48. (1) The power conferred by an authorisation under section 47(1) or (2)-
-Exercise of power
 (a) may be exercised only for the purpose of searching for articles of
 a kind which could be used in connection with terrorism; and
 (b) may be exercised whether or not the constable has grounds for
@@ -1364,15 +1359,18 @@ not require a person to remove any clothing in public except for headgear,
 footwear, an outer coat, a jacket or gloves.
 
 (4) Where a constable proposes to search a person or vehicle under section
+Authorisations- power to
+stop and search
+Exercise of power
+
+Terrorism Law (2015 Revision)
+32
 47(1) or (2), he may detain the person or vehicle for such time as is reasonably
 required to permit the search to be carried out at or near the place where the
 person or vehicle is stopped.
 
 (5) Where-
 (a) a vehicle or pedestrian is stopped under section 47(1) or (2), and
-31
-
-Terrorism Law (2011 Revision)
 (b) the driver of the vehicle or the pedestrian applies for a written
 statement that the vehicle was stopped, or that he was stopped,
 under section 51(1) or (2),
@@ -1383,8 +1381,6 @@ twelve months beginning with the date on which the vehicle or pedestrian was
 stopped.
 49. (1) An authorisation under section 48 has effect, subject to subsections (2)
 to (7), during the period-
-Duration of
-authorisation
 (a) beginning at the time when the authorisation is given; and
 (b) ending with a date or at a time specified in the authorisation.
 
@@ -1411,27 +1407,25 @@ time.
 or by a person who could have given it; and subsections (1) to (6) shall apply as if
 a new authorisation were given on each occasion on which the authorisation is
 renewed.
-50. (1) A person commits an offence if he-
-Offences under this Part
-(a) fails to stop a vehicle when required to do so by a constable in
-the exercise of the power conferred by an authorisation under
-section 47(1);
-32
+Duration of authorisation
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+33
+50. (1) A person commits an offence if he-
+(a) fails to stop a vehicle when required to do so by a constable in the
+exercise of the power conferred by an authorisation under section
+47(1);
 (b) fails to stop when required to do so by a constable in the exercise
-of the power conferred by an authorisation under section 47(2);
-or
+of the power conferred by an authorisation under section 47(2); or
 (c) wilfully obstructs a constable in the exercise of the power
 conferred by an authorisation under section 47(1) or (2).
 
 (2) A person who commits an offence under this section is liable on
 summary conviction to a fine of four thousand dollars and imprisonment for six
 months.
-51. (1) An authorisation under this section authorises any constable in
-uniform to prohibit or restrict the parking of vehicles on a road specified in the
+51. (1) An authorisation under this section authorises any constable in uniform
+to prohibit or restrict the parking of vehicles on a road specified in the
 authorisation.
-Authorisations-parking
 
 (2) An authorisation may be given only if the person giving it considers it
 expedient for the prevention of acts of terrorism.
@@ -1443,14 +1437,11 @@ rank of inspector.
 in writing as soon as is reasonably practicable.
 52. (1) The power conferred by an authorisation under section 51 shall be
 exercised by placing a traffic sign on the road concerned.
-Exercise of power
 
 (2)  A constable exercising the power conferred by an authorisation under
 section 49 may suspend a parking place.
 53. (1) An authorisation under section 51 has effect, subject to subsections (2)
 and (3), during the period specified in the authorisation.
-Duration of
-authorisation
 
 (2) The period specified shall not exceed twenty-eight days.
 
@@ -1458,14 +1449,18 @@ authorisation
 or by a person who could have given it; and subsections (1) and (2) shall apply as
 if a new authorisation were given on each occasion on which the authorisation is
 renewed.
-54. (1) A person commits an offence if he parks a vehicle in contravention of
-a prohibition or restriction imposed under section 51.
+54. (1) A person commits an offence if he parks a vehicle in contravention of a
+prohibition or restriction imposed under section 51.
+Offences under this Part
+Authorisations-parking
+Exercise of power
+Duration of authorisation
 Offences
 
-(2) A person commits an offence if-
-33
+Terrorism Law (2015 Revision)
+34
 
-Terrorism Law (2011 Revision)
+(2) A person commits an offence if-
 (a) he is the driver or other person in charge of a vehicle which has
 been permitted to remain at rest in contravention of any
 prohibition or restriction imposed under section 51; and
@@ -1488,11 +1483,6 @@ months.
 inspector may, for the purposes of obtaining evidence of the commission of an
 offence under this Law, apply to the Governor in writing for an interception of
 communications order.
-Power to intercept
-communications and the
-admissibility of
-intercepted
-communications
 
 (2) The constable may make an application under subsection (1) only with
 the prior written consent of the Attorney General.
@@ -1511,12 +1501,17 @@ been obtained as required by subsection (2) and that there are reasonable ground
 to believe that material information relating to-
 (i)
 the commission of an offence under this Law; or
+Power to intercept
+communications and the
+admissibility of
+intercepted
+communications
+
+Terrorism Law (2015 Revision)
+35
 (ii) the whereabouts of the person suspected by the constable to
 have committed the offence,
 is contained in that communication or communications of that description.
-34
-
-Terrorism Law (2011 Revision)
 
 (4) Any information contained in a communication-
 (a) intercepted and retained pursuant to an order under subsection
@@ -1527,17 +1522,13 @@ state to have been so intercepted and retained,
 shall be admissible in proceedings for an offence under this Law, as evidence of
 the truth of its contents notwithstanding the fact that it contains hearsay.
 56. In sections 51 to 54-
-Definitions in this Part
 “disabled person’s badge” means a badge issued, or having effect as if issued,
-under any regulations for the time being in force under the Traffic Law (2003
-Revision);
-2003 Revision
-“driver” means, in relation to a vehicle which has been left on any road, the
-person who was driving it when it was left there; and
+under any regulations for the time being in force under the Traffic Law, 2011;
+“driver” means, in relation to a vehicle which has been left on any road, the person
+who was driving it when it was left there; and
 “parking” means leaving a vehicle or permitting it to remain at rest.
 PART IX- General
 57. (1) A power conferred under this Law on a constable-
-Police powers
 (a) is additional to powers which he has at common law or under any
 other enactment; and
 (b) shall not be taken to affect those powers.
@@ -1545,28 +1536,30 @@ other enactment; and
 (2) A constable may if necessary use reasonable force for the purpose of
 exercising a power conferred on him under this Law.
 
-(3) Where anything is seized by a constable under a power conferred
-under this Law, it may (unless the contrary intention appears) be retained for so
-long as is necessary in all the circumstances.
+(3) Where anything is seized by a constable under a power conferred under
+this Law, it may (unless the contrary intention appears) be retained for so long as
+is necessary in all the circumstances.
 58. (1) A power to search premises conferred under this Law shall be taken to
 include power to search a container.
-Powers to stop and
-search
 
 (2) A power conferred under this Law to stop a person includes power to
 stop a vehicle (other than an aircraft which is airborne).
+Definitions in this Part
+Law 26 of 2011
+Police powers
+Powers to stop and
+search
 
-(3) A person commits an offence if he fails to stop a vehicle when
-required to do so under this section.
+Terrorism Law (2015 Revision)
+36
+
+(3) A person commits an offence if he fails to stop a vehicle when required
+to do so under this section.
 
 (4) A person who commits an offence under subsection (3) is liable on
-summary conviction to a fine of four thousand dollars and to imprisonment for
-35
-
-Terrorism Law (2011 Revision)
-six months.
+summary conviction to a fine of four thousand dollars and to imprisonment for six
+months.
 59. (1) A document which purports to be-
-Evidence
 (a) a notice or direction given or order made by the Governor for the
 purposes of a provision of this Law; and
 (b) signed by him or on his behalf,
@@ -1582,32 +1575,32 @@ shall be evidence of the document in legal proceedings.
 
 (3) In subsections (1) and (2), a reference to an order does not include a
 reference to an order made by statutory instrument.
-60. The Governor in Cabinet may make such regulations as are required for the
-effective implementation of this Law, and such regulations may contain savings
-and transitional provisions, and may make different provisions for different
-purposes.
-Regulations
+60. The Cabinet may make such regulations as are required for the effective
+implementation of this Law, and such regulations may contain savings and
+transitional provisions, and may make different provisions for different purposes.
 61. A direction given under this Law may be varied or revoked by a further
 direction.
-Directions
 62. Where any act or omission constitutes an offence under this Law and the
 Terrorism (United Nations Measures) (Overseas Territories) Order, 2001 the
 offender is, unless the contrary intention appears, liable to be prosecuted and
 punished under either this Law or the Order but is not liable to be punished twice
 for the same offence.
+63. The Attorney General shall lay before the Legislative Assembly at least once
+in every twelve months a report on the working of this Law.
+Evidence
+Regulations
+Directions
 Provision as to offences
 under this Law and the
 Terrorism (United
 Nations Measures)
 (Overseas Territories)
 Order, 2001
-63. The Attorney General shall lay before the Legislative Assembly at least
-once in every twelve months a report on the working of this Law.
 Report to Legislative
 Assembly
-36
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+37
 SCHEDULE 1
 section 25
 DISCLOSURE OF INFORMATION: REGULATED AND PUBLIC SECTORS
@@ -1628,8 +1621,8 @@ knowledge or suspicion, came to him in the course of a business in the regulated
 sector.
 
 (4) The third condition is that he does not disclose the information or other
-matter to a constable or a nominated officer as soon as is practicable after it
-comes to him.
+matter to a constable or a nominated officer as soon as is practicable after it comes
+to him.
 
 (5) A person does not commit an offence under this paragraph if he is a
 professional legal adviser and the information or other matter came to him in
@@ -1639,35 +1632,35 @@ privileged circumstances.
 paragraph the court must consider whether he followed any relevant guidance
 which was at the time concerned-
 (a) issued by the Authority or any other appropriate body;
-(b) approved by the Governor in Cabinet; and
-(c) published in a manner approved by the Governor in Cabinet as
-appropriate in its opinion to bring the guidance to the attention of
-persons likely to be affected by it.
+(b) approved by the Cabinet; and
+(c) published in a manner approved by the Cabinet as appropriate in
+its opinion to bring the guidance to the attention of persons likely
+to be affected by it.
 
-(7) A certificate signed by or behalf of the Governor in Cabinet or a true
-copy of such a certificate that a matter was, or was not, approved by the Governor
-in Cabinet at any material time for the purposes of subparagraph (6) shall be
-37
+(7) A certificate signed by or on behalf of the Cabinet or a true copy of
+such a certificate that a matter was, or was not, approved by the Cabinet at any
 
-Terrorism Law (2011 Revision)
-conclusive evidence of that fact in any legal proceedings, and a document which
-purports to be such a certificate or to be a true copy of such a certificate) shall be
-received in evidence in any legal proceedings and shall, until the contrary is
-proved, be deemed to be such a certificate or such a copy.
+Terrorism Law (2015 Revision)
+38
+material time for the purposes of subparagraph (6) shall be conclusive evidence of
+that fact in any legal proceedings, and a document which purports to be such a
+certificate or to be a true copy of such a certificate) shall be received in evidence
+in any legal proceedings and shall, until the contrary is proved, be deemed to be
+such a certificate or such a copy.
 
 (8) A disclosure to a nominated officer is a disclosure which is made-
 (a) to a person nominated by the alleged offender's employer to
 receive disclosures under this paragraph; and
 (b) in the course of the alleged offender's employment and in
-accordance with the procedure established by the employer for
-the purpose.
+accordance with the procedure established by the employer for the
+purpose.
 
 (9) Information or other matter comes to a professional legal adviser in
 privileged circumstances if it is communicated or given to him-
 (a) by or by a representative of a client of his in connection with the
 giving by the adviser of legal advice to the client;
-(b) by or by a representative of a person seeking legal advice from
-the adviser; or
+(b) by or by a representative of a person seeking legal advice from the
+adviser; or
 (c) by a person in connection with legal proceedings or contemplated
 legal proceedings.
 
@@ -1692,9 +1685,8 @@ imprisonment for six months; or
 five years.
 
 
-38
-
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+39
 Protected disclosures
 2.
 (1) A disclosure which satisfies the following three conditions is not to be
@@ -1724,29 +1716,27 @@ Authorised or required disclosures
 3.
 (1) Notwithstanding any restriction otherwise imposed by any Law on the
 disclosure by a specified public officer or a specified public authority of
-information obtained in an official capacity by that officer or authority, that
-officer or authority may, and shall if so directed by the Governor in Cabinet
-under this paragraph, disclose such information for any of the purposes to which
-this paragraph applies.
+information obtained in an official capacity by that officer or authority, that officer
+or authority may, and shall if so directed by the Cabinet under this paragraph,
+disclose such information for any of the purposes to which this paragraph applies.
 
-(2) A direction given by the Governor in Cabinet under this paragraph
-may specify the information to be disclosed, the person or authority to whom it is
-to be disclosed and the manner in which and any conditions subject to which it is
-to be disclosed.
+(2) A direction given by the Cabinet under this paragraph may specify the
+information to be disclosed, the person or authority to whom it is to be disclosed
+and the manner in which and any conditions subject to which it is to be disclosed.
 
 (3) The information that may, or may be directed to be, disclosed under
 this paragraph includes information obtained before the commencement of this
 paragraph.
-39
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+40
 
-(4) A person who fails to comply with a direction given by the Governor
-in Cabinet under this paragraph commits an offence and is liable-
+(4) A person who fails to comply with a direction given by the Cabinet
+under this paragraph commits an offence and is liable-
 (a) on summary conviction to a fine of four thousand dollars and to
 imprisonment for six months; or
-(b) on conviction on indictment to a fine and to imprisonment for
-five years.
+(b) on conviction on indictment to a fine and to imprisonment for five
+years.
 
 (5) The purposes to which this paragraph applies are-
 (a) the purposes of any terrorist finance criminal investigation which
@@ -1765,10 +1755,9 @@ disclose information which exists apart from this paragraph.
 
 (7) In this paragraph-
 “specified public authority” means any authority that is specified for the purposes
-of this paragraph by an order made by the Governor in Cabinet;
+of this paragraph by an order made by the Cabinet;
 “specified public officer” means any person holding or acting in any office that is
-specified for the purposes of this paragraph by an order made by the Governor in
-Cabinet;
+specified for the purposes of this paragraph by an order made by the Cabinet;
 “terrorist finance criminal investigation” means an investigation of any conduct
 which-
 (i)
@@ -1783,12 +1772,12 @@ offence or for terrorist finance offences or, if they are proceedings outside th
 Islands, for an offence or offences substantially corresponding to a terrorist
 finance offence or to terrorist finance offences; and
 “terrorist finance offence” means an offence under sections 19 to 22.
-40
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+41
 Restriction on disclosure of information for overseas purposes
 4.
-(1) The Governor in Cabinet may give a direction which-
+(1) The Cabinet may give a direction which-
 (a) specifies any overseas proceedings or overseas investigation or
 any description of such proceedings or investigations, and
 (b) prohibits, either absolutely or in such cases, or subject to such
@@ -1801,8 +1790,7 @@ proceedings or investigations of that description.
 relevant disclosure is a reference to a disclosure which-
 (a) is authorised by paragraph 3 or by or under any other law in the
 Islands; and
-(b) is a disclosure of such information as is described in the
-direction.
+(b) is a disclosure of such information as is described in the direction.
 
 (3) A person who discloses any information in contravention of a direction
 under this paragraph commits an offence and is liable-
@@ -1815,12 +1803,12 @@ two years.
 “overseas investigation” means a terrorist finance criminal investigation as
 defined in paragraph 3(7) which is being, or will or may be, conducted by an
 authority of a country or territory outside the Islands; and
-“overseas proceedings” means terrorist finance criminal proceedings as defined
-in paragraph 3(7) which are taking place, or will or may take place, in a country
-or territory outside the Islands.
-41
+“overseas proceedings” means terrorist finance criminal proceedings as defined in
+paragraph 3(7) which are taking place, or will or may take place, in a country or
+territory outside the Islands.
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+42
 SCHEDULE 2
 section 28
 FORFEITURE ORDERS
@@ -1830,8 +1818,8 @@ Definitions
 1.
 In this Schedule-
 “forfeiture order” means an order made by a court under section 28; and
-“forfeited property” means the money or other property to which a forfeiture
-order applies.
+“forfeited property” means the money or other property to which a forfeiture order
+applies.
 Implementation of forfeiture orders
 2.
 (1) Where a court makes a forfeiture order it may make such other
@@ -1839,8 +1827,8 @@ provision as appears to it to be necessary for giving effect to the order, and i
 particular it may-
 (a) require any of the forfeited property to be paid or handed over to
 the proper officer specified in the order;
-(b) direct any of the forfeited property other than money or land to
-be sold or otherwise disposed of in such manner as the court may
+(b) direct any of the forfeited property other than money or land to be
+sold or otherwise disposed of in such manner as the court may
 direct and the proceeds if any to be paid to the proper officer;
 (c) appoint a receiver to take possession, subject to such conditions
 and exceptions as may be specified by the court, of any of the
@@ -1856,10 +1844,10 @@ possibility of it being varied, or set aside, on appeal (disregarding any power 
 court to grant leave to appeal out of time).
 
 (3) In subparagraph (1)(b) and (d) a reference to the proceeds of the sale,
-disposal or realisation of property is a reference to the proceeds after deduction of
-42
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+43
+disposal or realisation of property is a reference to the proceeds after deduction of
 the costs of sale, disposal or realisation.
 3.
 (1) A receiver appointed under paragraph 2 shall be entitled to be paid his
@@ -1873,15 +1861,15 @@ Islands.
 
 (3) A receiver appointed under paragraph 2 is not liable to any person in
 respect of any loss or damage resulting from action which-
-(a) he takes in relation to property which is not forfeited property,
-but which he reasonably believes to be forfeited property;
+(a) he takes in relation to property which is not forfeited property, but
+which he reasonably believes to be forfeited property;
 (b) he would be entitled to take if the property were forfeited
 property; and
 (c) he reasonably believes that he is entitled to take because of his
 belief that the property is forfeited property.
 
-(4) Subparagraph (3) does not apply where the loss or damage is caused
-by the receiver’s negligence.
+(4) Subparagraph (3) does not apply where the loss or damage is caused by
+the receiver’s negligence.
 4.
 (1) In paragraph 2-
 “the proper officer” means the Clerk of the Grand Court.
@@ -1891,21 +1879,21 @@ order if an application is made by-
 (a) the prosecutor in the proceedings in which the forfeiture order
 was made;
 (b) the defendant in those proceedings, or
-(c) a person whom the court heard under section 28(7) before
-making the order.
+(c) a person whom the court heard under section 28(7) before making
+the order.
 
 (3) The certificate shall state the extent if any to which, at the date of the
 certificate, effect has been given to the forfeiture order.
 Restraint orders
 5.
 (1) The court may make a restraint order under this paragraph where-
+
+
+Terrorism Law (2015 Revision)
+44
 (a) proceedings have been instituted in the Islands for an offence
 under sections 19 to 22 and section 200 of the Proceeds of Crime
-Law, 2008;
-Law 10 of 2008
-43
-
-Terrorism Law (2011 Revision)
+Law (2014 Revision);
 (b) the proceedings have not been concluded;
 (c) an application for a restraint order is made to the court by the
 prosecutor; and
@@ -1918,8 +1906,8 @@ offence under sections 19 to 22;
 (b) an application for a restraint order is made to the court by the
 person who the court is satisfied will have the conduct of the
 proposed proceedings for the offence; and
-(c) it appears to the court that a forfeiture order may be made in
-those proceedings.
+(c) it appears to the court that a forfeiture order may be made in those
+proceedings.
 
 (3) A restraint order prohibits a person to whom notice of it is given,
 subject to any conditions and exceptions specified in the order, from dealing with
@@ -1927,8 +1915,8 @@ property in respect of which a forfeiture order has been or could be made in the
 proceedings referred to in subparagraph (1) or (2).
 
 (4) A restraint order-
-(a) may be made only on an application by the Attorney General;
-and
+(a) may be made only on an application by the Director of Public
+Prosecutions; and
 (b) may be made on an ex parte application to a judge in chambers
 without notice.
 
@@ -1944,16 +1932,17 @@ application of a person affected by it.
 (3) In particular, a restraint order shall be discharged on an application
 under subparagraph (2)-
 (a) in the case of an order made under paragraph 5(2), if the
-proceedings in respect of the offence are not instituted within
-such time as the court considers reasonable; and
+proceedings in respect of the offence are not instituted within such
+time as the court considers reasonable; and
+2014 Revision
+
+Terrorism Law (2015 Revision)
+45
 (b) in any case, if the proceedings for the offence have been
 concluded.
 7.
 (1) A constable may seize any property subject to a restraint order for the
 purpose of preventing it from being removed from the Islands.
-44
-
-Terrorism Law (2011 Revision)
 
 (2) Property seized under this paragraph shall be dealt with in accordance
 with the court’s directions.
@@ -1966,10 +1955,9 @@ order, the registration of any dealing with any interest in the land;
 particulars of the land, lease or charge thereby affected shall be
 sent to the Registrar of Lands who shall register it in the Land
 Register maintained under section 9 of the Registered Land Law
-(2004 Revision) in respect of the land in question, and no
-restraint order shall bind or affect any interest in the land until it
-has been registered; and
-2004 Revision
+(2004 Revision) in respect of the land in question, and no restraint
+order shall bind or affect any interest in the land until it has been
+registered; and
 (c) so long as the restraint order remains registered, no instrument
 which is inconsistent with it shall be registered.
 Compensation
@@ -1993,15 +1981,16 @@ order may apply to the court for compensation.
 
 (4) The court shall not order compensation to be paid in any case unless
 the court is satisfied-
+2004 Revision
+
+Terrorism Law (2015 Revision)
+46
 (a) that there has been some serious default on the part of a person
 concerned in the investigation or prosecution of the offence
 concerned;
 (b) that the person concerned was or was acting as a member of the
-Service or was acting under the authority of the Attorney
-General;
-45
-
-Terrorism Law (2011 Revision)
+Service or was acting under the authority of the Director of Public
+Prosecutions;
 (c) that the applicant has suffered loss in consequence of anything
 done in relation to the property by or in pursuance of the
 forfeiture order or restraint order; and
@@ -2012,8 +2001,8 @@ order compensation to be paid.
 appears to the court that the proceedings would have been instituted or continued
 even if the serious default had not occurred.
 
-(6) The amount of compensation to be paid under this section shall be
-such as the court thinks just in all the circumstances of the case.
+(6) The amount of compensation to be paid under this section shall be such
+as the court thinks just in all the circumstances of the case.
 Proceedings for an offence: timing
 10. (1) For the purposes of this Schedule, proceedings for an offence are
 instituted-
@@ -2035,13 +2024,14 @@ property; or
 there is no further possibility of one being made as a result of an
 appeal (disregarding any power of a court to grant leave to appeal
 out of time).
+
+
+Terrorism Law (2015 Revision)
+47
 PART 2
 EXTERNAL ORDERS
 Enforcement of orders made in designated countries
-11. (1) The Governor in Cabinet may, by Order-
-46
-
-Terrorism Law (2011 Revision)
+11. (1) The Cabinet may, by Order-
 (a) designate countries and territories outside the Islands to whose
 external orders and proceedings this Law shall apply, subject to
 subparagraph (2); and
@@ -2078,15 +2068,15 @@ falling to be done under the order.
 (5) An order under this paragraph may also make provision with respect to
 anything falling to be done on behalf of the Islands in a designated country or
 territory in relation to proceedings in that country or territory for or in connection
+
+Terrorism Law (2015 Revision)
+48
 with the making of an external order.
 
 (6) An external order shall be enforced in the Islands only in accordance
 with-
 (a) the provisions of, or any provisions made under, this paragraph,
 and
-47
-
-Terrorism Law (2011 Revision)
 (b) any provisions made by rules of court as to the manner in which,
 and the conditions subject to which, such orders are to be
 enforced in the Islands.
@@ -2112,29 +2102,29 @@ paragraph 2(1) to give effect to a forfeiture order made by it, and -
 (b) after making any payments required under paragraph 2(1)(d) or
 (3), the balance of any sums received by the proper officer as
 defined by paragraph 4(1) by an order made under this
-subparagraph shall be paid by him to the Governor in Cabinet.
+subparagraph shall be paid by him to the Cabinet.
 
 (10) If an external restraint order is registered under this paragraph -
 (a) paragraphs 7 and 8 shall apply as they apply to a restraint order
 under paragraph 5; and
 (b) the court shall have the like power, in relation to proceedings
-brought or likely to be brought for that order, to make an order
-for inspection of property or for related matters as it would have,
+brought or likely to be brought for that order, to make an order for
+inspection of property or for related matters as it would have,
 under any law for the time being in force in the Islands, if those
 proceedings had been brought or were likely to be brought in the
 court.
 
 (11) In addition, if an external order is registered under this paragraph -
-(a) the court shall have, in relation to its enforcement, the same
-power as if the order had originally been made in the court;
-(b) proceedings for or with respect to its enforcement may be taken
-as if the order had originally been made in the court; and
-48
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+49
+(a) the court shall have, in relation to its enforcement, the same power
+as if the order had originally been made in the court;
+(b) proceedings for or with respect to its enforcement may be taken as
+if the order had originally been made in the court; and
 (c) proceedings for or with respect to the contravention of such an
-order, whether before or after such registration, may be taken as
-if the order had originally been made in the court.
+order, whether before or after such registration, may be taken as if
+the order had originally been made in the court.
 
 (12) The court may also make such orders or do otherwise as seems to it
 appropriate for the purpose of -
@@ -2158,7 +2148,7 @@ the Islands governing that matter, be done in accordance with such directions in
 that behalf as may be given by a judge of the court on application made ex parte
 to him in chambers.
 
-(15) An order made by the Governor in Cabinet under this paragraph-
+(15) An order made by the Cabinet under this paragraph-
 (a) may make different provision for different matters; and
 (b) shall not be made unless a draft of it has been laid before and
 approved by resolution of the Legislative Assembly.
@@ -2167,19 +2157,19 @@ PART 3
 INSOLVENCY
 General
 12. In this Part -
+
+Terrorism Law (2015 Revision)
+50
 “ancillary order” means an order made in connection with a forfeiture, other than
 the forfeiture order;
 “forfeiture order” means an order made in the Islands under section 28 or an
 external forfeiture order which is enforceable in the Islands under an order made
-by the Governor in Cabinet under paragraph 11;
-49
-
-Terrorism Law (2011 Revision)
-“forfeited property” means the money or other property to which a forfeiture
-order applies, and
+by the Cabinet under paragraph 11;
+“forfeited property” means the money or other property to which a forfeiture order
+applies, and
 “restraint order” means an order made under paragraph 5 or an external restraint
-order which is enforceable in the Islands under an order made by the Governor in
-Cabinet under paragraph 11.
+order which is enforceable in the Islands under an order made by the Cabinet
+under paragraph 11.
 Protection of creditors against forfeiture
 13. (1) During the period of six months beginning with the making of a
 forfeiture order, the following shall not be disposed of under this Schedule-
@@ -2192,8 +2182,8 @@ this Schedule when-
 (a) in the case of a forfeiture order made in the Islands, it is paid to
 the person or authority authorised by law in the Islands to receive
 the proceeds of fines; or
-(b) in the case of an external forfeiture order, it is paid to the
-Governor in Cabinet under paragraph 11(9)(b).
+(b) in the case of an external forfeiture order, it is paid to the Cabinet
+under paragraph 11(9)(b).
 14. (1) This paragraph applies where-
 (a) before or after a forfeiture order is made, the commencement of
 an insolvency occurs in qualifying insolvency proceedings;
@@ -2209,6 +2199,9 @@ making of the forfeiture order.
 (a) the property in relation to which the insolvency practitioner
 would, but for the forfeiture order, exercise a function as
 described in subparagraph (1)(b); and
+
+Terrorism Law (2015 Revision)
+51
 (b) the proceeds of sale of that property.
 
 (3) The property-
@@ -2216,9 +2209,6 @@ described in subparagraph (1)(b); and
 order; and
 (b) shall be dealt with in the insolvency proceedings as if the
 forfeiture order had never been made.
-50
-
-Terrorism Law (2011 Revision)
 
 (4) (a) The property to which subparagraph (3) applies is the balance
 remaining after the relevant officer has exercised his powers
@@ -2237,11 +2227,10 @@ making of an insolvency administration order; or
 winding up or, where no such resolution has been passed, the
 making of an order by a court for its winding up.
 15. (1) Where under paragraph 14(3) property falls to be dealt with in
-insolvency proceedings, the Governor in Cabinet shall be taken to be a creditor in
-those proceedings to the amount or value of the property.
+insolvency proceedings, the Cabinet shall be taken to be a creditor in those
+proceedings to the amount or value of the property.
 
-(2) The debt of the Governor in Cabinet shall rank after the debts of all
-other creditors.
+(2) The debt of the Cabinet shall rank after the debts of all other creditors.
 16. (1) This paragraph applies to any property which ceased to be subject to a
 forfeiture order under paragraph 14(3) in consequence of the making of a
 bankruptcy order.
@@ -2253,24 +2242,24 @@ applicable, any ancillary order if the bankruptcy order is annulled.
 (a) the court which ordered the annulment of the bankruptcy shall
 make an order specifying property comprised in the estate of the
 bankrupt or debtor to the amount or value of the property; and
-(b) the specified property shall become subject to the forfeiture
-order, and any applicable ancillary order, in place of the property.
+
+Terrorism Law (2015 Revision)
+52
+(b) the specified property shall become subject to the forfeiture order,
+and any applicable ancillary order, in place of the property.
 17. (1) Where money or other property falls to be dealt with in accordance
 with paragraph 14(3), the relevant officer may-
 (a) deduct allowable forfeiture expenses from that money;
-51
-
-Terrorism Law (2011 Revision)
 (b) retain so much of that property as he considers necessary for the
 purpose of realising it and deducting allowable forfeiture
 expenses from the proceeds of realisation.
 
-(2) Where property is delivered up in pursuance of paragraph 14(3) and
-the relevant officer has not made provision under subparagraph (1) for all the
+(2) Where property is delivered up in pursuance of paragraph 14(3) and the
+relevant officer has not made provision under subparagraph (1) for all the
 allowable forfeiture expenses, then -
-(a) a person who has incurred allowable forfeiture expenses for
-which provision has not been made shall have a claim to their
-value in the insolvency proceedings, and
+(a) a person who has incurred allowable forfeiture expenses for which
+provision has not been made shall have a claim to their value in
+the insolvency proceedings, and
 (b) the expenses in question shall be treated for the purposes of the
 insolvency proceedings as if they were expenses of those
 proceedings.
@@ -2297,23 +2286,22 @@ for his acting in connection with those proceedings.
 (4) Subparagraphs (1) to (3) are without prejudice to the generality of any
 provision contained in any Law relating to insolvency.
 
+Terrorism Law (2015 Revision)
+53
+
 (5) In this paragraph-
 “insolvency practitioner” means a person acting as such and, for the purposes of
 this paragraph, the question whether any person is acting as such shall be
 determined in accordance with subparagraphs (6), (7) and (8) except that the
 expression shall also include an Official Receiver (however styled) acting as
 receiver or manager of property.
-52
-
-Terrorism Law (2011 Revision)
 
 (6) For the purposes of this paragraph a person acts as an insolvency
 practitioner in relation to a company by acting-
 (a) as its liquidator, provisional liquidator, administrator or
 administrative receiver; or
-(b) as supervisor of a voluntary arrangement approved by it under
-the Companies Law (2011 Revision).
-2011 Revision
+(b) as supervisor of a voluntary arrangement approved by it under the
+Companies Law (2013 Revision).
 
 (7) For the purposes of this paragraph, a person acts as an insolvency
 practitioner in relation to an individual by acting-
@@ -2322,26 +2310,30 @@ practitioner in relation to an individual by acting-
 the benefit of his creditors; or
 (c) as supervisor of a voluntary arrangement proposed by him and
 approved under the Bankruptcy Law (1997 Revision); or
-1997 Revision
-(d) in the case of a deceased individual to whose estate the
-provisions of the law for the time being in force in the Islands
-relating to the administration of the insolvent estates of deceased
-persons apply, as administrator of that estate.
+(d) in the case of a deceased individual to whose estate the provisions
+of the law for the time being in force in the Islands relating to the
+administration of the insolvent estates of deceased persons apply,
+as administrator of that estate.
 
 (8) References in subparagraph (7) to an individual include, except in so
 far as the context otherwise requires, references to a partnership.
-19. (1) The Governor in Cabinet may make an order under this paragraph to
-secure that an external insolvency practitioner has the same rights under this Part
-of the Schedule in relation to property situated in the Islands as he would have if
-he were an insolvency practitioner in the Islands.
+19. (1) The Cabinet may make an order under this paragraph to secure that an
+external insolvency practitioner has the same rights under this Part of the Schedule
+in relation to property situated in the Islands as he would have if he were an
+insolvency practitioner in the Islands.
 
 (2) An order made this paragraph may, in particular, include-
 (a) provision which modifies the rights under this Part of this
 Schedule which are to be conferred under the order;
-(b) provision as to the manner in which the rights conferred under
-the order are to be exercised;
+(b) provision as to the manner in which the rights conferred under the
+order are to be exercised;
 (c) provision as to the conditions subject to which those rights are to
 be exercised, including the obtaining of leave from a court; and
+2013 Revision
+1997 Revision
+
+Terrorism Law (2015 Revision)
+54
 (d) provision empowering a court granting such leave to impose such
 conditions as it thinks fit.
 
@@ -2349,22 +2341,16 @@ conditions as it thinks fit.
 different purposes.
 
 (4) In this paragraph-
-“external insolvency practitioner” means a person exercising under the
-insolvency law of a designated country or territory (that is to say, a country or
-53
-
-Terrorism Law (2011 Revision)
-territory designated as mentioned in paragraph 11) functions corresponding to
-those exercised by insolvency practitioners under the Bankruptcy Law (1997
-Revision);
+“external insolvency practitioner” means a person exercising under the insolvency
+law of a designated country or territory (that is to say, a country or territory
+designated as mentioned in paragraph 11) functions corresponding to those
+exercised by insolvency practitioners under the Bankruptcy Law (1997 Revision);
 “insolvency law of the Islands” include the provisions of the Companies Law
-(2011 Revision), the Bankruptcy Law (1997 Revision) and the provisions of any
+(2013 Revision), the Bankruptcy Law (1997 Revision) and the provisions of any
 other law in the Islands which relate to companies and the disqualification of
 company directors; and
-2011 Revision
-1997 Revision
-“insolvency law of a designated country or territory” means so much of the law
-for the time being in force in that country or territory as corresponds to provisions
+“insolvency law of a designated country or territory” means so much of the law for
+the time being in force in that country or territory as corresponds to provisions
 falling within subparagraph (b).
 Definitions and interpretation
 20. (1) In this Part (other than in paragraph 18)-
@@ -2376,22 +2362,24 @@ proceedings in the Islands as-
 (d) a receiver or manager of any property.
 “qualifying insolvency proceedings” means-
 (a) any proceedings, under any law for the time being in force in the
-Islands relating to insolvency, for the winding up of a company
-or an unregistered company and includes any voluntary winding
-up of a company under any such law;
+Islands relating to insolvency, for the winding up of a company or
+an unregistered company and includes any voluntary winding up
+of a company under any such law;
 (b) any proceedings, under any such law, for the winding up of an
 insolvent partnership;
 (c) any proceedings in bankruptcy; or
 (d) any proceedings, under any such law, in relation to the insolvent
 estate of a deceased person.
 “relevant officer” means the proper officer within the meaning given in paragraph
-4.
+2013 Revision
+1997 Revision
 
+Terrorism Law (2015 Revision)
+55
+4.
 (2) In this Part, references to the proceeds of sale or realisation of property
 are references to the proceeds after deduction of the costs of sale or realisation.
-54
 
-Terrorism Law (2011 Revision)
 SCHEDULE 3
 section 29
 FORFEITURE OF TERRORIST CASH
@@ -2412,7 +2400,7 @@ earmarked as terrorist property.
 found at any place in the Islands.
 
 (3) Cash also includes any kind of monetary instrument found in the
-Islands if the instrument is specified by the Governor in Cabinet by order.
+Islands if the instrument is specified by the Cabinet by order.
 PART 2
 SEIZURE AND DETENTION
 Seizure of cash
@@ -2420,12 +2408,12 @@ Seizure of cash
 (1) An authorised officer may seize any cash if he has reasonable grounds
 for suspecting that it is terrorist cash.
 
+Terrorism Law (2015 Revision)
+56
+
 (2) An authorised officer may also seize cash part of which he has
 reasonable grounds for suspecting to be terrorist cash if it is not reasonably
 practicable to seize only that part.
-55
-
-Terrorism Law (2011 Revision)
 Detention of seized cash
 3.
 (1) While the authorised officer continues to have reasonable grounds for
@@ -2457,30 +2445,30 @@ terrorism and that either -
 (i)
 its continued detention is justified while its intended use is
 further investigated or consideration is given to bringing (in
-the Islands or elsewhere) proceedings against a person for
-an offence with which the cash is connected; or
+the Islands or elsewhere) proceedings against a person for an
+offence with which the cash is connected; or
 (ii) proceedings against any person for an offence with which
 the cash is connected have been started and have not been
 concluded; and
 (b) the second condition is that there are reasonable grounds for
 suspecting that the cash is property earmarked as terrorist
 property and that either-
+
+Terrorism Law (2015 Revision)
+57
 (i)
 its continued detention is justified while its derivation is
 further investigated or consideration is given to bringing (in
 the Islands or elsewhere) proceedings against any person for
 an offence with which the cash is connected; or
-56
-
-Terrorism Law (2011 Revision)
 (ii) proceedings against any person for an offence with which
 the cash is connected have been started and have not been
 concluded.
 Payment of detained cash into an account
 4.
 (1) If cash is detained under this Schedule for more than forty-eight hours,
-it is to be held in an interest-bearing account and the interest accruing on it is to
-be added to it on its forfeiture or release.
+it is to be held in an interest-bearing account and the interest accruing on it is to be
+added to it on its forfeiture or release.
 
 (2) In the case of cash seized under paragraph 2(2), the authorised officer
 shall, on paying it into the account, release so much of the cash then held in the
@@ -2493,25 +2481,25 @@ Release of detained cash
 (1) This paragraph applies while any cash is detained under this Schedule.
 
 (2) A summary court may direct the release of the whole or any part of the
-cash if satisfied, on an application by the person from whom it was seized, that
-the conditions in paragraph 3 for the detention of cash are no longer met in
-relation to the cash to be released.
+cash if satisfied, on an application by the person from whom it was seized, that the
+conditions in paragraph 3 for the detention of cash are no longer met in relation to
+the cash to be released.
 
-(3) An authorised officer may, after notifying the summary court or
-Justice under whose order cash is being detained, release the whole or any part of
-it if satisfied that the detention of the cash to be released is no longer justified.
+(3) An authorised officer may, after notifying the summary court or Justice
+under whose order cash is being detained, release the whole or any part of it if
+satisfied that the detention of the cash to be released is no longer justified.
 
 (4) Cash shall not to be released-
 (a) if an application for its forfeiture under paragraph 6, or for its
 release under paragraph 9, is made, until any proceedings in
 pursuance of the application (including any proceedings on
 appeal) are concluded; and
-(b) if (in the Islands or elsewhere) proceedings are started against
-any person for an offence with which the cash is connected, until
-the proceedings are concluded.
-57
+(b) if (in the Islands or elsewhere) proceedings are started against any
+person for an offence with which the cash is connected, until the
+proceedings are concluded.
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+58
 PART 3
 FORFEITURE
 Forfeiture
@@ -2523,15 +2511,14 @@ authorised officer.
 (2) The court may order the forfeiture of the cash or any part of it if
 satisfied that the cash or part is terrorist cash.
 
-(3) In the case of property earmarked as terrorist property which belongs
-to joint tenants one of whom is an excepted joint owner, the order may not apply
-to so much of it as the court thinks is attributable to the excepted joint owner's
-share.
+(3) In the case of property earmarked as terrorist property which belongs to
+joint tenants one of whom is an excepted joint owner, the order may not apply to
+so much of it as the court thinks is attributable to the excepted joint owner's share.
 
 (4) An excepted joint owner is a joint tenant who obtained the property in
-circumstances in which it would not (as against him) be earmarked; and
-references to his share of the earmarked property are to so much of the property
-as would have been his if the joint tenancy had been severed.
+circumstances in which it would not (as against him) be earmarked; and references
+to his share of the earmarked property are to so much of the property as would
+have been his if the joint tenancy had been severed.
 Appeal against forfeiture
 7.
 (1) Any party to proceedings in which an order is made under paragraph 6
@@ -2542,8 +2529,8 @@ thirty days beginning with the date on which the order is made.
 
 (3) The appeal is to be by way of a rehearing.
 
-(4) The court may make any order it thinks appropriate and where the
-court upholds the appeal, it may order the release of the cash.
+(4) The court may make any order it thinks appropriate and where the court
+upholds the appeal, it may order the release of the cash.
 Application of forfeited cash
 8.
 (1) Cash forfeited under this Schedule, and any accrued interest on it, shall
@@ -2552,9 +2539,9 @@ be paid into the revenue.
 (2) Cash shall not be paid in accordance with subparagraph (1)-
 (a) before the end of the period within which an appeal under
 paragraph 7 may be made; or
-58
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+59
 (b) if a person appeals under that paragraph, before the appeal is
 determined or otherwise disposed of.
 
@@ -2562,9 +2549,9 @@ PART 4
 MISCELLANEOUS
 Victims
 9.
-(1) A person who claims that any cash detained under this Schedule, or
-any part of it, belongs to him may apply to a summary court for the cash or part
-to be released to him under this paragraph.
+(1) A person who claims that any cash detained under this Schedule, or any
+part of it, belongs to him may apply to a summary court for the cash or part to be
+released to him under this paragraph.
 
 (2) The application may be made in the course of proceedings under
 paragraph 3 or 6 or at any other time.
@@ -2578,7 +2565,7 @@ conduct and nor did it then represent such property; and
 (c) the cash claimed belongs to him
 the court may order the cash to be released to the applicant.
 Compensation
-10. (1)  Where a forfeiture order is not made in respect of any cash detained
+10. (1) Where a forfeiture order is not made in respect of any cash detained
 under this Schedule, the person to whom the cash belongs or from whom it was
 seized may make an application to the summary court for compensation.
 
@@ -2593,9 +2580,9 @@ question if the cash had been held in an interest-bearing account.
 (4) Where the court is satisfied that, taking account of any interest to be
 paid under this Schedule or any amount to be paid under subparagraph (2), the
 applicant has suffered loss as a result of the detention of the cash and that the
-59
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+60
 circumstances are exceptional, the court may order compensation or additional
 compensation to be paid to him.
 
@@ -2603,12 +2590,11 @@ compensation to be paid to him.
 the amount the court thinks reasonable, having regard to the loss suffered and any
 other relevant circumstances.
 
-(6) Any compensation ordered to be paid under this paragraph is to be
-paid out of the revenue.
+(6) Any compensation ordered to be paid under this paragraph is to be paid
+out of the revenue.
 
 (7) Where a forfeiture order is made in respect only of a part of any cash
-detained under this Schedule, this paragraph has effect in relation to the other
-part.
+detained under this Schedule, this paragraph has effect in relation to the other part.
 
 (8) This paragraph does not apply if the court makes an order under
 paragraph 9.
@@ -2619,11 +2605,11 @@ Property obtained through terrorism
 or in return for acts of terrorism or acts carried out for the purposes of terrorism.
 
 (2) In deciding whether any property was obtained through terrorism -
-(a) it is immaterial whether or not any money, goods or services
-were provided in order to put the person in question in a position
-to carry out the acts; and
-(b) it is not necessary to show that the act was of a particular kind if
-it is shown that the property was obtained though acts of one of a
+(a) it is immaterial whether or not any money, goods or services were
+provided in order to put the person in question in a position to
+carry out the acts; and
+(b) it is not necessary to show that the act was of a particular kind if it
+is shown that the property was obtained though acts of one of a
 number of kinds, each of which would have been an act of
 terrorism or an act carried out for the purposes of terrorism.
 Property earmarked as terrorist property
@@ -2634,17 +2620,17 @@ it was so obtained, it is earmarked as terrorist property only if it is held by 
 person into whose hands it may be followed.
 
 (3) Property may be followed into the hands of a person obtaining it on a
-60
-
-Terrorism Law (2011 Revision)
 disposal by-
+
+Terrorism Law (2015 Revision)
+61
 (a) the person who obtained the property through terrorism; or
 (b) a person into whose hands it may under this subparagraph be
 followed.
 Tracing property
 13. (1) Where property obtained through terrorism (“the original property”) is
-or has been earmarked as terrorist property, property which represents the
-original property is also earmarked.
+or has been earmarked as terrorist property, property which represents the original
+property is also earmarked.
 
 (2) Where a person enters into a transaction by which-
 (a) he disposes of the original property or of property which under
@@ -2660,11 +2646,10 @@ Mixing property
 terrorist property is mixed with other property whether his property or another's.
 
 (2) The portion of the mixed property which is attributable to the property
-earmarked as terrorist property represents the property obtained through
-terrorism.
+earmarked as terrorist property represents the property obtained through terrorism.
 
-(3) Property earmarked as terrorist property is mixed with other property
-if for example it is used -
+(3) Property earmarked as terrorist property is mixed with other property if
+for example it is used -
 (a) to increase funds held in a bank account;
 (b) in part payment for the acquisition of an asset;
 (c) for the restoration or improvement of land; or
@@ -2674,16 +2659,16 @@ Accruing profits
 15. (1) This paragraph applies where a person who has property earmarked as
 terrorist property obtains further property consisting of profits accruing in respect
 of the earmarked property.
-61
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+62
 (2) The further property is to be treated as representing the property
 obtained through terrorism.
 General exceptions
 16. (1) Where-
 (a) a person disposes of property earmarked as terrorist property; and
-(a) the person who obtains it on the disposal does so in good faith,
-for value and without notice that it was earmarked,
+(a) the person who obtains it on the disposal does so in good faith, for
+value and without notice that it was earmarked,
 the property may not be followed into that person’s hands and, accordingly, it
 ceases to be earmarked.
 
@@ -2695,8 +2680,7 @@ defendant;
 (b) the plaintiff's claim is based on the defendant's criminal conduct;
 and
 (c) apart from this subparagraph, the sum received, or the property
-obtained by the plaintiff would be earmarked as terrorist
-property,
+obtained by the plaintiff would be earmarked as terrorist property,
 the property ceases to be earmarked.
 
 (3) Where -
@@ -2713,9 +2697,9 @@ EXERCISE OF OFFICERS’ POWERS
 General
 17. An authorised officer may enter any premises for the purposes of exercising
 any of the functions conferred on him under this Schedule.
-62
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+63
 18. An authorised officer may if necessary use reasonable force for the purpose
 of exercising a power conferred on him under this Schedule.
 Information
@@ -2732,16 +2716,16 @@ his disposing of a part of it or to his granting an interest in it or to both; a
 references to the property disposed of are references to any property obtained on
 the disposal.
 
-(2) Where a person grants an interest in property of his which is
-earmarked as terrorist property, the question whether the interest is also
-earmarked is to be determined in the same manner as it is on any other disposal of
-earmarked property.
+(2) Where a person grants an interest in property of his which is earmarked
+as terrorist property, the question whether the interest is also earmarked is to be
+determined in the same manner as it is on any other disposal of earmarked
+property.
 
 (3) A person who makes a payment to another is to be treated as making a
 disposal of his property to the other, whatever form the payment takes.
 
-(4) Where a person’s property passes to another under a will or intestacy
-or by operation of law, it is to be treated as disposed of by him to the other.
+(4) Where a person’s property passes to another under a will or intestacy or
+by operation of law, it is to be treated as disposed of by him to the other.
 
 (5) A person is only to be treated as having obtained his property for value
 in a case where he gave unexecuted consideration if the consideration has become
@@ -2751,14 +2735,14 @@ Definitions
 “authorised officer” means a constable, a customs officer or an immigration
 officer;
 “criminal conduct” means conduct which constitutes an offence in the Islands or
-would constitute an offence in the Islands if it occurred there;
-63
 
-Terrorism Law (2011 Revision)
+Terrorism Law (2015 Revision)
+64
+would constitute an offence in the Islands if it occurred there;
 “interest” means-
 (i)
-in relation to land, any legal estate and any equitable
-interest or power, and
+in relation to land, any legal estate and any equitable interest
+or power, and
 (ii) in relation to property other than land, includes any right
 (including a right to possession of the property);
 “property obtained through terrorism” has the meaning given by paragraph 11;
@@ -2774,9 +2758,7 @@ relevant time.
 (a) the person is convicted or acquitted;
 (b) the prosecution is discontinued; or
 (c) the jury is discharged without a finding.
-64
 
-Terrorism Law (2011 Revision)
 SCHEDULE 4
 section 30
 ACCOUNT MONITORING ORDERS
@@ -2784,43 +2766,42 @@ Definition
 1.
 (1) In this Schedule-
 “financial institution” means-
-(a) a person who carries on a business of taking deposits for which
-he is authorised under the Banks and Trust Companies Law
-(2009 Revision) or any other law of the Islands;
-2009 Revision
+(a) a person who carries on a business of taking deposits for which he
+is authorised under the Banks and Trust Companies Law (2013
+Revision) or any other law of the Islands;
 (b) a building society within the meaning of the Building Societies
-Law (2010 Revision);
-2010 Revision
+Law (2014 Revision);
 (c) a credit union within the meaning of the Co-operative Societies
 Law (2001 Revision);
+2013 Revision
+2014 Revision
 2001 Revision
+
+Terrorism Law (2015 Revision)
+65
 (d) a Savings Bank or a Development Bank established by or under
 any law of the Islands; and
 (e) a person who carries on an insurance or reinsurance business
-under the Insurance Law (2008 Revision).
-2008 Revision
+under the Insurance Law, 2010.
 
-(2) The Governor in Cabinet may by order provide for a class of person-
+(2) The Cabinet may by order provide for a class of person-
 (a) to be a financial institution for the purposes of this Schedule; or
 (b) to cease to be a financial institution for the purposes of this
 Schedule.
 
-(3) An institution which ceases to be a financial institution for the
-purposes of this Schedule whether under subparagraph (2)(b) or otherwise shall
-continue to be treated as a financial institution for the purposes of any
-requirement under this Schedule to provide information which relates to a time
-when the institution was a financial institution.
+(3) An institution which ceases to be a financial institution for the purposes
+of this Schedule whether under subparagraph (2)(b) or otherwise shall continue to
+be treated as a financial institution for the purposes of any requirement under this
+Schedule to provide information which relates to a time when the institution was a
+financial institution.
 Account monitoring orders
 2.
 (1) A judge, on application made to him by a constable of at least the rank
 of inspector, may make an account monitoring order if he is satisfied that-
 (a) the order is sought for the purposes of a terrorist investigation;
-(b) the tracing of terrorist property is desirable for the purposes of
-the investigation; and
+(b) the tracing of terrorist property is desirable for the purposes of the
+investigation; and
 (c) the order will enhance the effectiveness of the investigation.
-65
-
-Terrorism Law (2011 Revision)
 
 (2) The application for an account monitoring order shall state that the
 order is sought against the financial institution specified in the application in
@@ -2840,6 +2821,10 @@ held; or
 
 (4) An account monitoring order is an order that the financial institution
 specified in the application for the order shall-
+Law 32 of 2010
+
+Terrorism Law (2015 Revision)
+66
 (a) for the period specified in the order,
 (b) in the manner so specified,
 (c) at or by the time or times so specified, and
@@ -2863,9 +2848,6 @@ be made to the court by the constable who applied for the order or any other
 constable or by any person affected by the order.
 
 (2) The court may either discharge the order or may vary the order subject
-66
-
-Terrorism Law (2011 Revision)
 such conditions as it sees fit.
 Rules of court
 5.
@@ -2873,8 +2855,8 @@ Rules of court may make provision as to the practice and procedure to be
 followed in connection with proceedings relating to account monitoring orders.
 Effect of orders
 6.
-(1) An account monitoring order has effect in spite of any restriction on
-the disclosure of information (however imposed).
+(1) An account monitoring order has effect in spite of any restriction on the
+disclosure of information (however imposed).
 
 (2) An institution which fails to comply with an account monitoring order
 commits an offence.
@@ -2882,6 +2864,9 @@ Statements
 7.
 (1) A statement made by a financial institution in response to an account
 monitoring order may not be used in evidence against it in criminal proceedings.
+
+Terrorism Law (2015 Revision)
+67
 
 (2) Subparagraph (1) does not apply-
 (a) in the case of proceedings for contempt of court;
@@ -2902,11 +2887,8 @@ Offence by body corporate, etc.
 8.
 (1) This paragraph applies where an offence under paragraph 6(2) is
 committed by an institution and it is proved that the offence-
-(a) was committed with the consent or connivance of an officer of
-the institution; or
-67
-
-Terrorism Law (2011 Revision)
+(a) was committed with the consent or connivance of an officer of the
+institution; or
 (b) was attributable to neglect on the part of an officer of the
 institution.
 
@@ -2927,9 +2909,12 @@ paragraph-
 (5) In the case of an institution which is a partnership, in this paragraph-
 “officer” means a partner.
 
+Terrorism Law (2015 Revision)
+68
+
 (6) In the case of an institution which is an unincorporated association
-(other than a partnership), in this paragraph “officer” means a person concerned
-in the management or control of the association.
+(other than a partnership), in this paragraph “officer” means a person concerned in
+the management or control of the association.
 Self incrimination
 9.
 (1) Customer information provided by a financial institution under this
@@ -2938,22 +2923,16 @@ institution or any of its officers or employees.
 
 (2) Subparagraph (1) shall not apply in relation to proceedings for an
 offence under paragraph 1(3) including proceedings brought under paragraph 8.
-68
 
-Terrorism Law (2011 Revision)
 SCHEDULE 4A
 section 29A
 FREEZING OF FUNDS, ETC. OF DESIGNATED PERSONS
 PRELIMINARY
 Interpretation
 1.
- In this Schedule-
-“Caymanian” means a person who possesses Caymanian status under the
-repealed Immigration Law (2003 Revision) or any earlier law providing for the
-same or similar rights, and includes a person who acquired that status under Part
-III of the Immigration Law (2011 Revision);
-2003 Revision
-2011 Revision
+In this Schedule-
+“Caymanian” has the same meaning as in section 2 of the Immigration Law (2015
+Revision);
 “designated person” has the meaning given by paragraph 2;
 “economic resources” has the meaning given by paragraph 37(2);
 “final designation” means a designation under paragraph 3 including any renewed
@@ -2961,10 +2940,14 @@ designation;
 “financial services” has the meaning given by paragraph 38;
 “funds” has the meaning given by paragraph 37(1);
 “government entity” means any body of the Cayman Islands Government and
-includes a ministry, portfolio, statutory authority, government company, the
-Office of the Complaints Commissioner and the Audit Office;
+includes a ministry, portfolio, statutory authority, government company, the Office
+of the Complaints Commissioner and the Audit Office;
 “interim designation” means a designation under paragraph 7;
 “relevant institution” means-
+2015 Revision
+
+Terrorism Law (2015 Revision)
+69
 (a) the Cayman Islands Monetary Authority; or
 (b) a body or person who is part of the regulated sector;
 “relevant Security Council resolutions” means-
@@ -2974,9 +2957,7 @@ United Nations on 28th September 2001; and
 United Nations on 20th December 2002; and
 “terrorist activity” has the meaning given by paragraph 3(3).
 
-69
 
-Terrorism Law (2011 Revision)
 TERRORIST ASSET-FREEZING
 Designated persons
 Introductory
@@ -3006,20 +2987,19 @@ protecting members of the public from terrorism that financial
 restrictions should be applied in relation to the person.
 
 (3) For the purposes of this Schedule involvement in terrorist activity
+
+Terrorism Law (2015 Revision)
+70
 means any one or more of the following-
 (a) the commission, preparation or instigation of acts of terrorism;
 (b) conduct that facilitates the commission, preparation or instigation
 of such acts, or that is intended to do so;
-(c) conduct that gives support or assistance to persons who are
-known or believed by the person concerned to be involved in
-conduct falling within subsubparagraph (a) or (b).
+(c) conduct that gives support or assistance to persons who are known
+or believed by the person concerned to be involved in conduct
+falling within subsubparagraph (a) or (b).
 
 (4) It is immaterial whether the acts of terrorism in question are specific
 acts of terrorism or acts of terrorism generally.
-
-70
-
-Terrorism Law (2011 Revision)
 Notification of final designation
 4.
 (1) Where the Governor makes a final designation of a person, he shall-
@@ -3028,9 +3008,8 @@ and
 (b) cause the designation to be published in accordance with this
 paragraph.
 
-(2) Unless one or more of the conditions set out in subparagraph (3) is
-met, the Governor shall cause the designation to be published by notice in the
-Gazette.
+(2) Unless one or more of the conditions set out in subparagraph (3) is met,
+the Governor shall cause the designation to be published by notice in the Gazette.
 
 (3) The conditions referred to in subparagraph (2) are that-
 (a) the Governor believes that the designated person is an individual
@@ -3053,19 +3032,18 @@ Duration of final designation
 (1) A final designation expires at the end of the period of one year
 beginning with the date on which it was made, unless it is renewed.
 
-(2) The Governor may renew a final designation at any time before it
-expires, if the requirements in paragraph 3(1) or (2) (a) and (b) continue to be
-met.
+Terrorism Law (2015 Revision)
+71
 
-(3) A renewed final designation expires at the end of the period of one
-year beginning with the date on which it was renewed, or last renewed, unless it
-is renewed again.
+(2) The Governor may renew a final designation at any time before it
+expires, if the requirements in paragraph 3(1) or (2) (a) and (b) continue to be met.
+
+(3) A renewed final designation expires at the end of the period of one year
+beginning with the date on which it was renewed, or last renewed, unless it is
+renewed again.
 
 (4) Paragraph 4 applies where a final designation is renewed, or further
 renewed, as in relation to the original making of a final designation.
-71
-
-Terrorism Law (2011 Revision)
 
 (5) Where a final designation expires the Governor shall-
 (a) give written notice of that fact to the designated person; and
@@ -3076,8 +3054,8 @@ Variation or revocation of final designation
 (1) The Governor may vary or revoke a final designation at any time.
 
 (2) Where a final designation is varied or revoked, the Governor shall-
-(a) give written notice of the variation or revocation to the
-designated person; and
+(a) give written notice of the variation or revocation to the designated
+person; and
 (b) take reasonable steps to bring the variation or revocation to the
 attention of the persons informed of the designation.
 Interim designations
@@ -3088,8 +3066,8 @@ purposes of this Schedule if the United Nations Security Council has advised tha
 measures should be taken in relation to a person because of the risks of terrorist
 activities being carried on by that person.
 
-(2) The Governor may also make an interim designation of a person for
-the purposes of this Schedule if-
+(2) The Governor may also make an interim designation of a person for the
+purposes of this Schedule if-
 (a) he reasonably suspects-
 (i)
 that the person is or has been involved in terrorist activity;
@@ -3097,6 +3075,9 @@ that the person is or has been involved in terrorist activity;
 by a person within subsubsubparagraph (i); or
 (iii) that the person is acting on behalf of or at the direction of a
 person within subsubsubparagraph (i); and
+
+Terrorism Law (2015 Revision)
+72
 (b) he considers that it is necessary for purposes connected with
 protecting members of the public from terrorism that financial
 restrictions should be applied in relation to the person.
@@ -3106,10 +3087,6 @@ they apply for the purposes of that paragraph.
 
 (4) The Governor shall not make more than one interim designation of the
 same person in relation to the same, or substantially the same, evidence.
-
-72
-
-Terrorism Law (2011 Revision)
 Notification of interim designation
 8.
 (1) Where the Governor makes an interim designation of a person, he
@@ -3119,8 +3096,8 @@ and
 (b) cause the designation to be published in accordance with this
 paragraph.
 
-(2) Unless one or more of the conditions set out in subparagraph (3) is
-met, the Governor shall publicise the designation by notice in the Gazette.
+(2) Unless one or more of the conditions set out in subparagraph (3) is met,
+the Governor shall publicise the designation by notice in the Gazette.
 
 (3) The conditions referred to in subparagraph (2) are that-
 (a) the Governor believes that the designated person is an individual
@@ -3143,6 +3120,9 @@ Duration of interim designation
 (1) An interim designation expires-
 (a) at the end of the period of thirty days beginning with the date on
 which it was made; or
+
+Terrorism Law (2015 Revision)
+73
 (b) on the making of a final designation in relation to the same
 person,
 whichever is the earlier.
@@ -3153,9 +3133,6 @@ whichever is the earlier.
 persons informed of the designation.
 
 (3) Where an interim designation expires on the making of a final
-73
-
-Terrorism Law (2011 Revision)
 designation in relation to the same person-
 (a) a notice under subparagraph (2) may be combined with a notice
 under paragraph 4(1)(a); and
@@ -3165,8 +3142,8 @@ Variation or revocation of interim designation
 10. (1) The Governor may vary or revoke an interim designation at any time.
 
 (2) Where an interim designation is varied or revoked the Governor shall-
-(a) give written notice of the variation or revocation to the
-designated person; and
+(a) give written notice of the variation or revocation to the designated
+person; and
 (b) take reasonable steps to bring the variation or revocation to the
 attention of the persons informed of the designation.
 Confidential information
@@ -3176,26 +3153,24 @@ informs only certain persons of a designation, he may specify that information
 contained in it is to be treated as confidential.
 
 (2) A person who-
-(a) is provided with information that is to be treated as confidential
-in accordance with subparagraph (1); or
+(a) is provided with information that is to be treated as confidential in
+accordance with subparagraph (1); or
 (b) obtains such information,
 shall not, subject to subparagraph (3), disclose it if he knows, or has reasonable
 cause to suspect, that the information is to be treated as confidential.
 
 (3) The prohibition in subparagraph (2) does not apply to any disclosure
+
+Terrorism Law (2015 Revision)
+74
 made by the person with lawful authority.
 
 (4) For the purposes of this paragraph information is disclosed with lawful
 authority if-
 (a) the disclosure is by, or is authorised by, the Governor;
-(b) the disclosure is by, or with the consent of, the designated
-person;
-(c) the disclosure is necessary to give effect to a requirement
-imposed under or by virtue of this Schedule or any other
-enactment; or
-74
-
-Terrorism Law (2011 Revision)
+(b) the disclosure is by, or with the consent of, the designated person;
+(c) the disclosure is necessary to give effect to a requirement imposed
+under or by virtue of this Schedule or any other enactment; or
 (d) the disclosure is required, under rules of court, tribunal rules or a
 court or tribunal order, for the purposes of legal proceedings of
 any description.
@@ -3203,8 +3178,8 @@ any description.
 (5) This paragraph does not prevent the disclosure of information that is
 already, or has previously been, available to the public from other sources.
 
-(6) A person who contravenes the prohibition in subparagraph (2)
-commits an offence.
+(6) A person who contravenes the prohibition in subparagraph (2) commits
+an offence.
 Prohibitions in relation to designated persons
 Freezing of funds and economic resources
 12. (1) A person shall not deal with funds or economic resources owned, held
@@ -3216,9 +3191,9 @@ resources.
 (a) in relation to funds-
 (i)
 use, alter, move, allow access to or transfer;
-(ii) deal with the funds in any other way that would result in
-any change in volume, amount, location, ownership,
-possession, character or destination; or
+(ii) deal with the funds in any other way that would result in any
+change in volume, amount, location, ownership, possession,
+character or destination; or
 (iii) make any other change that would enable use, including
 portfolio management; and
 (b) in relation to economic resources, exchange or use in exchange
@@ -3226,8 +3201,12 @@ for funds, goods or services.
 
 (3) Subparagraph (1) is subject to paragraphs 17 and 18.
 
-(4) A person who contravenes the prohibition in subparagraph (1)
-commits an offence.
+(4) A person who contravenes the prohibition in subparagraph (1) commits
+an offence.
+
+
+Terrorism Law (2015 Revision)
+75
 Making funds or financial services available to designated person
 13. (1) A person shall not make funds or financial services available, directly
 or indirectly, to a designated person if the first-mentioned person knows, or has
@@ -3236,11 +3215,8 @@ available.
 
 (2) Subparagraph (1) is subject to paragraphs 17 and 18.
 
-(3) A person who contravenes the prohibition in subparagraph (1)
-75
-
-Terrorism Law (2011 Revision)
-commits an offence.
+(3) A person who contravenes the prohibition in subparagraph (1) commits
+an offence.
 Making funds or financial services available for benefit of designated person
 14. (1) A person shall not make funds or financial services available to any
 person for the benefit of a designated person if the first-mentioned person knows,
@@ -3251,14 +3227,13 @@ services so available.
 (a) funds are made available for the benefit of a designated person
 only if that person thereby obtains, or is able to obtain, a
 significant financial benefit; and
-(b) “financial benefit” includes the discharge of a financial
-obligation for which the designated person is wholly or partly
-responsible.
+(b) “financial benefit” includes the discharge of a financial obligation
+for which the designated person is wholly or partly responsible.
 
 (3) Subparagraph (1) is subject to paragraphs 17 and 18.
 
-(4) A person who contravenes the prohibition in subparagraph (1)
-commits an offence.
+(4) A person who contravenes the prohibition in subparagraph (1) commits
+an offence.
 Making economic resources available to designated person
 15. (1) A person shall not make economic resources available, directly or
 indirectly, to a designated person if the first-mentioned person knows, or has
@@ -3270,29 +3245,28 @@ services.
 
 (2) Subparagraph (1) is subject to paragraph 18.
 
-(3) A person who contravenes the prohibition in subparagraph (1)
-commits an offence.
+(3) A person who contravenes the prohibition in subparagraph (1) commits
+
+Terrorism Law (2015 Revision)
+76
+an offence.
 Making economic resources available for benefit of designated person
 16. (1) A person shall not make economic resources available to any person
 for the benefit of a designated person if the first-mentioned person knows, or has
 reasonable cause to suspect, that he is making the economic resources so
 available.
-76
-
-Terrorism Law (2011 Revision)
 
 (2) For the purposes of this paragraph-
 (a) economic resources are made available for the benefit of a
 designated person only if that person thereby obtains, or is able to
 obtain, a significant financial benefit; and
-(b) “financial benefit” includes the discharge of a financial
-obligation for which the designated person is wholly or partly
-responsible.
+(b) “financial benefit” includes the discharge of a financial obligation
+for which the designated person is wholly or partly responsible.
 
 (3) Subparagraph (1) is subject to paragraph 18.
 
-(4) A person who contravenes the prohibition in subparagraph (1)
-commits an offence.
+(4) A person who contravenes the prohibition in subparagraph (1) commits
+an offence.
 Exceptions and licences
 Exceptions
 17. (1) The prohibitions in paragraphs 12 to 14 are not contravened by a
@@ -3302,9 +3276,9 @@ relevant institution crediting a frozen account with-
 were concluded or arose before the account became a frozen
 account.
 
-(2) The prohibitions in paragraphs 13 and 14 on making funds available
-do not prevent a relevant institution from crediting a frozen account where it
-receives funds transferred to the account.
+(2) The prohibitions in paragraphs 13 and 14 on making funds available do
+not prevent a relevant institution from crediting a frozen account where it receives
+funds transferred to the account.
 
 (3) A relevant institution shall inform the Governor without delay if it
 credits a frozen account in accordance with subparagraph (1)(b) or (2).
@@ -3312,6 +3286,10 @@ credits a frozen account in accordance with subparagraph (1)(b) or (2).
 (4) In this paragraph “frozen account” means an account with a relevant
 institution which is held or controlled, directly or indirectly, by a designated
 person.
+
+
+Terrorism Law (2015 Revision)
+77
 Licences
 18. (1) The prohibitions in paragraphs 12 to 16 do not apply to anything done
 under the authority of a licence granted by the Governor.
@@ -3320,9 +3298,6 @@ under the authority of a licence granted by the Governor.
 (a) general or granted to a category of persons or to a particular
 person;
 (b) subject to conditions; and
-77
-
-Terrorism Law (2011 Revision)
 (c) of indefinite duration or subject to an expiry date.
 
 (3) The Governor may vary or revoke a licence at any time.
@@ -3337,8 +3312,7 @@ publicise the grant, variation or revocation of the licence.
 (5) A person commits an offence who, for the purpose of obtaining a
 licence, knowingly or recklessly-
 (a) provides information that is false in a material respect; or
-(b) provides or produces a document that is not what it purports to
-be.
+(b) provides or produces a document that is not what it purports to be.
 
 (6) A person who purports to act under the authority of a licence but who
 fails to comply with any conditions included in the licence commits an offence.
@@ -3351,26 +3325,26 @@ knowing that the object or effect of them is (whether directly or indirectly)-
 Information
 Information for Governor
 Reporting obligations of relevant institutions
+
+Terrorism Law (2015 Revision)
+78
 20. (1) A relevant institution shall inform the Governor as soon as practicable
 if-
 (a) it knows, or has reasonable cause to suspect, that a person-
 (i)
 is a designated person; or
-(ii) has committed an offence under any provision of
-paragraphs 12 to 16; and
+(ii) has committed an offence under any provision of paragraphs
+12 to 16; and
 (b) the information or other matter on which the knowledge or
 suspicion is based came to it in the course of carrying on its
 business.
 
 (2) Where a relevant institution informs the Governor under subparagraph
-78
-
-Terrorism Law (2011 Revision)
 (1), it shall state-
 (a) the information or other matter on which the knowledge or
 suspicion is based; and
-(b) any information it holds about the person by which the person
-can be identified.
+(b) any information it holds about the person by which the person can
+be identified.
 
 (3) Subparagraph (4) applies if-
 (a) a relevant institution informs the Governor under subparagraph
@@ -3379,8 +3353,8 @@ is a designated person; and
 (b) that person is a customer of the institution.
 
 (4) The relevant institution shall also state the nature and amount or
-quantity of any funds or economic resources held by it for the customer at the
-time when it first had the knowledge or suspicion.
+quantity of any funds or economic resources held by it for the customer at the time
+when it first had the knowledge or suspicion.
 
 (5) A relevant institution that fails to comply with any requirement of
 subparagraph (1), (2) or (4) commits an offence.
@@ -3396,6 +3370,9 @@ information as the Governor may reasonably require about expenditure-
 (a) by or on behalf of the designated person; or
 (b) for the benefit of the designated person.
 
+Terrorism Law (2015 Revision)
+79
+
 (3) The power in subparagraph (1) or (2) is exercisable only where the
 Governor believes that it is necessary for the purpose of monitoring compliance
 with or detecting evasion of this Schedule.
@@ -3408,9 +3385,6 @@ under the licence.
 
 (5) The Governor may request any person in or resident in the Islands to
 provide such information as the Governor may reasonably require in order to-
-79
-
-Terrorism Law (2011 Revision)
 (a) establish for the purposes of this Schedule-
 (i)
 the nature and amount or quantity of any funds or economic
@@ -3421,8 +3395,7 @@ resources or financial services made available directly or
 indirectly to, or for the benefit of, a designated person; or
 (iii) the nature of any financial transactions entered into by a
 designated person;
-(b) monitor compliance with or detecting evasion of this Schedule;
-or
+(b) monitor compliance with or detecting evasion of this Schedule; or
 (c) obtain evidence of the commission of an offence under this
 Schedule.
 
@@ -3444,6 +3417,9 @@ Production of documents
 22. (1) A request under paragraph 21 may include a request to produce
 specified documents or documents of a specified description.
 
+Terrorism Law (2015 Revision)
+80
+
 (2) Where the Governor requests that documents be produced, he may-
 (a) cause copies to be made of, or extracts to be taken from, any
 document so produced;
@@ -3455,9 +3431,6 @@ who is-
 (i)
 in the case of a partnership, a present or past partner or
 employee of the partnership; or
-80
-
-Terrorism Law (2011 Revision)
 (ii) in any other case, a present or past officer or employee of
 the body concerned,
 to give such an explanation.
@@ -3474,8 +3447,8 @@ Failure to comply with request for information
 23. (1) A person commits an offence who-
 (a) without reasonable excuse refuses or fails within the time and in
 the manner specified, (or, if no time has been specified, within a
-reasonable time) to comply with any request made or
-requirement under paragraph 20, 21 or 22;
+reasonable time) to comply with any request made or requirement
+under paragraph 20, 21 or 22;
 (b) knowingly or recklessly gives any information, or produces any
 document, which is false in a material particular in response to
 such a request;
@@ -3488,6 +3461,9 @@ his powers under paragraphs 20, 21 and 22.
 (2) Where a person is convicted of an offence under this paragraph, the
 court may make an order requiring that person, within such period as may be
 specified in the order, to comply with the request.
+
+Terrorism Law (2015 Revision)
+81
 Disclosure of information by Governor
 General power to disclose information
 24. (1) The Governor may disclose any information obtained by him in
@@ -3497,9 +3473,6 @@ and any copy made of, or extract taken from, any document so obtained-
 (b) to a public officer;
 (c) to the Reporting Authority or the Cayman Islands Monetary
 Authority;
-81
-
-Terrorism Law (2011 Revision)
 (d) for the purpose of giving assistance or co-operation, pursuant to
 the relevant Security Council resolutions, to-
 (i)
@@ -3522,8 +3495,8 @@ to any third party.
 capacity as a servant or agent of another person.
 Co-operation with local or international investigations
 25. The Governor shall take such steps as he considers appropriate to co-operate
-with any investigation, in the Islands or elsewhere, relating to the funds,
-economic resources or financial transactions of a designated person.
+with any investigation, in the Islands or elsewhere, relating to the funds, economic
+resources or financial transactions of a designated person.
 Application of provisions
 26. (1) Nothing done under paragraphs 20 to 25 shall be treated as a breach of
 any restriction imposed by statute or otherwise.
@@ -3531,6 +3504,9 @@ any restriction imposed by statute or otherwise.
 (2) Notwithstanding subparagraph (1), nothing done under paragraphs 20
 to 25 authorises a disclosure that contravenes the Freedom of Information Law,
 2007.
+
+Terrorism Law (2015 Revision)
+82
 
 (3) Paragraphs 20 to 25 shall not be considered to require a person who
 has acted as an attorney-at-law for any person to disclose any privileged
@@ -3543,12 +3519,9 @@ information may be disclosed apart from those paragraphs.
 conditions in connection with the discharge of his functions under paragraph 18.
 
 (6) In this paragraph-
-82
-
-Terrorism Law (2011 Revision)
 “information” includes documents; and
-“privileged information” means information with respect to which a claim to
-legal professional privilege could be maintained in legal proceedings.
+“privileged information” means information with respect to which a claim to legal
+professional privilege could be maintained in legal proceedings.
 Supplementary provisions
 Supervision of exercise of powers
 Appeal to the court in relation to designations
@@ -3557,8 +3530,8 @@ Appeal to the court in relation to designations
 (b) to renew a final designation of a person; or
 (c) not to vary or revoke an interim or final designation of a person.
 
-(2) The designated person concerned may appeal against any such
-decision to the Grand Court.
+(2) The designated person concerned may appeal against any such decision
+to the Grand Court.
 
 (3) On an appeal under subparagraph (2), the court may make such order
 as it considers appropriate.
@@ -3567,10 +3540,13 @@ as it considers appropriate.
 effect of the decision to which the appeal relates.
 Review of other decisions by the court
 28. (1) This paragraph applies to any decision of the Governor in connection
-with his functions under this Schedule other than a decision to which paragraph
-27 applies.
+with his functions under this Schedule other than a decision to which paragraph 27
+applies.
 
 (2) Any person affected by a decision to which this paragraph applies may
+
+Terrorism Law (2015 Revision)
+83
 apply to the Grand Court for the decision to be set aside.
 
 (3) In determining whether the decision should be set aside, the court shall
@@ -3579,11 +3555,6 @@ apply the principles applicable on an application for judicial review.
 (4) If the court decides that a decision should be set aside it may make any
 order, or give any relief, as may be made or given in proceedings for judicial
 review.
-
-
-83
-
-Terrorism Law (2011 Revision)
 Rules of court
 29. The Rules Committee of the Grand Court may make rules in relation to
 proceedings on an appeal under paragraph 27 or on a claim arising from any
@@ -3603,14 +3574,17 @@ of two years or to both; or
 (b) on summary conviction, to a fine of two thousand dollars or to
 imprisonment for a term of six months or to both.
 
-(3) A person who commits an offence under paragraph 20(5) or 23 is
-liable on summary conviction to a fine or to imprisonment for a term of one year
-or to both.
+(3) A person who commits an offence under paragraph 20(5) or 23 is liable
+on summary conviction to a fine or to imprisonment for a term of one year or to
+both.
 Extra-territorial application of offences
 31. (1) An offence under this Schedule may be committed by conduct wholly
 or partly outside the Islands by-
 (a) a Caymanian; or
 (b) a body incorporated or constituted under the law of the Islands.
+
+Terrorism Law (2015 Revision)
+84
 
 (2) In this paragraph “conduct” includes acts and omissions.
 
@@ -3618,9 +3592,6 @@ or partly outside the Islands by-
 otherwise than under this paragraph.
 Liability of officers of body corporate etc.
 32. (1) Where an offence under this Schedule committed by a body corporate-
-84
-
-Terrorism Law (2011 Revision)
 (a) is committed with the consent or connivance of any director,
 manager, secretary or other similar officer of the body corporate,
 or any person who was purporting to act in any such capacity; or
@@ -3647,11 +3618,14 @@ all incidental purposes be treated as having been committed in the Islands.
 Time limit for proceedings for summary offences
 34. (1) An information relating to an offence under paragraph 20(5) or 23 may
 be tried by a summary court if it is laid-
-(a) at any time within three years after the commission of the
-offence; and
+(a) at any time within three years after the commission of the offence;
+and
 (b) within twelve months after the date on which evidence sufficient
 in the opinion of the prosecutor to justify the proceedings comes
 to the knowledge of the prosecutor.
+
+Terrorism Law (2015 Revision)
+85
 
 (2) For the purposes of this paragraph a certificate of the prosecutor as to
 the date on which such evidence as is referred to above came to their notice is
@@ -3659,15 +3633,12 @@ conclusive evidence.
 Consent to prosecution
 35. (1) Proceedings for an offence under this Schedule may not be instituted
 except by or with the consent of the Director of Public Prosecutions.
-85
-
-Terrorism Law (2011 Revision)
 
 (2) Nothing in subparagraph (1) prevents-
-(a) the arrest of a person in respect of an offence under this
-Schedule; or
-(b) the remand in custody or on bail of a person charged with such
-an offence.
+(a) the arrest of a person in respect of an offence under this Schedule;
+or
+(b) the remand in custody or on bail of a person charged with such an
+offence.
 Procedure for offences by unincorporated bodies
 36. (1) A fine imposed on an unincorporated body on its conviction of an
 offence under this Schedule shall be paid out of the funds of the body.
@@ -3690,6 +3661,9 @@ accounts, debts and debt obligations;
 (c) publicly and privately traded securities and debt instruments,
 including stocks and shares, certificates representing securities,
 bonds, notes, warrants, debentures and derivative products;
+
+Terrorism Law (2015 Revision)
+86
 (d) interest, dividends and other income on or value accruing from or
 generated by assets;
 (e) credit, rights of set-off, guarantees, performance bonds and other
@@ -3703,9 +3677,6 @@ resources; and
 (2) In this Schedule, “economic resources” means assets of every kind,
 whether tangible or intangible, movable or immovable, which are not funds but
 can be used to obtain funds, goods or services.
-86
-
-Terrorism Law (2011 Revision)
 Meaning of “financial services”
 38. In this Schedule, “financial services” means services provided by the
 regulated sector.
@@ -3731,25 +3702,26 @@ shall not make the government entity criminally liable.
 (3) The Grand Court may, on the application of a person appearing to the
 court to have an interest, declare unlawful any act or omission of the government
 entity that constitutes a contravention of a provision of this Schedule.
+
+Terrorism Law (2015 Revision)
+87
 Power to repeal Schedule
 41. (1) If the Security Council of the United Nations takes any decision that
 has the effect of terminating, permanently and without replacement, the operation
 of the relevant Security Council resolutions, in whole or in part, the Governor
 shall take steps to repeal the order and shall, through the office of the Deputy
-Governor, cause to be laid before the Legislative Assembly a draft order
-repealing this Schedule, in whole or in part, in accordance with the decision.
+Governor, cause to be laid before the Legislative Assembly a draft order repealing
+this Schedule, in whole or in part, in accordance with the decision.
 
 (2) Any order under subparagraph (1)-
 (a) may contain such incidental, consequential, supplementary,
-transitional, transitory or saving provision as the Governor in
-87
-
-Terrorism Law (2011 Revision)
-Cabinet considers appropriate, including provision amending or
-repealing any enactment, whether in this Schedule or elsewhere;
+transitional, transitory or saving provision as the Cabinet
+considers appropriate, including provision amending or repealing
+any enactment, whether in this Schedule or elsewhere;
 (b) shall be made by statutory instrument; and
 (c) shall not be made unless the draft is approved by a resolution of
 the Legislative Assembly.
+
 SCHEDULE 5
 section 41
 TERRORIST INVESTIGATIONS: INFORMATION
@@ -3768,6 +3740,9 @@ search under subsubparagraph (b).
 
 (3) For the purpose of subparagraph (2)(c) material is relevant if the
 constable has reasonable grounds for believing that-
+
+Terrorism Law (2015 Revision)
+88
 (a) it is likely to be of substantial value, whether by itself or together
 with other material, to a terrorist investigation, and
 (b) it must be seized in order to prevent it from being concealed, lost,
@@ -3783,27 +3758,24 @@ paragraph if satisfied-
 (a) that the warrant is sought for the purposes of a terrorist
 investigation;
 (b) that there are reasonable grounds for believing that there is
-material on premises specified in the application which is likely
-88
-
-Terrorism Law (2011 Revision)
-to be of substantial value, whether by itself or together with other
+material on premises specified in the application which is likely to
+be of substantial value, whether by itself or together with other
 material, to a terrorist investigation and which does not consist of
 or include excepted material within the meaning of paragraph 4;
 and
 (c) that the issue of a warrant is likely to be necessary in the
 circumstances of the case.
 2.
-(1) This paragraph applies where an application is made under paragraph
-1 and-
+(1) This paragraph applies where an application is made under paragraph 1
+and-
 (a) the application is made by a constable of at least the rank of
 inspector;
 (b) the application does not relate to residential premises; and
 (c) the justice to whom the application is made is not satisfied of the
 matter referred to in paragraph 1(5)(c).
 
-(2) The Justice may grant the application if satisfied of the matters
-referred to in paragraph 1(5)(a) and (b).
+(2) The Justice may grant the application if satisfied of the matters referred
+to in paragraph 1(5)(a) and (b).
 
 (3) Where a warrant under paragraph 1 is issued under this paragraph, the
 powers under paragraph 1(2)(a) and (b) are exercisable only within the period of
@@ -3813,35 +3785,27 @@ twenty-four hours beginning with the time when the warrant is issued.
 “residential premises” means any premises which the officer making the
 application has reasonable grounds for believing are used wholly or mainly as a
 dwelling.
+
+Terrorism Law (2015 Revision)
+89
 3.
-(1) Subject to subparagraph (2), a constable of at least the rank of
-inspector may by a written authority signed by him authorise a search of specified
-premises which are wholly or partly within a cordoned area.
+(1) Subject to subparagraph (2), a constable of at least the rank of inspector
+may by a written authority signed by him authorise a search of specified premises
+which are wholly or partly within a cordoned area.
 
 (2) A constable who is not of the rank required by subparagraph (1) may
-give an authorisation under this paragraph if he considers it necessary by reason
-of urgency.
+give an authorisation under this paragraph if he considers it necessary by reason of
+urgency.
 
 (3) An authorisation under this paragraph shall authorise any constable-
 (a) to enter the premises specified in the authority;
 (b) to search the premises and any person found there; and
 (c) to seize and retain any relevant material within the meaning of
-paragraph
-1(3)
-which
-is
-found
-on
-a
-search
-under
-subsubparagraph (b).
+paragraph 1(3) which is found on a search under subsubparagraph
+(b).
 
 (4) The powers under subparagraph (3)(a) and (b) may be exercised-
 (a) on one or more occasions; and
-89
-
-Terrorism Law (2011 Revision)
 (b) at any time during the period when the designation of the
 cordoned area under section 37 has effect.
 
@@ -3857,8 +3821,8 @@ found on the premises which-
 with other material, to a terrorist investigation; and
 (b) does not consist of or include excepted material.
 
-(7) A person commits an offence if he wilfully obstructs a search under
-this paragraph.
+(7) A person commits an offence if he wilfully obstructs a search under this
+paragraph.
 
 (8) A person who commits an offence under subparagraph (7) is liable on
 summary conviction to a fine of three thousand dollars and to imprisonment for
@@ -3867,6 +3831,9 @@ Excepted material
 4.
 (1) In this Schedule-
 “excepted material” includes-
+
+Terrorism Law (2015 Revision)
+90
 “excluded material”, “special procedure material” and “items subject to legal
 privilege;
 “excluded material” means-
@@ -3881,9 +3848,6 @@ person holds in confidence; and
 which consists of documents and of records other than
 documents; and
 “items subject to legal privilege” means-
-90
-
-Terrorism Law (2011 Revision)
 (a) communications between a professional legal adviser and his
 client or any person representing his client made in connection
 with the giving of legal advice to the client;
@@ -3904,22 +3868,24 @@ when they are in the possession of a person who is entitled to possession of the
 material, in the possession of a person who-
 (i)
 acquired or created it in the course of trade, business,
-profession or other occupation or for the purpose of any
-paid or unpaid office; and
+profession or other occupation or for the purpose of any paid
+or unpaid office; and
 (ii) holds it subject-
 (A) to an express or implied undertaking to hold it in
 confidence; or
+
+Terrorism Law (2015 Revision)
+91
 (B) to a restriction on disclosure or an obligation of
 secrecy contained in any enactment including an
 enactment passed after this Law; and
 (b) journalistic material, other than excluded material.
 
-(2) A person holds material other than journalistic material in confidence
-if he holds it subject-
+(2) A person holds material other than journalistic material in confidence if
+he holds it subject-
 (a) to an express or implied undertaking to hold it in confidence; or
-(b) to a restriction on disclosure or an obligation of secrecy
-contained in any enactment, including an enactment passed after
-this Law.
+(b) to a restriction on disclosure or an obligation of secrecy contained
+in any enactment, including an enactment passed after this Law.
 
 (3) A person holds journalistic material in confidence where-
 (a) he holds it subject to such an undertaking, restriction or
@@ -3927,9 +3893,6 @@ obligation; and
 (b) it has been continuously held by one or more persons subject to
 such an undertaking, restriction or obligation since it was first
 acquired or created for the purposes of journalism.
-91
-
-Terrorism Law (2011 Revision)
 
 (4) Where material is acquired-
 (a) by an employee from his employer and in the course of
@@ -3955,11 +3918,14 @@ material of a particular description, which consists of or includes excluded
 material or special procedure material.
 
 (3) An order under this paragraph may require a specified person-
-(a) to produce to a constable within a specified period for seizure
-and retention any material which he has in his possession,
-custody or power and to which the application relates;
-(b) to give a constable access to any material of the kind mentioned
-in subsubparagraph (a) within a specified period; or
+
+Terrorism Law (2015 Revision)
+92
+(a) to produce to a constable within a specified period for seizure and
+retention any material which he has in his possession, custody or
+power and to which the application relates;
+(b) to give a constable access to any material of the kind mentioned in
+subsubparagraph (a) within a specified period; or
 (c) to state to the best of his knowledge and belief the location of
 material to which the application relates if it is not in, and it will
 not come into, his possession, custody or power within the period
@@ -3973,15 +3939,12 @@ which the application relates; and
 beginning with the date of the order unless it appears to the
 magistrate that a different period would be appropriate in the
 particular circumstances of the application.
-92
-
-Terrorism Law (2011 Revision)
 
 (5) Where a magistrate makes an order under subparagraph (3)(b) in
 relation to material on any premises, he may, on the application of a constable of
-at least the rank of inspector, order any person who appears to the magistrate to
-be entitled to grant entry to the premises to allow the constable to enter the
-premises to obtain access to the material.
+at least the rank of inspector, order any person who appears to the magistrate to be
+entitled to grant entry to the premises to allow the constable to enter the premises
+to obtain access to the material.
 6.
 (1) A magistrate may grant an application under paragraph 5 if satisfied-
 (a) that the material to which the application relates consists of or
@@ -3994,16 +3957,19 @@ respect of that material.
 (a) the order is sought for the purposes of a terrorist investigation;
 and
 (b) there are reasonable grounds for believing that the material is
-likely to be of substantial value, whether by itself or together
-with other material, to a terrorist investigation.
+likely to be of substantial value, whether by itself or together with
+other material, to a terrorist investigation.
 
 (3) The second condition is that there are reasonable grounds for believing
 that it is in the public interest that the material should be produced or that access
 to it should be given having regard-
+
+Terrorism Law (2015 Revision)
+93
 (a) to the benefit likely to accrue to a terrorist investigation if the
 material is obtained, and
-(b) to the circumstances under which the person concerned has any
-of the material in his possession, custody or power.
+(b) to the circumstances under which the person concerned has any of
+the material in his possession, custody or power.
 7.
 (1) An order under paragraph 5 may be made in relation to-
 (a) material consisting of or including excluded or special procedure
@@ -4011,18 +3977,15 @@ material which is expected to come into existence within the
 period of twenty-eight days beginning with the date of the order;
 and
 (b) a person who the magistrate thinks is likely to have any of the
-material to which the application relates in his possession,
-custody or power within that period.
+material to which the application relates in his possession, custody
+or power within that period.
 
 (2) Where an order is made under paragraph 5 under this paragraph,
 paragraph 5(3) shall apply with the following modifications-
 (a) the order shall require the specified person to notify a named
-constable as soon as is reasonably practicable after any material
-to which the application relates comes into his possession,
-custody or power;
-93
-
-Terrorism Law (2011 Revision)
+constable as soon as is reasonably practicable after any material to
+which the application relates comes into his possession, custody
+or power;
 (b) the reference in paragraph 5(3)(a) to material which the specified
 person has in his possession, custody or power shall be taken as a
 reference to the material referred to in subsubparagraph (a) which
@@ -4047,6 +4010,9 @@ of information imposed by statute or otherwise.
 
 (2) Where the material to which an application under paragraph 5 relates
 consists of information contained in a computer-
+
+Terrorism Law (2015 Revision)
+94
 (a) an order under paragraph 5(3)(a) shall have effect as an order to
 produce the material in a form in which it can be taken away and
 in which it is visible and legible, and
@@ -4060,15 +4026,12 @@ possession, custody or power of a government department.
 (2) Where an order is made under subparagraph (1)-
 (a) it shall be served as if the proceedings were civil proceedings
 against the department; and
-(b) it may require any officer of the department, whether named in
-the order or not, who may for the time being have in his
-possession, custody or power the material concerned, to comply
-with the order.
+(b) it may require any officer of the department, whether named in the
+order or not, who may for the time being have in his possession,
+custody or power the material concerned, to comply with the
+order.
 10. (1) An order of a magistrate under paragraph 5 shall have effect as if it
 were an order of the court.
-94
-
-Terrorism Law (2011 Revision)
 
 (2) Grand Court Rules may make provision for proceedings relating to an
 order under paragraph 5 and in particular, the rules may make provision with
@@ -4091,8 +4054,10 @@ except for headgear, footwear, an outer coat, a jacket or gloves.
 
 (4) For the purpose of subparagraph (2)(c), material is relevant if the
 constable has reasonable grounds to believe that it is likely to be of substantial
-value, whether by itself or together with other material, to a terrorist
-investigation.
+
+Terrorism Law (2015 Revision)
+95
+value, whether by itself or together with other material, to a terrorist investigation.
 12. (1) A magistrate may grant an application under paragraph 11 if satisfied
 that an order made under paragraph 5 in relation to material on the premises
 specified in the application has not been complied with.
@@ -4102,7 +4067,7 @@ satisfied that there are reasonable grounds for believing that-
 (a) there is material on premises specified in the application which
 consists of or includes excluded material or special procedure
 material but does not include items subject to legal privilege; and
-(b)  the conditions in subparagraphs (3) and (4) are satisfied.
+(b) the conditions in subparagraphs (3) and (4) are satisfied.
 
 (3) The first condition is that-
 (a) the warrant is sought for the purposes of a terrorist investigation;
@@ -4111,9 +4076,6 @@ and
 or together with other material, to a terrorist investigation.
 
 (4) The second condition is that it is not appropriate to make an order
-95
-
-Terrorism Law (2011 Revision)
 under paragraph 5 in relation to the material because-
 (a) it is not practicable to communicate with any person entitled to
 produce the material;
@@ -4123,7 +4085,7 @@ premises on which the material is situated; or
 (c) a terrorist investigation may be seriously prejudiced unless a
 constable can secure immediate access to the material.
 Explanations
-13. (1) A constable of at lest the rank of inspector may apply to a magistrate
+13. (1) A constable of at least the rank of inspector may apply to a magistrate
 for an order under this paragraph requiring any person specified in the order to
 provide an explanation of any material-
 (a) seized in pursuance of a warrant under paragraph 1 or 11, or
@@ -4131,10 +4093,13 @@ provide an explanation of any material-
 
 (2) An order under this paragraph shall not require any person to disclose
 any information which he would be entitled to refuse to disclose on grounds of
-legal professional privilege in proceedings in the court; but an attorney-at-law
-may be required to provide the name and address of his client.
+legal professional privilege in proceedings in the court; but an attorney-at-law may
+be required to provide the name and address of his client.
 
 (3) A statement by a person in response to a requirement imposed by an
+
+Terrorism Law (2015 Revision)
+96
 order under this paragraph-
 (a) may be made orally or in writing; and
 (b) may be used in evidence against him only on a prosecution for an
@@ -4154,9 +4119,6 @@ material particular.
 imprisonment for six months; or
 (b) on conviction on indictment, to a fine and to imprisonment for
 two years.
-96
-
-Terrorism Law (2011 Revision)
 Urgent cases
 15. (1) A constable of at least the rank of inspector of at least the rank of
 inspector may, by a written order signed by him, give to any constable the
@@ -4168,14 +4130,18 @@ reasonable grounds for believing-
 (b) that immediate action is necessary.
 
 (3) Where an order is made under this paragraph particulars of the case
-shall be notified as soon as is reasonably practicable to the Attorney General.
+shall be notified as soon as is reasonably practicable to the Director of Public
+Prosecutions.
 
-(4) A person commits an offence if he wilfully obstructs a search under
-this paragraph.
+(4) A person commits an offence if he wilfully obstructs a search under this
+paragraph.
 
 (5) A person who commits an offence under subparagraph (4) is liable on
 summary conviction to imprisonment for three months and to a fine of four
 thousand dollars.
+
+Terrorism Law (2015 Revision)
+97
 16. (1) Where a constable of at least the rank of inspector has reasonable
 grounds for believing that the case is one of great emergency he may by a written
 notice signed by him require any person specified in the notice to provide an
@@ -4188,12 +4154,9 @@ to a notice under this paragraph as they apply to an order under paragraph 13.
 this paragraph.
 
 (4) A person who commits an offence under subparagraph (3) is liable on
-summary conviction to imprisonment for six months and to a fine of four
-thousand dollars.
+summary conviction to imprisonment for six months and to a fine of four thousand
+dollars.
 
-97
-
-Terrorism Law (2011 Revision)
 SCHEDULE 6
 section 44
 DETENTION
@@ -4201,16 +4164,21 @@ PART I
 TREATMENT OF PERSONS DETAINED UNDER SECTION 44
 Place of Detention
 1.
-(1) The Governor in Cabinet shall designate places at which persons may
-be detained under section 44.
+(1) The Cabinet shall designate places at which persons may be detained
+under section 44.
 
 (2) In this Schedule a reference to a police station includes a reference to
-any place which the Governor in Cabinet has designated under subparagraph (1)
-as a place where a person may be detained under section 44.
+any place which the Cabinet has designated under subparagraph (1) as a place
+where a person may be detained under section 44.
 
 (3) A constable who arrests a person under section 44 shall take that
 person as soon as is reasonably practicable to the police station which the
 constable considers the most appropriate.
+
+
+
+Terrorism Law (2015 Revision)
+98
 Identification
 2.
 (1) An authorised person may take any steps which are reasonably
@@ -4227,41 +4195,39 @@ him.
 intimate samples or intimate samples within the meaning given by paragraph 15.
 Audio and video recording of interviews
 3.
-(1) The Governor in Cabinet shall-
-98
-
-Terrorism Law (2011 Revision)
+(1) The Cabinet shall-
 (a) issue a code of practice with respect to the audio recording of
 interviews to which this paragraph applies; and
 (b) make an order requiring the audio recording of interviews to
-which this paragraph applies in accordance with any relevant
-code of practice under subsubparagraph (a).
+which this paragraph applies in accordance with any relevant code
+of practice under subsubparagraph (a).
 
-(2) The Governor in Cabinet may make an order requiring the video
-recording of interviews to which this paragraph applies.
+(2) The Cabinet may make an order requiring the video recording of
+interviews to which this paragraph applies.
 
 (3) An order under subparagraph (2) shall specify whether the video
 recording which it requires is to be silent or with sound.
 
 (4) Where an order is made under subparagraph (2)-
-(a) the Governor in Cabinet shall issue a code of practice relating to
-the video recording of interviews to which the order applies; and
+(a) the Cabinet shall issue a code of practice relating to the video
+recording of interviews to which the order applies; and
 (b) the order shall require the interviews to be video recorded in
 accordance with any relevant code of practice under subsub-
 paragraph (a).
 
-(5) Where the Governor in Cabinet has made an order under sub-
-paragraph (2) requiring certain interviews to be video recorded with sound he
-need not make an order under subparagraph (1)(b) in relation to those interviews
-but he may do so.
+(5) Where the Cabinet has made an order under sub-paragraph (2)
+requiring certain interviews to be video recorded with sound he need not make an
+order under subparagraph (1)(b) in relation to those interviews but he may do so.
 
 (6) This paragraph applies to any interview by a constable of a person
 detained under section 44 if the interview takes place in a police station.
+
+Terrorism Law (2015 Revision)
+99
 4.
 (1) This paragraph applies to a code of practice under paragraph 3.
 
-(2) Where the Governor in Cabinet proposes to issue a code of practice he
-shall-
+(2) Where the Cabinet proposes to issue a code of practice he shall-
 (a) publish a draft;
 (b) consider any representations made to him about the draft; and
 (c) if it thinks appropriate, modify the draft in the light of any
@@ -4270,15 +4236,12 @@ representations made to it.
 (3) The Deputy Governor shall lay a draft of the code before the
 Legislative Assembly and shall thereafter bring it into operation by order.
 
-(4) The Governor in Cabinet may revise a code and issue the revised code;
-and subparagraphs (2) to (4) shall apply to a revised code as they apply to an
-original code.
+(4) The Cabinet may revise a code and issue the revised code; and
+subparagraphs (2) to (4) shall apply to a revised code as they apply to an original
+code.
 
 (5) The failure by a constable to observe a provision of a code shall not of
 itself make him liable to criminal or civil proceedings.
-99
-
-Terrorism Law (2011 Revision)
 
 (6) A code-
 (a) shall be admissible in evidence in criminal and civil proceedings;
@@ -4296,18 +4259,21 @@ station in the Islands shall be entitled, if he so requests, to have one named p
 informed as soon as is reasonably practicable that he is being detained there.
 
 (2) Where a detained person is transferred from one police station to
-another, he shall be entitled to exercise the right under this paragraph in respect
-of the police station to which he is transferred.
+another, he shall be entitled to exercise the right under this paragraph in respect of
+the police station to which he is transferred.
 7.
 (1) Subject to paragraphs 8 and 9, a person detained under section 44 at a
 police station in the Islands shall be entitled, if he so requests, to consult an
 attorney-at-law as soon as is reasonably practicable, privately and at any time.
 
 (2) Where a request is made under subparagraph (1), the request and the
+
+Terrorism Law (2015 Revision)
+100
 time at which it was made shall be recorded.
 8.
-(1) Subject to subparagraph (2), a constable of at least the rank of
-inspector may authorise a delay-
+(1) Subject to subparagraph (2), a constable of at least the rank of inspector
+may authorise a delay-
 (a) in informing the person named by a detained person under
 paragraph 6; or
 (b) in permitting a detained person to consult an attorney-at-law
@@ -4321,9 +4287,6 @@ mentioned in section 44 (3).
 under subparagraph (1) only if he has reasonable grounds for believing-
 (a) in the case of an authorisation under subparagraph (1)(a), that
 informing the named person of the detained person’s detention
-100
-
-Terrorism Law (2011 Revision)
 will have any of the consequences specified in subparagraph (4),
 or
 (b) in the case of an authorisation under subparagraph (1)(b), that the
@@ -4351,6 +4314,9 @@ connection with the commission, preparation or instigation of an
 act of terrorism.
 
 (5) Where an authorisation under subparagraph (1) is given orally, the
+
+Terrorism Law (2015 Revision)
+101
 person giving it shall confirm it in writing as soon as is reasonably practicable.
 
 (6) Where an authorisation under subparagraph (1) is given-
@@ -4368,16 +4334,13 @@ authorisation under subparagraph (1)
 43(1)(a); and
 (b) an attempt or conspiracy to commit an offence under any of the
 provisions mentioned in section 43(1)(a).
-101
-
-Terrorism Law (2011 Revision)
 9.
 (1) A direction under this paragraph may provide that a detained person
-who wishes to exercise the right under paragraph 7 may consult an attorney-at-
-law only in the sight and hearing of a qualified officer.
+who wishes to exercise the right under paragraph 7 may consult an attorney-at-law
+only in the sight and hearing of a qualified officer.
 
-(2) A direction under this paragraph may be given by a constable of at
-least the rank of inspector.
+(2) A direction under this paragraph may be given by a constable of at least
+the rank of inspector.
 
 (3) A direction under this paragraph may be given only if the constable
 giving it has reasonable grounds for believing that, unless the direction is given,
@@ -4395,12 +4358,15 @@ reason for giving it ceases to subsist.
 10. (1) This paragraph applies where a person is detained in the Islands under
 section 44.
 
+Terrorism Law (2015 Revision)
+102
+
 (2) Fingerprints may be taken from the detained person only if they are
 taken by a constable with the appropriate consent given in writing or without that
 consent under subparagraph (4).
 
-(3) A non-intimate sample may be taken from the detained person only if
-it is taken by a constable-
+(3) A non-intimate sample may be taken from the detained person only if it
+is taken by a constable-
 (a) with the appropriate consent given in writing; or
 (b) without that consent under subparagraph (4).
 
@@ -4414,9 +4380,6 @@ sample to be taken.
 (b) the appropriate consent is given in writing;
 (c) a constable of at least the rank of inspector authorises the sample
 to be taken; and
-102
-
-Terrorism Law (2011 Revision)
 (d) subject to paragraph 13(2) and (3), the sample is taken by a
 constable.
 
@@ -4424,22 +4387,24 @@ constable.
 (5)(c) only if-
 (a) in the case of a person detained under section 44, the constable
 reasonably suspects that the person has been involved in an
-offence under any of the provisions mentioned in section
-43(1)(a), and the constable reasonably believes that the
-fingerprints or sample will tend to confirm or disprove his
-involvement, or
+offence under any of the provisions mentioned in section 43(1)(a),
+and the constable reasonably believes that the fingerprints or
+sample will tend to confirm or disprove his involvement, or
 (b) in any case, the constable is satisfied that the taking of the
 fingerprints or sample from the person is necessary in order to
 assist in determining whether he falls within section 43(1)(b).
 
 (7) If an authorisation under subparagraph (4)(a) or (5)(c) is given orally,
-the person giving it shall confirm it in writing as soon as is reasonably
-practicable.
+the person giving it shall confirm it in writing as soon as is reasonably practicable.
 11. (1) Before fingerprints or a sample are taken from a person under
 paragraph 10, he shall be informed-
 (a) that the fingerprints or sample may be used for the purposes of
-paragraph 14(4) and section 25 of the Police Law, 2010; and
-Law 36 of 2010
+paragraph 14(4) and section 25 of the Police Law (2014
+Revision); and
+2014 Revision
+
+Terrorism Law (2015 Revision)
+103
 (b) where the fingerprints or sample are to be taken under paragraph
 10(2)(a), (3)(a) or (5)(b), of the reason for taking the fingerprints
 or sample.
@@ -4452,8 +4417,7 @@ authorisation given under paragraph 10(4) or (5)(c), he shall be informed-
 suspected that he has been involved.
 
 (3) After fingerprints or a sample are taken under paragraph 10, there shall
-be recorded as soon as is reasonably practicable any of the following which
-apply-
+be recorded as soon as is reasonably practicable any of the following which apply-
 (a) the fact that the person has been informed in accordance with
 subparagraphs (1) and (2);
 (b) the reason referred to in subparagraph (1)(b);
@@ -4461,9 +4425,6 @@ subparagraphs (1) and (2);
 (d) the grounds upon which that authorisation has been given; and
 (e) the fact that the appropriate consent has been given.
 12. (1) This paragraph applies where-
-103
-
-Terrorism Law (2011 Revision)
 (a) two or more non-intimate samples suitable for the same means of
 analysis have been taken from a person under paragraph 10;
 (b) those samples have proved insufficient, and
@@ -4484,6 +4445,9 @@ taken.
 13. (1) Where appropriate written consent to the taking of an intimate sample
 from a person under paragraphs 10 or 12 is refused without good cause, in any
 proceedings against that person for an offence-
+
+Terrorism Law (2015 Revision)
+104
 (a) the court, in determining whether to commit him for trial or
 whether there is a case to answer, may draw such inferences from
 the refusal as appear proper; and
@@ -4506,9 +4470,6 @@ reasonably considers to be necessary for a sufficient sample.
 14. (1) This paragraph applies to-
 (a) fingerprints or samples taken under paragraph 10 or 12; and
 (b) information derived from those samples.
-104
-
-Terrorism Law (2011 Revision)
 
 (2) The fingerprints, samples or information may be used only for the
 purpose of a terrorist investigation.
@@ -4528,16 +4489,19 @@ guardian; and
 (iii) in relation to a person under the age of fourteen, the consent
 of his parent or guardian;
 “fingerprints” includes palmprints;
+
+Terrorism Law (2015 Revision)
+105
 “insufficient and sufficient” in relation to a sample, means insufficient or
 sufficient (in point of quantity or quality) for the purpose of enabling information
-to be produced by the means of analysis used or to be used inn relation to the
+to be produced by the means of analysis used or to be used in relation to the
 sample;
 “intimate sample” means-
 (i)
 a sample of blood, semen or any other tissue fluid, urine or
 pubic hair;
 (ii) a dental impression; and
-(iii)  a swab taken from a person’s orifice other than the mouth;
+(iii) a swab taken from a person’s orifice other than the mouth;
 “non-intimate sample” means-
 (i)
 a sample of hair other than pubic hair;
@@ -4548,11 +4512,7 @@ mouth but not any other body orifice;
 (v) a footprint or a similar impression of any part of a person’s
 body other than a part of his hand; and
 “registered dentist” means a dentist registered under the Health Practice Law
-(2011 Revision).
-2011 Revision
-105
-
-Terrorism Law (2011 Revision)
+(2013 Revision).
 PART II
 REVIEW OF DETENTION UNDER SECTION 44
 Grounds for continued detention
@@ -4568,8 +4528,12 @@ deportation order to be served on the detained person;
 (e) pending consideration by the Governor whether to serve a
 deportation order on the detained person; or
 (f)
-pending a decision whether the detained person should be
-charged with an offence.
+pending a decision whether the detained person should be charged
+with an offence.
+2013 Revision
+
+Terrorism Law (2015 Revision)
+106
 
 (2) The review officer shall not authorise continued detention under
 subparagraph (1)(a) or (b) unless he is satisfied that the investigation in
@@ -4589,13 +4553,7 @@ under any of the provisions mentioned in section 43(1)(a), or
 
 (5) In subparagraph (1)-
 “deportation order” means a deportation order made under the Immigration Law
-(2011 Revision).
-2011 Revision
-
-
-106
-
-Terrorism Law (2011 Revision)
+(2015 Revision).
 Review officer
 17. (1) The review officer shall be a constable of at least the rank of inspector
 who has not been directly involved in the investigation in connection with which
@@ -4612,8 +4570,12 @@ Representations
 detention, a review officer shall give either of the following persons an
 opportunity to make representations relating to the detention-
 (a) the detained person; or
-(b) an attorney-at-law representing him who is available at the time
-of the review,
+(b) an attorney-at-law representing him who is available at the time of
+the review,
+2015 Revision
+
+Terrorism Law (2015 Revision)
+107
 and such representations may be oral or written.
 
 (3) A review officer may refuse to hear oral representations from the
@@ -4622,19 +4584,16 @@ representations because of his condition or behaviour.
 Rights
 19. (1) Where a review officer authorises continued detention he shall inform
 the detained person-
-(a) of any of his rights under paragraphs 6 and 7 which he has not
-yet exercised, and
-(b) if the exercise of any of his rights under either of those
-paragraphs is being delayed in accordance with the provisions of
-paragraph 8, of the fact that it is being so delayed.
+(a) of any of his rights under paragraphs 6 and 7 which he has not yet
+exercised, and
+(b) if the exercise of any of his rights under either of those paragraphs
+is being delayed in accordance with the provisions of paragraph 8,
+of the fact that it is being so delayed.
 
 (2) Where a review of a person’s detention is being carried out at a time
 when his exercise of a right under either of those paragraphs is being delayed-
 (a) the review officer shall consider whether the reason for which the
 delay was authorised continue to subsist; and
-107
-
-Terrorism Law (2011 Revision)
 (b) where in his opinion the reason have ceased to subsist, he shall
 inform the officer who authorised the delay of his opinion (unless
 he was that officer).
@@ -4657,6 +4616,9 @@ the fact that the detained person is being detained under section
 (b) inform him at that time whether the review officer is authorising
 continued detention, and if he is, of his grounds.
 
+Terrorism Law (2015 Revision)
+108
+
 (3) Subparagraph (2) shall not apply where, at the time when the record is
 made, the detained person is incapable of understanding what is said to him,
 violent or likely to become violent or in urgent need of medical attention.
@@ -4672,14 +4634,11 @@ specified person for a specified period; and
 (b) shall state the time at which it is issued.
 
 (3) The specified period in relation to a person shall end not later than the
-end of the period of seven days beginning with the time of his arrest under
-section 44.
-108
-
-Terrorism Law (2011 Revision)
+end of the period of seven days beginning with the time of his arrest under section
+44.
 Time limit
-22. (1) An application for a warrant shall be made during the period
-mentioned in section 45(3) or within six hours of the end of that period.
+22. (1) An application for a warrant shall be made during the period mentioned
+in section 45(3) or within six hours of the end of that period.
 
 (2) The summary court hearing an application made under subparagraph
 (1)(b) shall dismiss the application if the court considers that it would have been
@@ -4694,14 +4653,17 @@ relates has been given a notice stating-
 (a) that the application has been made;
 (b) the time at which the application was made;
 (c) the time at which it is to be heard; and
-(d)  the grounds upon which further detention is sought.
+(d) the grounds upon which further detention is sought.
+
+Terrorism Law (2015 Revision)
+109
 Grounds for extension
 24. (1) A court may issue a warrant of further detention only if satisfied that-
 (a) there are reasonable grounds for believing that the further
 detention of the person to whom the application relates is
-necessary to obtain relevant evidence whether by questioning
-him or otherwise or to preserve relevant evidence, and
-(b)  the investigation in connection with which the person is detained
+necessary to obtain relevant evidence whether by questioning him
+or otherwise or to preserve relevant evidence, and
+(b) the investigation in connection with which the person is detained
 is being conducted diligently and expeditiously.
 
 (2) In subparagraph (1)-
@@ -4712,9 +4674,6 @@ provisions mentioned in section 43(1)(a), or
 (b) indicates that he is a person falling within section 43(1)(b).
 Representation
 25. (1) The person to whom an application relates shall-
-109
-
-Terrorism Law (2011 Revision)
 (a) be given an opportunity to make oral or written representations to
 the court about the application, and
 (b) subject to subparagraph (3), be entitled to be legally represented
@@ -4726,14 +4685,17 @@ wishes to be so represented.
 Information
 26. (1) The constable who has made an application for a warrant may apply to
 the court for an order that specified information upon which he intends to rely be
-withheld from the person to whom the application relates and anyone
-representing him.
+withheld from the person to whom the application relates and anyone representing
+him.
 
 (2) Subject to subparagraph (3), the court may make an order under sub-
 paragraph (1) in relation to specified information only if satisfied that there are
 reasonable grounds for believing that if the information were disclosed-
 (a) evidence of an offence under any of the provisions mentioned in
 section 43(1)(a) would be interfered with or harmed;
+
+Terrorism Law (2015 Revision)
+110
 (b) the recovery of property obtained as a result of an offence under
 any of those provisions would be hindered;
 (c) the recovery of property in respect of which a forfeiture order
@@ -4741,26 +4703,22 @@ could be made under section 20 would be hindered;
 (d) the apprehension, prosecution or conviction of a person who is
 suspected of falling within section 43(1)(a) or (b) would be made
 more difficult as a result of his being alerted;
-(e) the prevention of an act of terrorism would be made more
-difficult as a result of a person being alerted;
+(e) the prevention of an act of terrorism would be made more difficult
+as a result of a person being alerted;
 (f)
 the gathering of information relating to the commission,
 preparation or instigation of an act of terrorism would be
 interfered with; or
 (g) a person would be interfered with or physically injured.
 
-(3) The court may also make an order under subparagraph (1) in relation
-to specified information if satisfied that there are reasonable grounds for
-believing that-
+(3) The court may also make an order under subparagraph (1) in relation to
+specified information if satisfied that there are reasonable grounds for believing
+that-
 (a) the detained person has committed an offence to which Part III of
-the Proceeds of Crime Law, 2008 (confiscation of the proceeds
-of an offence) applies;
-Law 10 of 2008
+the Proceeds of Crime Law (2014 Revision) (confiscation of the
+proceeds of an offence) applies;
 (b) the detained person has benefited from the offence within the
 meaning of that Part; and
-110
-
-Terrorism Law (2011 Revision)
 (c) the recovery of the value of that benefit would be hindered, if the
 information were disclosed.
 
@@ -4779,6 +4737,10 @@ Extensions of warrants
 28. (1) A constable of at least the rank of inspector may apply to the court for
 the extension or further extension of the period specified in a warrant of further
 detention.
+2014 Revision
+
+Terrorism Law (2015 Revision)
+111
 
 (2) Where the period specified is extended, the warrant shall be endorsed
 with a note stating the new specified period.
@@ -4790,8 +4752,8 @@ seven days beginning with the time of the person’s arrest under section 44.
 paragraph as they apply to an application for a warrant of further detention.
 
 (5) The court may adjourn the hearing of an application under
-subparagraph (1) only if the hearing is adjourned to a date before the expiry of
-the period specified in the warrant.
+subparagraph (1) only if the hearing is adjourned to a date before the expiry of the
+period specified in the warrant.
 
 (6) Subparagraph (5) shall not apply to an adjournment under paragraph
 25(2).
@@ -4799,20 +4761,30 @@ Detention - conditions
 29. A person detained under a warrant issued under this Part shall unless
 detained in accordance with section 44(5) or (6) or under any other power be
 released immediately if the officer having custody of him becomes aware that any
-111
-
-Terrorism Law (2011 Revision)
-112
 of the grounds under paragraph 25(1)(a) and (b) upon which the court authorised
 his further detention have ceased to apply.
 
 
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 1st day of November, 2011.
+Publication in consolidated and revised form authorised by the Cabinet this 14th
+day of July, 2015.
 
 
-Kim Bullings
-Clerk of Cabinet
+Meredith Hew
+Acting Clerk of Cabinet
+
+Terrorism Law (2015 Revision)
+112
+
+
+
+
+
+
+
+
+
+
+
 
 
 
