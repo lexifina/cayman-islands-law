@@ -1,4 +1,4 @@
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
 
 
 
@@ -13,12 +13,12 @@ CAYMAN ISLANDS
 
 
 
-2013.
+2015.
 
 DEVELOPMENT AND PLANNING LAW
-(2011 Revision)
+(2015 Revision)
 DEVELOPMENT AND PLANNING REGULATIONS
-(2013 Revision)
+(2015 Revision)
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -27,7 +27,8 @@ consolidated with Laws 7 of 2003 (part) enacted the 25th June, 2003, 31 of 2003
 (part) enacted the 4th December, 2003 and 8 of 2004 (part) enacted the 18th
 March, 2004, and with the-
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+2
 
 Development and Planning (Amendment) Regulations, 1977 made the 6th
 December, 1977
@@ -42,8 +43,8 @@ Development and Planning (Amendment) (No. 2) Regulations, 1990 (sic) made
 the 24th July, 1990
 Development and Planning (Amendment) Regulations, 1991 made the 5th March,
 1991
-Development and Planning (Amendment) (Fees) Regulations, 1991 made the
-16th December, 1991
+Development and Planning (Amendment) (Fees) Regulations, 1991 made the 16th
+December, 1991
 Development and Planning (Amendment) Regulations, 1992 made the 21st
 January, 1992
 Development and Planning (Amendment) (No. 2) Regulations, 1992 made the 6th
@@ -69,11 +70,11 @@ Development and Planning (Amendment) Regulations, 2005 made the 22nd
 March, 2005
 Development and Planning (Amendment) (No. 2) Regulations, 2005 made the
 29th March, 2005
-Development and Planning (Amendment) Regulations, 2006 made the 8th
-August, 2006
-2
+Development and Planning (Amendment) Regulations, 2006 made the 8th August,
+2006
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+3
 Development and Planning (Amendment) Regulations, 2010 made the 25th May,
 2010
 Development and Planning (Amendment) (No. 2) Regulations, 2010 made the
@@ -81,24 +82,26 @@ Development and Planning (Amendment) (No. 2) Regulations, 2010 made the
 Development and Planning (Amendment) Regulations, 2012 made the 2nd
 October, 2012
 Development and Planning (Amendment) Regulations, 2013 made the 14th May,
-2013.
+2013
+Development and Planning (Amendment) Regulations, 2014 made the 16th
+December, 2014.
 
 
-Consolidated and revised this 31st day of July, 2013.
+Consolidated and revised this 2nd day of July, 2015.
 
 
 
 
-Note (not forming part of the Regulations): This revision replaces the 2011
+Note (not forming part of the Regulations): This revision replaces the 2013
 Revision which should now be discarded.
-3
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
 4
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+5
 DEVELOPMENT AND PLANNING REGULATIONS
-(2013 Revision)
+(2015 Revision)
 ARRANGEMENT OF REGULATIONS
 1.
 Citation
@@ -147,11 +150,12 @@ Beach Resort/Residential zones
 33. Canals
 34. Final certificate
 35. Cayman Brac and Little Cayman
-5
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+6
 36. Repealed
 37. Fees
+37A.Infrastructure Fund
 38. Penalties
 
 Schedule 1: Application fees for planning permission
@@ -163,20 +167,20 @@ Schedule 3: General Commercial Zone GC1 and GC2
 Schedule 4: Hotel/Tourism Zone 1
 
 Schedule 5: Miscellaneous Fees
-6
 
-Development and Planning Regulations (2013 Revision)
+Schedule 6: Infrastructure Fund - Area A, Area B and Area C
+
+Development and Planning Regulations (2015 Revision)
+7
 DEVELOPMENT AND PLANNING REGULATIONS
-(2013 Revision)
+(2015 Revision)
 1.
 These regulations may be cited as the Development and Planning
-Regulations (2013 Revision).
-Citation
+Regulations (2015 Revision).
 2.
 In these regulations -
-Definitions
-“agricultural/residential” means land, the primary use of which is both
-agricultural and residential;
+“agricultural/residential” means land, the primary use of which is both agricultural
+and residential;
 “Agricultural/Residential zone” means a zone designated as such on the map;
 “ancillary building” means a garage or other buildings or structure on a lot or
 parcel subordinate to and not forming an integral part of the main or principal
@@ -184,15 +188,6 @@ building but pertaining to the use of the main building;
 “apartment” with reference to a building or block, denotes a building which is
 used or intended to be used as a home or residence for more than two families
 living in separate quarters;
-“approved Agent” means an architect, engineer, planner, surveyor, designer,
-draughtsman or other person -
-(a) who has professional qualifications, training, or experience in
-architecture, building, construction or civil engineering, and is
-licensed under the Trade and Business Licensing Law (2007
-Revision) to practise as such in the Islands; and
-2007 Revision
-(b) who is approved by the Authority for the purpose of submitting
-to the Authority plans and applications under these Regulations;
 “areas” mean the areas shown on the map and “zones” have a similar meaning;
 “Authority” includes “Board” in the alternative;
 “Beach Resort/Residential zone” means a zone designated as such on the map;
@@ -204,18 +199,19 @@ Commercial zone and a Marine Commercial zone;
 “communal open space” means an open outdoor area within the curtilage of a
 residential development for the enjoyment of residents and their guests on a
 shared basis;
-7
-
-Development and Planning Regulations (2013 Revision)
 “cottage colony” means any premises or complex of premises which are operated
 on a commercial basis for providing living accommodation for six or more paying
 guests, the character of which is that of a group of cottages;
 “detached house” means a dwelling unit on its own exclusive lot;
 “duplex” means two dwelling units one above the other or side by side having a
 common wall and being on one lot;
+Citation
+Definitions
+
+Development and Planning Regulations (2015 Revision)
+8
 “dwelling unit”' means two or more rooms used or intended for the domestic use
-of one or more individuals living as a single housekeeping unit, with exclusive
-cooking, eating, living, sleeping and sanitary facilities;
+of one or more individuals living as a single housekeeping unit;
 “excavation” means the removal or recovery by any means of soil, rock or
 minerals, other than surface vegetation, from land or water, not being Crown sea
 bed, on or beneath the surface thereof, whether exposed or submerged;
@@ -224,11 +220,10 @@ occupation and use of a building on the completion of a building operation;
 “General Commercial zone” means a zone designated as such on the map;
 “General Commercial zone 1” means the area designated as such on the plan set
 out in Schedule 3;
-Schedule 3
 “General Commercial zone 2” means the area designated as such on the plan set
 out in Schedule 3;
-“Government-approved low cost housing programme” means any development,
-or intended development, designated by the Governor under regulation 7;
+“Government-approved low cost housing programme” means any development, or
+intended development, designated by the Cabinet under regulation 7;
 “gross acreage” means an area inclusive of roads and other developments;
 “guest house” means premises having the external appearance of a dwelling unit
 but operated on a commercial basis providing sleeping accommodation for six or
@@ -236,36 +231,36 @@ more paying guests and where no facilities are provided for persons other than
 those guests and the owner and staff;
 “Heavy Industrial zone” means a zone designated as such on the map;
 “heavy industry” means any industry other than light or cottage industries;
-“height of a building” means the vertical distance measured from the highest
-point on a proposed or existing building to the proposed finished grade directly
-below that point; and, for the purposes of this definition, “finished grade” means
-the highest grade within five feet of the building and includes natural grade when
-no terrain alteration is proposed;
+“height of a building” means the vertical distance measured from the highest point
+on a proposed or existing building to the proposed finished grade directly below
+that point; and, for the purposes of this definition, “finished grade” means the
+highest grade within five feet of the building and includes natural grade when no
+terrain alteration is proposed;
 “Historic Overlay zone” means a zone designated as such on the map;
 “hotel” has the meaning ascribed to it in the Hotels Aid Law (1995 Revision);
-1995 Revision
 “Hotel/Tourism zone” means a zone designated as such on the map;
-8
-
-Development and Planning Regulations (2013 Revision)
 “Hotel/Tourism zone 1” means the area designated as such on the plan set out in
 Schedule 4;
-Schedule 4
+“Hotel/Tourism zone 2” means the area designated as such on the plan set out in
+Schedule 4;
 “Industrial zone” includes a Heavy Industrial zone and a Light Industrial zone;
+Schedule 3
+1995 Revision
+Schedule 4
+
+Development and Planning Regulations (2015 Revision)
+9
 “industry” means the use of land for the carrying on of any industry or industrial
 process;
 “Institutional zone” means a zone designated as such on the map;
-“Law” means the Development and Planning Law (2011 Revision);
-2011 Revision
+“Law” means the Development and Planning Law (2015 Revision);
 “Light Industrial zone” means a zone designated as such on the map;
 “light industry” means an industry which is carried on in a special building and in
-which the process carried on or the machinery used is such as if carried on or
-used in a residential area would not cause detriment to the amenity of that area
+which the process carried on or the machinery used is such as if carried on or used
+in a residential area would not cause detriment to the amenity of that area
 including detriment by reason of noise, vibration, smell, fumes, electrical
 interference, smoke, soot, ash, dust or grit;
-“lot” has the meaning ascribed to the word “parcel” in the Registered Land Law
-(2004 Revision);
-2004 Revision
+“lot” means a legally registered parcel of land and includes a land strata lot;
 “low water mark” means, in relation to any place, the average height of all low
 waters of the sea at that place throughout any one calendar year;
 “map” means the zoning map of Grand Cayman which is annexed to the
@@ -273,24 +268,28 @@ development plan and “plan” has a similar meaning;
 “Mangrove Buffer zone” means a zone designated as such on the map;
 “Marine Commercial zone” means a zone designated as such on the map;
 “massing”, in relation to a development, means the overall size, bulk and
-dimensions of the buildings concerned and their overall appearance resulting
-from their juxtaposition;
+dimensions of the buildings concerned and their overall appearance resulting from
+their juxtaposition;
 “national disaster” includes hurricane, fire, flood, earthquake, outbreak of
 pestilence, outbreak of infectious disease or any other calamity whether similar to
 the foregoing or not;
 “Neighbourhood Commercial zone” means a zone designated as such on the map;
 “parking area” means an open space reserved for parking vehicles related to any
 building;
+“Permit” means a permit issued under the Building Code Regulations (2013
+Revision);
 “prescribed” means prescribed by the Law or these regulations;
-“public access” means private land over which members of the public enjoy
-rights by virtue of any law;
-9
-
-Development and Planning Regulations (2013 Revision)
+“public access” means private land over which members of the public enjoy rights
+by virtue of any law;
 “public building” means any building used for civic, administrative, religious or
 social purposes to which the public has access and includes a town hall, post
 office, church and public hall;
 “Public Open Space zone” means a zone designated as such on the map;
+2015 Revision
+2013 Revision
+
+Development and Planning Regulations (2015 Revision)
+10
 “public utility building” means any building which is essential to the proper
 provision
 of
@@ -302,11 +301,11 @@ water,
 electricity
 and
 communications;
-“quarry” means a place where rock, ore, stone, soil, peat or similar materials are
+“quarry” means a place where rock, ore, stone, peat or similar materials are
 excavated for off-site use to supply material for construction, industrial,
-manufacturing or other purposes but does not include a concrete or asphalt plant;
-and “quarrying” includes blasting and primary processing such as washing,
-screening, crushing or storage of the material excavated;
+manufacturing or other purposes; and “quarrying” includes blasting, primary
+processing (such as washing, screening, crushing or storage of the material
+excavated) and the making of concrete or asphalt from the material excavated;
 “reclaimed”, in relation to land, means a process that increases the land use
 capability of a site by changing the land’s character or environment through the
 raising of the land level or the drainage of the land;
@@ -323,23 +322,23 @@ designated as such on the map;
 "semi-detached house" means a dwelling unit on its own exclusive lot, sharing a
 common wall and boundary with not more than one other dwelling unit;
 “service road” has the meaning ascribed to it in the Roads Law (2005 Revision);
-2005 Revision
-“setback” means the horizontal distance between any boundary of a parcel and
-any building on the parcel;
+“setback” means the horizontal distance between any boundary of a parcel and any
+building on the parcel;
 “site coverage” means the total area covered by a building divided by the area of
 the lot on which it stands expressed as a percentage;
 “storey” means that portion of a building included between the surface of any
 floor and the surface of the floor next above or if there be no floor above it, then
 the space between such floor and the ceiling next above it;
 “temporary development” means -
-10
-
-Development and Planning Regulations (2013 Revision)
 (a) the carrying out of building, engineering or other operations
-in, on, over or under any land, including the clearing of
-land; or
-(b) the making of any material change in the use of any
-building or other land,
+in, on, over or under any land, including the clearing of land;
+or
+(b) the making of any material change in the use of any building
+or other land,
+2005 Revision
+
+Development and Planning Regulations (2015 Revision)
+11
 at any time during a recovery period, for the purpose of the restoration of the
 Islands following a national disaster;
 “warehouse” means any building designed or adapted for the storage of goods
@@ -353,17 +352,14 @@ Applications for planning permission to carry out development are to be
 made to the Authority in the manner prescribed and, subject to regulation 5, such
 applications shall be examined and dealt with by the Authority having regard to
 the development plan and these Regulations.
-Mode of application
 4.
 Development shall be in accordance with land uses indicated on the
 development plan, which is held in the offices of the Authority and identified by
 the signature of the Governor thereon together with a reference to these
 Regulations.
-Permitted development
 5.
 (1) The control of development, including buildings and subdivision of
 land, shall be in accordance with these Regulations and the development plan.
-Control of development
 
 (2) Notwithstanding the requirements of subregulation (1), the Authority
 may give permission for development deviating from these regulations only as
@@ -375,42 +371,47 @@ regulations and the Planning Statement for the Cayman Islands 1977, these
 regulations shall prevail.
 6.
 (1) Applications for planning permission to carry out development other
-than subdivisions under regulation 23 are to be made on the prescribed forms and
-accompanied by the following drawings-
-Applications for
-building
+than subdivisions under regulation 23 are to be made on forms provided by the
+Director and accompanied by the following drawings-
 (a) a location plan (on the same scale as the Registry Index Map
 where possible);
-11
-
-Development and Planning Regulations (2013 Revision)
 (b) a site lot plan at a convenient natural scale to indicate items in
 subregulation (3);
 (c) floor plans to a scale of: 1/8 inch = l foot or 1/4 inch = 1 foot; and
 (d) front and rear elevations to a scale of: 1/8 inch = l foot or 1/4 inch
 = 1 foot.
-(1A) When major development is involved additional elevations must be
-submitted together with a statement of the material to be used in the external
-finish of walls and roofs and if the Authority so requires, their colour must be
-shown on the drawings.
+Mode of application
+Permitted development
+Control of development
+Applications for building
 
-(2) (a) Subject to paragraph (g) of section 13(2), no person shall
-construct or change a building without a building permit.
+Development and Planning Regulations (2015 Revision)
+12
+
+(1A) When major development is involved additional elevations must be
+submitted together with a statement of the material to be used in the external finish
+of walls and roofs and if the Authority so requires, their colour must be shown on
+the drawings.
+
+(2) (a) No person shall, without a Permit, construct or change a building
+or structure or carry out, in respect of any land, building or
+structure, any work that requires planning permission; and the
+holder of a Permit shall not in respect of any land, building or
+structure to which the Permit relates, carry out any work other
+than the work authorized by the Permit.
 (b) Prior to commencing the construction of, or the change to, a
-building, a person shall lodge with the Director an application for
-a building permit, which shall be accompanied by the fees set out
-in Schedule 2.
-Schedule 2
+building or structure, a person shall obtain a Permit and, for that
+purpose, shall lodge with the Director an application for a Permit,
+which shall be accompanied by the fees (if any) set out in
+Schedule 2.
 (c) Notwithstanding regulation 35(3), this subregulation applies to
 Little Cayman.
 
-(3) Applications for planning permission shall be made by an approved
-Agent to the Authority in the manner prescribed but, in the case of a single family
-house or a duplex, the Authority may consider drawings prepared by a person
-other than an approved Agent, if all the required information appears on the
-drawings; and, subject to regulation 5, such applications shall be examined and
-dealt with by the Authority having regard to the development plan, the Law and
-these Regulations.
+(3) An application for planning permission with any setback adjacent to the
+sea shall include a Mean High Water Mark survey physically defined on ground
+no more than six months prior to the application being submitted, and the survey
+plan shall be authenticated by and registered with the Department of Lands and
+Survey.
 
 (4) The site plan must show-
 (a) the location of the proposed building;
@@ -429,30 +430,24 @@ special circumstances the Authority may require a topographical survey.
 
 (6) Water supply and sanitary drainage systems must be shown on floor
 plans.
-12
-
-Development and Planning Regulations (2013 Revision)
 
 (7) On every plan the identity of the person who prepared it must appear
 and each site lot plan must be certified as follows-
+Schedule 2
+
+Development and Planning Regulations (2015 Revision)
+13
 “I hereby certify that all the dimensions shown on this plan are correct.
 Signature_________________________________________________
 Address__________________________________________________”.
 7.
-For the purposes of these regulations, the Governor may designate as a
+For the purposes of these regulations, the Cabinet may designate as a
 Government-approved low cost housing programme, any development (or
 intended development) of one or more low cost dwelling units.
-Government-approved
-low cost housing
-programmes
 8.
 (1) In respect of any application for planning permission for development,
 parking shall be provided on the parcel to which the application relates except
 that-
-General requirements re
-parking, height,
-setbacks, waterfront
-property, etc.
 (a) in a General Commercial zone, fifty per cent of the parking space
 may be provided on land located not more than five hundred feet
 from the respective building; and
@@ -463,8 +458,9 @@ The minimum parking space for a vehicle is 8 feet 6 inches wide by 16 feet long,
 exclusive of access thereto and spaces must be provided upon the following scale
 -
 
-(i) churches and other places of worship - one space per 8
-seats;
+(i) churches and other places of worship, including ancillary
+uses (such as church halls, classrooms and recreation rooms)
+- one space per 150 square feet;
 
 (ii) cinema, theatres and places of public assembly - one space
 per 4 seats;
@@ -488,55 +484,49 @@ may occupy up to ninety per cent of the lot, the remainder being suitably
 landscaped.
 
 (2) The maximum permitted height of a building -
-13
-
-Development and Planning Regulations (2013 Revision)
 (a) in a General Commercial zone, shall not exceed sixty-five feet or
 five storeys, whichever is the less, except that where the building
+Government-approved
+low cost housing
+programmes
+General requirements re
+parking, height, setbacks,
+waterfront property, etc.
+
+Development and Planning Regulations (2015 Revision)
+14
 is in General Commercial Zone 1, the maximum permitted height
-of the building shall not exceed ninety-one feet or seven storeys
-or the height limitation prescribed by the Cayman Islands
-Airports Authority with regard to the flight approach zone
-patterns of an airport, whichever is the less;
+of the building shall not exceed ninety-one feet or seven storeys or
+the height limitation prescribed by the Cayman Islands Airports
+Authority with regard to the flight approach zone patterns of an
+airport, whichever is the less;
 (b) repealed
 (c) in a high density Residential zone, medium density Residential
-zone or low density Residential zone, is forty feet or three
-storeys, whichever is the less; and, where the height of a building
-is three storeys, the building shall be so designed that no
-continuous vertical facade or elevation exceeds twenty-five feet
-or two storeys in height;
+zone or low density Residential zone, is forty feet or three storeys,
+whichever is the less; and, where the height of a building is three
+storeys, the building shall be so designed that no continuous
+vertical facade or elevation exceeds twenty-five feet or two
+storeys in height;
 (d) in an Agricultural/Residential zone, is two storeys;
 (e) in a Hotel/Tourism zone, shall not exceed sixty-five feet or five
-storeys, whichever is the less, except that when the building is a
-hotel or apartment in Hotel/Tourism zone 1, the maximum
-permitted height is one hundred and thirty feet or ten storeys,
-whichever is the less; and
+storeys, whichever is the less, but when the building is a hotel or
+apartment in Hotel/Tourism zone 1 or in Hotel/Tourism zone 2,
+the maximum permitted height is one hundred and thirty feet or
+ten storeys, whichever is the less; and
 (f)
 in a Beach Resort/Residential zone, shall not exceed fifty-five
-feet or four storeys, whichever is the less; and, where the
-height of a building is four storeys, the building shall be so
-designed that no continuous vertical facade or elevation exceeds
-twenty-five feet or two storeys in height;
+feet or four storeys, whichever is the less; and, where the height
+of a building is four storeys, the building shall be so designed that
+no continuous vertical facade or elevation exceeds twenty-five
+feet or two storeys in height;
 
-(3) Subregulation (2) does not apply to any building registered as, or as
-part of, a strata title under the Strata Titles Registration Law (2013 Revision), or
-which has been leased or subleased for a period exceeding thirty-one years,
-which is an integral part of a hotel development of not less than one hundred
-bedrooms in a Hotel/Tourism zone, and which is to be used on a continuous and
-ongoing basis as part of the hotel development and the occupants of which have
-access to all the facilities of the hotel development. A building to which this
-subregulation applies shall have a maximum permitted height of ninety-one feet
-to the soffits of the eaves or seven storeys whichever is the less.
-2013 Revision
+(3) Repealed
 
 (4) Subregulation (2) does not apply to any chimney, church spire, dome,
 cupola, stage tower, water cooling tower, elevated water storage tank, elevator
 tower, radio or television antenna tower, smokestack, parapet wall or structure of
 a like nature, and any necessary mechanical appurtenances thereof:
 Provided that-
-14
-
-Development and Planning Regulations (2013 Revision)
 (a) in Grand Cayman the maximum permitted height of any such
 structure and appurtenance, if any, shall not exceed the height
 limitation prescribed by the Director of Civil Aviation within the
@@ -548,11 +538,14 @@ is reliant upon guys, it shall not be erected on any lot nearer to
 any of the boundaries of that lot than a distance less than the
 height of such structure or appurtenance.
 
+Development and Planning Regulations (2015 Revision)
+15
+
 (5) Subject to subregulation (6), setbacks (building lines) are to be
 measured to septic tanks, sewage treatment plants, deep wells and cisterns, and to
-the walls, stairs or balconies of the buildings; and setbacks governed by the
-Roads Law (2005 Revision) shall be in accordance with the requirements thereof
-and in all other cases the requirements of these regulations apply.
+the walls, stairs or balconies of the buildings; and setbacks governed by the Roads
+Law (2005 Revision) shall be in accordance with the requirements thereof and in
+all other cases the requirements of these regulations apply.
 
 (6) Maximum and minimum setbacks for underground facilities and
 structures shall be at the discretion of the Authority.
@@ -568,8 +561,8 @@ side and rear setbacks shall be six feet, unless otherwise specified
 by the Authority; and
 (c) parking areas shall not be provided within road setbacks.
 
-(9) After the 6th May, 2002, the minimum lot size in a Commercial zone
-or Industrial zone shall be twenty thousand square feet.
+(9) After the 6th May, 2002, the minimum lot size in a Commercial zone or
+Industrial zone shall be twenty thousand square feet.
 
 (10) The following provisions apply to waterfront property -
 (a) in Central George Town, within the area enclosed from a point on
@@ -581,21 +574,20 @@ western road reserve boundaries of North Church Street, Harbour
 Drive and South Church Street to map reference MM 594 331,
 thence due west to the point of commencement, new buildings or
 additions to existing buildings may be permitted but any such
-15
-
-Development and Planning Regulations (2013 Revision)
 buildings (including ancillary buildings, structures and walls)
-shall not at any point be closer than seventy-five feet to high
-water mark; but this restriction shall not apply to any works
-carried out by the Highway Authority established under the
-Roads Law (2005 Revision) where the works are for the
-protection of the existing road against undermining or scouring
-by the sea or to any works carried out by the Port Authority
-established under the Port Authority Law (1999 Revision) where
-the works are for the improvement or repair of the George Town
-port facility;
-2005 Revision
+shall not at any point be closer than seventy-five feet to high water
+mark; but this restriction shall not apply to any works carried out
+by the Highway Authority established under the Roads Law (2005
+Revision) where the works are for the protection of the existing
+road against undermining or scouring by the sea or to any works
+carried out by the Port Authority established under the Port
+Authority Law (1999 Revision) where the works are for the
+improvement or repair of the George Town port facility;
 1999 Revision
+2005 Revision
+
+Development and Planning Regulations (2015 Revision)
+16
 (b) in areas where the shoreline is beach or mangrove (except in a
 Hotel/Tourism zone), all structures and buildings, including
 ancillary buildings, walls and structures, shall be setback a
@@ -604,15 +596,19 @@ minimum of seventy-five feet from the high water mark;
 related zones), all structures and buildings, including ancillary
 buildings, walls and structures, shall be setback a minimum of
 fifty feet from the high water mark;
-(d) in areas where the shoreline is a canal or inland waterway, all
-structures and buildings, including ancillary buildings, walls and
-structures, shall be setback a minimum of twenty feet from the
-high water mark;
+(d) in areas where the shoreline is an inland waterway, all structures
+and buildings, including ancillary buildings, walls and structures,
+shall be setback a minimum of twenty feet from the high water
+mark;
 (e) in a Hotel/Tourism zone, all structures and buildings up to three
 storeys, including ancillary buildings, walls and structures, shall
 be setback a minimum of one hundred and thirty feet from the
-high water mark, with an additional fifteen foot setback for the
-third through the seventh storey;
+high water mark, with an additional fifteen foot setback for each
+of the fourth through the seventh storeys;
+(ea) in areas where the shoreline is a canal, all structures and
+buildings, including ancillary buildings, walls and structures, shall
+be setback a minimum of twenty feet from the physical edge of
+the canal;
 (f)
 in a Beach Resort/Residential zone, all structures and buildings,
 including ancillary buildings, walls and structures, shall be
@@ -621,8 +617,8 @@ except in areas where the shoreline is iron shore, where the
 minimum setback shall be fifty feet from the high water mark;
 (g) in a Marine Commercial zone, all structures and buildings up to
 two storeys, including ancillary buildings, walls and structures,
-shall be setback a minimum of fifty feet from the high water
-mark, with an additional fifteen foot setback for the third storey;
+shall be setback a minimum of fifty feet from the high water mark,
+with an additional fifteen foot setback for the third storey;
 (h) in a Neighbourhood Commercial zone, all structures and
 buildings up to two storeys, including ancillary buildings, walls
 and structures, shall be setback a minimum of fifty feet from the
@@ -631,15 +627,15 @@ third storey; and
 (i)
 in other areas, no land adjacent to the waterfront (except in the
 Hotel/Tourism zone) may be developed by buildings unless each
-16
-
-Development and Planning Regulations (2013 Revision)
 lot is at least one hundred feet in mean distance measured from
 high water mark at right angles to the nearest edge of the road
-boundary, and no building including ancillary buildings, walls
-and structures, shall, at any point, be closer than fifty feet to high
+boundary, and no building including ancillary buildings, walls and
+structures, shall, at any point, be closer than fifty feet to high
 water mark in areas where the coastline is ironshore, or seventy-
 five feet in other areas.
+
+Development and Planning Regulations (2015 Revision)
+17
 
 (11) Notwithstanding paragraphs (a) to (h) of subregulation (10), the
 Authority may grant permission for a setback to be located at a lesser distance
@@ -667,9 +663,11 @@ feet of the boundaries of the land to which the application relates, or who own
 land (including a strata lot) within a radius of one thousand feet of the boundaries
 but reside elsewhere in the Islands, may lodge objections with the Authority,
 stating their grounds.
- (12A) Notwithstanding subregulation (12), prior to consideration of an
+
+(12A) Notwithstanding subregulation (12), prior to consideration of an
 application for planning permission by the Authority, notice of such application
-shall be served on the following owners -
+shall be made on the form provided by the Director and shall be served on the
+following owners -
 (a) in the case of an application relating to development in a
 Residential zone -
 
@@ -677,27 +675,25 @@ Residential zone -
 owners at a minimum radius of one hundred and fifty feet
 from the perimeter of the land to which the application
 relates;
-17
 
-Development and Planning Regulations (2013 Revision)
-
-(ii) where the application relates to six to ten apartments,
-owners at a minimum radius of two hundred and fifty feet
-from the perimeter of the land to which the application
-relates;
+(ii) where the application relates to six to ten apartments, owners
+at a minimum radius of two hundred and fifty feet from the
+perimeter of the land to which the application relates;
 
 (iii) where the application relates to eleven or more apartments,
 owners at a minimum radius of four hundred and  fifty feet
 from the perimeter of the land to which the application
 relates; and
 
+Development and Planning Regulations (2015 Revision)
+18
+
 (iv) where the application relates to any other land uses, owners
 at a minimum radius of five hundred feet from the perimeter
 of the land to which the application relates;
 (b) in the case of an application relating to development in an
 Institutional zone, owners at a minimum radius of five hundred
-feet from the perimeter of the land to which the application
-relates
+feet from the perimeter of the land to which the application relates
 (c) in the case of an application relating to development in any other
 zone, owners at a minimum radius of three hundred feet from the
 perimeter of the land to which the application relates; and
@@ -709,8 +705,8 @@ owners at a minimum radius of one hundred and fifty feet
 from the perimeter of the land to which the application
 relates;
 
-(ii) where the application relates to seven to ten lots, owners at
-a minimum radius of two hundred and fifty feet from the
+(ii) where the application relates to seven to ten lots, owners at a
+minimum radius of two hundred and fifty feet from the
 perimeter of the land to which the application relates; and
 
 (iii) where the application relates to eleven or more lots, owners
@@ -727,9 +723,6 @@ applicable, owners of parcels across the abutting road, are required to be notif
 (12C) Where -
 (a) the radius measured from the perimeter of a proposed subdivision
 lot remains within the remnant of the subject parcel of land;
-18
-
-Development and Planning Regulations (2013 Revision)
 (b) the radius measured from the perimeter of a proposed
 development area (including a parking of service area) remains
 within the subject parcel of land; or
@@ -738,13 +731,17 @@ the notification requirements specified in subregulation (12A)(a) to (d) may be
 reduced by the Authority such that only the owners who are in reasonable
 proximity to the proposed subdivision lot or development are required to be
 notified.
- (12D) Subregulation (12C) does not apply to quarries.
+
+(12D) Subregulation (12C) does not apply to quarries.
+
+Development and Planning Regulations (2015 Revision)
+19
 
 (12E) Within twenty-one days from the date of proof of notification required
-in subregulations (12A), (12B) and (12C), an adjacent owner of full legal
-capacity may lodge an objection with the Authority, stating his grounds.
+in subregulations (12A), (12B) and (12C), an adjacent owner of full legal capacity
+may lodge an objection with the Authority, stating his grounds.
 
-(13) Notwithstanding subregulations (1), (5), (7) and (9) and regulations
+(13) Notwithstanding subregulations (1), (2), (5), (7) and (9) and regulations
 9(6), (7) and (8), 10, 12, 13, 14 and 15, the Authority may grant planning
 permission to carry out development that does not comply with all or any of those
 provisions if the Authority is satisfied that -
@@ -766,17 +763,41 @@ to the neighbourhood, or to the public welfare;
 regulation 24 (1); or
 (d) in the case of an application where lesser setbacks are proposed
 for a development or a lesser lot size is proposed for a
-development, the adjoining property owners have been notified
-of the application.
+development, the adjoining property owners have been notified of
+the application.
+
+(14) Where the Authority or Board receives an application for permission to
+carry out planned area development or special purpose developments, the
+Authority or Board, as the case may be, may -
+(a) consider the likely impact of the proposed development on the
+infrastructure of the Islands as well as on the educational, social,
+medical and other aspects of life in the Islands;
+(b) consider whether there are other issues of national importance
+which are relevant to the determination of the application for
+development and require evaluation;
+(c) consider whether there are technical or scientific aspects of the
+proposed development which are of so unfamiliar a character as
+to jeopardise a proper determination of the application for
+development unless there is a special inquiry for the purpose;
+(d) identify and investigate the considerations relevant to, or the
+technical or scientific aspects of, the proposed development
+which, in its opinion, are relevant to the question whether the
+application should be approved;
+
+Development and Planning Regulations (2015 Revision)
+20
+(e) assess the importance to be attached to those considerations or
+aspects;
+(f)
+consider whether the development proposed in the application
+should instead be carried out at an alternative site; and
+(g) arrange for the carrying out of research of any kind appearing to it
+to be relevant to an application.
 9.
 (1) In a residential zone, the primary uses are residential and horticultural.
 Applicants for permission to effect any development in a Residential zone shall
 ensure that the massing, scale, proportion and design of such development is
 consistent with the historic architectural traditions of the Islands.
-Residential zone
-19
-
-Development and Planning Regulations (2013 Revision)
 
 (2) In determining whether applicants have satisfied the requirements of
 subregulation (1), the Authority shall have regard, among other things, to-
@@ -792,51 +813,48 @@ roadside plantings;
 the presence of natural vegetation, beaches, coves or on shore or
 sea views.
 
-(3) Commercial,
-agricultural,
-religious,
-social
-and
-educational
-development (including recreational facilities and public and civic buildings),
-may be permitted if the applicant has advertised details of his application (other
-than an application having relation to any temporary development) twice in a
-newspaper published and circulating in the Islands, with a period of not less than
-seven days or more than ten days between each successive publication of the
-advertisement, and there are no objections, from an owner, which the Authority
-regards as raising grounds for refusing such permission.
+(3) Commercial, hotel, tourism-related, agricultural, religious, social and
+educational development (including recreational facilities and public and civic
+buildings), may be permitted if the applicant has advertised details of his
+application (other than an application having relation to any temporary
+development) twice in a newspaper published and circulating in the Islands, with a
+period of not less than seven days or more than ten days between each successive
+publication of the advertisement, and there are no objections, from an adjacent
+owner as provided for in regulation 8(12A), (12B) and (12C) and lodged within
+twenty-one days of the final advertisement, which the Authority regards as raising
+grounds for refusing such permission.
 
-(4) Any other variation from the primary use shall only be granted after
-the applicant has advertised details of his application two times in a newspaper
+(4) Any other variation from the primary use shall only be granted after the
+applicant has advertised details of his application two times in a newspaper
 published and circulating in the Islands, with a period of not less than seven days
 or more than ten days between each successive publication of the advertisement,
-and it is established to the satisfaction of the Authority that the majority of
-owners not under a legal disability who -
+and it is established to the satisfaction of the Authority that the majority of owners
+not under a legal disability who -
+Residential zone
+
+Development and Planning Regulations (2015 Revision)
+21
 (a) for the time being reside within a radius of one thousand feet of
 the boundaries of the land to which the application relates; or
 (b) reside elsewhere and own any building or land (including a strata
 lot) within a radius of one thousand feet of the boundaries of the
 land to which the application relates,
 have given their written approval to the variation; except that where the variation
-concerned relates to an expansion of an existing development on the parcel of
-land on which it is situated or on an adjoining parcel of similar size, the radius
+concerned relates to an expansion of an existing development on the parcel of land
+on which it is situated or on an adjoining parcel of similar size, the radius
 applicable shall be reduced to seven hundred and fifty feet.
 
 (5) Notwithstanding the foregoing regulations, no use of land in a
 residential zone shall be dangerous, obnoxious, toxic or cause offensive odours or
 conditions or otherwise create a nuisance or annoyance to others.
-20
-
-Development and Planning Regulations (2013 Revision)
 
 (6) In high density areas, detached and semi-detached houses and, if in
 suitable locations, guest houses and apartments are permissible provided-
-(a) the maximum density is eight detached or semi-detached houses
-or four two-bedroom or six one-bedroom duplexes per acre;
+(a) repealed
 (b) the maximum density for guest houses is thirty-five bedrooms per
 acre;
-(c) the maximum number of apartments is twenty-five per acre with
-a maximum of forty-two bedrooms per acre;
+(c) the maximum number of apartments is twenty-five per acre with a
+maximum of forty-two bedrooms per acre;
 (d) the minimum lot size for each detached and semi-detached house
 is 5,000 square feet;
 (e) the minimum lot size for duplexes is 5,000 square feet;
@@ -850,8 +868,7 @@ lot size;
 (h) the minimum front and rear setbacks are 20 feet;
 (i)
 the minimum side set back is 10 feet for a building of one storey,
-and 15 feet or fifty per cent of the height of the building,
-whichever is greater, for a building of more than one storey; and
+and 15 feet for a building of more than one storey; and
 (j)
 a detached or semi-detached house or duplex shall be not more
 than two storeys and a guest house or apartment not more than
@@ -861,8 +878,10 @@ elevation exceeds two storeys or 25 feet in height.
 
 (7) In medium density areas, detached and semi-detached houses and, in
 suitable locations, guest houses and apartments are permissible provided-
-(a) the maximum density is five detached and semi-detached houses
-or three two bedroom duplexes per acre;
+(a) repealed
+
+Development and Planning Regulations (2015 Revision)
+22
 (b) the maximum density for guest houses is twenty bedrooms per
 acre;
 (c) the maximum number of apartments is twenty per acre with a
@@ -875,9 +894,6 @@ the minimum lot size for guest houses and apartments is 12,500
 square feet and 20,000 square feet respectively;
 (g) the minimum lot width for detached and semi-detached houses is
 60 feet and for guest houses and apartments is 100 feet;
-21
-
-Development and Planning Regulations (2013 Revision)
 (h) the maximum site coverage for detached and semi-detached
 houses, duplexes, guest houses and apartments is twenty five per
 cent of the lot size;
@@ -885,17 +901,14 @@ cent of the lot size;
 the minimum front and rear setbacks are 20 feet;
 (j)
 the minimum side setback is 10 feet for a building of one storey
-and 15 feet or fifty per cent of the height of the building,
-whichever is the greater, for a building of more than one storey;
-and;
-(k) no building shall be more than 3 storeys in height and shall,
-where it is 3 storeys in height, be so designed that no continuous
-vertical facade or elevation exceeds 2 storeys or 25 feet in height.
+and 15 feet for a building of more than one storey; and
+(k) no building shall be more than 3 storeys in height and shall, where
+it is 3 storeys in height, be so designed that no continuous vertical
+facade or elevation exceeds 2 storeys or 25 feet in height.
 
 (8) In low density areas, detached and semi-detached houses and, in
 suitable locations, guest houses and apartments are permissible provided-
-(a) the maximum density is four detached or semi-detached houses
-or two three-bedroom duplexes per acre;
+(a) repealed
 (b) the maximum density for guest houses is sixteen bedrooms per
 acre;
 (c) the maximum number of apartments is fifteen per acre with a
@@ -916,19 +929,17 @@ cent of the lot size;
 the minimum front and rear setbacks are 20 feet;
 (j)
 the minimum side set back is 10 feet for a building of one storey
-and 15 feet or fifty per cent of the height of the building,
-whichever is the greater, for a building of more than one storey;
-and
-(k) no building shall be more than 3 storeys in height and shall,
-where it is 3 storeys in height, be so designed that no continuous
-vertical facade or elevation exceeds 2 storeys or 25 feet in height.
+and 15 feet for a building of more than one storey; and
+
+Development and Planning Regulations (2015 Revision)
+23
+(k) no building shall be more than 3 storeys in height and shall, where
+it is 3 storeys in height, be so designed that no continuous vertical
+facade or elevation exceeds 2 storeys or 25 feet in height.
 
 (9) Subject to subregulations (6), (7) and (8), the maximum height of guest
 houses and apartments in a Residential zone shall be at the discretion of the
 Authority in accordance with the scale and character of buildings in the area.
-22
-
-Development and Planning Regulations (2013 Revision)
 
 (10) Notwithstanding subregulations (6), (7) and (8), detached and semi-
 detached houses, duplexes and, if in suitable locations, apartments are permissible
@@ -948,8 +959,6 @@ duplexes per acre; and
 10. (1) Hotels, cottage colony developments and apartments are permitted in
 Hotel/Tourism development zones if they comply with the following
 requirements-
-Hotel/tourism related
-development
 (a) the maximum number of bedrooms for hotels is sixty-five per
 acre;
 (b) the maximum number of apartments is twenty-five per acre;
@@ -971,18 +980,20 @@ boundary as the case may be; and
 
 (iii) the maximum site coverage is twenty-five per cent of the lot
 size.
+Hotel/tourism related
+development
+
+Development and Planning Regulations (2015 Revision)
+24
 
 (2) In certain cases unrelated development may be permitted by the
 Authority within a Hotel/Tourism zone but it will be required to conform to the
 setback requirements applicable to hotels as well as to all other requirements
 applicable to its own particular type of development.
-23
-
-Development and Planning Regulations (2013 Revision)
 
 (3) Entertainment facilities which are related primarily to the needs of the
-tourism industry should normally be located within an Hotel/Tourism
-development zone.
+tourism industry should normally be located within a Hotel/Tourism development
+zone.
 
 (4) Applications in respect of entertainment facilities outside an
 Hotel/Tourism development zone will be considered on their merits, having
@@ -990,16 +1001,11 @@ regard to the character of the surrounding area and any relevant regulations.
 11. (1) The Authority may, for such period as it may specify, permit building
 on any lot which does not conform to regulation 9(6), (7) or (8) or regulation
 10(1), where-
-Temporary relaxation of
-certain regulations in
-case of certain strata title
-development
 (a) such building forms part of a development of strata titles under
 the Strata Titles Registration Law (2013 Revision), on a larger
 parcel of land of which such lot forms a part and such
 development as a whole complies with the said provisions by the
 Authority;
-2013 Revision
 (b) that on the completion of all stages of the development such lot
 will be combined with such larger parcel; and
 (c) a restriction under Division 3 of the Registered Land Law (2004
@@ -1008,12 +1014,10 @@ parcel which will ensure that in the event of the development of
 the larger parcel not being completed within such time as the
 Authority deems reasonable, the dimensions of the lot on which
 such building is temporarily permitted as aforesaid will be
-modified so as to bring the building on it into compliance with
-the aforementioned subregulations.
-2004 Revision
+modified so as to bring the building on it into compliance with the
+aforementioned subregulations.
 12. (1) Industrial development is permissible within Heavy and Light
 Industrial zones provided that-
-Industrial development
 (a) it is not detrimental to the surrounding area;
 (b) it provides centres of local employment;
 (c) access to industrial areas is ensured; and
@@ -1023,21 +1027,28 @@ Industrial development
 development, determine-
 (a) the minimum size of the lot;
 (b) the maximum height and bulk of structures;
+Temporary relaxation of
+certain regulations in
+case of certain strata title
+development
+2013 Revision
+2004 Revision
+Industrial development
+
+Development and Planning Regulations (2015 Revision)
+25
 (c) ancillary uses permitted on the site;
 (d) ancillary uses prohibited;
 (e) the maximum permitted floor area;
 (f)
 the location of development including structures, loading and
 unloading areas and other facilities;
-24
-
-Development and Planning Regulations (2013 Revision)
 (g) the number and location of parking spaces; and
 (h) the amount, type and location of screening and landscaping
 required.
 
-(3) Any other form of development is permissible in an Industrial zone if
-it does not change the primary use of the zone for industrial purposes.
+(3) Any other form of development is permissible in an Industrial zone if it
+does not change the primary use of the zone for industrial purposes.
 
 (4) Light industrial development may be permitted by the Authority in
 other areas provided it is not offensive and does not adversely affect the area, and
@@ -1049,8 +1060,7 @@ associated;
 and related activities may alternatively be located conveniently to
 the activity with which it is associated;
 (c) light industry linked to the needs of local communities may
-alternatively be located conveniently within a residential area;
-and
+alternatively be located conveniently within a residential area; and
 (d) heavy industry shall only be carried on in areas zoned for heavy
 industry.
 
@@ -1067,11 +1077,14 @@ industrial uses shall include but not be limited to power generation, fuel refin
 and storage, solid waste disposal and recycling, quarrying and mining, and
 mechanised and other forms of manufacture.
 13. (1) Commercial zones fall into the three following categories-
-Commercial zones
 (a) General Commercial zones in which the primary use is
 commercial, including, but not limited to, use for-
 
 (i) banks and other financial institutions;
+Commercial zones
+
+Development and Planning Regulations (2015 Revision)
+26
 
 (ii) shops for the selling of groceries, books, souvenirs, and
 pharmaceutical goods and for the selling or repair of
@@ -1079,12 +1092,9 @@ jewellery, furniture, hardware, wearing apparel, and radio,
 television and electrical goods;
 
 (iii) restaurants, bars and other catering facilities;
-25
 
-Development and Planning Regulations (2013 Revision)
-
-(iv) chambers, rooms and offices where professional services
-are provided including legal, accountancy and real estate
+(iv) chambers, rooms and offices where professional services are
+provided including legal, accountancy and real estate
 offices;
 
 (v) the premises of cobblers and seamstresses;
@@ -1104,11 +1114,10 @@ health care providers and medical laboratories;
 (xi) recreational facilities including theatres, night clubs,
 miniature golf links, bowling alleys, dance halls and
 amusement arcades;
-(b) Neighbourhood Commercial zones are zones in which the
-primary use is a less intense form of development of that
-permitted in a General Commercial zone and which cater
-principally for the needs of persons resident in, or in the vicinity
-of, the zone; and
+(b) Neighbourhood Commercial zones are zones in which the primary
+use is a less intense form of development of that permitted in a
+General Commercial zone and which cater principally for the
+needs of persons resident in, or in the vicinity of, the zone; and
 (c) Marine Commercial zones are zones in which the primary use is
 that permitted in a General Commercial zone but in which, in
 addition, commercial uses related to marine activities are
@@ -1126,8 +1135,8 @@ permitted, including, but not limited to-
 
 (vi) fishing and fish processing.
 
-(2) Banks and financial institutions engaged primarily in international
-trade may be permitted only in a Commercial zone. Banks may be permitted in a
+(2) Banks and financial institutions engaged primarily in international trade
+may be permitted only in a Commercial zone. Banks may be permitted in a
 Neighbourhood Commercial zone if their principal purpose is to serve the needs
 of persons residing in, or in the vicinity of that zone.
 
@@ -1135,13 +1144,13 @@ of persons residing in, or in the vicinity of that zone.
 are-
 (a) ancillary to, or required for the efficient functioning of a
 development; and
+
+Development and Planning Regulations (2015 Revision)
+27
 (b) located in, or adjacent to, such development.
 
 (4) Supermarkets and shops intended to serve persons both from within
 and outside their immediate neighbourhood may be permitted only in a
-26
-
-Development and Planning Regulations (2013 Revision)
 Commercial zone unless the Authority is satisfied that there are circumstances
 which otherwise require.
 
@@ -1167,8 +1176,8 @@ residential development is permissible if the development is not on the ground
 floor of the building.
 
 (10) Notwithstanding subregulations (8) and (9), residential development
-may be permitted on any or all floors of a building in a General Commercial
-zone, a Neighbourhood Commercial zone or a Marine Commercial zone if -
+may be permitted on any or all floors of a building in a General Commercial zone,
+a Neighbourhood Commercial zone or a Marine Commercial zone if -
 (a) the development is a replacement or redevelopment of an existing
 residential development; or
 (b) the development forms part of a mixed-use development situated
@@ -1182,20 +1191,19 @@ seventy-five per cent of the lot concerned but in a General Commercial zone site
 coverage, parking areas, driveways and service areas may cover up to ninety per
 cent of the lot.
 
+Development and Planning Regulations (2015 Revision)
+28
+
 (12) Parking facilities, in a commercial zone shall be on the basis of one car
 parking space for every three hundred square feet of commercial development:
-27
-
-Development and Planning Regulations (2013 Revision)
 Provided that where any commercial development is within Block OPY,
-George Town as demarcated on the Land Registry maps, it shall be on the basis
-of one such space for every five hundred feet.
+George Town as demarcated on the Land Registry maps, it shall be on the basis of
+one such space for every five hundred feet.
 14. (1) In Institutional zones the primary use is for public, religious,
 educational and recreational purposes and includes, but is not limited to, use for
 schools, churches, cemeteries, playing fields and sports facilities, prisons,
 hospitals, nursing homes, police and fire stations, courts, town halls, community
 centres and retirement homes.
-Institutional zones
 
 (2) Subject to any other provision of the Law and these regulations
 religious institutions, social and educational development including recreational
@@ -1217,8 +1225,7 @@ Form of development
 Number of car parking spaces
 
 
-Churches and other places of
-worship
+Churches and other places of worship
 One space for every eight seats
 Other buildings
 At the discretion of the Authority.
@@ -1226,8 +1233,6 @@ At the discretion of the Authority.
 Hotel/Tourism zone and the low density Residential zone. Development within
 this zone will generally be permitted if it has the appearance of residential
 development in scale and massing.
-Beach
-Resort/Residential zones
 
 (2) The
 following
@@ -1240,18 +1245,19 @@ Beach
 Resort/Residential zone-
 (a) detached and semi-detached houses;
 (b) duplexes;
-(c) beach resorts; and
-28
+Institutional zones
+Beach Resort/Residential
+zones
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+29
+(c) beach resorts; and
 (d) in locations considered by the Authority to be suitable, guest
 houses, apartments, cottage colonies and tourism related
 development.
 
-(3) (a) the maximum density for houses or duplexes is four detached or
-semi-detached houses, or four three-bedroom duplexes per acre;
-(b) the maximum density for guest houses is thirty bedrooms per
-acre;
+(3) (a) repealed
+(b) the maximum density for guest houses is thirty bedrooms per acre;
 (c) the maximum density for apartments is twenty per acre with a
 maximum of sixty bedrooms;
 (d) the maximum density for beach resorts is thirty bedrooms per
@@ -1262,15 +1268,14 @@ acre; and
 to approval by the Authority-
 (a) lot sizes-
 
-(i) the minimum lot size for detached and semi-detached
-houses is 10,000 square feet and 8,000 square feet
-respectively;
+(i) the minimum lot size for detached and semi-detached houses
+is 10,000 square feet and 8,000 square feet respectively;
 
 (ii) the minimum lot size for duplexes is 10,000 square feet; and
 
-(iii) the minimum lot size for apartments, cottage colonies,
-beach resorts, guest houses or tourist-related development is
-one half of an acre;
+(iii) the minimum lot size for apartments, cottage colonies, beach
+resorts, guest houses or tourist-related development is one
+half of an acre;
 (b) setbacks-
 
 (i) side setbacks shall be a minimum of twenty feet;
@@ -1295,24 +1300,22 @@ adjacent properties.
 (6) Where planning permission is granted for a development in a Beach
 Resort/Residential zone which has a frontage of two hundred feet or more, the
 Authority shall ensure that a public right of way to the sea is set aside and
-29
-
-Development and Planning Regulations (2013 Revision)
 dedicated; such a right of way shall be a minimum of six feet wide for every two
+
+Development and Planning Regulations (2015 Revision)
+30
 hundred feet of frontage or part thereof, and may be within an area set aside for
 setbacks.
-16. (1) In an Historic Overlay zone, the Authority shall have a duty to
-promote and encourage the preservation of historic buildings and conserve their
-historic architectural heritage.
-Historic Overlay zones
+16. (1) In an Historic Overlay zone, the Authority shall have a duty to promote
+and encourage the preservation of historic buildings and conserve their historic
+architectural heritage.
 
 (2) In considering any application for permission to develop within an
 Historic Overlay zone, the Authority shall, in its discretion, ensure that the
 development-
 (a) conforms to the traditional workmanship, design, scale, massing,
-form, materials, decoration, colour and methods of construction
-of the buildings and the location of windows and doors in them;
-and
+form, materials, decoration, colour and methods of construction of
+the buildings and the location of windows and doors in them; and
 (b) in its setting, reflects the historic pattern of development in the
 Islands.
 17. (1) Public Open Space zones comprise predominantly undeveloped areas
@@ -1323,8 +1326,6 @@ recreation, or the enjoyment or study of nature. Such areas include, but are not
 limited to, parks, reserves, beaches, playgrounds, sports grounds and playing
 fields, plazas, public access ways and land set aside for public purposes
 development and subdivisions under regulations 28 and 32.
-Public Open Space
-zones
 
 (2) It is the duty of the Authority to preserve Public Open Space zones.
 
@@ -1342,11 +1343,13 @@ and character of the land;
 (b) is not detrimental to the natural character or appearance of the
 land;
 (c) accords preference to use of natural building materials;
-30
-
-Development and Planning Regulations (2013 Revision)
 (d) includes adequate landscaping and planting to improve the
 appearance of the zone; and
+Historic Overlay zones
+Public Open Space zones
+
+Development and Planning Regulations (2015 Revision)
+31
 (e) displays a high standard of design and use of materials consistent
 with the character and heritage of the Islands.
 
@@ -1356,7 +1359,6 @@ authority in relation to any Public Open Space zone.
 18. (1) In considering any matter relating to a Mangrove Buffer zone the
 Authority shall have regard to the ecological functions performed by the
 mangroves including-
-Mangrove Buffer zones
 (a) service as a nursery and natural habitat for marine life, birds,
 insects, reptiles and crustaceans;
 (b) filtration of overland run-off to the sea and ground water aquifer
@@ -1378,8 +1380,8 @@ the zoning maps.
 (4) An application for access through a Mangrove Buffer zone may be
 approved at the discretion of the Authority, but only if the Authority is satisfied
 that-
-(a) it is absolutely necessary to gain safe boating access to and from
-a development area;
+(a) it is absolutely necessary to gain safe boating access to and from a
+development area;
 (b) there is no other safe and suitable alternative boating access
 located within a neighbouring development area;
 (c) the width of the access is kept to a practical minimum and does
@@ -1387,27 +1389,26 @@ not exceed one hundred feet;
 (d) any dredging complies with the conditions of approval from the
 responsible authority; and
 (e) all requisite approvals, licences and permissions for any work
-relating to the sea bed have already been granted by the Governor
-in Cabinet and other responsible authorities.
-31
+relating to the sea bed have already been granted by the Cabinet
+and other responsible authorities.
+Mangrove Buffer zones
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+32
 
 (5) All development permitted within an area abutting a Mangrove Buffer
-zone shall be setback a minimum distance of fifteen feet from the inland
-boundary of a Mangrove Buffer zone, unless, in the opinion of the Authority, it is
-not feasible to achieve this standard, in which case the minimum setback shall be
-at the discretion of the Authority.
+zone shall be setback a minimum distance of fifteen feet from the inland boundary
+of a Mangrove Buffer zone, unless, in the opinion of the Authority, it is not
+feasible to achieve this standard, in which case the minimum setback shall be at
+the discretion of the Authority.
 
 (6) Red mangroves in a Mangrove Buffer zone will be protected from
 damage or destruction by any development except when the Authority decides, in
 its discretion, that exceptional circumstances exist which justify it.
 19. (1) In relation to any land above the water lenses marked on the map-
-Land above water lenses
 (a) residential and agricultural development will in general be
 permitted over a water lens; and
-(b) industrial development will be permitted over a water lens only
-if-
+(b) industrial development will be permitted over a water lens only if-
 
 (i) the development is a small industrial land use;
 
@@ -1424,30 +1425,31 @@ existing users.
 shoreline land is preserved, in particular that of the beaches, and also to safeguard
 the public’s right to use the beaches and to gain access to them through public
 rights of way.
-Scenic shoreline
 21. Two houses per acre may be built on agricultural/residential land but if the
-Authority is satisfied that any such land is not situated over a water lens and is
-not particularly suited to agriculture, it may permit any development which
-complies with the requirements for low density residential areas.
-Agricultural/residential
-land
+Authority is satisfied that any such land is not situated over a water lens and is not
+particularly suited to agriculture, it may permit any development which complies
+with the requirements for low density residential areas.
 22. Where circumstances so justify, the Authority may permit building of
 dwelling units on a lot the size of which is below the prescribed minimum and
 must so permit if the lot existed as a separate lot on the 28th day of August, 1977.
-Authority may permit
-building on lot below
-minimum size
 23. (1) Applications for subdivisions shall be made on the form provided
 stating the registration section, block and parcel number of the land and must be
 signed by the proprietor or his agent.
-Application for
-subdivisions
-32
-
-Development and Planning Regulations (2013 Revision)
 
 (2) In subdivisions of six lots or less, three prints of the proposals shall be
 submitted and such prints may be copies of the registry index map.
+Land above water lenses
+Scenic shoreline
+Agricultural/residential
+land
+Authority may permit
+building on lot below
+minimum size
+Application for
+subdivisions
+
+Development and Planning Regulations (2015 Revision)
+33
 
 (3) In subdivisions of over six lots, six prints shall be submitted, the
 original being signed by the proprietor or his agent and the person who prepared
@@ -1460,11 +1462,11 @@ it.
 (a) the location of site (shown as an inset with the site bordered red
 together with the block and parcel numbers of adjoining lots);
 (b) the road layout including road widths and access;
-(c)  the approximate lot sizes;
+(c) the approximate lot sizes;
 (d) land use within the subdivision, including land for public
 purposes; and
-(e) existing topographical detail (the Authority may require a
-separate topographical map).
+(e) existing topographical detail (the Authority may require a separate
+topographical map).
 
 (6) Applications shall be accompanied by a statement as to -
 (a) water supply and sewage disposal;
@@ -1475,12 +1477,11 @@ separate topographical map).
 tracts of land that provide for a mix of land uses, densities and open space and a
 planned area development may be considered when a proposed master plan is
 submitted to the Authority for approval.
-Planned area
-developments
 
 (2) A plan submitted under subregulation (1) shall -
-(a) involve a parcel of land or a group of contiguous parcels of land
-that equals or exceeds forty acres;
+(a) involve a parcel of land or a group of adjacent parcels of land that
+equals or exceeds forty acres, and may include parcels on both
+sides of a road;
 (b) propose a mixture of at least three different land uses for close
 interaction;
 (c) provide up to 5% of gross land area as open space to serve the
@@ -1489,28 +1490,31 @@ development;
 with existing public roads;
 (e) provide for necessary infrastructure and services that will
 minimize the impact on the existing infrastructure of the Islands;
-33
-
-Development and Planning Regulations (2013 Revision)
-(f) not be dangerous, obnoxious, toxic or cause offensive odours or
+(f)
+not be dangerous, obnoxious, toxic or cause offensive odours or
 conditions or otherwise create a nuisance or annoyance to
 adjacent properties; and
+Planned area
+developments
+
+Development and Planning Regulations (2015 Revision)
+34
 (g) be in compliance with applicable regulations regarding fire, health
 and public safety.
 
 (3) Subject to the Law and these Regulations, planned area developments
-are permissible in all areas of the Islands and in all zones, except Industrial,
-Public Open Space and Mangrove Buffer.
+are permissible in all areas of the Islands and in all zones, except Industrial, Public
+Open Space and Mangrove Buffer.
 
 (4) The maximum permitted height for commercial, apartments and hotels
 shall be five storeys or sixty-five feet, whichever is less, but in Hotel/Tourism
 zone 1, the maximum permitted height shall be seven storeys or ninety-one feet,
 whichever is less, for apartments and hotels.
 
-(5) The Authority shall require the submission of a Development
-Statement for a planned area development, the purpose of the statement being to
-set out the development parameters of the planned area development, including
-appropriate plans and data in sufficient detail to adequately explain the proposed
+(5) The Authority shall require the submission of a Development Statement
+for a planned area development, the purpose of the statement being to set out the
+development parameters of the planned area development, including appropriate
+plans and data in sufficient detail to adequately explain the proposed
 development.
 
 (6) A Development Statement shall provide standards for development
@@ -1521,8 +1525,8 @@ including -
 
 (ii) proposed densities of development; and
 
-(iii) a statement addressing compatibility and impact of
-proposed uses with surrounding properties;
+(iii) a statement addressing compatibility and impact of proposed
+uses with surrounding properties;
 (b) site planning, including -
 
 (i) setbacks and site coverage;
@@ -1549,13 +1553,13 @@ proposed mix of land uses within the master planned area;
 (i) internal road network;
 
 (ii) water supply, either public or private;
-34
-
-Development and Planning Regulations (2013 Revision)
 
 (iii) sewage disposal system;
 
 (iv) a comprehensive storm-water management plan; and
+
+Development and Planning Regulations (2015 Revision)
+35
 
 (v) provision for electrical, liquefied petroleum gas and
 telecommunication facilities (to be placed underground
@@ -1586,7 +1590,6 @@ development plan made pursuant to Part II of the Law.
 25. Planning applications involving the provision of new public roads or the
 extension of existing private roads on frontage development or an existing road
 shall comply with the following conditions-
-Road requirements
 (a) truncations shall be provided at all road intersections and
 junctions, the minimum truncation length measured from the lot
 corner along the respective boundaries being ten feet;
@@ -1599,17 +1602,17 @@ vehicles shall be provided at the end;
 than 70 degrees;
 (d) service roads for rear access to commercial and industrial
 development shall be provided;
-35
+(e) the points of access onto a throughway from a subdivision shall be
+kept to the minimum practicable and not less than 1/4 mile apart,
+unless the Authority otherwise permits;
+Road requirements
 
-Development and Planning Regulations (2013 Revision)
-(e) the points of access onto a throughway from a subdivision shall
-be kept to the minimum practicable and not less than 1/4 mile
-apart, unless the Authority otherwise permits;
+Development and Planning Regulations (2015 Revision)
+36
 (f)
-minimum road reserves shall be thirty feet
-with a maximum reserve of fifty feet or as
-laid down by the Roads Law (2005 Revision);
-2005 Revision
+minimum road reserves shall be thirty feet with a maximum
+reserve of fifty feet or as laid down by the Roads Law (2005
+Revision);
 (g) the Authority may require provision for the continuation of
 principal roads to adjoining subdivisions or their proper
 projections when adjoining property is not subdivided and also
@@ -1621,7 +1624,6 @@ Authority.
 water as well as water for domestic purposes and if such potable water is from a
 well it shall, if so required by the Chief Medical Officer, be rendered free from
 bacteria.
-Water requirements
 
 (2) The developer shall indicate the manner in which a water supply of not
 less than fifty gallons per person per day will be provided.
@@ -1630,13 +1632,12 @@ less than fifty gallons per person per day will be provided.
 complete water reticulation system, whether or not an approved supply is
 immediately available for connection.
 
-(4) No approval shall be given to any water supply unless the Authority
-has firstly ascertained the location of all septic tanks in lots adjoining the lot on
-which the water supply is to be situated, and determined that the water supply is,
-having regard to the location of such tanks, satisfactorily sited.
+(4) No approval shall be given to any water supply unless the Authority has
+firstly ascertained the location of all septic tanks in lots adjoining the lot on which
+the water supply is to be situated, and determined that the water supply is, having
+regard to the location of such tanks, satisfactorily sited.
 27. (1) The developer of a subdivision shall submit a proposal for a
 satisfactory sewerage system:
-Sewerage requirements
 Provided that in small subdivisions, individual septic tanks are acceptable.
 
 (2) Buildings intended for human habitation shall be provided with water
@@ -1644,19 +1645,21 @@ borne sanitation draining to a septic tank of accepted design approved by the
 Chief Medical Officer except in areas designated by the Chief Medical Officer as
 having comprehensive sewerage systems.  The effluent from a septic tank shall
 drain through a cased drainage and be discharged at such distance from any water
-supply as the Authority shall determine to be satisfactory after inspection of the
-lot on which such discharge is to take place and the lots adjoining such lot, and
-36
+supply as the Authority shall determine to be satisfactory after inspection of the lot
+on which such discharge is to take place and the lots adjoining such lot, and septic
+tanks shall be so located that the house drainage may eventually be connected to a
+main sewer and shall comply with setbacks.
 
-Development and Planning Regulations (2013 Revision)
-septic tanks shall be so located that the house drainage may eventually be
-connected to a main sewer and shall comply with setbacks.
+2005 Revision
+Water requirements
+Sewerage requirements
+
+Development and Planning Regulations (2015 Revision)
+37
 28. (1) According to the size of a subdivision, the Authority may require the
 applicant to set aside land not exceeding five percent of the gross area of the land
 being developed, for public purposes, including active and passive recreation and
 public rights of way.
-Land for public
-purposes
 
 (2) The Authority may permit an applicant to pay, in lieu of setting aside
 land in a proposed subdivision under subregulation (1), a sum of money not less
@@ -1694,87 +1697,371 @@ recreation centres, transportation routes and public rights of way.
 (a) in relation to a subdivision the application for which is approved
 after the relevant date, means the value of the gross area of the
 land being developed on the date that the request to pay cash in
-37
-
-Development and Planning Regulations (2013 Revision)
 lieu is made to the Authority, plus an additional amount of forty
 percent of that value; and
+Land for public purposes
+
+Development and Planning Regulations (2015 Revision)
+38
 (b) in relation to land for public purposes that existed prior to the
 relevant date, means the value of that land on the date that the
 request to pay cash in lieu is made to the Authority, plus an
-additional amount of forty percent of that value; and
+additional amount of forty percent of that value;
+“public”, in relation to a subdivision, means landowners within the subdivision;
+and
 “the relevant date” means the date of commencement of the Development and
 Planning (Amendment) Regulations, 2010.
 29. Reclaimed land for development and public areas must comply with the
 minimum soil levels and other requirements prescribed from time to time by the
 Mosquito (Research and Control) Law (2007 Revision).
-Flooding
-
-2007 Revision
 30. In subdivisions, provision shall be made for-
-Provision for schools
 (a) one primary school for every 400 families-the site reserved for a
 primary school being approximately three acres; and
 (b) one secondary school for every 2,000 families-the site reserved
 for a secondary school being approximately seven acres.
 31. (1) Suitable landscaping shall be carried out and shade trees planted where
 practicable.
-Landscaping
 
 (2) In reclaimed swamp areas interlocked sections of existing trees shall,
 where practicable, be left to provide windbreaks until replaced by suitable
 reafforestation.
-32. In Hotel/Tourism zones, the Authority, when granting planning permission
-in relation to land which has a shoreline of two hundred feet or more in a
-development other than private single dwelling units, shall require the owner to
-set aside and dedicate to the public a right of way of not less than six feet in width
-from the public road to the sea. Such right of way may be within the area set aside
-for setbacks under these regulations.
-Public rights of way in
-Hotel/Tourism zones
+32. In Hotel/Tourism zones, the Authority, when granting planning permission in
+relation to land which has a shoreline of two hundred feet or more in a
+development other than private single dwelling units, shall require the owner to set
+aside and dedicate to the public a right of way of not less than six feet in width per
+every two hundred feet, from the public road to the sea, either on the subject
+property or on such other property as may be deemed suitable by the Authority;
+and such right of way may be within the area set aside for setbacks under these
+regulations.
 33. Canals shall not be straight and, at the point of entrance from the sea, so
 designed as to provide adequate protection from storm surges and, wherever
-possible, to meander through the area with an inlet to provide circulation of
-water.
-Canals
+possible, to meander through the area with an inlet to provide circulation of water.
 34. Certificates of fitness for occupancy shall be obtained from the Authority
 before any new buildings are occupied. The Authority may grant special
-permission for occupation of part of a building prior to completion but, in the
-case of an owner/occupier who possesses Caymanian Status no special
-permission for the occupation of part of an uncompleted building is required if
-such part complies with the approved plans.
-Final certificate
-38
+permission for occupation of part of a building prior to completion.
+Flooding
 
-Development and Planning Regulations (2013 Revision)
+2007 Revision
+Provision for schools
+Landscaping
+Public rights of way in
+Hotel/Tourism zones
+Canals
+Final certificate
+
+Development and Planning Regulations (2015 Revision)
+39
 35. (1) The control of development in Cayman Brac shall be in accordance
 with Appendix 1 of the Planning Statement for the Cayman Islands 1977.
-Cayman Brac and Little
-Cayman
 
 (2) The control of development in Little Cayman shall be in accordance
 with Appendix 2 of the Planning Statement for the Cayman Islands 1977.
 
-(3) Subject to paragraph (c) of regulation 6(2), regulations 1 to 34 shall
-not apply in relation to land in Cayman Brac and Little Cayman. The Board may,
-by notice published in the Gazette, declare that any or all of regulations 1 to 34
-shall apply in relation to land in Cayman Brac and Little Cayman.
+(3) Subject to paragraph (c) of regulation 6(2), regulations 1 to 34 shall not
+apply in relation to land in Cayman Brac and Little Cayman. The Board may, by
+notice published in the Gazette, declare that any or all of regulations 1 to 34 shall
+apply in relation to land in Cayman Brac and Little Cayman.
 36. Repealed by regulation 9 of the Development and Planning (Amendment)
 (No. 2) Regulations 2010.
-Repealed
 37. (1) An application fee is payable to the Authority and must accompany the
 application for planning permission in accordance with Schedule 1. Fees are not
 refundable, irrespective of the Authority’s decision, but additional fees will not be
 charged for re-submission of amended plans required by the Authority.
-Fees
-Schedule 1
 
 (2) The fees prescribed in Schedule 5 shall be charged for the provision of
 the items and services specified in relation thereto.
+37A. (1) There is established an infrastructure fund for the purpose of providing
+funds for development of roads, affordable housing and other infrastructure in the
+Islands.
+
+(2) The fund shall be administered by the Ministry of Finance and
+allocations and disbursements approved by Cabinet and shall consist of moneys
+received under subsection (4).
+
+(3) In this section -
+(a) Area A means the areas designated as such on the plan set out in
+Schedule 6;
+(b) Area B means the areas depicted as such on the plan set out in
+Schedule 6; and
+(c) Area C means the areas depicted as such on the plan set out in
+Schedule 6.
+
+(4) A person to whom planning permission for development is granted
+pursuant to an application made on or after the date of commencement of section
+26 of the Development and Planning (Amendment) Law, 2014, shall contribute to
+the infrastructure fund as follows -
+
+Cayman Brac and Little
+Cayman
+Repealed
+Fees
+Schedule 1
 Schedule 5
-38. A person who contravenes these regulations commits an offence and is
-liable on summary conviction to a fine of five thousand dollars.
-Penalties
+Infrastructure fund
+
+Development and Planning Regulations (2015 Revision)
+40
+(a) in Area A -
+
+Development
+Type
+Infrastructure
+Fund Fee per gross
+sq. ft.
+
+
+
+An industrial
+building
+
+$2.50
+
+
+
+A commercial
+building
+
+$4.50
+
+
+
+A hotel building
+
+$4.50
+
+
+
+An apartment
+building
+
+$4.50
+
+
+
+An institutional
+building
+
+$3.50
+
+
+
+A house, duplex,
+or related
+structures and any
+extension thereto
+
+Subdivision of
+land
+
+A change of use of
+a building or land
+
+$3.50
+
+
+
+
+$200 per lot
+
+
+
+The rate applicable
+to the type of
+development being
+changed to
+
+
+
+
+(b) in Area B -
+
+
+Development
+Type
+Infrastructure
+Fund Fees per
+gross sq. ft.
+
+An industrial
+building
+
+$1.50
+
+
+A commercial
+
+
+$2.50
+
+Development and Planning Regulations (2015 Revision)
+41
+building
+
+A hotel
+building
+
+$2.50
+
+An apartment
+building
+
+$2.50
+
+An
+institutional
+building
+
+$2.50
+
+
+A house,
+duplex, or
+related
+structures -
+
+
+
+
+
+(i)
+up to
+
+4,000 sq.
+
+ft. in
+
+gross
+
+floor
+
+area
+$1.00
+
+(ii) 4,001 to
+
+5,000 sq.
+
+ft. in
+
+gross
+
+floor
+
+area
+
+$1.50
+
+(iii) exceeding
+
+5,000 sq.
+
+ft. in
+
+gross
+
+floor
+
+area
+
+$3.50
+
+
+An extension
+to a house,
+duplex or
+related
+
+The appropriate
+rate for the
+gross floor area
+specified in
+
+Development and Planning Regulations (2015 Revision)
+42
+structure
+which would
+increase its
+gross floor
+area to the
+respective
+areas specified
+in paragraph
+(i), (ii) or (iii)
+
+Subdivision of
+land
+paragraphs (i),
+(ii) and (iii)
+
+
+
+
+
+
+
+
+$100 per lot
+
+
+
+A change of
+use of a
+building or
+land
+The rate
+applicable to
+the type of
+development
+being changed
+to
+(c) in Area C, $.25 per square foot of the gross floor area of the
+development and $100 per lot for the subdivision of land;
+(d) without prejudice to the respective amounts prescribed in
+subparagraphs (a), (b) and (c), in the Islands an affordable
+housing fee is payable on the issue of a Certificate of Completion
+or Certificate of fitness for Occupancy, and will be assessed as
+follows -
+(i)
+at a rate of $3,000 per hotel room; and
+(ii) in Area A, at a rate of $20,000 per apartment, in respect of
+applications relating to 11 or more apartments; and
+(e) in any case where the Authority is of the opinion that the
+development (including any temporary development) is necessary
+for the purpose of restoration following a national disaster, fifty
+per cent of the respective amounts prescribed in subparagraphs
+(a), (b) and (c).
+
+(5) The total contribution under subsection (4)(a) to (e) is payable as
+follows -
+(a) fifty per cent of the contribution is payable on the issue of a
+building permit; and
+(b) fifty per cent of the contribution is payable on the issue of a
+Certificate of Completion, Certificate of Occupancy or Certificate
+of fitness for Occupancy;
+
+Development and Planning Regulations (2015 Revision)
+43
+and for subdivision of land, the contribution is payable prior to the subdivision
+being finalized.
+
+(6) The interest earned on the moneys of the infrastructure fund shall be
+retained for the purposes of the fund.
+
+(7) In this Part -
+“affordable housing” means any Government assisted housing programme
+undertaken under the auspices of the National Housing Development Trust, Sister
+Islands Affordable Homes or any similar Government entity;
+“Certificate of Completion”, in relation to a building, means a certificate issued by
+the Authority that certifies the building is complete in accordance with planning
+permission requirements but does not grant permission to occupy;
+“Certificate of fitness for Occupancy” or “Certificate of Occupancy”, in relation to
+a building, means a certificate issued by the Authority that the building is
+complete in accordance with planning requirements and grants permission to
+occupy; and
+“infrastructure” means public services and utilities used in common by the
+residents of the Islands.
+38. A person who contravenes these regulations commits an offence and is liable
+on summary conviction to a fine of five thousand dollars.
 
 
 
@@ -1804,10 +2091,11 @@ A fee calculated at the rate of -
 
 (a) a house
 25 cents in respect of each square foot of
-the proposed development
-39
+Penalties
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+44
+the proposed development
 
 (b) a duplex
 30 cents in respect of each square foot of
@@ -1816,6 +2104,50 @@ the proposed development
 (c) an apartment
 40 cents in respect of each square foot of
 the proposed development
+
+2A.
+
+Addition
+to
+a
+detached
+house, in any case where -
+(a) the
+extension
+does not exceed
+500 square feet;
+(b) the
+square
+footage
+of
+the
+extension
+does
+not exceed 10 per
+cent of the gross
+floor area of the
+ground floor of
+the
+existing
+detached
+house;
+and
+(c) an application has
+not been made
+for this type of
+development
+of
+the
+detached
+house
+
+
+$0.00, if the application is not filed after
+the fact
+A fee calculated at the rate of $2.50 in
+respect of each square foot of the
+proposed development, if the application
+is filed after the fact
 
 
 
@@ -1851,6 +2183,9 @@ A fee calculated at the rate of $1.50 in
 respect of each square foot of the
 proposed development
 
+
+Development and Planning Regulations (2015 Revision)
+45
 6.
 Carrying out of agricultural
 development
@@ -1859,21 +2194,33 @@ respect of each square foot of the
 proposed development
 
 7.
-Construction of a social
-club or place of assembly
+Construction of a social club
+or place of assembly
 A fee calculated at the rate of 25 cents in
 respect of each square foot of the
 proposed development
 
 8.
+
+
+
+8A.
 Construction of a church or
 church hall
+
+
+Construction of any other
+institutional building
+A fee calculated at the rate of 25 cents in
+respect of each square foot of the
+proposed development
 
 A fee calculated at the rate of 25 cents in
 respect of each square foot of the
 proposed development
 
 9.
+
 Construction of a swimming
 pool relating to -
 
@@ -1903,16 +2250,13 @@ $500
 
 11.
 (a) Construction of a
-$100
-40
-
-Development and Planning Regulations (2013 Revision)
 fence that is 4
 feet high or less,
 relating
 to
 a
 detached house
+$100
 
 
 (b) Construction of a
@@ -1933,6 +2277,9 @@ any use of land
 other than use as
 a detached house
 $400
+
+Development and Planning Regulations (2015 Revision)
+46
 12.
 Modification
 of
@@ -1952,7 +2299,7 @@ as
 part
 of
 a
-development plan review)
+development plan review) -
 
 
 
@@ -1974,14 +2321,14 @@ Carrying
 out
 of
 an
-excavation
+excavation or quarry
+
 (a) in Grand Cayman -
 
 (i) in respect of an
-excavation
-where
-the fill is to be
-removed from the
+excavation or quarry
+where the fill is to
+be removed from the
 site, an application
 fee of $10,000; and
 
@@ -1998,13 +2345,9 @@ $2,000;
 Cayman -
 
 (i) in respect of an
-41
-
-Development and Planning Regulations (2013 Revision)
-excavation
-where
-the fill is to be
-removed from the
+excavation or quarry
+where the fill is to
+be removed from the
 site, an application
 fee of $5,000; and
 
@@ -2021,7 +2364,20 @@ $1,000; and
 granted, a fee calculated
 at the rate of 25 cents in
 respect of each cubic yard
-to be excavated
+to be excavated or quaried
+
+Development and Planning Regulations (2015 Revision)
+47
+
+
+14A.
+
+
+Removal of shoreline debris
+following inclement weather
+
+
+$250
 
 
 
@@ -2029,9 +2385,9 @@ to be excavated
 Permission for a change of
 use of land (car parks, etc.)
 The fee that would have been payable
-under this Schedule if the application
-were an application for development for
-the proposed new use
+under this Schedule if the application were
+an application for development for the
+proposed new use
 
 
 
@@ -2087,9 +2443,6 @@ amendment of a house plan; and
 (c) $100 in respect of any other
 proposed modification
 
-42
-
-Development and Planning Regulations (2013 Revision)
 21.
 Construction
 of
@@ -2119,6 +2472,9 @@ Permission for a planned
 area development
 A fee calculated at the rate of $500 per
 acre but all other relevant fees prescribed
+
+Development and Planning Regulations (2015 Revision)
+48
 in this Schedule are applicable to the
 individual developments within the
 planned area development
@@ -2131,8 +2487,8 @@ Development Made After the Development Has Been Started
 or Has Been Completed
 The application fee for planning permission for development made after the
 development has been started or has been completed is ten times the fee that
-would be payable under Part I in respect of an application for planning
-permission for the development.
+would be payable under Part I in respect of an application for planning permission
+for the development.
 Part IV - Application for Planning Permission for Development following a
 National Disaster
 1.
@@ -2142,11 +2498,6 @@ application for planning permission for the development.
 2.
 No application fee is payable for planning permission for the restoration or
 the re-building of a building following a national disaster.
-
-
-43
-
-Development and Planning Regulations (2013 Revision)
 Part V - Administrative Filing Fee
 Where an application is withdrawn prior to a decision being made by the
 Authority in respect of the application, an administrative filing fee is payable at
@@ -2155,6 +2506,11 @@ the rate of -
 respect of the application; or
 (b) $50,
 whichever is greater.
+
+
+
+Development and Planning Regulations (2015 Revision)
+49
 
 SCHEDULE 2
 1.
@@ -2187,11 +2543,8 @@ East End
 73A.
 “Area B” means all other registration sections, blocks and parcels in Grand
 Cayman and Little Cayman not included in Area A.
-44
-
-Development and Planning Regulations (2013 Revision)
 2.
-The following building permit fees are payable in Area A:
+The following Permit fees are payable in Area A:
 
 Description
 Fee
@@ -2208,8 +2561,11 @@ For a house exceeding 1,500 square feet but not
 exceeding 2,000 square feet
 $0.75 per square foot
 For a house exceeding 2,000 square feet but not
-exceeding 2,500 square feet
 $1 per square foot
+
+Development and Planning Regulations (2015 Revision)
+50
+exceeding 2,500 square feet
 For a house exceeding 2,500 square feet but not
 exceeding 4,000 square feet
 $l.50 per square foot
@@ -2246,7 +2602,15 @@ $100
 (b) more than 30 square feet
 $200
 For an industrial building
+For an agricultural building
+For a church or church hall
+For an institutional building
+For any other building not specified in this Schedule
 $l.50 per square foot
+$1.00 per square foot
+$1.00 per square foot
+$1.50 per square foot
+$1.00 per square foot
 Renovations to any development other than a house
 Fifty per cent of the fee
 that is payable for new
@@ -2257,8 +2621,8 @@ development
 for
 the
 area being renovated
-For an addition to any building, in any case where
-the addition does not change the classification of the
+For an addition to any building, in any case where the
+addition does not change the classification of the
 building
 The fee rate for new
 construction applied to
@@ -2266,12 +2630,9 @@ the square footage of
 the addition
 For each subsequent review of an application after
 the first two reviews, for each discipline in the
-
-45
-
-Development and Planning Regulations (2013 Revision)
 building trade, in respect of an application relating
 to -
+
 (a) a house or duplex under 4,000 square feet
 $125 per review
 (b) any development (other than a house or
@@ -2280,12 +2641,13 @@ $250 per review
 For each inspection after the first re- inspection of
 failed workmanship
 $100
+
+Development and Planning Regulations (2015 Revision)
+51
 Administrative filing fee
 Where an application is
 withdrawn prior to the
-issuance of a building
-permit,
-an
+issuance of a Permit, an
 administrative filing fee
 is payable at the rate
 of -
@@ -2304,27 +2666,42 @@ or
 (b) $50,
 
 whichever is greater.
-For a modification to an existing electrical service or
-the installation of a stand-alone permanent electrical
-service related to -
+For a modification to an existing electrical service
+related to -
 
 (a) a house or duplex
-$200
+$100
 (b) any development other than a house
 or duplex
+$200
+For a modification to the installation of a stand-alone
+permanent electrical service related to -
+(a) a house or duplex
+(b) any development other than a house
+
+or duplex
+
+
+
+For an electrical reconnection (not related to a natural
+disaster) in respect of -
+
+
+$200
+
 $400
-For an electrical reconnection (not related to a
-natural disaster) in respect of -
+
 
 (a) a house or duplex
 $50 per meter
 (b) any other type of development
 $100 per meter
 For modifications to approved plans in respect of
-each amendment submission relating to -
+each amendment submission, per discipline, relating
+to -
 
 (a) a house or duplex
-$25
+$50
 (b) any other type of development
 $100
 For an Elevator Certification Permit
@@ -2333,16 +2710,18 @@ For an Elevator Certification Renewal
 $200 per elevator unit
 For alterations to an existing elevator
 $150 per elevator unit
-An administrative filing fee in respect of a request
-for the issuance of a Foundation Permit or for special
+An administrative filing fee in respect of a request for
+the issuance of a Foundation Permit, special
+permission to occupy, alternate means and methods,
 $100
-46
 
-Development and Planning Regulations (2013 Revision)
-permission to occupy
+Development and Planning Regulations (2015 Revision)
+52
+special electrical service connection, or modification
+of electrical requirements
 
 3.
-The following building permit fees are payable in Area B:
+The following Permit fees are payable in Area B:
 Development
 Fee
 For an apartment
@@ -2367,8 +2746,45 @@ For an addition to a house exceeding 2,500 square
 feet
 $1 per square foot
 For a duplex
+For an addition to a detached house, in any case
+where -
 $1 per square foot
+$0.00, if the application
+is not filed after the fact
+(a) the extension does not exceed 500 square
+feet;
+(b) the square footage of the extension does
+not exceed 10 per cent of the gross floor
+area of the ground floor of the existing
+detached house;
+(c) the extension does not result in the gross
+floor area of the detached house being
+greater than 5,000 square feet;
+(d) the
+addition
+does
+not
+change
+the
+classification of the detached house; and
+(e) a previous application has not been made
+for this type of development of the
+detached house
 For a restaurant or bar
+
+A fee calculated at the
+rate applicable to new
+construction applied to
+the square footage of
+the addition, if the
+application is filed after
+the fact
+
+
+
+
+
+
 $2 per square foot
 For an office, shop or other commercial building
 $1.50 per square foot
@@ -2384,6 +2800,9 @@ residential
 development
 
 $400
+
+Development and Planning Regulations (2015 Revision)
+53
 (b) any development other than a single
 family residential development
 $1,000
@@ -2394,7 +2813,16 @@ $50
 (b) more than 30 square feet
 $100
 For an industrial building
+For an agricultural building
+For a church or church hall
+For an institutional building
+For any other building not specified in this Schedule
+
 $1.25 per square foot
+$0.50 per square foot
+$1.00 per square foot
+$1.50 per square foot
+$0.50 per square foot
 Renovations to any development other than a house
 Fifty per cent of the fee
 that is payable for new
@@ -2405,8 +2833,8 @@ development
 for
 the
 area being renovated
-For an addition to any building, in any case where
-the addition does not change the classification of the
+For an addition to any building, in any case where the
+addition does not change the classification of the
 building
 The fee rate for new
 construction applied to
@@ -2414,14 +2842,11 @@ the square footage of
 the addition
 For each subsequent review of an application after
 the first two reviews, for each discipline in the
-
-47
-
-Development and Planning Regulations (2013 Revision)
 building trade, in respect of an application relating
 to -
-(a) a house or duplex under 4,000
-square feet
+
+(a) a house or duplex under 4,000 square
+feet
 $125 per review
 (b) any development (other than a house
 or duplex under 4,000 square feet)
@@ -2432,9 +2857,7 @@ $100
 Administrative filing fee
 Where an application is
 withdrawn prior to the
-issuance of a building
-permit,
-an
+issuance of a Permit, an
 administrative filing fee
 is payable at the rate of-
 
@@ -2447,32 +2870,42 @@ under Part I
 in respect of
 the
 application;
+
+Development and Planning Regulations (2015 Revision)
+54
 or
 
 (b) $50,
 
 whichever is greater.
-For a modification to an existing electrical service or
-the installation of a stand-alone permanent electrical
-service related to -
+For a modification to an existing electrical service
+related to -
 
 (a) a house or duplex
-$200
+$100
 (b) any development other than a house
 or duplex
-$400
-For an electrical reconnection (not related to a
-natural disaster) in respect of -
+$200
+For a modification to the installation of a stand-alone
+permanent electrical service related to -
+(a) a house or duplex
+(b) any development other than a house
+or duplex
+For an electrical reconnection (not related to a natural
+disaster) in respect of -
 
+$200
+$400
 (a) a house or duplex
 $50 per meter
 (b) any other type of development
 $100 per meter
 For modifications to approved plans in respect of
-each amendment submission relating to -
+each amendment submission, per discipline, relating
+to -
 
 (a) a house or duplex
-$25
+$50
 (b) any other type of development
 $100
 For an Elevator Certification Permit
@@ -2481,42 +2914,45 @@ For an Elevator Certification Renewal
 $200 per elevator unit
 For alterations to an existing elevator
 $150 per elevator unit
-An administrative filing fee in respect of a request
-for the issuance of a Foundation Permit or for special
+An administrative filing fee in respect of a request for
+the issuance of a Foundation Permit, special
+permission to occupy, alternate means and methods,
+special electrical service connection, or modification
+of electrical requirements
 $100
-48
-
-Development and Planning Regulations (2013 Revision)
-permission to occupy
 
 4.
-Building Permit fees are payable as follows -
-(a) fifty per cent on submission of a building permit application; and
-(b) fifty per cent on issuance of a Building Permit.
-49
+ Permit fees are payable as follows -
+(a) fifty per cent on submission of a Permit application; and
+(b) fifty per cent on issuance of a Permit.
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+55
 
 
-50
 
-Development and Planning Regulations (2013 Revision)
-51
-
-SCHEDULE 4
+Development and Planning Regulations (2015 Revision)
+56
 
 
 
 
-Development and Planning Regulations (2013 Revision)
+Development and Planning Regulations (2015 Revision)
+57
+
+
+
+
+
+Development and Planning Regulations (2015 Revision)
+58
 SCHEDULE 5
-regulation 37(2)
 MISCELLANEOUS FEES
 
 Item or Service Provided
 Fee
-Photocopy of the Minutes of the Central Planning Authority or
-the Development Control Board
+Photocopy of the Minutes of the Central Planning Authority or the
+Development Control Board
 $0.50 per
 page
 Development plan -
@@ -2530,9 +2966,9 @@ $50
 
 Map (36” x 60”) accompanying a development plan
 $100
-Land Development Guide (containing the procedures and
-guidelines of the Central Planning Authority or the
-Development Control Board)
+Land Development Guide (containing the procedures and guidelines
+of the Central Planning Authority or the Development Control
+Board)
 
 
 colour edition
@@ -2546,62 +2982,71 @@ Electronic transaction -
 Customised maps
 $100 per hour
 
-Customised
-reports,
-statistics
-and
-analyses,
-and
-
-customised information on land use and other matters
+Customised reports, statistics and analyses, and  customised
+information on land use and other matters
 $100 per hour
 List of applicants that have received planning permission
 $50
-Catalogue containing reports, statistics, analyses, information
-on land use, information on available maps, and other material
+Catalogue containing reports, statistics, analyses, information on land
+use, information on available maps, and other material
 $50
 Photocopies of application forms, letters and other documents
 $1 per copy
 Letter or other document specifying whether or not there is
-compliance with the Development and Planning Law (2008
-Revision) and any regulations made thereunder (“Due
-Diligence Letter”)
+compliance with the Development and Planning Law (2015
+Revision) and any regulations made thereunder (“Due Diligence
+Letter”)
 $100 per
 parcel of land
-Letter or other document certifying or describing a zone
-designated as such on the zoning map of Grand Cayman
+Letter or other document certifying or describing a zone designated
+as such on the zoning map of Grand Cayman
 $25
-Retrieving a departmental file for the purpose of locating plans
-and answering questions from a member of the public
+Retrieving a departmental file for the purpose of locating plans and
+answering questions from a member of the public
 $25 per file
-Duplicate building permit
-$25 per
+Reissue/Duplicate Permit
+$50 per
+reissuance/
 duplicate
-Letter or other document certifying whether or not planning
-$25 per letter
-52
+Online Planning System service transaction -
+Electronic submissions
 
-Development and Planning Regulations (2013 Revision)
+
+$10 per
+submission
+
+Development and Planning Regulations (2015 Revision)
+59
+Paper based submissions
+
+Letter or other document certifying whether or not planning
 permission is required for the carrying on of a trade or business
 under the Trade and Business Licensing Law (2007 Revision)
+$15 per
+submission
+
+$25 per letter
 or document
 
-Publication in consolidated and revised form authorised by the Governor in
-Cabinet this 3rd day of September, 2013.
+
+SCHEDULE 6
+Infrastructure Fund - Area A, Area B and Area C
 
 
-Carmena Watler
+
+Publication in consolidated and revised form authorised by the Cabinet this 14th
+day of July, 2015.
+
+
+Meredith Hew
 Acting Clerk of Cabinet
-53
 
-Development and Planning Regulations (2013 Revision)
-54
 
-Development and Planning Regulations (2013 Revision)
-55
 
-Development and Planning Regulations (2013 Revision)
-56
+
+
+Development and Planning Regulations (2015 Revision)
+60
 
 
 
@@ -2642,4 +3087,6 @@ Development and Planning Regulations (2013 Revision)
 
 
 
-(Price $ 11.20)
+
+
+(Price $ 12.00)
