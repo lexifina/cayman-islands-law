@@ -1,5 +1,5 @@
 # Grand Court Act
 
-Item number 1975-0008. Version: 2008 Revision. In force from 2008-06-23.
+Item number 1975-0008. Version: 2015 Revision. In force from 2015-07-17.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0008/1975-0008_2008%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0008/1975-0008_2015%20Revision.pdf
