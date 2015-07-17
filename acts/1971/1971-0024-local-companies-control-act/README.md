@@ -1,5 +1,5 @@
 # Local Companies (Control) Act
 
-Item number 1971-0024. Version: 2007 Revision. In force from 2007-07-23.
+Item number 1971-0024. Version: 2015 Revision. In force from 2015-07-17.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1971/1971-0024/1971-0024_2007%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1971/1971-0024/1971-0024_2015%20Revision.pdf
