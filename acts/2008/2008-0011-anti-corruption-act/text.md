@@ -1,4 +1,4 @@
-Anti-Corruption Law (2014 Revision)
+Anti-Corruption Law (2016 Revision)
 
 
 
@@ -13,32 +13,40 @@ CAYMAN ISLANDS
 
 
 
-2014.
-
+September, 2016.
 
 ANTI-CORRUPTION LAW
-(2014 Revision)
+(2016 Revision)
 
-Law 11 of 2008 consolidated with Law 19 of 2012.
-
+Law 11 of 2008 consolidated with Law 19 of 2012 and 13 of 2016.
 
 Originally enacted-
+
 Law 11 of 2008-30th June, 2008
-Law 19 of 2012-31st August, 2012.
+Law 19 of 2012-31st August, 2012
+Law 13 of 2016-6th May, 2016.
 
-Consolidated and revised this 31st day of July, 2014.
 
-Anti-Corruption Law (2014 Revision)
+Consolidated and revised this 28th day of July, 2016.
+
+Anti-Corruption Law (2016 Revision)
+
 2
+Note (not forming part of the Law): This revision replaces the 2014 Revision
+which should now be discarded.
 
 
-Anti-Corruption Law (2014 Revision)
+
+
+
+Anti-Corruption Law (2016 Revision)
+
 3
 ANTI-CORRUPTION LAW
-(2014 Revision)
+(2016 Revision)
 ARRANGEMENT OF SECTIONS
 Part I
-Introductory
+Preliminary
 1.
 Short title
 2.
@@ -47,8 +55,14 @@ Part II
 Administration
 3.
 Establishment of the Commission
+3A. Appointment of staff of the Commission
+3B. Governor’s powers to make secondments
+3C. Investigating officers
+3D. Powers of arrest
+3E. Appointment of consultants and experts
 4.
 Powers, duties and functions of the Commission under this Law
+4A. Delegation of powers, duties and functions of the Commission
 5.
 Mutual assistance
 6.
@@ -58,7 +72,7 @@ Issue of policy directions to the Commission
 8.
 Commission restricted from providing information
 9.
-Annual report of the Commission
+Annual report of Commission
 Part III
 Offences
 10. Bribery of public officers and members of the Legislative Assembly
@@ -70,15 +84,16 @@ Assembly
 15. Influencing or negotiating appointments or dealing in offices
 16. False claims by public officers
 17. Abuse of office
+
+Anti-Corruption Law (2016 Revision)
+
+4
 18. False certificates by public officers or by members of the Legislative
 Assembly
-19. Conflict of interests
+19. Conflicts of interests
 20. Duty of a public officer and member of the Legislative Assembly to whom a
 bribe is offered, etc.
 21. Secret commissions
-
-Anti-Corruption Law (2014 Revision)
-4
 22. Bribing a foreign public officer
 23. Savings provision relating to section 22
 24. Facilitation payments
@@ -95,13 +110,22 @@ Guidelines and Operational Procedures
 31. Authority for search
 32. Translation of seized documents
 33. Court orders to disclose information
-34. Resisting or obstructing a constable
+34. Resisting or obstructing an investigating officer
 Part VI
-Application of the Proceeds of Crime Law (2014 Revision) to This Law
+Application of the Proceeds of Crime Law (2016 Revision) to this Law
 35. Orders of the court in relation to the proceeds of a corruption offence
 Part VII
 Extradition
 36. Corruption offence extraditable
+
+
+
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+5
 Part VIII
 General
 37. Protection of informers
@@ -110,9 +134,6 @@ General
 40. Authorisations by the Governor for the security of the Islands
 41. Authorisations: supplementary
 42. Security of the Islands and access to documents, etc.
-
-Anti-Corruption Law (2014 Revision)
-5
 43. Consent to prosecution
 44. General penalty
 45. Savings
@@ -127,30 +148,36 @@ Anti-Corruption Law (2014 Revision)
 
 Schedule
 
-Anti-Corruption Law (2014 Revision)
+Anti-Corruption Law (2016 Revision)
+
 6
 
-Anti-Corruption Law (2014 Revision)
+
+
+Anti-Corruption Law (2016 Revision)
+
+7
 ANTI-CORRUPTION LAW
-(2014 Revision)
+(2016 Revision)
 Part I
-Introductory
+Preliminary
 1.
-This Law may be cited as the Anti-Corruption Law (2014 Revision).
-Short title
+This Law may be cited as the Anti-Corruption Law (2016 Revision).
 2.
 In this Law-
-Definitions
 “agent” includes -
-(a) a person who acts on behalf of another person with that other
+(a)
+a person who acts on behalf of another person with that other
 person’s actual or implied authority (in which case the other
 person is the principal);
 (b) a public officer (in which case the Government or Government
 entity of or for which the officer acts is the principal);
-(c) an employee (in which case the employer is the principal);
+(c)
+an employee (in which case the employer is the principal);
 (d) a legal practitioner acting on behalf of a client (in which case the
 client is the principal);
-(e) a partner (in which case the partnership is the principal);
+(e)
+a partner (in which case the partnership is the principal);
 (f)
 an officer of a corporation or other organisation, whether or not
 employed by it (in which case the corporation or other
@@ -163,26 +190,33 @@ offences under this Law;
 “anti-corruption authority” means a central public body responsible for receiving
 and (as permitted) requesting, analysing and disseminating disclosures of any
 information -
-(a) concerning corruption offences; or
+(a)
+concerning corruption offences; or
 (b) required by any law in order to counter corruption,
 and includes a law enforcement agency;
 “associate”, in relation to a person, means-
-(a) any person who is a nominee or an employee of such person;
+(a)
+any person who is a nominee or an employee of such person;
 (b) any person who manages the affairs of such person;
-(c) any firm of which such person, or any nominee of his, is a partner
+(c)
+any firm of which such person, or any nominee of his, is a partner
 or a person in charge or in control of its business or affairs;
-(d) any corporation within the meaning of the Companies Law (2013
+(d) any corporation within the meaning of the Companies Law (2016
 Revision) of which such person, or any nominee of his, is a
-2013 Revision
-7
+Short title
+Definitions
+2016 Revision
 
-Anti-Corruption Law (2014 Revision)
+Anti-Corruption Law (2016 Revision)
+
+8
 director or is in charge or in control of its business or affairs, or in
 which such person, alone or together with any nominee of his, has
 or have a controlling interest, or shares to the total value of not
 less than thirty per centum of the total issued capital of the
 corporation; or
-(e) the trustee of any trust, where-
+(e)
+the trustee of any trust, where-
 
 (i) the trust has been created by such person; or
 
@@ -194,13 +228,11 @@ centum of the total value of the assets of the trust;
 Revision) or any other financial institution established or licensed under any other
 written law or any co-operative society registered or deemed to have been
 registered under the Co-operative Societies Law (2001 Revision);
-2013 Revision
-
-2001 Revision
 “business” means any business, profession, trade, calling, manufacture or
 undertaking of any kind carried on in the Islands or elsewhere for profit;
 “chief officer” means-
-(a) in the case of a ministry, the Permanent Secretary of that
+(a)
+in the case of a ministry, the Permanent Secretary of that
 ministry;
 (b) (i)
 in the case of the Portfolio of Legal Affairs, such public
@@ -209,11 +241,13 @@ and
 
 (ii) in the case of the Portfolio of the Civil Service, such public
 officer as may be designated by the Governor;
-(c) in the case of a statutory authority or a government company, the
+(c)
+in the case of a statutory authority or a government company, the
 person appointed as chief officer (by whatever name called) by
 the board of that authority or company;
 (d) in the case of the Audit Office, the Auditor General;
-(e) in the case of the judicial administration, the court administrator
+(e)
+in the case of the judicial administration, the court administrator
 or such other suitable person as may be designated by the Chief
 Justice; and
 (f)
@@ -223,26 +257,33 @@ Complaints Commissioner;
 corruption authority of the Cayman Islands;
 “Complaints Commissioner” means the Complaints Commissioner appointed
 under section 120 of the Constitution;
-“constable” means any member of the Police Service, and includes a recruit
-constable;
-8
-
-Anti-Corruption Law (2014 Revision)
-9
 “corruption offence” means an offence under sections 10 to 23 inclusive;
 “court” means any court of the Islands of competent jurisdiction;
+2013 Revision
+
+2001 Revision
+U.K.S.I. 2009 No.1379
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+9
 “dealing” includes-
-(a) any purchase, sale, loan, charge, mortgage, lien, pledge, caveat,
+(a)
+any purchase, sale, loan, charge, mortgage, lien, pledge, caveat,
 transfer, delivery, assignment, subrogation, transmission, gift,
 donation, trust, settlement, deposit, withdrawal, transfer between
 accounts, of extension of credit;
 (b) any agency or grant of power of attorney; or
-(c) any act which results in any right, interest, title or privilege,
+(c)
+any act which results in any right, interest, title or privilege,
 whether present or future or whether vested or contingent, in the
 whole of or in part any property being conferred on any person;
 “duty”, in relation to a foreign public officer, means any authority, duty, function
 or power that-
-(a) is conferred on the officer; or
+(a)
+is conferred on the officer; or
 (b) that the official holds himself out as having;
 “evidence” or “statement” means an assertion of fact, opinion, belief or
 knowledge, whether material or not and whether admissible or not;
@@ -251,29 +292,36 @@ knowledge, whether material or not and whether admissible or not;
 organised foreign area or entity, such as an autonomous territory or a separate
 customs territory;
 “foreign government body” means-
-(a) the government of a foreign country or of part of a foreign
+(a)
+the government of a foreign country or of part of a foreign
 country;
 (b) an authority of the government of a foreign country;
-(c) an authority of the government of part of a foreign country;
+(c)
+an authority of the government of part of a foreign country;
 (d) a foreign local government body or foreign regional government
 body; or
-(e) a foreign public enterprise;
+(e)
+a foreign public enterprise;
 “foreign public officer” means-
-(a) an employee or officer of a foreign government body;
+(a)
+an employee or officer of a foreign government body;
 (b) an individual who performs work for a foreign government body
 under a contract;
-(c) an individual who holds or performs the duties of an appointment,
+(c)
+an individual who holds or performs the duties of an appointment,
 office or position under a law of a foreign country or of part of a
 foreign country;
 (d) an individual who holds or performs the duties of an appointment,
 office or position created by custom or convention of a foreign
 country or of part of a foreign country;
-
-Anti-Corruption Law (2014 Revision)
-10
-(e) an individual who is otherwise in the service of a foreign
+(e)
+an individual who is otherwise in the service of a foreign
 government body (including service as a member of a military
 force or police force);
+
+Anti-Corruption Law (2016 Revision)
+
+10
 (f)
 a member of the executive, judiciary or magistracy of a foreign
 country or of part of a foreign country;
@@ -303,26 +351,39 @@ countries, or representing the governments of two or more;
 “function” of an agent includes any power;
 “Government” means of the Government of the Islands;
 “government company” means-
-(a) a company in which the Government has a controlling interest;
+(a)
+a company in which the Government has a controlling interest;
 and
 (b) in respect of each such company, includes all subsidiary entities
 of the company;
-“government entity” means any body of the Government and includes a ministry,
-portfolio, statutory authority, and government company;
+“government entity” includes a ministry, portfolio, the Cabinet Office, Office of
+the Director of Public Prosecutions, the Office of the Complaints Commissioner,
+the Office of the Information Commissioner, the Audit Office, the Legislative
+Assembly, a statutory body, statutory authority and a government company;
+“investigation officer” means a person appointed by the Governor in accordance
+with section 3A to investigate complaints under this Law and to carry out such
+other duties as may be provided in this Law;
 “member of a family”, in relation to a person, means-
-(a) a spouse of the person;
+(a)
+a spouse of the person;
 (b) a brother or sister of the person (including half and step-brother
 or half and step-sister);
-(c) a brother or sister of the spouse of the person (including half and
+(c)
+a brother or sister of the spouse of the person (including half and
 step-brother or half and step-sister); or
 (d) any child of the person (including adopted and step-child);
-(e) any parent or grandparent of the person (including step and
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+11
+(e)
+any parent or grandparent of the person (including step and
 adopted parent and grandparent);
 (f)
 an aunt or uncle of the person; and
 (g) niece or nephew of the person;
-
-Anti-Corruption Law (2014 Revision)
 “members of the Legislative Assembly” includes the elected and official members
 of the Cabinet;
 “office” includes an office or appointment under the Government;
@@ -336,7 +397,6 @@ include corporations of all kinds and any other association of persons capable o
 owning property, and also when so used includes the Crown;
 “Police Service” means the Royal Cayman Islands Police Service referred to in
 the Police Law (2014 Revision);
-2014 Revision
 “possession” includes not only having in one’s own personal possession, but
 knowingly having anything in the actual possession or custody of any other
 person, or having anything in any place (whether belonging to or occupied by
@@ -347,11 +407,24 @@ it shall be deemed and taken to be in the custody and possession of each and all
 them;
 “property” includes money and all other property, real or personal, including
 things in action and other intangible property;
+“public function” may include any activity performed a single time or continually,
+whether or not payment is received therefor, which is carried out by –
+(a)
+a person for, or on behalf of or under the direction of a
+government entity; or
+(b) a body, whether a government entity or a private body, providing
+services to the public.
 “public international organisation” means-
-(a) an organisation-
+(a)
+an organisation-
 
 (i) of which two or more countries, or the governments of two
 or more countries, are members; or
+2014 Revision
+
+Anti-Corruption Law (2016 Revision)
+
+12
 
 (ii) that is constituted by persons representing two or more
 countries, or representing the governments of two or more
@@ -365,13 +438,11 @@ governments of two or more countries, are members; or
 (ii) organisations that are constituted by the representatives of
 two or more countries, or the governments of two or more
 countries; or
-(c) an organisation that is-
+(c)
+an organisation that is-
 
 (i) an organ of, or office within, an organisation described in
 paragraph (a) or (b);
-11
-
-Anti-Corruption Law (2014 Revision)
 
 (ii) a commission, council or other body established by an
 organisation so described or such an organ; or
@@ -381,54 +452,157 @@ organisation described in paragraph (a) or (b), or of such an
 organ, council or body;
 “public office” means, subject to the next following definition, an office of
 emolument in the public service;
-“public officer” means-
-(a) a person holding public office whether temporarily or
+“public officer” includes -
+(a)
+a person holding public office whether temporarily or
 permanently by appointment, or by the operation of any law;
-(b) a judge, a magistrate, an arbitrator, an umpire, an assessor, a
-member of a jury or a referee in any proceeding or matter with
-the sanction of any court or in pursuance of any law;
-(c) a Justice of the Peace; and
-(d) a member of any statutory body, a tribunal or a commission of
-inquiry in pursuance of any law,
-but does not include a member of the Legislative Assembly;
+(b) a judge, a magistrate, an arbitrator, a mediator, an umpire, an
+assessor, a member of a jury or a referee in any proceeding or
+matter with the sanction of any court or in pursuance of any law;
+(c)
+a Justice of the Peace;
+(d) a member or employee of a statutory tribunal or commission of
+inquiry;
+(e)
+a member, director or employee of a government company or
+statutory authority;
+(f)
+a member, director or employee of a not for profit association
+controlled by the government; and
+(g) a person appointed, selected or otherwise engaged to perform a
+public function;
 “public service” means the service of the Crown in a civil capacity in respect of
 the government of the Islands; and
 “share” includes stock.
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+13
+
 Part II
 Administration
 3.
 (1) There is established for the purposes of this Law a body to be known
 as the Anti-Corruption Commission and the Commission is the anti-corruption
 authority of the Cayman Islands.
-Establishment of the
-Commission
 
 (2) The Commission is responsible for the administration of this Law and
 has the powers, duties and functions set out in this Law.
 
 (3) The provisions of the Schedule shall have effect as to the constitution
 of the Commission and otherwise in relation thereto.
+3A. (1) The Governor shall, appoint and employ at such remuneration and on
+such terms and conditions as are provided by this Law and the Public Service
+Management Law (2013 Revision), a manager and such other public officers as
+the Governor thinks are necessary for the proper carrying out of the provisions of
+this Law.
+
+(2) The duties of the manager shall include –
+(a)
+organising and attending the meetings of the Commission;
+(b) recording the proceedings of the Commission and keeping the
+minutes of each meeting in the proper form;
+(c)
+accepting
+and
+acknowledging
+complaints
+made
+to
+the
+Commission;
+(d) generally assisting the Commission in the performance of
+administrative duties relating to the work of the commission as
+the commission may require; and
+(e)
+supervising administratively the staff of the Commission.
+3B. The Governor may, subject to such conditions as he may impose, approve of
+the appointment of any public officer in the service of any government entity by
+way of secondment to any office with the Commission; and any public officer so
+appointed shall, in relation to pension, gratuity or other allowance, and in relation
+to other rights as a public officer, be treated as continuing in the service of the
+Government.
+3C. (1) Public officers appointed under sections 3A and 3B may include
+investigating officers who shall have the function of carrying out investigations in
+relation to any matter, whether or not involving an alleged offence, in respect of
+which the Commission exercises function under this Law or any other law.
+Establishment of the
+Commission
+Schedule
+
+
+Appointment of staff of
+the Commission
+(2013 Revision)
+Governor’s power to
+make secondments
+Investigating officers
+
+Anti-Corruption Law (2016 Revision)
+
+14
+(2) Subject to subsection (3), investigating officers shall, for the purpose
+of performing their duties under this Law, have all the powers and immunities of
+constables acting generally in the ordinary course of their duty but shall not carry
+a firearm.
+(3) An identity card in a form provided by the Commission and signed by
+the chairman shall be issued to each investigating officer and shall be evidence of
+the investigating officer’s appointment.
+(4) An investigating officer shall, if requested to do so, produce his
+identity card for inspection to any person in relation to whom the investigating
+officer is about to exercise, is exercising or has exercised a power under this Law.
+(5) An investigating officer has the powers specified in this Law but, for
+the avoidance of doubt, is not a member of the  Police Service and is not subject
+to-
+(a)
+direction or control by the Commissioner of Police; or
+(b) the Police Law (2014 Revision) or regulations made under that
+Law.
+(6) An investigating officer shall be supervised in the performance of his
+investigatory duties by a senior investigating officer appointed under this Law.
+3D. (1) In carrying out functions under this Law, an investigating officer has
+the powers of a constable to arrest any person whom the investigating officer
+reasonably suspects has committed a corruption offence or any other offence
+which the investigating officer reasonably suspects is related to such corruption
+offence and which is punishable by imprisonment under this Law or under any
+other Law.
+(2) After making an arrest, the investigating officer may deliver the person
+arrested to a police station to be further dealt with according to law.
+3E. (1) The manager, acting on behalf of and with the approval of the
+Commission, may appoint consultants and experts to assist the Commission in the
+performance of its functions.
+(2) The consultants and experts appointed under subsection (1) may be
+paid such remuneration as the Commission may, after consultation with the
+Governor, approve.
+(3) Any remuneration paid pursuant to subsection (2) shall be paid out of
+the revenue of the Islands.
+(2014 Revision)
+Powers of arrest
+Appointment of
+consultants and experts
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+15
 4.
 (1) In carrying out its responsibilities under this Law the Commission
 shall-
-Powers, duties and
-functions of the
-Commission under this
-Law
-(a) receive and consider any report of the commission of a corruption
+(a)
+receive and consider any report of the commission of a corruption
 offence and, subject to this Law, investigate such report;
 (b) receive and (as permitted) request, analyse and disseminate
 disclosures of any information-
-12
-
-Anti-Corruption Law (2014 Revision)
-13
 
 (i) concerning corruption offences under this Law or suspected
 offences; or
 
 (ii) required by any law in order to counter corruption;
-(c) detect and investigate-
+(c)
+detect and investigate-
 
 (i) any suspected offence under this Law;
 
@@ -461,7 +635,8 @@ account or other property for a period not exceeding twenty-one
 days if it is satisfied that there is reasonable cause to believe that
 the information or the request, as the case may be, relates to
 proceeds or the suspected proceeds of a corruption offence;
-(c) may, in writing, require the provision by any person of
+(c)
+may, in writing, require the provision by any person of
 information (excluding information coming to a professional
 legal adviser in privileged circumstances) for the purpose of
 clarifying or amplifying information disclosed to it under this
@@ -471,16 +646,26 @@ Law;
 (i) all information received or disseminated by it; and
 
 (ii) any agreement entered into under paragraph (e);
-(e) may, with the consent of the Attorney General, enter into any
+Powers, duties and
+functions of the
+Commission under this
+Law
+
+Anti-Corruption Law (2016 Revision)
+
+16
+(e)
+may, with the consent of the Attorney General, enter into any
 agreement or arrangement, in writing, with an overseas anti-
 corruption authority which it considers necessary or desirable for
 the discharge or performance of its responsibilities and functions;
+(ea) may enter into any agreement of arrangement, in writing, with
+any local law enforcement authority, where it considers it
+necessary or desirable to do so for the discharge of performance
+of its powers, duties and functions;
 (f)
 shall collect, compile and annually publish, in such manner as it
 shall determine, statistical information relating to-
-
-Anti-Corruption Law (2014 Revision)
-14
 
 (i) disclosures made to it concerning proceeds or suspected
 proceeds of corruption offences;
@@ -504,7 +689,8 @@ imprisonment for a term of two years or to both.
 Prosecutions, apply to a judge in chambers to discharge an order made by the
 Grand Court under subsection (3), but such order shall remain in full force and
 effect until-
-(a) the judge in chambers determines otherwise; or
+(a)
+the judge in chambers determines otherwise; or
 (b) the expiration of the period during which a person is required, by
 an order made under subsection (2)(b), to refrain from dealing
 with another person’s bank account or property,
@@ -513,11 +699,19 @@ whichever is sooner.
 (6) For the purposes of subsection (2)(c), any information comes to a
 professional legal adviser in privileged circumstances if it is communicated or
 given to him -
-(a) by, or by a representative of, a client of his in connection with the
+(a)
+by, or by a representative of, a client of his in connection with the
 giving by the adviser of legal advice to the client;
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+17
 (b) by, or by a representative of, a person seeking legal advice from
 the adviser; or
-(c) by any person-
+(c)
+by any person-
 
 (i) in contemplation of, or in connection with, legal
 proceedings; and
@@ -530,20 +724,52 @@ offence discovered during the investigation, it shall refer the matter and all
 relevant information and evidence to the Director of Public Prosecutions who
 shall deal with the matter as he sees fit.
 
-Anti-Corruption Law (2014 Revision)
-
 (8) Statistical information published pursuant to subsection (2)(f) shall,
 without charge, be made available by the Commission for inspection at such place
 as he may determine.
+4A. (1) The Commission may delegate any of its duties and functions under
+this Law to the Commissioner of Police in accordance with this section.
+(2) The Commissioner of Police may sub-delegate a duty or function
+delegated under subsection (1) but only in accordance with the terms and
+conditions of a delegation under subsection (1).
+(3) Subject to subsection (2), a sub-delegation under this section may be
+made to a specified person or person of a specified group or to the holder or
+holders for the time being of a specified office or offices, and various duties and
+functions may respectively be delegated to different persons.
+(4) A delegation under this section -
+(a)
+shall be in writing;
+(b) may be made on such terms and conditions as the Commission
+thinks fit; and
+(c)
+may be amended or revoked at any time by written notice from
+the Commission.
+(5) Except to the extent that the terms and conditions of the delegation
+otherwise provide, the Commissioner of Police or a sub-delegate may exercise
+any duty or function in the same manner and with the same effect as if the duty or
+function had been conferred on the Commissioner of Police or the sub-delegate
+directly and not by delegation.
+(6) A delegation under this section shall not affect or prevent the exercise
+of any of the duties and functions of the Commission nor shall any such
+Delegation of powers,
+duties and functions of
+the Commission
+
+Anti-Corruption Law (2016 Revision)
+
+18
+delegation affect the responsibility of the Commission for the actions of the
+Commissioner of Police or a sub-delegate; and once a decision is made, the
+decision shall, for all purposes, be as good as having been made by the
+Commission.
 5.
 The Commission-
-Mutual assistance
-(a) may disclose any information received under this Law in relation
+(a)
+may disclose any information received under this Law in relation
 to corruption, to the Cayman Islands Monetary Authority
-established by section 5 of the Monetary Authority Law (2013
+established by section 5 of the Monetary Authority Law (2016
 Revision), or to such other institutions or person in the Islands as
 may be designated in writing by the Attorney General; and
-2013 Revision
 (b) may disclose to any overseas anti-corruption authority any
 information relating to conduct which constitutes a corruption
 offence or would constitute a corruption offence if it had occurred
@@ -560,62 +786,71 @@ respecting the matter disclosed; or
 (iv) generally give effect to the purpose of this Law.
 6.
 The Governor shall be responsible for-
-(a) the general oversight of the anti-corruption policy of the
+(a)
+the general oversight of the anti-corruption policy of the
 Government;
-Oversight by the
-Governor
 (b) overseeing and inspecting the work of the Commission;
-(c) reviewing annual reports submitted by the Commission under
+(c)
+reviewing annual reports submitted by the Commission under
 section 9;
 (d) promoting effective collaboration between regulators and law
 enforcement agencies; and
-(e) monitoring interaction and co-operation with overseas anti-
+(e)
+monitoring interaction and co-operation with overseas anti-
 corruption authorities.
 7.
 The Governor, in his discretion, may give to the Commission directions as
 to the policy to be followed in the exercise and performance of its functions in
 relation to matters appearing to the Governor to concern the public interest and
 the Commission shall give effect to any such directions.
-Issue of policy
-directions to the
-Commission
 8.
 Notwithstanding the provisions of any other Law, the Commission shall not
 be required to provide any information, documents or evidence except in
 accordance with the provisions of this Law or in compliance with an order made
 by the Grand Court.
+9.
+The Commission shall-
+Mutual assistance
+2016 Revision
+Oversight by the
+Governor
+Issue of policy
+directions to the
+Commission
 Commission restricted
 from providing
 information
-9.
-The Commission shall-
 Annual report of
 Commission
-15
 
-Anti-Corruption Law (2014 Revision)
-(a) advise the Governor on the work related to this Law and in
+
+
+Anti-Corruption Law (2016 Revision)
+
+19
+(a)
+advise the Governor on the work related to this Law and in
 particular on matters that could affect public policy or the
 priorities to be set by the Commission; and
 (b) prepare and submit to the Governor on or before 30 September in
 each year an annual report reviewing the work related to this Law
 and containing such other information as the Governor in his
 discretion shall require.
+
 Part III
 Offences
 10. (1) A public officer or a member of the Legislative Assembly who directly
 or indirectly-
-Bribery of public
-officers and members of
-the Legislative
-Assembly
-(a) solicits;
+(a)
+solicits;
 (b) accepts or obtains; or
-(c) agrees to accept or obtain,
+(c)
+agrees to accept or obtain,
 for himself or any other person, any loan, reward, advantage or other benefit with
 intent-
 (d) to interfere with the administration of justice;
-(e) to procure or facilitate the commission of an offence; or
+(e)
+to procure or facilitate the commission of an offence; or
 (f)
 to protect from detection or punishment a person who has
 committed or who intends to commit an offence,
@@ -629,9 +864,8 @@ that the public officer should do anything mentioned in subsection (1)(d),(e), o
 (3) A person who commits an offence under this section is liable on
 conviction on indictment to imprisonment for a term of fourteen years.
 11. (1) A person commits an offence where-
-Frauds on the
-Government
-(a) directly or indirectly-
+(a)
+directly or indirectly-
 
 (i) he gives, offers or agrees to give or offer to-
 
@@ -644,10 +878,16 @@ Government
  (D) a member of the family of a member of the Legislative
 
 Assembly; or
-16
+Bribery of public
+officers and members of
+the Legislative
+Assembly
+Frauds on the
+Government
 
-Anti-Corruption Law (2014 Revision)
-17
+Anti-Corruption Law (2016 Revision)
+
+20
 (E)
 any person for the benefit of a public officer, a
 member of the Legislative Assembly or another
@@ -680,7 +920,8 @@ the Legislative Assembly or the public officer, with respect to
 those dealings, unless he has the consent in writing of the chief
 officer of the government entity with which he deals, the proof of
 which lies on him;
-(c) being a public officer or a member of the Legislative Assembly,
+(c)
+being a public officer or a member of the Legislative Assembly,
 he demands, accepts or offers or agrees to accept from a person
 who has dealings with the Government a loan, reward, advantage
 or other benefit directly or indirectly, by himself or through a
@@ -700,8 +941,13 @@ an act or omission in connection with-
 (ii) the appointment of any person, including himself, to an
 office;
 
-Anti-Corruption Law (2014 Revision)
-(e) he gives, offers or agrees to give or offer to a member of the
+
+
+Anti-Corruption Law (2016 Revision)
+
+21
+(e)
+he gives, offers or agrees to give or offer to a member of the
 Legislative Assembly or a public officer a loan, reward,
 advantage or other benefit of any kind as consideration for
 cooperation, assistance, exercise of influence or an act or
@@ -731,9 +977,8 @@ conviction on indictment to imprisonment for a term of ten years.
 Government, or as a term of any such contract, whether express or implied,
 directly or indirectly subscribes or gives, or agrees to subscribe or give, to any
 person any loan, reward, advantage or other benefit-
-Contractor subscribing
-to election fund
-(a) for the purpose of promoting the election of a candidate or a class
+(a)
+for the purpose of promoting the election of a candidate or a class
 or party of candidates to the Legislative Assembly; or
 (b) with intent to influence or affect in any way the result of an
 election conducted for the purpose of electing persons to serve in
@@ -747,17 +992,21 @@ connection with the duties of his office, commits fraud or a breach of trust is
 liable on conviction on indictment to imprisonment for a term of five years,
 whether or not the fraud or breach of trust would be an offence if it were
 committed in relation to a private person.
+14. A person who-
+Contractor subscribing
+to election fund
 Breach of trust by public
 officer or by a member
 of the Legislative
 Assembly
-14. A person who-
 Selling or purchasing
 office
-18
 
-Anti-Corruption Law (2014 Revision)
-(a) purports to sell or agrees to sell an appointment to or a resignation
+Anti-Corruption Law (2016 Revision)
+
+22
+(a)
+purports to sell or agrees to sell an appointment to or a resignation
 from a public office, or a consent to any such appointment or
 resignation, or receives or agrees to receive a reward or profit
 from the purported sale thereof; or
@@ -767,19 +1016,17 @@ resignation or consent, or agrees or promises to do so,
 commits an offence and is liable on conviction on indictment to imprisonment for
 a term of five years.
 15. A person who-
-(a) receives, agrees to receive, gives or procures to be given, directly
+(a)
+receives, agrees to receive, gives or procures to be given, directly
 or indirectly, a loan, reward, advantage or other benefit as
 consideration for cooperation, assistance or exercise of influence
 to secure the appointment of any other person to a public office;
-Influencing or
-negotiating
-appointments or dealing
-in offices
 (b) solicits, recommends or negotiates in any manner with respect to
 an appointment to or resignation from a public office, in
 expectation of a direct or indirect loan, reward, advantage or other
 benefit; or
-(c) keeps without lawful authority, the proof of which lies on him, a
+(c)
+keeps without lawful authority, the proof of which lies on him, a
 place for transacting or negotiating any business relating to-
 
 (i) the filling of vacancies in public offices;
@@ -790,14 +1037,13 @@ place for transacting or negotiating any business relating to-
 commits an offence and is liable on conviction on indictment to imprisonment for
 a term of five years.
 16. A public officer who-
-(a) is employed in such a capacity as to require him or enable him to
+(a)
+is employed in such a capacity as to require him or enable him to
 furnish returns or statements relating to any sum payable or
 claimed to be payable to himself or to any other person, or
 relating to any other matter required to be certified for the
 purpose of any payment of money or delivery of goods to be
 made to any person; and
-False claims by public
-officers
 (b) makes a return or statement relating to any such matter which is,
 to his knowledge, false in any material particular,
 commits an offence.
@@ -805,10 +1051,19 @@ commits an offence.
 directs to be done, in abuse of the authority of his office, any arbitrary act
 prejudicial to the rights of another commits an offence and is liable on summary
 conviction to imprisonment for a term of  two years.
+Influencing or
+negotiating
+appointments or dealing
+in offices
+False claims by public
+officers
 Abuse of office
-19
 
-Anti-Corruption Law (2014 Revision)
+
+
+Anti-Corruption Law (2016 Revision)
+
+23
 
 (2) If the act under subsection (1) is done or directed to be done for
 purposes of a loan, reward, advantage or other benefit such person commits an
@@ -818,61 +1073,51 @@ years.
 or required by law to give any certificate relating to any matter by virtue whereof
 the rights of any person may be prejudicially affected, gives a certificate which is,
 to his knowledge, false in any material particular, commits an offence.
+19. (1) Where a government entity proposes to deal with a company,
+partnership or other undertaking in which -
+(a)
+a public officer of the entity;
+(b) a member of the Legislative Assembly; or
+(c)
+a member of the family, or an associate, of any person specified
+in paragraphs (a) or (b),
+has a direct, indirect or beneficial interest in such company, partnership or
+undertaking; or
+(d) any person specified in paragraphs (a), (b) or (c) holds more than
+ten per cent of the total issued share capital or of the total equity
+participation in such company, partnership or other undertaking,
+the public officer or the member of the Legislative Assembly shall forthwith
+disclose, in writing, to that government entity, the nature of such interest.
+(2) Where in relation to a government entity -
+(a)
+a public officer of the entity;
+(b) a member of the Legislative Assembly; or
+(c)
+a member of the family, or an associate, of either the public
+officer or the member of the Legislative Assembly,
+has a personal interest in a decision which the government entity is to take, that
+public officer or member of the Legislative Assembly shall forthwith disclose, in
+writing, to the government entity,  the nature of that personal interest.
+(3) A public officer or member of the Legislative Assembly who fails to
+disclose an interest in accordance with subsection (1) or (2) and who votes or
+otherwise takes part in proceedings or decisions of the government entity relating
+to such interest commits an offence and is liable on conviction on indictment to
+imprisonment for a term of five years.
 False certificates by
 public officers or by
 members of the
 Legislative Assembly
-19. (1) Where-
-Conflict of interests
-(a) a government entity of which a public officer or a member of the
-Legislative Assembly is a member, director or employee,
-proposes to deal with a company, partnership or other
-undertaking in which-
+Conflicts of interests
 
-(i) the public officer;
+Anti-Corruption Law (2016 Revision)
 
-(ii) the member of the Legislative Assembly; or
-
-(iii) a member of the family or an associate of either the public
-officer or member of the Legislative Assembly, has a direct
-or indirect interest; and
-(b) the public officer, the member of the Legislative Assembly, the
-member of the family or the associate holds more than ten per
-cent of the total issued share capital or of the total equity
-participation in such company, partnership or other undertaking,
-the public officer or the member of the Legislative Assembly shall forthwith
-disclose, in writing, to that government entity the nature of such interest.
-
-(2) Where-
-(a) a public officer;
-(b) a member of the Legislative Assembly; or
-(c) a member of the family or an associate of either the public officer
-or the member of the Legislative Assembly,
-has a personal interest in a decision which a government entity, of which the
-public officer or the member of the Legislative Assembly is a member, director or
-employee, is to take, that public officer or member of the Legislative Assembly
-shall forthwith disclose, in writing, to the government entity the nature of that
-personal interest.
-
-(3) A public officer or member of the Legislative Assembly who fails to
-disclose an interest in accordance with subsection (1) or (2) and who votes or
-otherwise takes part in proceedings of the government entity relating to such
-interest commits an offence and is liable on conviction on indictment to
-imprisonment for a term of five years.
-20
-
-Anti-Corruption Law (2014 Revision)
+24
 20. (1) A public officer or a member of the Legislative Assembly to whom
 any loan, reward, advantage or other benefit is given, promised, or offered, in
-contravention of any provision of this Law shall report to the Commission or a
-constable such loan, reward, advantage or other benefit together with the name, if
-known, of the person who gave, promised or offered such loan, reward, advantage
-or other benefit to him.
-Duty of a public officer
-and member of the
-Legislative Assembly to
-whom a bribe is offered,
-etc.
+contravention of any provision of this Law shall report to the Commission such
+loan, reward, advantage or other benefit together with the name, if known, of the
+person who gave, promised or offered such loan, reward, advantage or other
+benefit to him.
 
 (2) A person who fails to comply with subsection (1) commits an offence
 and is liable on summary conviction to a fine of twenty thousand dollars or to
@@ -885,7 +1130,7 @@ shall, at the earliest opportunity thereafter, report such soliciting or obtaini
 or attempt to obtain, the loan, reward, advantage or other benefit together with the
 full and true description and, if known, the name of the person who solicited, or
 obtained, or attempted to obtain, the loan, reward, advantage or other benefit from
-him to the Commission or to a constable.
+him to the Commission.
 
 (4) A person who fails, without reasonable excuse, to comply with
 subsection (3) commits an offence and is liable on conviction on indictment to a
@@ -894,14 +1139,16 @@ fine of ten thousand dollars or to imprisonment for a term of two years or to bo
 (5) A public officer or a member of the Legislative Assembly who has
 reasonable cause to believe that another public officer or a member of the
 Legislative Assembly has-
-(a) solicited;
+(a)
+solicited;
 (b) accepted or obtained; or
-(c) agreed to accept or obtain;
+(c)
+agreed to accept or obtain;
 any loan, reward, advantage or other benefit in contravention of any provision of
-this Law, shall report such belief to the Commission or a constable and shall
-provide the name, if known, of the person who gave, promised or offered such
-loan, reward, advantage or other benefit to the public officer or the member of the
-Legislative Assembly.
+this Law, shall report such belief to the Commission and shall provide the name,
+if known, of the person who gave, promised or offered such loan, reward,
+advantage or other benefit to the public officer or the member of the Legislative
+Assembly.
 
 (6) A person who fails, without reasonable excuse, to comply with
 subsection (5) commits an offence and is liable on conviction on indictment to a
@@ -910,19 +1157,29 @@ fine of ten thousand dollars or to imprisonment for a term of two years or to bo
 (7) A person who commits an act of victimisation against a person who
 has made a disclosure under subsection (1), (3) or (5) commits an offence and is
 liable on summary conviction to imprisonment for a term of two years.
-21
+Duty of a public officer
+and member of the
+Legislative Assembly to
+who a bribe is offered
+etc.
 
-Anti-Corruption Law (2014 Revision)
+
+
+Anti-Corruption Law (2016 Revision)
+
+25
 
 (8) In this section, “victimisation” means an act-
-(a) which causes injury, damage or loss;
+(a)
+which causes injury, damage or loss;
 (b) of intimidation or harassment;
-(c) of discrimination, disadvantage or adverse treatment in relation to
+(c)
+of discrimination, disadvantage or adverse treatment in relation to
 a person’s employment; or
 (d) amounting to threats of reprisals.
 21. (1) A person commits an offence who-
-Secret commissions
-(a) gives, offers or agrees to give or offer to an agent any loan,
+(a)
+gives, offers or agrees to give or offer to an agent any loan,
 reward, advantage or other benefit as consideration for doing or
 forbearing to do, or for having done or forborne to do, any act
 relating to the affairs or business of his principal or for showing
@@ -935,7 +1192,8 @@ forborne to do, any act relating to the affairs or business of his
 principal or for showing or forbearing to show favour or
 disfavour to any person with relation to the affairs or business of
 his principal; or
-(c) with intent to deceive a principal, gives to an agent of that
+(c)
+with intent to deceive a principal, gives to an agent of that
 principal, or, being an agent, uses with intent to deceive his
 principal, a receipt, an account or other writing-
 
@@ -953,17 +1211,20 @@ an advantage in the course of business, directly or indirectly promises, gives,
 offers or agrees to give or offer a loan, reward, advantage, or benefit of any kind
 to a foreign public officer for his benefit or for the benefit of another person or to
 any person for the benefit of a foreign public officer-
-Bribing a foreign public
-officer
-(a) as consideration for an act or omission by the foreign public
+(a)
+as consideration for an act or omission by the foreign public
 officer in connection with the performance of the officer’s duties
 or functions; or
 (b) to induce the foreign public officer to use his position to influence
 any acts or decisions of the foreign country or public international
 organisation for which the officer performs duties or functions,
-22
+Secret commissions
+Bribing a foreign public
+officer
 
-Anti-Corruption Law (2014 Revision)
+Anti-Corruption Law (2016 Revision)
+
+26
 commits an offence.
 
 (2) A person who contravenes subsection (1) is liable on conviction on
@@ -985,7 +1246,8 @@ interested persons through public notice and comment procedures, shall determine
 to what extent compliance with this section would be enhanced and the business
 community would be assisted by further clarification of this section and may,
 based on such determination and to the extent necessary and appropriate, issue-
-(a) guidelines describing specific types of conduct, associated with
+(a)
+guidelines describing specific types of conduct, associated with
 common types of export sales arrangements and business
 contracts, which for purposes of the Government’s enforcement
 policy, the Commission determines would be in conformance
@@ -995,9 +1257,8 @@ voluntary basis to conform their conduct to the Government’s
 enforcement policy regarding the provisions this section.
 23. A person has not committed an offence under section 22 if the loan, reward,
 advantage or other benefit-
-Savings provision
-relating to section 22
-(a) is permitted or required under the laws of the foreign country or
+(a)
+is permitted or required under the laws of the foreign country or
 public international organisation for which the foreign public
 officer performs duties or functions; or
 (b) was made to pay the reasonable expenses incurred in good faith
@@ -1010,14 +1271,20 @@ products and services; or
 (ii) the execution or performance of a contract between the
 person and the foreign country for which the officer
 performs duties or functions.
-23
 
-Anti-Corruption Law (2014 Revision)
+Savings provision
+relating to section 22
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+27
 24. (1) For the purpose of section 22, a payment is not a loan, reward,
 advantage or other benefit to obtain or retain an advantage in the course of
 business, if -
-Facilitation payments
-(a) the value of the payment is small;
+(a)
+the value of the payment is small;
 (b) it is made to expedite or secure the performance by a foreign
 public officer of any act of a routine nature that is part of the
 foreign public officer's duties or functions, including-
@@ -1037,7 +1304,8 @@ such as police protection, loading and unloading of cargo,
 the protection of perishable products or commodities from
 deterioration or the scheduling of inspections related to
 contract performance or transit of goods; and
-(c) as soon as practicable after the payment and the act of a routine
+(c)
+as soon as practicable after the payment and the act of a routine
 nature performed by the foreign public officer occurred, the
 person made a record of the payment and the act and either the
 following applies-
@@ -1058,25 +1326,29 @@ party, including a decision on the terms of that business, or encouraging anothe
 person to make any such decision.
 
 (3) A report under this section shall set out-
-(a) the value of the payment concerned;
+(a)
+the value of the payment concerned;
 (b) particulars of the act of a routine nature that was sought to be
 expedited or secured by the payment;
-(c) the date or dates on which the payment was made and on which
+(c)
+the date or dates on which the payment was made and on which
 the act of a routine nature occurred;
-24
-(d) the identity of the relevant foreign public official;  and
+Facilitation payments
 
-Anti-Corruption Law (2014 Revision)
-(e) the signature of the person who has made the report or some other
+Anti-Corruption Law (2016 Revision)
+
+28
+(d) the identity of the relevant foreign public official;  and
+(e)
+the signature of the person who has made the report or some other
 means of verifying the person's identity.
 25. (1) Where a person makes or causes any other person to make to the
-Commission or to a constable, in the course of the Commission or such constable
-exercising any power conferred by this Law, any statement which to the
-knowledge of the person making the statement, or causing the statement to be
-made-
-False statements to the
-Commission
-(a) is false or intended to mislead; or
+Commission or to an investigating officer, in the course of the Commission or
+such investigating officer exercising any power conferred by this Law, any
+statement which to the knowledge of the person making the statement, or causing
+the statement to be made-
+(a)
+is false or intended to mislead; or
 (b) is not consistent with any other statement previously made by
 such person to any other person having authority or power under
 any law, or otherwise, to receive, or require to be made, such
@@ -1085,15 +1357,16 @@ statement is under any legal or other obligation to tell the truth,
 he commits an offence and is liable on summary conviction to a fine of ten
 thousand dollars or to imprisonment for a term of three years or to both.
 
-(2) Where a person, who has made a statement to the Commission or to a
-constable, in the course of the Commission or such constable exercising any
-power conferred by this Law, subsequently thereto makes any other statement to
-any person having authority or power under any law, or otherwise, to receive, or
-require to be made, such other statement, regardless of whether or not the person
-making the statement is under a legal or other obligation to tell the truth that
-person, if such other statement-
-(a) is inconsistent with any statement previously made to the
-Commission or to a constable; and
+(2) Where a person, who has made a statement to the Commission or to an
+investigating officer, in the course of the Commission or such investigating
+officer exercising any power conferred by this Law, subsequently thereto makes
+any other statement to any person having authority or power under any law, or
+otherwise, to receive, or require to be made, such other statement, regardless of
+whether or not the person making the statement is under a legal or other
+obligation to tell the truth that person, if such other statement-
+(a)
+is inconsistent with any statement previously made to the
+Commission or to an investigating; and
 (b) is made wilfully,
 he commits an offence and is liable on conviction to a fine of one thousand
 dollars or to imprisonment for a term of three months or to both.
@@ -1107,28 +1380,33 @@ statement or against any other person, shall be deemed to be a statement made to
 a person having authority or power under law to receive the statement so made.
 
 
-25
+False statements to the
+Commission
 
-Anti-Corruption Law (2014 Revision)
+
+
+Anti-Corruption Law (2016 Revision)
+
+29
 Part IV
 Evidence
 26. Where, in proceedings for an offence under this Law, it is established that
 the accused -
-Evidence of pecuniary
-resources or property
-(a) was maintaining a standard of living which was not
+(a)
+was maintaining a standard of living which was not
 commensurate with his emoluments or other income;
 (b) was in control of property to an extent which is disproportionate
 to his emoluments or other income; or
-(c) held property for which he, a member of his family or his
+(c)
+held property for which he, a member of his family or his
 associate, is unable to give a satisfactory account as to how he
 came into its ownership, possession, custody or control,
 that evidence shall be admissible to corroborate other evidence relating to the
 commission of the offence.
 27. Notwithstanding any written law or rule of law to the contrary, in any
 proceedings against any person for an offence under this Law-
-Evidence of accomplice
-(a) no witness shall be regarded as an accomplice by reason only of
+(a)
+no witness shall be regarded as an accomplice by reason only of
 such witness having-
 
 (i) accepted, received, obtained, solicited, agreed to accept or
@@ -1147,18 +1425,21 @@ abet, having abetted or having been engaged in a criminal
 conspiracy to commit, such offence if the main purpose of such
 attempt, abetment or engagement was to secure evidence against
 such person; and
-(c) any statement, whether oral or written, made to an agent
+(c)
+any statement, whether oral or written, made to an agent
 provocateur by such person shall be admissible as evidence at his
 trial.
-26
+Evidence of pecuniary
+resources or property
+Evidence of accomplice
 
-Anti-Corruption Law (2014 Revision)
+Anti-Corruption Law (2016 Revision)
+
+30
 Part V
 Guidelines and Operational Procedures
 28. (1) The Commission may, after consultation with the Director of Public
 Prosecutions, issue guidelines setting out-
-Operations of the
-Commission
 (a) the forms and procedures for making a report of a corruption
 offence; and
 (b) the operational procedures in connection with disclosures made to
@@ -1174,48 +1455,53 @@ issue an amendment or revocation of the guidelines.
 at such offices as it may determine all guidelines issued under subsection (2) and
 all amendments to and revocations of the guidelines.
 
-(4) Where a constable has reason to suspect the commission of an offence
-under this Law following a report made under this Law or information
-otherwise received by him, he shall cause an investigation to be made and for
-such purpose may exercise all the powers of investigation provided for under this
-Law and the Criminal Procedure Code (2014 Revision).
-2014 Revision
+(4) Where the Commission has reason to suspect the commission of an
+offence under this Law following a report made under this Law or information
+otherwise received by it, the Commission shall direct an investigating officer to
+carry out an investigation and for such purpose the investigating officer may
+exercise all the powers of investigation provided for under this Law and the
+Criminal Procedure Code (2014 Revision).
 
-(5) A copy, which is certified by a constable, of a report or of an entry
-under this Law shall be admissible as evidence of the contents of the original and
-of the time, place and manner in which the report or entry was recorded.
+(5) A copy, which is certified by an investigating officer, of a report or of
+an entry under this Law shall be admissible as evidence of the contents of the
+original and of the time, place and manner in which the report or entry was
+recorded.
 
-(6) A constable may decline to conduct an investigation into any report
-alleging an offence under this Law or to proceed further with any investigation if
-the Commission after consultation with the Director of Public Prosecutions is
-satisfied that-
+(6) An investigating officer may decline to conduct an investigation into
+any report alleging an offence under this Law or to proceed further with any
+investigation if the Commission after consultation with the Director of Public
+Prosecutions is satisfied that-
 (a) the complaint is trivial, frivolous, vexatious or not made in good
 faith; or
 (b) the investigation would be unnecessary, improper or futile.
 
-(7) In any case in which a constable declines to conduct an investigation
-or to proceed further with any investigation, the constable shall inform the
-complainant in writing of the decision but shall not be bound to assign reasons
-therefor.
-27
+(7) In any case in which an investigating officer declines to conduct an
+investigation or to proceed further with any investigation, the investigating
+Operations of the
+Commission
+2014 Revision
 
-Anti-Corruption Law (2014 Revision)
-29. A constable may arrest without warrant a person who has committed, or
-whom he reasonably suspects to have committed, an offence to which this Law
-applies.
-Arrest without warrant
-30. (1) A constable may, for the purpose of an investigation into an offence
-to which this Law applies, with the assistance of the Director of Public
-Prosecutions, apply to the Grand Court for an order in relation to particular
+
+
+Anti-Corruption Law (2016 Revision)
+
+31
+officer shall inform the complainant in writing of the decision but shall not be
+bound to assign reasons therefor.
+29. An investigating officer may arrest without warrant a person who has
+committed, or whom he reasonably suspects to have committed, an offence to
+which this Law applies.
+30. (1) An investigating officer may, for the purpose of an investigation
+into an offence to which this Law applies, with the assistance of the Director of
+Public Prosecutions, apply to the Grand Court for an order in relation to particular
 material or to material of a particular description.
-Order to make material
-available
 
 (2) If, on such an application, the court is satisfied that the conditions in
 subsection (4) are fulfilled, it may make an order that the person who appears to it
 to be in possession of the material to which the application relates shall-
-(a) produce it to a constable to take away; or
-(b) give a constable access to it,
+(a)
+produce it to an investigating officer to take away; or
+(b) give an investigating officer access to it,
 within such period as the order may specify.
 
 (3) The period to be specified in an order under subsection (2) shall be
@@ -1223,7 +1509,8 @@ seven days, unless it appears to the court that a longer or shorter period would
 appropriate in the particular circumstances of the application.
 
 (4) The conditions referred to in subsection (2) are that-
-(a) there are reasonable grounds for suspecting that a specified
+(a)
+there are reasonable grounds for suspecting that a specified
 person has carried on or has benefited from an offence to which
 this Law applies;
 (b) there are reasonable grounds for suspecting that the material to
@@ -1245,18 +1532,24 @@ material is obtained; and
 the material holds it,
 that the material should be produced or that access to it should be
 given.
+Arrest without warrant
+Order to make material
+available
+
+Anti-Corruption Law (2016 Revision)
+
+32
 
 (5) Where the court makes an order under subsection (2)(b) in relation to
-material on any premises it may, on the application of a constable, order any
-28
-
-Anti-Corruption Law (2014 Revision)
-person who appears to it to be entitled to grant entry to the premises to allow a
-constable to enter the premises to obtain access to the material.
+material on any premises it may, on the application of an investigating officer,
+order any person who appears to it to be entitled to grant entry to the premises to
+allow an investigating officer to enter the premises to obtain access to the
+material.
 
 (6) The Chief Justice may make rules governing the procedure in relation
 to-
-(a) applications for the discharge and variation of orders under this
+(a)
+applications for the discharge and variation of orders under this
 section; and
 (b) proceedings relating to such orders.
 
@@ -1274,11 +1567,10 @@ legible.
 subject to legal privilege;
 (b) shall have effect notwithstanding any obligation as to secrecy or
 other restriction upon the disclosure of information whether
-imposed by the Confidential Relationships (Preservation) Law
-(2009 Revision) or any other law or by the common law; and
+imposed by the Confidential Information Disclosure Law,
+2016 or any other law or by the common law; and
 (c) may be made in relation to material in the possession of the
 Government.
-2009 Revision
 
 (9) Where, in relation to an investigation into an offence to which this
 Law applies, an order under subsection (2) has been made or has been applied for
@@ -1292,23 +1584,26 @@ is a defence to prove-
 prejudice the investigation; or
 (b) that he had lawful authority or reasonable excuse for making the
 disclosure.
+Law 23 of 2016
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+33
 
 (11) A person who commits an offence under subsection (9) is liable-
 (a) on summary conviction, to a fine of five thousand dollars and to
 imprisonment for a term of two years; or
-29
-
-Anti-Corruption Law (2014 Revision)
 (b) on conviction on indictment, to a fine and to imprisonment for a
 term of five years.
-31. (1) A constable may, for the purpose of an investigation into an offence to
-which this Law applies, with the assistance of the Director of Public Prosecutions,
-apply to the Grand Court for a warrant under this section in relation to specified
-premises.
-Authority for search
+31. (1) An investigating officer may, for the purpose of an investigation into
+an offence to which this Law applies, with the assistance of the Director of Public
+Prosecutions, apply to the Grand Court for a warrant under this section in relation
+to specified premises.
 
 (2) On such application the court may issue a warrant authorising the
-constable to enter and search the premises if it is satisfied that-
+investigating officer to enter and search the premises if it is satisfied that-
 (a) an order made under section 30(2) in relation to material on the
 premises has not been complied with;
 (b) the conditions in subsection (3) are fulfilled; or
@@ -1331,8 +1626,8 @@ to grant access to the material or entitled to grant entry to
 the premises on which the material is situated; or
 
 (iii) the investigation for the purposes of which the application is
-made might be seriously prejudiced unless a constable could
-secure immediate access to the material.
+made might be seriously prejudiced unless an investigating
+officer could secure immediate access to the material.
 
 (4) The conditions referred to in subsection (2)(c) are that-
 (a) there are reasonable grounds for suspecting that a specified
@@ -1342,39 +1637,40 @@ this Law applies;
 premises material relating to the specified person or to the offence
 which is likely to be of substantial value (whether by itself or
 together with other material) to the investigation for the purpose
+Authority for search
+
+Anti-Corruption Law (2016 Revision)
+
+34
 of which the application is made, but that the material cannot at
 the time of the application be particularized; and
 (c) (i)
 it is not practicable to communicate with any person entitled
 
 to grant entry to the premises;
-30
-
-Anti-Corruption Law (2014 Revision)
 
 (ii) entry to the premises will not be granted unless a warrant is
 produced; or
 
 (iii) the investigation for the purpose of which the application is
-made might be seriously prejudiced unless a constable
-arriving at the premises could secure immediate entry to
-them.
+made might be seriously prejudiced unless an investigating
+officer arriving at the premises could secure immediate
+entry to them.
 
 (5) Where a constable has entered premises in the execution of a warrant
 issued under this section, he may seize and retain any material, other than items
 subject to legal privilege, which is likely to be of substantial value (whether by
 itself or together with other material) to the investigation for the purpose of which
 the warrant was issued.
-32. (1) Where a constable finds, seizes, detains or takes possession of any
-book or document in the exercise of any power under this Law, and such book or
-document or any part thereof is in a language other than the English language, or
-in any sign or code or the constable may require the person who had possession,
-custody or control of such book or document to furnish to him a translation in the
-English language of such book or document within such period as, in the opinion
-of the constable, would be reasonable having regard to the length of the book or
-document, or other circumstances relating to it.
-Translation of seized
-documents
+32. (1) Where an investigating officer finds, seizes, detains or takes possession
+of any book or document in the exercise of any power under this Law, and such
+book or document or any part thereof is in a language other than the English
+language, or in any sign or code or the investigating officer may require the
+person who had possession, custody or control of such book or document to
+furnish to him a translation in the English language of such book or document
+within such period as, in the opinion of the investigating officer, would be
+reasonable having regard to the length of the book or document, or other
+circumstances relating to it.
 
 (2) No person shall knowingly furnish a translation under subsection (1)
 which is not an accurate, faithful and true translation, or knowingly make a
@@ -1389,34 +1685,38 @@ application being made to him in relation to an investigation into any offence
 under this Law, order a professional legal adviser to disclose information
 available to him in respect of any transaction or dealing relating to any property
 which is liable to seizure pursuant to this Law.
-Court orders to disclose
-information
 
 (2) Nothing in subsection (1) shall require a professional legal adviser to
 comply with any order under that subsection to the extent that such compliance
+Translation of seized
+documents
+Court orders to disclose
+information
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+35
 would disclose any privileged information or communication which came to his
 knowledge for the purpose of any pending proceedings.
 34. A person who-
-(a) refuses any constable access to any premises, or fails to submit to
-a search by a person authorised to search him under this Law;
-Resisting or obstructing
-a constable
-31
-
-Anti-Corruption Law (2014 Revision)
-(b) assaults, obstructs, hinders or delays any constable in the
-execution of his duty under this Law;
-(c) fails to comply with any lawful demand, notice, order or
-requirement of a constable  in the execution of his duty under this
+(a) refuses any investigating officer access to any premises, or fails to
+submit to a search by a person authorised to search him under this
 Law;
-(d) omits, refuses or neglects to give to a constable any information
-which may reasonably be required of him and which he is
-empowered to give;
-(e) fails to produce to, or conceals or attempts to conceal from, a
-constable, any book, document, or article, in relation to which
-such constable has reasonable grounds for suspecting that an
-offence under this Law has been or is being committed, or which
-is liable to seizure under this Law;
+(b) assaults, obstructs, hinders or delays any investigating officer in
+the execution of his duty under this Law;
+(c) fails to comply with any lawful demand, notice, order or
+requirement of an investigating officer in the execution of his
+duty under this Law;
+(d) omits, refuses or neglects to give to an investigating officer any
+information which may reasonably be required of him and which
+he is empowered to give;
+(e) fails to produce to, or conceals or attempts to conceal from, an
+investigating officer, any book, document, or article, in relation to
+which such investigating officer has reasonable grounds for
+suspecting that an offence under this Law has been or is being
+committed, or which is liable to seizure under this Law;
 (f)
 rescues or endeavours to rescue or causes to be rescued any thing
 which has been duly seized; or
@@ -1427,27 +1727,29 @@ Part VI
 Application of the Proceeds of Crime Law (2014 Revision) To This Law
 35. In any trial or proceedings for an offence under this Law, the court, in
 relation to the proceeds of a corruption offence, shall apply the provisions of the
-Proceeds of Crime Law (2014 Revision) and may make such order as it considers
+Proceeds of Crime Law (2016 Revision) and may make such order as it considers
 appropriate in accordance with the provisions of that Law.
-Orders of the court in
-relation to the proceeds
-of a corruption offence
-2014 Revision
 Part VII
 Extradition
 36. For the avoidance of doubt, a corruption offence is an offence for which
 extradition may be granted or obtained under the extradition laws relating to the
 Islands.
+Resisting or obstructing
+an investigating officer
+Orders of the court in
+relation to the proceeds
+of a corruption offence
+2016 Revision
 Corruption offence
 extraditable
+
+Anti-Corruption Law (2016 Revision)
+
+36
 Part VIII
 General
-37. (1) Where a person discloses to the Commission or to a constable
-information concerning a corruption offence or the proceeds or suspected
-Protection of informers
-32
-
-Anti-Corruption Law (2014 Revision)
+37. (1) Where a person discloses to the Commission or to an investigating
+officer information concerning a corruption offence or the proceeds or suspected
 proceeds of a corruption offence, the disclosure shall not be treated as a breach of
 any restriction upon the disclosure of information by any enactment or otherwise
 and shall not give rise to any civil liability.
@@ -1466,7 +1768,8 @@ informer from discovery but no further.
 
 (4) Where, in any proceeding relating to an offence under this Law, the
 court, after full inquiry into the case-
-(a) is of the opinion that the informer wilfully made in his complaint
+(a)
+is of the opinion that the informer wilfully made in his complaint
 a material statement which he knew or believed to be false or did
 not believe to be true; or
 (b) is of the opinion that justice cannot be fully done between the
@@ -1478,14 +1781,23 @@ Assembly being impeached or questioned in any court or place outside of the
 Legislative Assembly shall prevent any evidence of words, spoken, or acts
 performed, by a person alleged to have committed a corruption offence as a
 member of the Legislative Assembly being admissible-
-Proceedings in the
-Legislative Assembly
-(a) in proceedings for that offence against that person; or
+(a)
+in proceedings for that offence against that person; or
 (b) in proceedings for a corruption offence which arises out of the
 same facts.
 39. (1) A person does not commit a corruption offence unless-
+(a)
+the conduct constituting the alleged offence occurs-
+Protection of informers
+Proceedings in the
+Legislative Assembly
 Territorial requirements
-(a) the conduct constituting the alleged offence occurs-
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+37
 
 (i) wholly or partly in the Islands; or
 
@@ -1493,9 +1805,6 @@ Territorial requirements
 Caymanian ship; or
 (b) the conduct constituting the alleged offence occurs wholly outside
 the Islands and-
-33
-
-Anti-Corruption Law (2014 Revision)
 
 (i) at the time of the alleged offence, the person is a person
 having
@@ -1506,7 +1815,6 @@ accordance
 with
 the
 Immigration Law (2014 Revision); or
-2014 Revision
 
 (ii) at the time of the alleged offence, the person is a resident of
 the Islands; or
@@ -1520,9 +1828,6 @@ against Part III before the consent of the Director of Public Prosecutions has b
 given.
 40. (1) Subsection (2) applies if, apart from that subsection, a person would
 commit a corruption offence in doing an act or making an omission.
-Authorisations by the
-Governor for the
-security of the Islands
 
 (2) The person referred to in subsection (1) (“an agent provocateur”) does
 not commit a corruption offence if the act or omission done or made is authorised
@@ -1546,6 +1851,14 @@ authorisation beyond what is necessary for the security of the
 Islands or preventing or detecting indictable offences; and
 (b) that, in so far as any acts or omissions may be done or made in
 reliance on the authorisation, their nature and likely consequences
+2014 Revision
+Authorisations by the
+Governor for the
+security of the Islands
+
+Anti-Corruption Law (2016 Revision)
+
+38
 will be reasonable, having regard to the purposes for which they
 are done or made.
 
@@ -1553,9 +1866,6 @@ are done or made.
 (a) relate to one or more specified acts or omissions, to acts or
 omissions of a specified description or to acts or omissions done
 or made in the course of a specified operation;
-34
-
-Anti-Corruption Law (2014 Revision)
 (b) be limited to one or more specified persons of a specified
 description; or
 (c) be subject to specified conditions.
@@ -1563,8 +1873,6 @@ description; or
 (7) In this section, the word “specified” means specified in the
 authorisation.
 41. (1) This section applies to an authorisation under section 40(2).
-Authorisations:
-supplementary
 
 (2) An authorisation may be given only under the hand of the Governor
 and ceases to have effect at the end of a period of six months starting with the day
@@ -1586,67 +1894,78 @@ Governor.
 (7) The Governor shall cancel an authorisation if he is satisfied that an act
 or omission authorised by virtue of it is no longer necessary.
 42. Notwithstanding anything contained in this Law neither the Commission nor
-a constable shall have access to any books, records, returns, reports or other
-documents or to enter upon any premises of the Government if, in the opinion of
-the Governor, such access or entry is likely to-
-Security of the Islands
-and access to
-documents, etc.
-(a) prejudice the security of the Islands; or
+an investigating officer shall have access to any books, records, returns, reports or
+other documents or to enter upon any premises of the Government if, in the
+opinion of the Governor, such access or entry is likely to-
+(a)
+prejudice the security of the Islands; or
 (b) involve the disclosure of any matters or deliberations of a secret
 or confidential nature of the Cabinet or of the Legislative
 Assembly or any sub-committee of either body.
+
+Authorisations:
+supplementary
+Security of the Islands
+and access to
+documents, etc.
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+39
 43. Proceedings for a corruption offence shall not be instituted in the Islands
 except with the consent of the Director of Public Prosecutions.
-Consent to prosecution
 44. Every person convicted of an offence under this Law for which no penalty is
 specifically provided shall be liable to a fine of five thousand dollars or to
 imprisonment for a term of two years or to both.
-General penalty
-35
-
-Anti-Corruption Law (2014 Revision)
-45. Nothing contained in this Law shall derogate from the powers of a constable
-to investigate into any offence under this Law and to prosecute any person in
-respect of any such offence, so long as the provisions of this Law are complied
-with.
-Savings
+45. Nothing contained in this Law shall derogate from the powers of an
+investigating officer to investigate into any offence under this Law and to
+prosecute any person in respect of any such offence, so long as the provisions of
+this Law are complied with.
 46. The Cabinet may make rules or regulations for the further, better and more
 convenient carrying out of the provisions of this Law, and without prejudice to
 the generality of this provision, the Cabinet may make rules for-
-Regulations
 (a) providing for the form of any notice, order, declaration or other
 matter under this Law; and
 (b) providing for the service or delivery of any notice, order,
 direction, instruction, requirement or other thing lawfully done
 under this Law.
-Abolition of existing
-offences, etc.
-2013 Revision
 47. The Penal Code (2013 Revision) is amended by repealing sections 90 to 96.
 48. Notwithstanding section 47, proceedings in respect of a offence or a
 suspected offence or relating to any matter provided for under sections 90 to 96 of
 the Penal Code (2013 Revision) which had commenced before the date of the
 commencement of this Law shall proceed and be determined after the date of the
 commencement of this Law as if the said sections continue to have effect.
-Transitional provisions
-2013 Revision
 49. (1) This Law applies in relation to acts or omissions done or made on or
 after the date of commencement of this Law.
-Application
 
 (2) If an act or omission is alleged to have been done or made over a
 period of two or more days, or at some time in a period of two or more days, it
 shall be taken for the purposes of this section to have been done or made on the
 last of those days.
 50. (1) This Law binds the Crown, subject to subsection (2) and (3).
-The Crown
 
 (2) No contravention by the Crown of a provision under this Law makes
 the Crown criminally liable.
 
 (3) Notwithstanding subsection (2), the Grand Court may, on the
 application of a person appearing to the court to have an interest, declare unlawful
+Consent to prosecution
+General penalty
+Savings
+Regulations
+Abolition of existing
+offences, etc.
+2013 Revision
+Transitional provisions
+2013 Revision
+Application
+The Crown
+
+Anti-Corruption Law (2016 Revision)
+
+40
 an act or omission of the Crown which constitutes a contravention of a provision
 of this Law.
 51. (1) Where an offence under this Law, which has been committed by a
@@ -1654,11 +1973,6 @@ body corporate, is proved to have been committed with the consent or connivance
 of, or to be attributable to any neglect on the part of, any director, manager,
 secretary or other similar officer of the body corporate, or any person who was
 purporting to act in any such capacity, he, as well as the body corporate, shall
-Offences by bodies
-corporate
-36
-
-Anti-Corruption Law (2014 Revision)
 have committed that offence and is liable to be proceeded against and punished
 accordingly.
 
@@ -1668,102 +1982,116 @@ connection with his function of management as if he were a director of the body
 corporate.
 52. Unless expressly provided otherwise the following are offences under this
 Law-
-Inchoate offences
 (a) an attempt, conspiracy or incitement to commit an offence under
 this Law; and
 (b) aiding, abetting, counselling or procuring the commission of an
 offence under this Law.
 53. Within six months of the end of each financial year, the Attorney General
-and the Chief Secretary shall jointly prepare a report on the enforcement of this
+and the Deputy Governor shall jointly prepare a report on the enforcement of this
 Law and the Attorney General shall cause a copy of the report to be laid before
 the Legislative Assembly during the next session of the Legislative Assembly
 immediately following the completion of the report.
-Annual report
 
 SCHEDULE
 section 3
 Constitution of the Commission
 1.
-The Commission shall consist of the following members-
-(a) the Commissioner of Police;
-(b) the Complaints Commissioner;
-(c) the Auditor General; and
-(d) two other persons (“the appointed members”) appointed by the
-Governor and selected from the following categories of persons-
+(1) The Commission shall consist of not less than five members appointed
+by the Governor and such members -
 
-(i) retired judges of the Grand Court or the Court of Appeal;
+(a)
+shall be persons who, in the opinion of the Governor,
+are of high integrity and are able to exercise
+Offences by bodies
+corporate
+Inchoate offences
+Annual report
 
-(ii) retired policemen;
 
-(iii) retired justices of the peace or magistrates; or
 
-(iv) retired attorneys-at-law.
+Anti-Corruption Law (2016 Revision)
+
+41
+competence, diligence and sound judgment in fulfilling
+their responsibilities under this Law;
+(b) shall be residents of the Islands; and
+(c)
+may include -
+(i)
+retired judges of the Grand Court or
+the Court of Appeal;
+(ii) retired police officers;
+(iii) retired justices of the peace or
+magistrates;
+(iv) chartered or certified accountants;
+(v) attorneys-at-law of ten or more years
+call or retired attorneys-at-law; and
+(vi) such other persons as the Governor
+considers qualified to be appointed.
+(2) The Governor, acting in his discretion, shall appoint one of the
+members to be chairman of the Commission for a period of three years or less.
+(3) A person shall not be qualified to hold office as a member of the
+Commission if he is a public officer or such other category of person as may be
+prescribed by Order of the Governor.
 Tenure of office
 2.
-The appointed members shall be appointed by instrument in writing and
-shall, subject to the provisions of this Schedule, hold office for a period of five
-years.
-37
-
-Anti-Corruption Law (2014 Revision)
-38
+The members shall be appointed by instrument in writing and shall, subject
+to the provisions of this Schedule, hold office for a period of three years or less.
 Re-appointment
 3.
-The appointed members shall be eligible for re-appointment.
+The members shall be eligible for re-appointment for one further term only
+and such term shall be for a period of three years or less..
 Chairman
 4.
-The Commissioner of Police shall be chairman of the Commission and shall
-preside at all meetings of the Commission at which he is present, and in the case
-of the chairman's absence from any meeting, the members present and forming a
-quorum shall elect one of their number to preside at that meeting.
+The chairman shall preside at all meetings of the Commission at which he is
+present, and in the case of the chairman's absence from any meeting, the members
+present and forming a quorum shall elect one of their number to preside at that
+meeting.
 Acting appointments
+
+Anti-Corruption Law (2016 Revision)
+
+42
 5.
 If any member is absent or unable to act, the Governor may appoint any
-person to act in the place of that member and in the case of the appointed
-members such appointment shall be made in the same manner and from among
-any of the categories of persons as would be required in the case of the
-substantive appointment.
+person to act in the place of that member and such appointment shall be made in
+the same manner as would be required in the case of the substantive appointment.
 Resignation
 6.
-An appointed member may at any time resign his office by instrument in
-writing addressed to the Governor and transmitted through the chairman and from
-the date of receipt by the Governor of such instrument, that person shall cease to
-be a member.
+A member may at any time resign his office by instrument in writing
+addressed to the Governor and transmitted through the chairman and from the
+date of receipt by the Governor of such instrument, that person shall cease to be a
+member.
 Revocation of appointment
 7.
 The Governor after consultation with the Attorney General may at any time
-revoke the membership of an appointed member.
+revoke the membership of a member.
 Filling of vacancies
 8.
-If any vacancy occurs in the membership of the appointed members such
-vacancy shall be filled by the appointment of another appointed member and such
-appointment shall be made in the same manner and from any of the categories of
-persons as would be required in the case of the original appointment.
+If any vacancy occurs in the membership of the members such vacancy shall
+be filled by the appointment of another member and such appointment shall be
+made in the same manner and from any of the categories of persons as would be
+required in the case of the original appointment.
 Gazetting of membership
 9.
 The names of all members of the Commission as first constituted and every
 change therein shall be published in the Gazette.
-
-Anti-Corruption Law (2014 Revision)
-39
 Remuneration
-10. (1) The appointed members of the Commission shall be paid such
-allowances as the Cabinet may determine.
+10. (1) The members of the Commission shall be paid such allowances as the
+Cabinet may determine.
 
 (2) The payment of such allowances shall be paid out of the revenue of the
 Islands.
 Staff of Commission
-11. (1) The Governor shall appoint and employ at such remuneration and on
-such terms and conditions as he thinks fit a secretary and such other officers and
-employees as he thinks necessary for the proper carrying out of the provisions of
-the Law.
+11. Repealed by section 20 of Law 13 of 2016.
 
-(2) The Governor may, subject to such conditions as he may impose,
-approve of the appointment of any public officer or any constable above the rank
-of superintendent to any office with the Commission and any public officer or
-constable so appointed shall, in relation to pension, gratuity or other allowance,
-and in relation to other rights as a public officer, be treated as continuing in the
-service of the Government or of the Police Service as the case may be.
+
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+43
 Seal and execution of documents
 12. (1) The seal of the Commission shall be authenticated by the chairman or
 and one other member of the Commission authorised to act in that behalf and
@@ -1784,27 +2112,34 @@ such places as the Chairman may determine.
 addition to an original vote, the chairman shall have a casting vote in any case in
 which the voting is equal.
 
-Anti-Corruption Law (2014 Revision)
-40
-
 (4) Minutes in proper form of each meeting of the Commission shall be
 kept.
 
 (5) The validity of the proceedings of the Commission shall not be
 affected by any vacancy amongst the members thereof or by any defect in the
 appointment of any member thereof.
+
+(6) The chairman may invite the Auditor General or the Commissioner of
+Police to attend any meeting of the Commission and to participate in such
+meeting or to provide information to the Commission on the areas of their work
+which relate to anti-corruption matters.
 Immunity
 14. Neither the Commission, nor any member or officer of the Commission,
 shall be liable in damages for anything done or omitted in the discharge or
 purported discharge of their respective functions under this Law unless it is
 shown that the act or omission was in bad faith.
+
+
+Anti-Corruption Law (2016 Revision)
+
+44
 Indemnity
 15. The Commission shall indemnify a member against all claims, damages,
 costs, charges or expenses incurred by that member in the discharge or purported
 discharge of his functions under this Law, except claims, damages, costs, charges
 or expenses caused by the bad faith of that member.
-Office of an appointed member not public office
-16. The office of an appointed member shall not be a public office.
+Office of a member not public office
+16. The office of a member shall not be a public office.
 Disclosure of member’s interests
 17. (1) If a member has any pecuniary interest, direct or indirect, in any matter
 to be considered by the Commission and is present at a meeting of the
@@ -1815,15 +2150,13 @@ or vote on the matter.
 
 (2) If any member fails to comply with subparagraph (1) he has committed
 an offence and is liable -
-(a) on summary conviction to a fine of twenty thousand dollars or
+(a)
+on summary conviction to a fine of twenty thousand dollars or
 imprisonment for a term of two years, or both; or
 (b) on conviction on indictment to a fine of fifty thousand dollars or
 imprisonment for a term of three years, or both,
 unless he proves that he did not know that the matter in which he had a pecuniary
 interest was the subject of consideration at that meeting.
-
-Anti-Corruption Law (2014 Revision)
-41
 
 (3) A disclosure under subparagraph (1) shall be recorded in the minutes
 of the Commission’s meetings.
@@ -1837,13 +2170,21 @@ right to participate in any service is offered to the public.
 Member’s pecuniary interests
 18. (1) For the purposes of paragraph 17, a member shall be treated as having
 an indirect pecuniary interest in a matter if -
-(a) he or any nominee of his is a member of a company or other body
+
+
+
+Anti-Corruption Law (2016 Revision)
+
+45
+(a)
+he or any nominee of his is a member of a company or other body
 which has a direct or indirect pecuniary interest in the matter
 under consideration;
 (b) he is a partner, or in the employment of a person with whom the
 contract was made or is proposed to be made, or who has a direct
 or indirect pecuniary interest in the matter under consideration; or
-(c) he or any partner of his is a professional adviser to a person who
+(c)
+he or any partner of his is a professional adviser to a person who
 has a direct or indirect pecuniary interest in a matter under
 consideration.
 
@@ -1861,28 +2202,29 @@ Commission.
 Procedure
 19. Subject to this Law, the Commission has the power in all respects to
 regulate its own procedure, including the manner in which matters subject to the
-determination of the Commission are to be determined by the Commission.
+determination of the Commission are to be determined by the Commission and
+the Commission may make rules for this purpose.
 
-Anti-Corruption Law (2014 Revision)
-42
+Anti-Corruption Law (2016 Revision)
 
-Publication in consolidated and revised form authorised by the Cabinet this 16th
-day of September, 2014.
+46
+
+Publication in consolidated and revised form authorised by the Cabinet this 30th
+day of August, 2016.
+
 
 Kim Bullings
 Clerk of Cabinet
 
-Anti-Corruption Law (2014 Revision)
-43
-
-Anti-Corruption Law (2014 Revision)
-44
 
 
+Anti-Corruption Law (2016 Revision)
 
+47
 
+Anti-Corruption Law (2016 Revision)
 
-
+48
 
 
 
@@ -1920,4 +2262,10 @@ Anti-Corruption Law (2014 Revision)
 
 
 
-(Price $ 8.80)
+
+
+
+
+
+
+(Price $ 9.60)-*
