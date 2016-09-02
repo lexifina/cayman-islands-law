@@ -1,4 +1,5 @@
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
+
 
 
 
@@ -13,14 +14,10 @@ CAYMAN ISLANDS
 
 
 
-2014.
-
-
-
-
+September, 2016.
 
 TAX INFORMATION AUTHORITY LAW
-(2014 Revision)
+(2016 Revision)
 
 Law 1 of 2005 consolidated with Law 20 of 2008 and with the Tax Information
 Authority (Scheduled Countries) Order, 2009, the Tax Information Authority
@@ -29,18 +26,17 @@ Authority (Scheduled Countries) Order, 2009, the Tax Information Authority
 Information Agreements) Order, 2009, the Tax Information Authority (Tax
 Information Agreements) Order, 2010, the Tax Information Authority (Tax
 Information Agreements) (No. 2) Order, 2010, the Tax Information Authority
-
-Tax Information Authority Law (2014 Revision)
-2
 (Tax Information Agreements) Order, 2011, the Tax Information Authority (Tax
 Information Agreements) Order, (No. 2) 2011, Law 11 of 2012  the Tax
 Information Authority (Tax Information Agreements) Order, 2013, the Tax
-Information Authority (Tax Information Agreements) Order, 2014, Law 9 of 2014
+Information Authority (Tax Information Agreements) Order, 2014, the Tax
+
+Tax Information Authority Law (2016 Revision)
+2
+Information Authority (Tax Information Agreements) Order, 2016, Law 9 of 2014
 and Law 12 of 2014.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
-
 
 Originally enacted -
 
@@ -61,10 +57,11 @@ Originally made-
 
 
 
-Consolidated and revised this 31st day of July, 2014.
 
 
-Note (not forming part of the Law): This revision replaces the 2013 Revision
+Consolidated and revised this 28th day of July, 2016.
+
+Note (not forming part of the Law): This revision replaces the 2014 Revision
 which should now be discarded.
 Law 1 of 2005-11th February, 2005
 Law 20 of 2008-18th December, 2008
@@ -80,14 +77,15 @@ Order (No. 2) 2010-26th October, 2010
 Order 2011-30th August, 2011
 Order (No. 2) 2011-6th December, 2011
 Order 2013-12th February, 2013
-Order 2014-21st January, 2014.
+Order 2014-21st January, 2014
+Order 2016- 30th March, 2016.
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 3
 TAX INFORMATION AUTHORITY LAW
-(2014 Revision)
+(2016 Revision)
 ARRANGEMENT OF SECTIONS
-PART I - Introductory
+PART I - Preliminary
 1.
 Short title
 2.
@@ -119,19 +117,18 @@ PART V - General
 16. Authentication of official documents
 17. Notification
 18. Protection of persons disclosing confidential information
-19. Restriction on application of Confidential Relationships (Preservation) Law
-(2009 Revision)
-20. Confidentially with regard to a request
+19. Restriction on application of Confidential Information Disclosure Law, 2016
+20. Confidentiality with regard to a request
 20A. Confidentiality of information
 21. Restriction on use of information
 22. Interviews and examinations with consent
 23. Service of notices and documents
-
-Tax Information Authority Law (2014 Revision)
-4
 24. Enforcement
 25. Regulations
 26. Immunity
+
+Tax Information Authority Law (2016 Revision)
+4
 
 Schedule 1: Agreement between the Government of the United States of
 America and the Government of the Cayman Islands, for the exchange of
@@ -188,12 +185,12 @@ of Great Britain and Northern Ireland, and the Kingdom of the Netherlands,
 in respect of the Netherlands Antilles for the exchange of information with
 respect to taxes
 
-Tax Information Authority Law (2014 Revision)
-5
-
 Schedule 16: Agreement between the Government of the Cayman Islands
 and the Government of Australia on the exchange of information with
 respect to taxes
+
+Tax Information Authority Law (2016 Revision)
+5
 
 Schedule 17: Agreement between the Government of the Cayman Islands as
 authorised under the letter of entrustment dated 1 September 2009 from the
@@ -248,12 +245,12 @@ Schedule 28: Agreement between the Government of the Cayman Islands
 and the Government of the Czech Republic concerning the exchange of
 information on tax matters
 
-Tax Information Authority Law (2014 Revision)
-6
-
 Schedule 29: Agreement between the Government of the Cayman Islands
 and the Government of the State of Qatar concerning exchange of
 information on tax matters
+
+Tax Information Authority Law (2016 Revision)
+6
 
 Schedule 30: Agreement between the Italian Republic and the Cayman
 Islands on exchange of information on tax matters
@@ -272,13 +269,34 @@ information relating to tax matters
 Schedule 34: Agreement between the Cayman Islands and the Republic of
 Poland for the exchange of information relating to tax matters
 
-Tax Information Authority Law (2014 Revision)
+Schedule 35: Agreement between the Government of the Cayman Islands
+and the Government  of the Republic of Seychelles concerning exchange of
+information relating to taxes
+
+Schedule 36: Agreement between the Cayman Islands and the Kingdom of
+Belgium for the exchange of information on tax matters
+
+Schedule 37: Agreement between the Government of the Cayman Islands
+and the Government of the Isle of Man for the exchange of information
+relating to tax matters
+
+Schedule 38: Protocol amending the agreement between the Government of
+the Cayman Islands and the States of Guernsey for the exchange of
+information relating to tax matters
+
+Schedule 39: Protocol amending the agreement between the Government of
+the Cayman Islands and the Government of the Isle of Man for the exchange
+of information relating to tax matters
+
+
+
+Tax Information Authority Law (2016 Revision)
 7
 TAX INFORMATION AUTHORITY LAW
-(2014 Revision)
-PART I - Introductory
+(2016 Revision)
+PART I - Preliminary
 1.
-This Law may be cited as the Tax Information Authority Law (2014
+This Law may be cited as the Tax Information Authority Law (2016
 Revision).
 2.
 (1) In this Law -
@@ -293,7 +311,8 @@ electromagnetic, or similar capabilities, whether digital, analogue or otherwise
 means;
 “information” means any fact, statement, document or record in whatever form;
 .and includes -
-(a) any fact, statement, document or record held by banks, other
+(a)
+any fact, statement, document or record held by banks, other
 financial institutions, or any persons, including nominees and
 trustees, acting in an agency or fiduciary capacity; and
 (b) any fact, statement, document or record regarding the beneficial
@@ -316,7 +335,7 @@ Short title
 Definitions and
 interpretation
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 8
 “scheduled Agreement” means an agreement for the provision of information for
 tax purposes, being an agreement which has legal effect in the Islands and which
@@ -346,7 +365,8 @@ Agreement, have legal effect in the Islands.
 (4) Repealed by section 3 of Law 11 of 2012.
 
 (5) The Cabinet may by order subject to affirmative resolution -
-(a) add a Schedule to this Law for the purpose of setting out and
+(a)
+add a Schedule to this Law for the purpose of setting out and
 giving effect to an agreement for the provision of information for
 tax purposes; or
 (b) amend, revoke or replace any such Schedule.
@@ -360,20 +380,23 @@ scheduled Agreement, and the Authority shall exercise its functions under this
 Law and under any scheduled Agreement acting alone or through a person
 designated by the Authority to act on its behalf, and shall be deemed to act in an
 administrative capacity.
-Implementation
-Tax Information
-Authority
-
-Tax Information Authority Law (2014 Revision)
-9
 5.
 (1) Subject to this Law, the Authority has power to do all things necessary
 or convenient to be done for or in connection with the performance of its
 functions under this or any other law or any scheduled Agreement.
+Implementation
+Tax Information
+Authority
+Functions of the
+Authority
+
+Tax Information Authority Law (2016 Revision)
+9
 
 (2) Without prejudice to subsection (1), the principal functions of the
 Authority include -
-(a) subject to sections 8, 22 and 24, executing requests, including but
+(a)
+subject to sections 8, 22 and 24, executing requests, including but
 not limited to providing assistance in relation to -
 
 (i) taking the testimony or statement of any person;
@@ -387,14 +410,16 @@ not limited to providing assistance in relation to -
 purposes in accordance with a scheduled Agreement and any
 implementing arrangements made under a scheduled Agreement;
 (b) ensuring compliance with the scheduled Agreements;
-(c) advising the Cabinet on matters relating to any proposal or
+(c)
+advising the Cabinet on matters relating to any proposal or
 agreement for the provision of information in tax matters, any
 matter touching upon or relating thereto, and any other related
 matter at the request of the Cabinet;
 (d) making determinations under the terms of any scheduled
 Agreement as to any costs and the apportionment of such costs
 relating to or arising from any request;
-(e) entering into agreements with competent authorities under
+(e)
+entering into agreements with competent authorities under
 scheduled Agreements on matters relating to the operation thereof
 including matters in relation to the automatic exchange of
 information; and
@@ -415,17 +440,17 @@ provisions of a scheduled Agreement where the Attorney General has issued a
 certificate to the effect that the execution of the request is contrary to the public
 policy of the Islands.
 
-Functions of the
-Authority
-Procedures for public
-policy determination
-
-Tax Information Authority Law (2014 Revision)
-10
 PART III - Execution of Requests
 7.
 (1) Upon receipt of a request, and subject to sections 6(2) and 17(1), the
 Authority shall determine whether the request is in compliance with the relevant
+Procedures for public
+policy determination
+Procedures for the
+execution of a request
+
+Tax Information Authority Law (2016 Revision)
+10
 scheduled Agreement and, if it is determined that there is compliance, the
 Authority shall execute the request in accordance with, but subject to, the
 provisions of the relevant scheduled Agreement and this Law.
@@ -460,19 +485,12 @@ Islands.
 (4) Where, under a request, the Authority considers it necessary to obtain
 specified information or information of a specified description from any person
 the Authority shall -
-(a) in the case of information required for proceedings in the territory
+(a)
+in the case of information required for proceedings in the territory
 of the requesting Party, apply to a Judge for an order to produce
 such information; or
 (b) in the case other than that referred to in paragraph (a), issue a
 notice in writing requiring the production of such information as
-Procedures for the
-execution of a request
-Powers of Judge to
-compel witness or for
-production of evidence
-
-Tax Information Authority Law (2014 Revision)
-11
 may be specified in the notice; and such notice may require the
 information –
 
@@ -483,29 +501,37 @@ and
 
 (iii) to be verified or authenticated in such manner as the
 Authority may require.
+Powers of Judge to
+compel witness or for
+production of evidence
+
+Tax Information Authority Law (2016 Revision)
+11
 
 (4A) For the purposes of subsections (4) and (13) the word “proceedings”
 means criminal proceedings.
 
 (5) Where information is produced under subsection (4)(b)-
-(a) the Authority may take copies or extracts of any information; and
+(a)
+the Authority may take copies or extracts of any information; and
 (b) where a person claims a lien on a document, the production is
 without prejudice to his lien.
 
 (6) An order under subsection (7) or a notice under subsection (4)(b) -
-(a) shall not confer any right to production of, or access to, items
+(a)
+shall not confer any right to production of, or access to, items
 subject to legal privilege; and
 (b) shall have effect notwithstanding any obligation as to
 confidentiality or other restriction upon the disclosure of
-information whether imposed by the Confidential Relationships
-(Preservation) Law (2009 Revision), any other law or the
-common law.
+information whether imposed by the Confidential Information
+Disclosure Law, 2016, any other law or the common law.
 
 (7) If, on an application under subsection (4)(a), the Judge is satisfied that
 the conditions in subsection (9) are fulfilled, he may make an order that the
 person who appears to him to be in possession or control of the information to
 which the application relates shall-
-(a) produce it to a constable to take away; or
+(a)
+produce it to a constable to take away; or
 (b) give a constable access to it,
 within such period as the order may specify.
 
@@ -515,29 +541,33 @@ be appropriate in the particular circumstances of the application.
 
 (9) The conditions referred to in subsection (7) are that the Judge is
 satisfied that -
-(a) the Authority has certified the request in accordance with section
+(a)
+the Authority has certified the request in accordance with section
 7(3);
 (b) the information to which the request relates is under the
 possession or control of a person in the Islands;
-2009 Revision
-
-Tax Information Authority Law (2014 Revision)
-12
-(c) the information to which the request relates does not include
+(c)
+the information to which the request relates does not include
 items subject to legal privilege or items subject to protection as
 secret, pursuant to the terms of a scheduled Agreement;
 (d) the provisions of section 17(1) have been complied with; and
-(e) pursuant to the terms of the relevant scheduled Agreement, there
+(e)
+pursuant to the terms of the relevant scheduled Agreement, there
 are no reasonable grounds for not granting the request.
 
 (10) Where the Judge makes an order under subsection (7)(b) in relation to
 information held on any premises he may, on the application of the Authority,
 order any person who appears to him to be entitled to grant entry to the premises
 to allow a constable to enter the premises to obtain access to the information.
+Law 23 of 2016
+
+Tax Information Authority Law (2016 Revision)
+12
 
 (11) The Chief Justice may make rules governing the procedure in relation
 to-
-(a) applications for the grant, discharge and variation of orders under
+(a)
+applications for the grant, discharge and variation of orders under
 subsection (7); and
 (b) proceedings relating to such orders.
 
@@ -558,7 +588,8 @@ ten thousand dollars and to imprisonment for five years.
 
 (14) In proceedings against a person for an offence under subsection (13), it
 is a defence to prove-
-(a) that he did not know or believe that the disclosure was likely to
+(a)
+that he did not know or believe that the disclosure was likely to
 prejudice the request or investigation; or
 (b) that he had lawful authority or reasonable excuse for making the
 disclosure.
@@ -566,9 +597,6 @@ disclosure.
 (15) Any documents or other written information obtained under an order
 by virtue of subsection (7) shall be brought immediately to the Authority to be
 dealt with according to this Law.
-
-Tax Information Authority Law (2014 Revision)
-13
 
 (16) A person required to testify or to produce information under subsection
 (7) shall have the right to be represented by an attorney-at-law when he does so.
@@ -581,6 +609,13 @@ documents or records of the Islands.
 17. (1) Subject to subsection (2), an individual who is the subject of a request
 made by a requesting Party solely in relation to a matter which is not a criminal
 matter or an alleged criminal matter, shall if the individual’s whereabouts or
+Repealed
+Authentication of
+official documents
+Notification
+
+Tax Information Authority Law (2016 Revision)
+13
 address in the Islands is made known to the Authority, be served with a notice by
 the Authority advising of the existence of a request specifying that individual, the
 jurisdiction making the request and the general nature of the information sought;
@@ -609,13 +644,6 @@ request in order to serve a notice to that individual pursuant to subsection (1)
 shall not apply where a requesting Party makes a request in urgent cases or in
 cases where notification is likely to undermine the success of the investigation in
 the jurisdiction of the requesting Party.
-Repealed
-Authentication of
-official documents
-Notification
-
-Tax Information Authority Law (2014 Revision)
-14
 
 (6) For the purposes of this section, “the subject of a request” means the
 individual identified in a request who is under examination or investigation in the
@@ -626,8 +654,8 @@ provides information to the Authority to facilitate the automatic exchange of
 information or otherwise provides information to the Authority for tax purposes
 shall, by reason only of such disclosure or the giving of such testimony or the
 provision of such information, be deemed not to commit any offence -
-(a) under the Confidential Relationships (Preservation) Law (2009
-Revision); or
+(a)
+under the Confidential Information Disclosure Law, 2016; or
 (b) under any other law for the time being in force in the Islands.
 
 (2) The disclosure, testimony, provision of information for the facilitation
@@ -635,18 +663,27 @@ of the automatic exchange of information or provision of any information to the
 Authority for tax purposes by a person to whom subsection (1) applies shall be
 deemed not to be a breach of any confidential relationship between that person
 and any other person, and no civil claim or action whatsoever shall lie against -
-(a) the person making the disclosure, giving testimony, providing
+Protection of persons
+disclosing confidential
+information
+Law 23 of 2016
+
+Tax Information Authority Law (2016 Revision)
+14
+(a)
+the person making the disclosure, giving testimony, providing
 information to facilitate the automatic exchange of information or
 providing information for tax purposes; or
 (b) the person’s principal or employer,
 by reason of the disclosure, testimony, provision of information for the facilitation
 of the automatic exchange of information or information otherwise provided to
 the Authority for tax purposes.
-19. Section 4 of the Confidential Relationships (Preservation) Law (2009
-Revision) shall be deemed not to apply to confidential information given by any
-person in conformity with an order or notice issued in pursuance of a request
-under this Law, facilitating the automatic exchange of information or information
-otherwise provided to the Authority for tax purposes..
+19. Section 4 of the Confidential Information Disclosure Law, 2016 shall be
+deemed not to apply to confidential information given by any person in
+conformity with an order or notice issued in pursuance of a request under this
+Law, facilitating the automatic exchange of information or information otherwise
+provided to the Authority for tax purposes.
+
 20. (1) Without prejudice to section 8(13), if so instructed by the Authority,
 the particulars of and all matters relating to a request shall be treated as
 confidential, and no person who is notified of a request, or is required to take any
@@ -656,21 +693,6 @@ receipt of such request or any of the particulars required or documents produced
 or information supplied to any other person, except that person’s attorney-at-law
 and such other persons as the Authority may authorise, for such period as he may
 be notified by the Authority.
-Protection of persons
-disclosing confidential
-information
-2009 Revision
-Restriction on
-application of
-Confidential
-Relationships
-(Preservation) Law
-(2009 Revision)
-Confidentially with
-regard to a request
-
-Tax Information Authority Law (2014 Revision)
-15
 
 (1A) Subject to section 17, all information provided and received by the
 Authority in relation to a request made under a scheduled Agreement shall be kept
@@ -691,27 +713,13 @@ testimony provided or an order issued under section 8, the Authority shall apply
 to a Judge for directions.
 22. (1) Where, under the terms of a scheduled Agreement the competent
 authority of a requesting Party requests permission for its representative to enter
-the Islands for the purposes of interviewing and examining the records of a
-specified person in the Islands and the person concerned notifies the Authority in
-writing that he consents to the interview and examination, the representative may
-conduct such interview and examination, at such time and place as are agreed
-upon in writing by the Authority and the person concerned.
-
-(2) In conducting an interview and examination under subsection (1), a
-representative may -
-(a) take statements from the specified person; and
-(b) with the consent of the specified person, make copies of, or take
-extracts from, any record.
-
-(3) A representative shall not have the power-
-(a) to compel a specified person to answer any question;
-(b) to compel a specified person to remain in any place for the
-purpose of an interview;
-(c) to compel a specified person to produce any information or thing;
-(d) to enter and search premises without the consent of the owner or
-occupier of the premises; or
-(e) to take information or things without the consent of the specified
-person.
+Restriction on
+application of
+Confidential Information
+Disclosure Law, 2016
+Law 23 of 2016
+Confidentiality with
+regard to a request
 Confidentiality of
 information
 Restriction on use of
@@ -720,8 +728,33 @@ Interviews and
 examinations with
 consent
 
-Tax Information Authority Law (2014 Revision)
-16
+Tax Information Authority Law (2016 Revision)
+15
+the Islands for the purposes of interviewing and examining the records of a
+specified person in the Islands and the person concerned notifies the Authority in
+writing that he consents to the interview and examination, the representative may
+conduct such interview and examination, at such time and place as are agreed
+upon in writing by the Authority and the person concerned.
+
+(2) In conducting an interview and examination under subsection (1), a
+representative may -
+(a)
+take statements from the specified person; and
+(b) with the consent of the specified person, make copies of, or take
+extracts from, any record.
+
+(3) A representative shall not have the power-
+(a)
+to compel a specified person to answer any question;
+(b) to compel a specified person to remain in any place for the
+purpose of an interview;
+(c)
+to compel a specified person to produce any information or thing;
+(d) to enter and search premises without the consent of the owner or
+occupier of the premises; or
+(e)
+to take information or things without the consent of the specified
+person.
 
 (4) A person who consents to an interview and examination shall have the
 right to be advised by his attorney-at-law during the course thereof.
@@ -741,10 +774,17 @@ supporting the registration certificate shall be deemed sufficient proof of such
 service.
 24. (1) A person who, having been required under this Law to produce any
 information which is in his possession or under his control -
-(a) without lawful excuse fails so to do, within such time as may be
+(a)
+without lawful excuse fails so to do, within such time as may be
 specified by a Judge by order, or by the Authority by notice; or
 (b) alters, destroys, mutilates, defaces, hides or removes any
 information,
+Service of notices and
+documents
+Enforcement
+
+Tax Information Authority Law (2016 Revision)
+16
 commits an offence and is liable on summary conviction to a fine of ten thousand
 dollars and to imprisonment for two years.
 
@@ -761,18 +801,14 @@ specified information or information of a specified description.
 
 (4) On application made under subsection (3), the Grand Court may issue
 a warrant authorising the search and seizure if it is satisfied that -
-(a) an order made or notice issued under section 8 in relation to
+(a)
+an order made or notice issued under section 8 in relation to
 information on the premises has not been complied with;
-Service of notices and
-documents
-Enforcement
-
-Tax Information Authority Law (2014 Revision)
-17
 (b) the request for the purposes of which the application is made
 might be seriously prejudiced unless a constable could secure
 immediate access to the information; or
-(c) the conditions in section 8(9) are fulfilled in relation to any
+(c)
+the conditions in section 8(9) are fulfilled in relation to any
 information on the premises; and
 (d) it would not be appropriate to make an order under section 8(7) in
 relation to the material because -
@@ -799,14 +835,18 @@ dollars and to imprisonment for one year.
 25. The Cabinet may make regulations for carrying the purposes and provisions
 of this Law into effect including making regulations prescribing the forms to be
 used for the purposes of this Law.
+Regulations
+
+Tax Information Authority Law (2016 Revision)
+17
+
 26. Neither the Authority nor any person designated under section 4 to act on his
 behalf, shall be liable in damages for anything done or omitted in the discharge of
 their functions under this Law unless it is shown that the act or omission was in
 bad faith.
-Regulations
 Immunity
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 18
 SCHEDULE 1
 section 3
@@ -848,14 +888,15 @@ information or to whom the information relates.
 
 
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 19
 ARTICLE 3
 Taxes Covered
 1.
 This Agreement shall apply to the following taxes imposed by the
 Contracting Parties:
-(a)  in the case of the United States, all federal taxes; and
+(a)
+ in the case of the United States, all federal taxes; and
 (b) in the case of the Cayman Islands, any tax imposed by the
 Cayman Islands which is substantially similar to the taxes
 described in subparagraph (a) of this paragraph.
@@ -872,7 +913,8 @@ ARTICLE 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
-(a) the term "Contracting Party" means the United States or the
+(a)
+the term "Contracting Party" means the United States or the
 Cayman Islands as the context requires;
 (b) the term "competent authority" means:
 
@@ -881,11 +923,13 @@ Treasury or his delegate, and
 
 (ii) in the case of the Cayman Islands, the Tax Information
 Authority or its delegate;
-(c) the term "person" includes an individual, a company and any
+(c)
+the term "person" includes an individual, a company and any
 other body of persons;
 (d) the term "company" means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-(e) the term "publicly traded company" means any company whose
+(e)
+the term "publicly traded company" means any company whose
 principal class of shares is listed on a recognized stock
 exchange if the purchase or sale of its listed shares is not
 implicitly or explicitly restricted to a limited group of investors;
@@ -897,7 +941,7 @@ the company;
 exchange agreed upon by the competent authorities of the
 Contracting Parties;
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 20
 (h) the term "public collective investment fund or scheme" means
 any pooled investment vehicle, irrespective of legal form, if the
@@ -921,7 +965,8 @@ any form whatever.
 2.
 For purposes of determining the geographic area within which jurisdiction
 to compel production of information may be exercised:
-(a) the term "United States" means the territory of the United States
+(a)
+the term "United States" means the territory of the United States
 of America, including American Samoa, Guam, the Northern
 Mariana Islands, Puerto Rico, the U.S. Virgin Islands and any
 other U.S. possession or territory; and
@@ -946,7 +991,7 @@ needs such information for its own tax purposes or whether the conduct being
 investigated would constitute a crime under the laws of the requested Party if
 such conduct occurred in the requested Party.
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 21
 2.
 If the information in the possession of the competent authority of the
@@ -962,11 +1007,13 @@ Party.
 If specifically requested by the competent authority of the applicant Party,
 the competent authority of the requested Party shall, to the extent allowable
 under its domestic laws:
-(a) specify the time and place for the taking of testimony or the
+(a)
+specify the time and place for the taking of testimony or the
 production of books, papers, records and other data;
 (b) place the individual giving testimony or producing books,
 papers, records or other data under oath;
-(c) permit the presence of individuals designated by the competent
+(c)
+permit the presence of individuals designated by the competent
 authority of the applicant Party as being involved in or affected
 by execution of the request, including an accused, counsel for
 the accused, individuals charged with the administration or
@@ -978,7 +1025,8 @@ issues of privilege under the laws of the applicant Party;
 to question, directly or through the executing authority, the
 individual giving testimony or producing books, papers, records
 and other data;
-(e) secure original and unedited books, papers, records and other
+(e)
+secure original and unedited books, papers, records and other
 data;
 (f)
 secure or produce true and correct copies of original and
@@ -995,7 +1043,7 @@ written questions to which the individual producing books,
 papers, records and other data is to respond regarding the items
 produced;
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 22
 (j)
 perform any other act not in violation of the laws or at variance
@@ -1008,7 +1056,8 @@ of the deviation and the reason therefor.
 Each Contracting Party shall ensure that its competent authority, for the
 purposes specified in Article 1 (Object and Scope of this Agreement) of this
 Agreement, has the authority to obtain and provide upon request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
 nominees and trustees; and
 (b) information
@@ -1033,21 +1082,24 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under this Agreement, with the greatest degree of
 specificity possible:
-(a) the identity of the person or ascertainable group or category of
+(a)
+the identity of the person or ascertainable group or category of
 persons under examination or investigation;
 (b) a statement of the information sought, including its nature and
 the form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the period of time with respect to which the information is
+(c)
+the period of time with respect to which the information is
 requested;
 (d) the matter under the applicant Party's tax law with respect to
 which the information is sought;
-(e) grounds for believing that the information requested is
+(e)
+grounds for believing that the information requested is
 foreseeably relevant to tax administration or enforcement of the
 applicant Party with respect to the person or group or category
 of persons identified in subparagraph 5(a);
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 23
 (f)
 grounds for believing that the information requested is held in
@@ -1093,7 +1145,7 @@ competent authority of the second-mentioned Party shall notify the competent
 authority of the first-mentioned Party of the time and place of the meeting with
 the individuals concerned.
 
-Tax Information Authority Law (2014 Revision)
+Tax Information Authority Law (2016 Revision)
 24
 2.
 At the request of the competent authority of one Contracting Party, the
@@ -1132,19 +1184,20 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information that would reveal confidential
 communications between a client and an attorney, solicitor or other admitted
 legal representative where such communications are:
-(a) produced for the purposes of seeking or providing legal advice;
+(a)
+produced for the purposes of seeking or providing legal advice;
 or
 (b) produced for the purposes of use in existing or contemplated
 legal proceedings.
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-25
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+25
 6.
 A request for information shall not be refused on the ground that the
 period of limitations in the requested party has expired. Instead, the statute of
@@ -1185,13 +1238,14 @@ agreement.
 2.
 The competent authorities may adopt and implement procedures to
 facilitate the implementation of this Agreement.
-
-Tax Information Authority Law (2014 Revision)
-26
 3.
 The competent authorities of the Contracting Parties may communicate
 with each other directly for purposes of reaching a mutual agreement under this
 Article.
+
+
+Tax Information Authority Law (2016 Revision)
+26
 ARTICLE 13
 Entry Into Force
 1.
@@ -1232,9 +1286,6 @@ Done at London, United Kingdom in duplicate, in the English language, this
 29th day of November, 2013.
 
 
-
-Tax Information Authority Law (2014 Revision)
-27
 FOR THE GOVERNMENT OF THE
 UNITED STATES OF AMERICA:
 FOR THE GOVERNMENT OF THE
@@ -1243,6 +1294,9 @@ JULIE NUTTER
 WAYNE PANTON”.
 
 
+
+Tax Information Authority Law (2016 Revision)
+27
 SCHEDULE 2
 Repealed by section 17 of Law 12 of 2014
 
@@ -1275,9 +1329,6 @@ Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
-
-Tax Information Authority Law (2014 Revision)
-28
 Article 3
 Taxes covered
 1.
@@ -1285,6 +1336,9 @@ This Agreement shall apply to the following taxes imposed by Denmark:
 (i)
 the income tax to the State (indkomstskatten til staten), and
 (ii) the communal income tax (den kommunale indkomstskat).
+
+Tax Information Authority Law (2016 Revision)
+28
 2.
 This Agreement shall also apply to any identical or any substantially similar
 taxes imposed after the date of signature of the Agreement in addition to or in
@@ -1330,9 +1384,6 @@ other body of persons;
 f)
 the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-
-Tax Information Authority Law (2014 Revision)
-29
 g)
 the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
@@ -1340,6 +1391,9 @@ provided its listed shares can be readily purchased or sold by the
 public. Shares can be purchased or sold “by the public” if the
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
+
+Tax Information Authority Law (2016 Revision)
+29
 h)
 the term “principal class of shares” means the class or classes of
 shares representing a majority of the voting power and value of
@@ -1387,15 +1441,15 @@ have the meaning that it has at that time under the law of that Party, any meani
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
 
-
-Tax Information Authority Law (2014 Revision)
-30
 Article 5
 Exchange of Information Upon Request
 1.
 The competent authority of the requested Party shall provide upon request
 information for the purposes referred to in Article 1. Such information shall be
 exchanged without regard to whether the conduct being investigated would
+
+Tax Information Authority Law (2016 Revision)
+30
 constitute a crime under the laws of the requested Party if such conduct occurred
 in the requested Party.
 2.
@@ -1435,18 +1489,21 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-
-Tax Information Authority Law (2014 Revision)
-31
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+
+Tax Information Authority Law (2016 Revision)
+31
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -1484,9 +1541,6 @@ A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
 concerned. The competent authority of the second-mentioned Party shall notify
-
-Tax Information Authority Law (2014 Revision)
-32
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
 2.
@@ -1494,6 +1548,9 @@ At the request of the competent authority of one Contracting Party, the
 competent authority of the other Contracting Party may allow representatives of
 the competent authority of the first-mentioned Party to be present at the
 appropriate part of a tax examination in the second-mentioned Party.
+
+Tax Information Authority Law (2016 Revision)
+32
 3.
 If the request referred to in paragraph 2 is acceded to, the competent
 authority of the Contracting Party conducting the examination shall, as soon as
@@ -1523,15 +1580,13 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-33
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -1542,6 +1597,10 @@ law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
 
+
+
+Tax Information Authority Law (2016 Revision)
+33
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -1574,9 +1633,6 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
-
-Tax Information Authority Law (2014 Revision)
-34
 Article 11
 Entry into Force
 1.
@@ -1585,7 +1641,11 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+
+Tax Information Authority Law (2016 Revision)
+34
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -1621,9 +1681,11 @@ Islands
 TOM RISDAHL JENSEN
 ALDEN MCLAUGHLIN
 
-Tax Information Authority Law (2014 Revision)
-35
 
+
+
+Tax Information Authority Law (2016 Revision)
+35
 SCHEDULE 4
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE FAROES AND
@@ -1631,10 +1693,10 @@ THE GOVERNMENT OF THE CAYMAN ISLANDS CONCERNING
 INFORMATION ON TAX MATTERS
 
 The Government of the Faroes and the Government of the Cayman Islands,
-
+•
 desiring to conclude an Agreement concerning information on tax
 matters,
-
+•
 considering that the Government of the Faroes concludes this agreement
 on behalf of the Kingdom of Denmark pursuant to the Act on the
 Conclusion of Agreements under International Law by the Government
@@ -1655,21 +1717,19 @@ Article 8. The rights and safeguards secured to persons by the laws or
 administrative practice of the requested Party remain applicable to the extent that
 they do not unduly prevent or delay effective exchange of information.
 
-
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
-
-
-Tax Information Authority Law (2014 Revision)
-36
 Article 3
 Taxes covered
 1.
 This Agreement shall apply to the following taxes imposed by the Faroes:
+
+Tax Information Authority Law (2016 Revision)
+36
 taxes on income or profit
 2.
 This Agreement shall also apply to any identical or any substantially similar
@@ -1717,12 +1777,12 @@ g)
 the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided its listed shares can be readily purchased or sold by the
-
-Tax Information Authority Law (2014 Revision)
-37
 public. Shares can be purchased or sold “by the public” if the
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
+
+Tax Information Authority Law (2016 Revision)
+37
 h)
 the term “principal class of shares” means the class or classes of
 shares representing a majority of the voting power and value of
@@ -1770,18 +1830,15 @@ have the meaning that it has at that time under the law of that Party, any meani
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
 
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-38
 Article 5
 Exchange of Information Upon Request
 1.
 The competent authority of the requested Party shall provide upon request
 information for the purposes referred to in Article 1. Such information shall be
 exchanged without regard to whether the conduct being investigated would
+
+Tax Information Authority Law (2016 Revision)
+38
 constitute a crime under the laws of the requested Party if such conduct occurred
 in the requested Party.
 2.
@@ -1821,18 +1878,21 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-
-Tax Information Authority Law (2014 Revision)
-39
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+
+Tax Information Authority Law (2016 Revision)
+39
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -1862,7 +1922,6 @@ information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
-
 Article 6
 Tax Examinations Abroad
 1.
@@ -1870,9 +1929,6 @@ A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
 concerned. The competent authority of the second-mentioned Party shall notify
-
-Tax Information Authority Law (2014 Revision)
-40
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
 2.
@@ -1884,10 +1940,14 @@ appropriate part of a tax examination in the second-mentioned Party.
 If the request referred to in paragraph 2 is acceded to, the competent
 authority of the Contracting Party conducting the examination shall, as soon as
 possible, notify the competent authority of the other Party about the time and
+
+Tax Information Authority Law (2016 Revision)
+40
 place of the examination, the authority or official designated to carry out the
 examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
+
 
 Article 7
 Possibility of Declining a Request
@@ -1909,15 +1969,13 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-41
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -1928,6 +1986,13 @@ law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
 
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+41
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -1960,9 +2025,6 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
-
-Tax Information Authority Law (2014 Revision)
-42
 Article 11
 Entry into Force
 1.
@@ -1971,7 +2033,11 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+
+Tax Information Authority Law (2016 Revision)
+42
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -2002,16 +2068,19 @@ Done at Stockholm this 1st day of April 2009, in duplicate in the English
 language.
 
 
+
+
 For the Government of the Faroes
 For the Government of the Cayman
 Islands
-
-Tax Information Authority Law (2014 Revision)
-43
 HERÁLVUR JOENSEN
 ALDEN MCLAUGHLIN
 
 
+
+
+Tax Information Authority Law (2016 Revision)
+43
 SCHEDULE 5
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF
@@ -2046,15 +2115,15 @@ Article 3
 Taxes covered
 1.
 This Agreement shall apply to the following taxes imposed by Finland:
-
-Tax Information Authority Law (2014 Revision)
-44
 (i)
 valtion tuloverot; de statliga inkomstskatterna (the state income
 taxes);
 (ii) yhteisöjen tulovero; inkomstskatten för samfund (the corporate
 income tax);
 (iii) kunnallisvero; kommunalskatten (the communal tax);
+
+Tax Information Authority Law (2016 Revision)
+44
 (iv) kirkollisvero; kyrkoskatten (the church tax);
 (v) korkotulon lähdevero; källskatten på ränteinkomst (the tax
 withheld at source from interest);
@@ -2097,15 +2166,15 @@ exercised;
 d)
 the term "competent authority" means:
 
-Tax Information Authority Law (2014 Revision)
-45
-
 (i) in the Cayman Islands, the Tax Information Authority or a
 person or authority designated by it;
 
 (ii) in Finland, the Ministry of Finance, its authorised
 representative or the authority which, by the Ministry of
 Finance, is designated as competent authority;
+
+Tax Information Authority Law (2016 Revision)
+45
 e)
 the term “person” includes an individual, a company and any
 other body of persons;
@@ -2155,9 +2224,6 @@ p)
 the term “criminal tax matters” means tax matters involving
 intentional conduct which is liable to prosecution under the
 criminal laws of the applicant party;
-
-Tax Information Authority Law (2014 Revision)
-46
 q)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
@@ -2165,6 +2231,9 @@ tax laws, the criminal code or other statues.
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
+
+Tax Information Authority Law (2016 Revision)
+46
 have the meaning that it has at that time under the law of that Party, any meaning
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
@@ -2205,9 +2274,6 @@ information on settlors, trustees and beneficiaries; and in the case
 of foundations, information on founders, members of the
 foundation council and beneficiaries. Further, this Agreement
 does not create an obligation on the Contracting Parties to obtain
-
-Tax Information Authority Law (2014 Revision)
-47
 or provide ownership information with respect to publicly traded
 companies or public collective investment funds or schemes
 unless such information can be obtained without giving rise to
@@ -2215,17 +2281,23 @@ disproportionate difficulties.
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
+
+Tax Information Authority Law (2016 Revision)
+47
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -2255,15 +2327,15 @@ information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
-
-Tax Information Authority Law (2014 Revision)
-48
 Article 6
 Tax Examinations Abroad
 1.
 A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
+
+Tax Information Authority Law (2016 Revision)
+48
 concerned. The competent authority of the second-mentioned Party shall notify
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
@@ -2301,10 +2373,8 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-
-Tax Information Authority Law (2014 Revision)
-49
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
@@ -2313,12 +2383,16 @@ of the information would be contrary to public policy (ordre public).
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+49
 6.
 The requested Party may decline a request for information if the information
 is requested by the applicant Party to administer or enforce a provision of the tax
 law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
+
 
 Article 8
 Confidentiality
@@ -2333,10 +2407,12 @@ court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
 express written consent of the competent authority of the requested Party.
 
+
 Article 9
 Costs
 Incidence of costs incurred in providing assistance shall be agreed by the
 Contracting Parties.
+
 
 Article 10
 Mutual agreement procedure
@@ -2344,9 +2420,6 @@ Mutual agreement procedure
 Where difficulties or doubts arise between the Parties regarding the
 implementation or interpretation of this Agreement, the respective competent
 authorities shall endeavour to resolve the matter by mutual agreement.
-
-Tax Information Authority Law (2014 Revision)
-50
 2.
 In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
@@ -2355,6 +2428,8 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
+Tax Information Authority Law (2016 Revision)
+50
 Article 11
 Entry into Force
 1.
@@ -2363,7 +2438,8 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -2390,9 +2466,6 @@ Agreement.
 In witness whereof the undersigned being duly authorised thereto have signed the
 Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-51
 Done at Stockholm this 1st day of April 2009, in duplicate in the English
 language.
 
@@ -2403,6 +2476,9 @@ Islands
 ALEC AALTO
 ALDEN MCLAUGHLIN
 
+Tax Information Authority Law (2016 Revision)
+51
+
 
 
 SCHEDULE 6
@@ -2412,15 +2488,16 @@ THE GOVERNMENT OF THE CAYMAN ISLANDS CONCERNING
 INFORMATION ON TAX MATTERS
 
 The Government of Greenland and the Government of the Cayman Islands,
-
+•
 desiring to conclude an Agreement concerning information on tax
 matters,
-
+•
 considering that the Government of Greenland concludes this agreement
 on behalf of the Kingdom of Denmark pursuant to the Act on the
 Conclusion of Agreements under International Law by the Government
 of Greenland,
 have agreed as follows:
+
 
 Article 1
 Object and scope of the agreement
@@ -2436,16 +2513,15 @@ Article 8. The rights and safeguards secured to persons by the laws or
 administrative practice of the requested Party remain applicable to the extent that
 they do not unduly prevent or delay effective exchange of information.
 
-
-
-Tax Information Authority Law (2014 Revision)
-52
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
+
+Tax Information Authority Law (2016 Revision)
+52
 Article 3
 Taxes covered
 1.
@@ -2485,9 +2561,6 @@ c)
 the term "Greenland" means the landmass of Greenland and its
 territorial waters and any area outside the territorial waters where
 Denmark or Greenland according to domestic legislation and in
-
-Tax Information Authority Law (2014 Revision)
-53
 accordance with international law, may exercise its rights with
 respect to the seabed and subsoil and their natural resources;
 d)
@@ -2497,6 +2570,9 @@ the term "competent authority" means:
 person or authority designated by it;
 
 (ii) in Greenland, the Minister of Finance or his delegate;
+
+Tax Information Authority Law (2016 Revision)
+53
 e)
 the term “person” includes an individual, a company and any
 other body of persons;
@@ -2546,9 +2622,6 @@ p)
 the term “criminal tax matters” means tax matters involving
 intentional conduct which is liable to prosecution under the
 criminal laws of the applicant party;
-
-Tax Information Authority Law (2014 Revision)
-54
 q)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
@@ -2556,6 +2629,9 @@ tax laws, the criminal code or other statues.
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
+
+Tax Information Authority Law (2016 Revision)
+54
 have the meaning that it has at that time under the law of that Party, any meaning
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
@@ -2596,9 +2672,6 @@ information on settlors, trustees and beneficiaries; and in the case
 of foundations, information on founders, members of the
 foundation council and beneficiaries. Further, this Agreement
 does not create an obligation on the Contracting Parties to obtain
-
-Tax Information Authority Law (2014 Revision)
-55
 or provide ownership information with respect to publicly traded
 companies or public collective investment funds or schemes
 unless such information can be obtained without giving rise to
@@ -2606,17 +2679,23 @@ disproportionate difficulties.
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
+
+Tax Information Authority Law (2016 Revision)
+55
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -2646,15 +2725,15 @@ information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
-
-Tax Information Authority Law (2014 Revision)
-56
 Article 6
 Tax Examinations Abroad
 1.
 A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
+
+Tax Information Authority Law (2016 Revision)
+56
 concerned. The competent authority of the second-mentioned Party shall notify
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
@@ -2692,10 +2771,8 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-
-Tax Information Authority Law (2014 Revision)
-57
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
@@ -2704,12 +2781,16 @@ of the information would be contrary to public policy (ordre public).
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+57
 6.
 The requested Party may decline a request for information if the information
 is requested by the applicant Party to administer or enforce a provision of the tax
 law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
+
 
 Article 8
 Confidentiality
@@ -2724,10 +2805,12 @@ court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
 express written consent of the competent authority of the requested Party.
 
+
 Article 9
 Costs
 Incidence of costs incurred in providing assistance shall be agreed by the
 Contracting Parties.
+
 
 Article 10
 Mutual agreement procedure
@@ -2735,9 +2818,6 @@ Mutual agreement procedure
 Where difficulties or doubts arise between the Parties regarding the
 implementation or interpretation of this Agreement, the respective competent
 authorities shall endeavour to resolve the matter by mutual agreement.
-
-Tax Information Authority Law (2014 Revision)
-58
 2.
 In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
@@ -2746,6 +2826,10 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
+
+
+Tax Information Authority Law (2016 Revision)
+58
 Article 11
 Entry into Force
 1.
@@ -2754,7 +2838,8 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -2781,18 +2866,17 @@ Agreement.
 In witness whereof the undersigned being duly authorised thereto have signed the
 Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-59
 Done at Stockholm this 1st day of April 2009, in duplicate in the English
 language.
-
 
 For the Government of Greenland
 For the Government of the Cayman
 Islands
 TOVE SØVNDAHL PEDERSEN
 ALDEN MCLAUGHLIN
+
+Tax Information Authority Law (2016 Revision)
+59
 
 
 SCHEDULE 7
@@ -2804,7 +2888,6 @@ INFORMATION ON TAX MATTERS
 The Government of Iceland and the Government of the Cayman Islands, desiring
 to conclude an Agreement concerning information on tax matters, have agreed as
 follows:
-
 Article 1
 Object and scope of the agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -2825,9 +2908,6 @@ A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
-Tax Information Authority Law (2014 Revision)
-60
-
 Article 3
 Taxes covered
 1.
@@ -2838,6 +2918,9 @@ the income taxes to the state (tekjuskattar ríkissjóðs); and
 2.
 This Agreement shall also apply to any identical or any substantially similar
 taxes imposed after the date of signature of the Agreement in addition to or in
+
+Tax Information Authority Law (2016 Revision)
+60
 place of the existing taxes. The competent authorities of the Contracting Parties
 shall notify each other of any substantial changes to the taxation and related
 information gathering measures covered by the Agreement.
@@ -2877,9 +2960,6 @@ other body of persons;
 f)
 the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-
-Tax Information Authority Law (2014 Revision)
-61
 g)
 the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
@@ -2895,6 +2975,9 @@ i)
 the term “recognised stock exchange” means any stock exchange
 agreed upon by the competent authorities of the Contracting
 Parties;
+
+Tax Information Authority Law (2016 Revision)
+61
 j)
 the term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
@@ -2934,9 +3017,6 @@ have the meaning that it has at that time under the law of that Party, any meani
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
 
-
-Tax Information Authority Law (2014 Revision)
-62
 Article 5
 Exchange of Information Upon Request
 1.
@@ -2949,6 +3029,9 @@ in the requested Party.
 If the information in the possession of the competent authority of the
 requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
+
+Tax Information Authority Law (2016 Revision)
+62
 provide the applicant Party with the information requested, notwithstanding that
 the requested Party may not need such information for its own tax purposes.
 3.
@@ -2982,9 +3065,6 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-
-Tax Information Authority Law (2014 Revision)
-63
 a)
 the identity of the person under examination or investigation;
 b)
@@ -3005,6 +3085,9 @@ a statement that the request is in conformity with the law and
 administrative practices of the applicant Party, that if the
 requested information was within the jurisdiction of the applicant
 Party then the competent authority of the applicant Party would
+
+Tax Information Authority Law (2016 Revision)
+63
 be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
@@ -3037,9 +3120,6 @@ A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
 concerned. The competent authority of the second-mentioned Party shall notify
-
-Tax Information Authority Law (2014 Revision)
-64
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
 2.
@@ -3056,6 +3136,9 @@ examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
 
+
+Tax Information Authority Law (2016 Revision)
+64
 Article 7
 Possibility of Declining a Request
 1.
@@ -3084,9 +3167,6 @@ proceedings.
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-65
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -3105,6 +3185,9 @@ treated as confidential and may be disclosed only to persons or authorities
 Party concerned with the assessment or collection of, the enforcement or
 prosecution in respect of, or the determination of appeals in relation to, the taxes
 imposed by a Contracting Party. Such persons or authorities shall use such
+
+Tax Information Authority Law (2016 Revision)
+65
 information only for such purposes. They may disclose the information in public
 court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
@@ -3129,9 +3212,6 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
-Tax Information Authority Law (2014 Revision)
-66
-
 Article 11
 Entry into Force
 1.
@@ -3152,6 +3232,9 @@ following the date on which the Agreement enters into force, or
 where there is no taxable period, for all charges to tax arising on
 or after the first day of January of the year next following the date
 on which the Agreement enters into force.
+
+Tax Information Authority Law (2016 Revision)
+66
 
 Article 12
 Termination
@@ -3175,13 +3258,12 @@ language.
 
 For the Government of Iceland:
 For the Government of the Cayman
-
-Tax Information Authority Law (2014 Revision)
-67
 Islands:
 GUÐMUNDAR ÁRNI
 STEFÁNSSON
 ALDEN MCLAUGHLIN
+
+
 
 
 
@@ -3196,6 +3278,9 @@ Islands, desiring to conclude an Agreement concerning information on tax
 matters, have agreed as follows:
 
 
+
+Tax Information Authority Law (2016 Revision)
+67
 Article 1
 Object and scope of the agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -3210,16 +3295,13 @@ Article 8. The rights and safeguards secured to persons by the laws or
 administrative practice of the requested Party remain applicable to the extent that
 they do not unduly prevent or delay effective exchange of information.
 
+
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
-
-
-Tax Information Authority Law (2014 Revision)
-68
 
 Article 3
 Taxes covered
@@ -3240,6 +3322,9 @@ place of the existing taxes. The competent authorities of the Contracting Partie
 shall notify each other of any substantial changes to the taxation and related
 information gathering measures covered by the Agreement.
 
+
+Tax Information Authority Law (2016 Revision)
+68
 Article 4
 Definitions
 1.
@@ -3269,9 +3354,6 @@ the term "competent authority" means:
 (i) in the Cayman Islands, the Tax Information Authority or a
 person or authority designated by it;
 
-Tax Information Authority Law (2014 Revision)
-69
-
 (ii) in Norway, the Minister of Finance or the Minister’s
 authorised representative;
 e)
@@ -3298,6 +3380,9 @@ Parties;
 j)
 the term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
+
+Tax Information Authority Law (2016 Revision)
+69
 “public collective investment fund or scheme” means any
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
@@ -3327,9 +3412,6 @@ q)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
 tax laws, the criminal code or other statues.
-
-Tax Information Authority Law (2014 Revision)
-70
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
@@ -3351,6 +3433,9 @@ requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
 provide the applicant Party with the information requested, notwithstanding that
 the requested Party may not need such information for its own tax purposes.
+
+Tax Information Authority Law (2016 Revision)
+70
 3.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
@@ -3375,9 +3460,6 @@ foundation council and beneficiaries. Further, this Agreement
 does not create an obligation on the Contracting Parties to obtain
 or provide ownership information with respect to publicly traded
 companies or public collective investment funds or schemes
-
-Tax Information Authority Law (2014 Revision)
-71
 unless such information can be obtained without giving rise to
 disproportionate difficulties.
 5.
@@ -3385,15 +3467,18 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -3401,6 +3486,9 @@ administrative practices of the applicant Party, that if the
 requested information was within the jurisdiction of the applicant
 Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
+
+Tax Information Authority Law (2016 Revision)
+71
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 (g) a statement that the applicant Party has pursued all means
@@ -3424,10 +3512,6 @@ immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
 
-
-
-Tax Information Authority Law (2014 Revision)
-72
 Article 6
 Tax Examinations Abroad
 1.
@@ -3451,6 +3535,9 @@ examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
 
+
+Tax Information Authority Law (2016 Revision)
+72
 Article 7
 Possibility of Declining a Request
 1.
@@ -3471,10 +3558,8 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-
-Tax Information Authority Law (2014 Revision)
-73
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
@@ -3498,6 +3583,9 @@ treated as confidential and may be disclosed only to persons or authorities
 Party concerned with the assessment or collection of, the enforcement or
 prosecution in respect of, or the determination of appeals in relation to, the taxes
 imposed by a Contracting Party. Such persons or authorities shall use such
+
+Tax Information Authority Law (2016 Revision)
+73
 information only for such purposes. They may disclose the information in public
 court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
@@ -3514,9 +3602,6 @@ Mutual agreement procedure
 Where difficulties or doubts arise between the Parties regarding the
 implementation or interpretation of this Agreement, the respective competent
 authorities shall endeavour to resolve the matter by mutual agreement.
-
-Tax Information Authority Law (2014 Revision)
-74
 2.
 In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
@@ -3533,7 +3618,8 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -3544,6 +3630,9 @@ where there is no taxable period, for all charges to tax arising on
 or after the first day of January of the year next following the date
 on which the Agreement enters into force.
 
+
+Tax Information Authority Law (2016 Revision)
+74
 Article 12
 Termination
 1.
@@ -3560,9 +3649,6 @@ Agreement.
 In witness whereof the undersigned being duly authorised thereto have signed the
 Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-75
 Done at Stockholm this 1st day of April 2009, in duplicate in the English
 language.
 
@@ -3573,6 +3659,7 @@ For the Government of the Cayman
 Islands
 ODD L. FOSSEIDBRÅTEN
 ALDEN MCLAUGHLIN
+
 
 
 SCHEDULE 9
@@ -3589,6 +3676,9 @@ Article 1
 Object and scope of the agreement
 The competent authorities of the Contracting Parties shall provide assistance
 through exchange of information that is foreseeably relevant to the administration
+
+Tax Information Authority Law (2016 Revision)
+75
 and enforcement of the domestic laws of the Contracting Parties concerning taxes
 covered by this Agreement. Such information shall include information that is
 foreseeably relevant to the determination, assessment and collection of such taxes,
@@ -3604,9 +3694,6 @@ Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
-
-Tax Information Authority Law (2014 Revision)
-76
 
 Article 3
 Taxes covered
@@ -3633,6 +3720,9 @@ Article 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
+
+Tax Information Authority Law (2016 Revision)
+76
 a)
 the term “Contracting Party” means Sweden or the Cayman
 Islands as the context requires;
@@ -3654,9 +3744,6 @@ the term "competent authority" means:
 
 (i) in the Cayman Islands, the Tax Information Authority or a
 person or authority designated by it;
-
-Tax Information Authority Law (2014 Revision)
-77
 
 (ii) in Sweden, the Minister of Finance, his authorized
 representative or the authority which is designated as a
@@ -3692,6 +3779,9 @@ sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
 “by the public” if the purchase, sale or redemption is not
 implicitly or explicitly restricted to a limited group of investors;
+
+Tax Information Authority Law (2016 Revision)
+77
 k)
 the term “tax” means any tax to which the Agreement applies;
 l)
@@ -3714,9 +3804,6 @@ q)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
 tax laws, the criminal code or other statues.
-
-Tax Information Authority Law (2014 Revision)
-78
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
@@ -3747,6 +3834,9 @@ depositions of witnesses and authenticated copies of original records.
 Each Contracting Party shall ensure that its competent authorities for the
 purposes specified in Article 1 of the Agreement, have the authority to obtain and
 provide upon request:
+
+Tax Information Authority Law (2016 Revision)
+78
 a)
 information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
@@ -3764,23 +3854,23 @@ or provide ownership information with respect to publicly traded
 companies or public collective investment funds or schemes
 unless such information can be obtained without giving rise to
 disproportionate difficulties.
-
-Tax Information Authority Law (2014 Revision)
-79
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -3797,6 +3887,9 @@ those that would give rise to disproportionate difficulties.
 The competent authority of the requested Party shall forward the requested
 information as promptly as possible to the applicant Party. To ensure a prompt
 response, the competent authority of the requested Party shall:
+
+Tax Information Authority Law (2016 Revision)
+79
 a)
 Confirm receipt of a request in writing to the competent authority
 of the applicant Party and shall notify the competent authority of
@@ -3811,12 +3904,6 @@ immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
 
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-80
 Article 6
 Tax Examinations Abroad
 1.
@@ -3848,6 +3935,9 @@ that the applicant Party would not be able to obtain under its own laws for
 purposes of the administration or enforcement of its own tax laws. The competent
 authority of the requested Party may decline to assist where the request is not
 made in conformity with this Agreement.
+
+Tax Information Authority Law (2016 Revision)
+80
 2.
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to supply information which would disclose any trade, business,
@@ -3860,10 +3950,8 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-
-Tax Information Authority Law (2014 Revision)
-81
-(a) produced for the purposes of seeking or providing legal advice or
+(a)
+produced for the purposes of seeking or providing legal advice or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4.
@@ -3892,10 +3980,18 @@ court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
 express written consent of the competent authority of the requested Party.
 
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+81
 Article 9
 Costs
 Incidence of costs incurred in providing assistance shall be agreed by the
 Contracting Parties.
+
 
 Article 10
 Mutual agreement procedure
@@ -3903,9 +3999,6 @@ Mutual agreement procedure
 Where difficulties or doubts arise between the Parties regarding the
 implementation or interpretation of this Agreement, the respective competent
 authorities shall endeavour to resolve the matter by mutual agreement.
-
-Tax Information Authority Law (2014 Revision)
-82
 2.
 In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
@@ -3913,6 +4006,7 @@ used under Articles 5 and 6.
 3.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
+
 
 Article 11
 Entry into Force
@@ -3922,7 +4016,8 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect
-(a) for criminal tax matters, on the date of entry into force, for
+(a)
+for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after 1 January 2004 or, where
 there is no taxable period, for all charges to tax arising on or after
 1 January 2004;
@@ -3933,6 +4028,12 @@ where there is no taxable period, for all charges to tax arising on
 or after the first day of January of the year next following the date
 on which the Agreement enters into force.
 
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+82
 Article 12
 Termination
 1.
@@ -3949,11 +4050,10 @@ Agreement.
 In witness whereof the undersigned being duly authorised thereto have signed the
 Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-83
 Done at Stockholm this 1st day of April 2009, in duplicate in the English
 language.
+
+
 
 
 For the Government of the Kingdom
@@ -3974,14 +4074,17 @@ AND THE PREVENTION OF FISCAL EVASION
 15th June 2009
 Sir
 I have the honour to propose to you –
-
+
+Tax Information Authority Law (2016 Revision)
+83
+•
 the Arrangement between the United Kingdom of Great Britain and Northern
 Ireland and the Cayman Islands for the avoidance of double taxation and the
 prevention of fiscal evasion (“the Arrangement”) at Appendix 1 to this letter;
-
+•
 that the Arrangement shall have effect in accordance with Paragraph 14
 thereof;
-
+•
 our mutual commitment to comply at the earliest date with our internal
 procedures required by our respective domestic law for the bringing into
 force of the Arrangement and to notify each other without delay through the
@@ -3994,9 +4097,6 @@ establishing the Cayman Islands’ status as a jurisdiction which complies with
 international standards in the field of taxation, and recognizes the Cayman
 Islands’ commitment to transparency and effective exchange of information in tax
 matters and to continued progress in this area.
-
-Tax Information Authority Law (2014 Revision)
-84
 Please accept, Sir, the assurance of our highest consideration,
 
 
@@ -4010,16 +4110,19 @@ I have the honour to acknowledge receipt of your letter of 15th June 2009, which
 reads as follows:
 “ Sir
 I have the honour to propose to you –
-
+•
 the Arrangement between the United Kingdom of Great Britain and Northern
 Ireland and the Cayman Islands for the avoidance of double taxation and the
 prevention of fiscal evasion (“the Arrangement”) at Appendix 1 to this letter;
-
+•
 that the Arrangement shall have effect in accordance with Paragraph 14
 thereof;
-
+•
 our mutual commitment to comply at the earliest date with our internal
 procedures required by our respective domestic law for the bringing into
+
+Tax Information Authority Law (2016 Revision)
+84
 force of the Arrangement and to notify each other without delay through the
 formal channels when such procedures are completed.
 I have the honour to propose that, if the above is acceptable to the Government of
@@ -4038,14 +4141,11 @@ Appendix 1 to your letter and appended to this letter.
 Please accept, Sir, the assurance of our highest consideration,
 
 
-
-Tax Information Authority Law (2014 Revision)
-85
 THE HON. W. MCKEEVA BUSH
 LEADER OF GOVERNMENT BUSINESS,
 CAYMAN ISLANDS GOVERNMENT
 
-111555ttthhh   JJJuuunnneee   222000000999
+15th June 2009
 
 
 Appendix 1
@@ -4061,6 +4161,9 @@ and the Government of the Cayman Islands (“the Governments”);
 
 Desiring to conclude an Arrangement for the avoidance of double taxation and the
 prevention of fiscal evasion;
+
+Tax Information Authority Law (2016 Revision)
+85
 
 Have arranged as follows:
 
@@ -4086,9 +4189,6 @@ and any taxes which are identical or substantially similar to those taxes which 
 imposed by either Territory after the date of signature of this Arrangement. The
 competent authorities of the Territories shall notify each other of any significant
 changes that have been made in their taxation laws.
-
-Tax Information Authority Law (2014 Revision)
-86
 3.
 General definitions
 1.
@@ -4119,6 +4219,9 @@ the term “competent authority” means:
 Majesty’s Revenue and Customs or their authorised
 representative;
 
+Tax Information Authority Law (2016 Revision)
+86
+
 (ii) in the Cayman Islands, the Cayman Islands Tax Information
 Authority.
 f)
@@ -4145,10 +4248,6 @@ any term not defined therein shall, unless the context otherwise requires, have 
 meaning that it has at that time under the law of that Territory, any meaning under
 the applicable tax laws of that Territory prevailing over a meaning given to the
 term under other laws of that Territory.
-
-Tax Information Authority Law (2014 Revision)
-87
-
 4.
 Resident
 1.
@@ -4176,6 +4275,9 @@ Arrangement as a resident of the United Kingdom only.
 3.
 Persons to whom subparagraph 2 applies shall not be subjected in the United
 Kingdom to taxation which is more burdensome than the taxation which applies
+
+Tax Information Authority Law (2016 Revision)
+87
 to residents of the United Kingdom in the same circumstances to whom
 subparagraph 2 does not apply.
 5.
@@ -4197,9 +4299,6 @@ shall not be affected by the provisions of this Paragraph.
 4.
 No provision of this Paragraph shall be construed as restricting the right of a
 Territory to tax its residents.
-
-Tax Information Authority Law (2014 Revision)
-88
 6.
 Profits and gains from shipping and air transport
 1.
@@ -4231,6 +4330,9 @@ the payment of that pension, or
 b)
 for a period of 6 years immediately before the commencement of
 the employment to which the pension relates.
+
+Tax Information Authority Law (2016 Revision)
+88
 8.
 Government service
 1.
@@ -4253,9 +4355,6 @@ other similar remuneration paid by, or out of funds created by, a
 Territory or a political subdivision or a local authority thereof to an
 individual in respect of services rendered to that Territory or
 subdivision or authority shall be taxable only in that Territory.
-
-Tax Information Authority Law (2014 Revision)
-89
 
 b)
 However, such pensions and other similar remuneration shall be
@@ -4286,6 +4385,10 @@ education or training. The exemption from tax provided by this Paragraph shall
 apply to a business apprentice only for a period of time not exceeding one year
 from the date he first arrives in the first-mentioned Territory for the purpose of his
 training.
+
+
+Tax Information Authority Law (2016 Revision)
+89
 10.
 Other income
 Items of income not dealt with in the foregoing Paragraphs of this Arrangement
@@ -4306,9 +4409,6 @@ profits or gains which may be taxed in that other Territory.
 2.
 For the purposes of this Paragraph, profits, income and gains owned by a
 resident of a Territory which may be taxed in the other Territory in accordance
-
-Tax Information Authority Law (2014 Revision)
-90
 with this Arrangement shall be deemed to arise from sources in that other
 Territory.
 12.
@@ -4337,6 +4437,9 @@ elimination of double taxation in cases not provided for in the Arrangement.
 The competent authorities of the Territories may communicate with each
 other directly for the purpose of reaching an agreement in the sense of the
 preceding subparagraphs.
+
+Tax Information Authority Law (2016 Revision)
+90
 13.
 Exchange of information and tax examinations
 1.
@@ -4355,9 +4458,6 @@ assessment or collection of, the enforcement or prosecution in respect of, the
 determination of appeals in relation to the taxes covered by this Arrangement, or
 the oversight of the above. Such persons or authorities shall use the information
 only for such purposes. They may disclose the information in public court
-
-Tax Information Authority Law (2014 Revision)
-91
 proceedings or in judicial decisions.  Notwithstanding the foregoing, information
 received may be used:
 a)
@@ -4392,6 +4492,9 @@ If information is requested by a Territory in accordance with this Paragraph,
 the other Territory shall use its information gathering measures to obtain the
 requested information, even though that other Territory may not need such
 information for its own tax purposes.  The obligation contained in the preceding
+
+Tax Information Authority Law (2016 Revision)
+91
 sentence is subject to the limitations of subparagraph 4 but in no case shall such
 limitations be construed to permit a Territory to decline to supply information
 solely because it has no domestic interest in such information.
@@ -4406,10 +4509,6 @@ agreed by the competent authorities, allow representatives of the competent
 authority of the other Territory to enter its jurisdiction in order to interview
 persons, examine records or to conduct a tax examination in its jurisdiction.
 
-
-
-Tax Information Authority Law (2014 Revision)
-92
 14.
 Entry into force
 1.
@@ -4449,6 +4548,9 @@ a)
 in relation to relief from double taxation, at the end of the year of
 assessment or financial year immediately following receipt of that
 notice;
+
+Tax Information Authority Law (2016 Revision)
+92
 b)
 in relation to other matters, from the date of receipt of the notice.
 2.
@@ -4464,10 +4566,6 @@ obtained under the Arrangement.
 
 
 
-
-
-Tax Information Authority Law (2014 Revision)
-93
 SCHEDULE 11
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -4498,6 +4596,9 @@ A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
+Tax Information Authority Law (2016 Revision)
+93
+
 Article 3
 Taxes covered
 1.
@@ -4506,9 +4607,6 @@ This Agreement shall apply to the following taxes imposed by Ireland:
 (ii) the income levy,
 (iii) the corporation tax,
 (iv) the capital gains tax,
-
-Tax Information Authority Law (2014 Revision)
-94
 (v) the capital acquisitions tax, and
 (vi) the value added tax.
 2.
@@ -4540,6 +4638,9 @@ d) the term "competent authority" means:
 (i) in the Cayman Islands, the Tax Information
 Authority or a person or authority designated by it;
 (ii) in Ireland, the Revenue Commissioners or their
+
+Tax Information Authority Law (2016 Revision)
+94
 authorized representative;
 e) the term “person” includes an individual, a company and any
 other body of persons;
@@ -4553,9 +4654,6 @@ sold by the public. Shares can be purchased or sold “by the
 public” if the purchase or sale of shares is not implicitly or
 explicitly restricted to a limited group of investors;
 h) the term “principal class of shares” means the class or classes of
-
-Tax Information Authority Law (2014 Revision)
-95
 shares representing a majority of the voting power and value of
 the company;
 i)
@@ -4590,6 +4688,9 @@ criminal laws of the applicant party;
 q) the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in
 the tax laws, the criminal code or other statutes.
+
+Tax Information Authority Law (2016 Revision)
+95
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise
@@ -4603,16 +4704,14 @@ Exchange of Information Upon Request
 The competent authority of the requested Party shall provide upon request
 information for the purposes referred to in Article 1. Such information shall
 be exchanged without regard to whether the conduct being investigated
-
-Tax Information Authority Law (2014 Revision)
-96
 would constitute a crime under the laws of the requested Party if such
 conduct occurred in the requested Party.
 2.
 If the information in the possession of the competent authority of the
 requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures
-to provide the applicant Party with the information requested,
+to provide the applicant Party
+with the information requested,
 notwithstanding that the requested Party may not need such information for
 its own tax purposes.
 3.
@@ -4644,35 +4743,35 @@ obtain or provide ownership information with respect to
 publicly traded companies or public collective investment funds
 or schemes unless such information can be obtained without
 giving rise to disproportionate difficulties.
+
+Tax Information Authority Law (2016 Revision)
+96
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
 a) the identity of the person under examination or investigation;
-b) a statement of the information sought including its nature and
-the form in which the applicant Party wishes to receive the
-information from the requested Party;
+b) a statement of the information sought including its nature and the
+form in which the applicant Party wishes to receive the information
+from the requested Party;
 c) the tax purpose for which the information is sought;
-
-Tax Information Authority Law (2014 Revision)
-97
-d) grounds for believing that the information requested is held in
-the requested Party or is in the possession or control of a person
-within the jurisdiction of the requested Party;
-e) to the extent known, the name and address of any person
-believed to be in possession of the requested information;
+d) grounds for believing that the information requested is held in the
+requested Party or is in the possession or control of a person within
+the jurisdiction of the requested Party;
+e) to the extent known, the name and address of any person believed to
+be in possession of the requested information;
 f)
 a statement that the request is in conformity with the law and
-administrative practices of the applicant Party, that if the
-requested information was within the jurisdiction of the
-applicant Party then the competent authority of the applicant
-Party would be able to obtain the information under the laws of
-the applicant Party or in the normal course of administrative
-practice and that it is in conformity with this Agreement;
-g) a statement that the applicant Party has pursued all means
-available in its own territory to obtain the information, except
-those that would give rise to disproportionate difficulties.
+administrative practices of the applicant Party, that if the requested
+information was within the jurisdiction of the applicant Party then
+the competent authority of the applicant Party would be able to
+obtain the information under the laws of the applicant Party or in the
+normal course of administrative practice and that it is in conformity
+with this Agreement;
+g) a statement that the applicant Party has pursued all means available
+in its own territory to obtain the information, except those that
+would give rise to disproportionate difficulties.
 6.
 The competent authority of the requested Party shall forward the requested
 information as promptly as possible to the applicant Party. To ensure a
@@ -4689,6 +4788,12 @@ information, it shall immediately inform the applicant Party,
 explaining the reason for its inability, the nature of the obstacles
 or the reasons for its refusal.
 
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+97
 Article 6
 Tax Examinations Abroad
 1.
@@ -4702,9 +4807,6 @@ and place of the meeting with the individuals concerned.
 At the request of the competent authority of one Contracting Party, the
 competent authority of the other Contracting Party may allow representatives
 of the competent authority of the first-mentioned Party to be present at the
-
-Tax Information Authority Law (2014 Revision)
-98
 appropriate part of a tax examination in the second-mentioned Party.
 3.
 If the request referred to in paragraph 2 is acceded to, the competent
@@ -4744,6 +4846,9 @@ obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted
 legal representative where such communications are:
 a) produced for the purposes of seeking or providing legal advice
+
+Tax Information Authority Law (2016 Revision)
+98
 or
 b) produced for the purposes of use in existing or contemplated
 legal proceedings.
@@ -4753,9 +4858,6 @@ of the information would be contrary to public policy.
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
-
-Tax Information Authority Law (2014 Revision)
-99
 6.
 The requested Party may decline a request for information if the information
 is requested by the applicant Party to administer or enforce a provision of the
@@ -4790,16 +4892,15 @@ implementation or interpretation of this Agreement, the respective competent
 authorities shall endeavour to resolve the matter by mutual agreement.
 2.
 In addition to the agreements referred to in paragraph 1, the competent
+
+Tax Information Authority Law (2016 Revision)
+99
 authorities of the Contracting Parties may mutually agree on the procedures
 to be used under Articles 5 and 6.
 3.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
-
-
-Tax Information Authority Law (2014 Revision)
-100
 Article 11
 Entry into Force
 1.
@@ -4838,19 +4939,22 @@ Agreement.
 Done at Berlin this day June 23rd of 2009, in duplicate in the English language.
 
 
+
+Tax Information Authority Law (2016 Revision)
+100
 For the Government of the Cayman
 Islands:
 For the Government of Ireland:
 HON. W. MCKEEVA BUSH
 MARTIN MANSERGH
 MINISTER FOR FINANCIAL
-MINISTER OF STATE
-
-Tax Information Authority Law (2014 Revision)
-101
 SERVICES CAYMAN ISLANDS
 GOVERNMENT
+MINISTER OF STATE
 DEPARTMENT OF FINANCE
+
+
+
 
 
 
@@ -4883,15 +4987,15 @@ Agreement and shall be treated as confidential in the manner provided in Article
 practice of the requested Party remain applicable to the extent that they do not
 unduly prevent or delay effective exchange of information.
 
+Tax Information Authority Law (2016 Revision)
+101
+
 
 Article 2
 Jurisdiction
 A requested Party is not obligated to provide information which is neither held by
 its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
-
-Tax Information Authority Law (2014 Revision)
-102
 Article 3
 Taxes covered
 1.
@@ -4933,6 +5037,9 @@ the term “competent authority” means
 i) in the case of the Netherlands the Minister of Finance or his
 authorized representative;
 
+Tax Information Authority Law (2016 Revision)
+102
+
 ii) in the case of the Cayman Islands the Tax Information
 Authority;
 e)
@@ -4941,9 +5048,6 @@ other body of persons;
 f)
 the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-
-Tax Information Authority Law (2014 Revision)
-103
 g)
 the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
@@ -4991,6 +5095,9 @@ q)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
 tax laws, the criminal code or other statutes.
+
+Tax Information Authority Law (2016 Revision)
+103
 2.
 As regards the application of this Agreement at any time by a Party, any
 term not defined therein shall, unless the context otherwise requires, have the
@@ -4998,9 +5105,6 @@ meaning that it has at that time under the law of that Party, any meaning under 
 applicable tax laws of the applicant state prevailing over a meaning given to the
 term under other laws of that state.
 
-
-Tax Information Authority Law (2014 Revision)
-104
 Article 5
 Exchange of information upon request
 1.
@@ -5048,19 +5152,21 @@ giving
 rise
 to
 disproportionate difficulties.
+
+Tax Information Authority Law (2016 Revision)
+104
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-
-Tax Information Authority Law (2014 Revision)
-105
-(a) the identity of the person under examination or investigation and
+(a)
+the identity of the person under examination or investigation and
 the tax period of the person concerned;
 (b) to the extent known, the name and address of any person believed
 to be in possession of the requested information;
-(c) grounds for believing that the information requested is held in the
+(c)
+grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
 (d) a statement that the request is in conformity with the law and
@@ -5071,7 +5177,8 @@ be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 and, to the fullest extent possible:
-(e) a statement of the information sought including its nature and the
+(e)
+a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
 (f)
@@ -5096,14 +5203,14 @@ At the request of the competent authority of one Party, the competent
 authority of the other Party may allow representatives of the competent authority
 of the first-mentioned Party to be present at the appropriate part of a tax
 examination in the second-mentioned Party.
+
+Tax Information Authority Law (2016 Revision)
+105
 3.
 If the request referred to in paragraph 2 is acceded to, the competent
 authority of the Party conducting the examination shall, as soon as possible,
 notify the competent authority of the other Party about the time and place of the
 examination, the authority or official designated to carry out the examination and
-
-Tax Information Authority Law (2014 Revision)
-106
 the procedures and conditions required by the first-mentioned Party for the
 conduct of the examination. All decisions with respect to the conduct of the tax
 examination shall be made by the Party conducting the examination.
@@ -5145,10 +5252,10 @@ assessment or collection of, the enforcement or prosecution in respect of, or th
 determination of appeals in relation to, the taxes covered by this Agreement. Such
 persons or authorities shall use such information only for such purposes. They
 may disclose the information in public court proceedings or in judicial decisions.
-The information may not be disclosed to any other person or entity or authority or
 
-Tax Information Authority Law (2014 Revision)
-107
+Tax Information Authority Law (2016 Revision)
+106
+The information may not be disclosed to any other person or entity or authority or
 any other jurisdiction or used for any other purpose without the express written
 consent of the competent authority of the requested Party.
 
@@ -5184,15 +5291,16 @@ Entry into force
 This Agreement shall enter into force when each party has notified the other of
 the completion of its necessary internal procedures for entry into force. Upon the
 date of entry into force, it shall have effect;
-(a) for criminal tax matters  on that date, but only in respect of
+(a)
+for criminal tax matters  on that date, but only in respect of
 taxable periods beginning on or after January 1st, 2004 or, where
 there is no taxable period, all charges to tax arising on or after
 January 1st, 2004; and
 (b) for all other matters covered in Article 1 on that date, but only in
 respect of taxable periods beginning on or after that date or,
 
-Tax Information Authority Law (2014 Revision)
-108
+Tax Information Authority Law (2016 Revision)
+107
 where there is no taxable period, all charges to tax arising on or
 after that date.
 
@@ -5243,8 +5351,8 @@ UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND
 FOR THE EXCHANGE OF INFORMATION WITH RESPECT TO
 TAXES
 
-Tax Information Authority Law (2014 Revision)
-109
+Tax Information Authority Law (2016 Revision)
+108
 
 Whereas the Government of the Netherlands recognises the commitment the
 Government of the Cayman Islands made to the OECD in 2000 to respect the
@@ -5290,8 +5398,8 @@ The receiving authority shall on request inform the supplying
 authority about the use of the supplied data and the results
 achieved thereby;
 
-Tax Information Authority Law (2014 Revision)
-110
+Tax Information Authority Law (2016 Revision)
+109
 c)
 Personal data may be supplied only to the responsible agencies.
 Any subsequent supply to other agencies may be effected only
@@ -5331,8 +5439,8 @@ accordingly. Irrespective of such periods, supplied personal data
 shall be erased once they are no longer required for the purpose
 for which they were supplied;
 h)
-The supplying and the receiving authority shall be obliged to
-keep official records of the supply and receipt of personal data;
+The supplying and the receiving authority shall be obliged to keep
+official records of the supply and receipt of personal data;
 i)
 The supplying and the receiving authority shall be obliged to take
 effective measures to protect the personal data supplied against
@@ -5343,17 +5451,19 @@ III. Ad article 11
 In the event that a Party applies prejudicial or restrictive measures based on
 harmful tax practices to residents or nationals of the other Party, either Party may
 
-Tax Information Authority Law (2014 Revision)
-111
+Tax Information Authority Law (2016 Revision)
+110
 immediately initiate Competent Authority proceedings to resolve the matter. A
 prejudicial or restrictive measure based on harmful tax practices is a measure
 applied by one Party to residents or nationals of either Party on the basis that any
 one or more of the following applies:
-(a) the other Party does not engage in effective exchange of
+(a)
+the other Party does not engage in effective exchange of
 information;
 (b) because it lacks transparency in the operation of its laws,
 regulations or administrative practices; or,
-(c) on the basis of no or nominal taxes.
+(c)
+on the basis of no or nominal taxes.
 Without limiting the generality of the term, "prejudicial or restrictive measure" is
 not limited solely to taxation matters and includes the denial of a deduction, credit
 or exemption, the imposition of a tax, charge or levy, or special reporting
@@ -5391,8 +5501,8 @@ of The Netherlands and the Government of the Cayman Islands as authorised
 under the letter of entrustment from the United Kingdom of Great Britain and
 Northern Ireland for the exchange of information with respect to tax matters.
 
-Tax Information Authority Law (2014 Revision)
-112
+Tax Information Authority Law (2016 Revision)
+111
 The Parties may, by mutual arrangement, amend this Protocol at any time in
 writing. The amended Protocol will come into effect on the date of the final letter
 arranging the amendment.
@@ -5438,10 +5548,10 @@ Object and scope of this Agreement
 The competent authorities of the Contracting Parties shall provide
 assistance through exchange of information that is foreseeably relevant to the
 administration and enforcement of the domestic laws of those Parties concerning
-
-Tax Information Authority Law (2014 Revision)
-113
 taxes covered by this Agreement. Such information shall include information that
+
+Tax Information Authority Law (2016 Revision)
+112
 is foreseeably relevant to the determination, assessment and collection of such
 taxes, the recovery and enforcement of tax claims, or the investigation or
 prosecution of tax matters. Information shall be exchanged in accordance with the
@@ -5479,13 +5589,13 @@ ARTICLE 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
-
-Tax Information Authority Law (2014 Revision)
-114
 (a)
 the term “Cayman Islands” means the territory of the Cayman
 Islands and includes its territorial sea and any areas beyond its
 territorial sea within which sovereign rights with respect to the
+
+Tax Information Authority Law (2016 Revision)
+113
 seabed and sub-soil and their natural resources may be exercised in
 accordance with international law;
 (b)
@@ -5537,14 +5647,14 @@ the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided its listed shares can be readily purchased or sold by the
 public. Shares can be purchased or sold “by the public” if the
-
-Tax Information Authority Law (2014 Revision)
-115
 purchase or sale of shares is not implicitly or explicitly restricted to
 a limited group of investors;
 (m)
 the term “recognised stock exchange” means the New Zealand
 Exchange Limited, the Cayman Islands Stock Exchange and any
+
+Tax Information Authority Law (2016 Revision)
+114
 other stock exchange agreed upon by the competent authorities of
 the Contracting Parties;
 (n)
@@ -5583,9 +5693,6 @@ depositions of witnesses and authenticated copies of original records.
 Each Contracting Party shall ensure that its competent authority for the
 purposes specified in Article 1 of this Agreement, has the authority to obtain and
 provide upon request:
-
-Tax Information Authority Law (2014 Revision)
-116
 (a)
 information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including nominees
@@ -5597,6 +5704,9 @@ the constraints of Article 2, ownership information on all such
 persons in an ownership chain; in the case of trusts, information on
 settlors, trustees, beneficiaries and protectors; and in the case of
 foundations, information on founders, members of the foundation
+
+Tax Information Authority Law (2016 Revision)
+115
 council and beneficiaries. Further, this Agreement does not create
 an obligation on the Contracting Parties to obtain or provide
 ownership information with respect to publicly traded companies or
@@ -5640,9 +5750,6 @@ The competent authority of the Requested Party shall forward the
 requested information as promptly as possible to the Applicant Party.
 
 
-Tax Information Authority Law (2014 Revision)
-117
-
 ARTICLE 6
 Tax examinations abroad
 1.
@@ -5650,6 +5757,9 @@ A Contracting Party may allow representatives of the competent authority
 of the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
 concerned. The competent authority of the second-mentioned Party shall notify
+
+Tax Information Authority Law (2016 Revision)
+116
 the competent authority of the first-mentioned Party of the time and place of the
 meeting with the individuals concerned.
 2.
@@ -5681,9 +5791,6 @@ industrial, commercial or professional secret or trade process. Notwithstanding
 the foregoing, information of the type referred to in paragraph 4 of Article 5 shall
 not be treated as such a secret or trade process merely because it meets the criteria
 in that paragraph.
-
-Tax Information Authority Law (2014 Revision)
-118
 3.
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
@@ -5700,6 +5807,9 @@ disclosure of the information would be contrary to public policy (ordre public).
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed by the taxpayer.
+
+Tax Information Authority Law (2016 Revision)
+117
 6.
 The Requested Party may decline a request for information if the
 information is requested by the Applicant Party to administer or enforce a
@@ -5723,9 +5833,6 @@ ARTICLE 9
 Costs
 Unless the competent authorities of the Contracting Parties otherwise
 agree, ordinary costs incurred in providing assistance shall be borne by the
-
-Tax Information Authority Law (2014 Revision)
-119
 Requested Party, and extraordinary costs incurred in providing assistance
 (including reasonable costs of engaging external advisors in connection with
 litigation or otherwise) shall be borne by the Applicant Party. At the request of
@@ -5741,6 +5848,9 @@ NO PREJUDICIAL OR RESTRICTIVE MEASURES
 Neither of the Contracting Parties shall apply prejudicial or restrictive
 measures based on harmful tax practices to residents or nationals of either
 Contracting Party so long as this Agreement is in force and effective.
+
+Tax Information Authority Law (2016 Revision)
+118
 2.
 A “prejudicial or restrictive measure based on harmful tax practices” is a
 measure applied by one Contracting Party to residents or nationals of either
@@ -5762,12 +5872,6 @@ with such countries or jurisdictions, such as record keeping requirements impose
 on foreign owned subsidiaries to ensure access to information concerning parent
 companies.
 
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-120
 ARTICLE 11
 Mutual agreement procedure
 1.
@@ -5791,6 +5895,9 @@ Zealand shall notify each other in writing through the diplomatic channel of the
 completion of their constitutional and legal procedures for the entry into force of
 this Agreement. This Agreement shall enter into force on the date of the last
 notification, and shall thereupon have effect with respect to all matters described
+
+Tax Information Authority Law (2016 Revision)
+119
 in Article 1 for taxable periods beginning on or after 1 January following entry
 into force, or where there is no taxable period, for all charges to tax arising on or
 after 1 January following entry into force.
@@ -5802,9 +5909,6 @@ This Agreement shall continue in effect indefinitely, but either of the
 Contracting Parties may, after the expiration of 3 years from the date of its entry
 into force, terminate the agreement by giving to the other Contracting Party
 written notice of termination through the diplomatic channel.
-
-Tax Information Authority Law (2014 Revision)
-121
 2.
 Such termination shall become effective on the first day of the month
 following the expiration of a period of 6 months after the date of receipt of notice
@@ -5833,6 +5937,10 @@ NEW ZEALAND AMBASSADOR
 TO THE UNITED STATES
 
 
+
+
+Tax Information Authority Law (2016 Revision)
+120
 SCHEDULE 14
 
 EXCHANGE OF LETTERS BETWEEN THE GOVERNMENTS OF THE
@@ -5853,9 +5961,6 @@ Monsieur le Ministre,
 
 I have the honour, on behalf of my Government, to acknowledge receipt of your
 letter of 16 September 2009 in which you advised me:
-
-Tax Information Authority Law (2014 Revision)
-122
 
 "J’ai l’honneur, d’ordre de mon Gouvernement, de vous
 proposer les dispositions contenues dans l’annexe de la présente
@@ -5880,10 +5985,11 @@ Yours sincerely,
 
 
 Hon. W. McKeeva Bush, OBE, JP
+
+Tax Information Authority Law (2016 Revision)
+121
 Leader of Government Business (Premier Designate)
 and Minister of Financial Services, Tourism and Development
-
-
 
 
 Le Ministre
@@ -5907,9 +6013,6 @@ savoir si les termes de cette annexe recueillent l'agrément de votre Gouverneme
 Dans ce cas, la présente lettre et son annexe, ainsi que votre réponse,
 constitueront l'accord entre nos deux Gouvernements relatif à l’échange de
 renseignements en matière fiscale, qui entrera en vigueur après la notification par
-
-Tax Information Authority Law (2014 Revision)
-123
 chacun de nos deux Gouvernements à l’autre de l’accomplissement des
 procédures internes requises par sa législation, conformément à l’article 12.
 
@@ -5932,9 +6035,10 @@ KY1-9000
 
 
 139, rue de Bercy - Télédoc 146 - 75572 Paris Cedex 12
-
-
 ANNEX
+
+Tax Information Authority Law (2016 Revision)
+122
 
 WHEREAS the Government of the French Republic and the Government of
 Cayman Islands (“the Contracting Parties”) wish to enhance and facilitate the
@@ -5949,9 +6053,6 @@ NOW, therefore, the Contracting Parties have agreed to conclude the following
 Agreement which contains obligations on the part of the Contracting Parties only:
 
 
-
-Tax Information Authority Law (2014 Revision)
-124
 ARTICLE 1
 OBJECT AND SCOPE OF THE AGREEMENT
 1.
@@ -5967,6 +6068,7 @@ claims, or the investigation or prosecution of tax matters.
 The rights and safeguards secured to persons by the laws or administrative
 practice of the Requested Party remain applicable to the extent that they do not
 unduly prevent or delay effective exchange of information.
+
 ARTICLE 2
 JURISDICTION
 To enable the provisions of this Agreement to be implemented, information shall
@@ -5977,6 +6079,9 @@ a Contracting Party. A Requested Party is not obliged to provide information,
 which is neither held by its authorities nor in the possession of or in the control of
 or obtainable by persons who are within its territorial jurisdiction.
 
+
+Tax Information Authority Law (2016 Revision)
+123
 ARTICLE 3
 TAXES COVERED
 1.
@@ -5989,9 +6094,6 @@ place of, the existing taxes.
 3.
 The Agreement shall also apply to other taxes as may be agreed in an
 exchange of letters between the Contracting Parties.
-
-Tax Information Authority Law (2014 Revision)
-125
 4.
 The competent authorities of the Contracting Parties shall notify each other
 of any relevant changes to the taxation and related information gathering
@@ -6031,6 +6133,9 @@ the term “tax” means any tax to which the Agreement applies;
 f)
 the term “Requesting Party” means the Party requesting
 information;
+
+Tax Information Authority Law (2016 Revision)
+124
 g)
 the term “Requested Party” means the Party requested to provide
 information;
@@ -6046,9 +6151,6 @@ j)
 the term “criminal tax matters” means tax matters involving
 intentional conduct which is liable to prosecution under the
 criminal laws of the Requesting Party;
-
-Tax Information Authority Law (2014 Revision)
-126
 k)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
@@ -6081,6 +6183,9 @@ If specifically requested by the competent authority of the Requesting Party,
 the competent authority of the Requested Party shall provide information under
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
+
+Tax Information Authority Law (2016 Revision)
+125
 4.
 Each Contracting Party shall ensure that its competent authorities, for the
 purposes of this Agreement, have the authority to obtain and provide upon
@@ -6095,9 +6200,6 @@ b)
 (i) information regarding the legal ownership and the beneficial
 ownership of companies, partnerships, collective investment
 schemes, and other persons;
-
-Tax Information Authority Law (2014 Revision)
-127
 
 (ii) in the case of trusts, information on settlors, trustees,
 beneficiaries and protectors; and
@@ -6143,18 +6245,17 @@ request within 60 days of receipt of the request;
 b)
 if the competent authority of the Requested Party has been unable
 to obtain and provide the information within 90 days of receipt of
+
+Tax Information Authority Law (2016 Revision)
+126
 the request, it shall inform the Requesting Party, explaining the
 reason for its inability.
-
 
 ARTICLE 6
 TAX EXAMINATIONS OR INVESTIGATIONS ABROAD
 1.
 The Requested Party may, to the extent permitted under its domestic laws,
 following reasonable notice from the Requesting Party, allow representatives of
-
-Tax Information Authority Law (2014 Revision)
-128
 the competent authority of the Requesting Party to enter the territory of the
 Requested Party to interview individuals and examine records with the prior
 written consent of the persons concerned. The competent authority of the
@@ -6175,7 +6276,6 @@ conduct of the examination. All decisions regarding the conduct of the tax
 examination shall be made by the Requested Party conducting the examination.
 
 
-
 ARTICLE 7
 POSSIBILITY OF DECLINING A REQUEST
 1.
@@ -6189,6 +6289,9 @@ which would disclose any trade, business, industrial, commercial or professional
 secret or trade process, provided that information described in Paragraph 4 of
 Article 5 shall not by reason of that fact alone be treated as such a secret or trade
 process.
+
+Tax Information Authority Law (2016 Revision)
+127
 3.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -6196,9 +6299,6 @@ claim giving rise to the request is disputed.
 The Requested Party shall not be required to obtain and provide information
 which the Requesting Party would be unable to obtain under its own laws for the
 purpose of the administration or enforcement of its own tax laws or in response to
-
-Tax Information Authority Law (2014 Revision)
-129
 a valid request made in similar circumstances from the Requested Party under this
 Agreement.
 5.
@@ -6232,12 +6332,12 @@ ARTICLE 9
 ADMINISTRATIVE COSTS
 Ordinary costs incurred in providing assistance shall be borne by the Requested
 Party.
+
+Tax Information Authority Law (2016 Revision)
+128
 The Requested Party may request from the Requesting Party the reimbursement
 of direct extraordinary costs incurred in providing assistance.
 
-
-Tax Information Authority Law (2014 Revision)
-130
 ARTICLE 10
 IMPLEMENTING LEGISLATION
 The Contracting Parties shall enact any legislation necessary to comply with, and
@@ -6275,10 +6375,8 @@ where there is no taxable period, all charges to tax arising on or
 after that date.
 
 
-
-
-Tax Information Authority Law (2014 Revision)
-131
+Tax Information Authority Law (2016 Revision)
+129
 ARTICLE 13
 TERMINATION
 1.
@@ -6293,8 +6391,6 @@ If the Agreement is terminated, the Contracting Parties shall remain bound
 by the provisions of Article 8 with respect to any information obtained under this
 Agreement. All requests received up to the effective date of termination will be
 dealt with in accordance with the terms of this Agreement.
-
-
 
 
 SCHEDULE 15
@@ -6319,13 +6415,13 @@ The competent authorities of the Parties shall provide assistance through
 exchange of information that is foreseeably relevant to the administration and
 enforcement of the domestic laws of the Parties concerning taxes covered by this
 Agreement. Such information shall include information that is foreseeably
-
-Tax Information Authority Law (2014 Revision)
-132
 relevant to the determination, assessment and collection of such taxes, the
 recovery and enforcement of tax claims, or the investigation or prosecution of tax
 matters. Information shall be exchanged in accordance with the provisions of this
 Agreement and shall be treated as confidential in the manner provided in Article
+
+Tax Information Authority Law (2016 Revision)
+130
 8. The rights and safeguards secured to persons by the laws or administrative
 practice of the requested Party remain applicable to the extent that they do not
 unduly prevent or delay effective exchange of information.
@@ -6338,7 +6434,6 @@ Jurisdiction
 A requested Party is not obligated to provide information which is neither held by
 its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
-
 
 Article 3
 Taxes covered
@@ -6368,15 +6463,13 @@ agreement of the Parties in the form of an exchange of letter. The competent
 authorities of the Parties shall notify each other of any substantial changes to the
 taxation and related information gathering measures covered by the Agreement.
 
-
-
-
-Tax Information Authority Law (2014 Revision)
-133
 Article 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
+
+Tax Information Authority Law (2016 Revision)
+131
 a)
 the term “Party” means the Cayman Islands, or the Kingdom of
 the Netherlands, in respect of the Netherlands Antilles as the
@@ -6426,9 +6519,6 @@ i)
 the term “recognised stock exchange” means the stock exchanges
 of the Cayman Islands, the Netherlands Antilles and any stock
 exchange agreed upon by the competent authorities of the Parties;
-
-Tax Information Authority Law (2014 Revision)
-134
 j)
 the term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
@@ -6436,6 +6526,9 @@ pooled investment vehicle, irrespective of legal form. The term
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
 sold or redeemed by the public. Units, shares or other interests in
+
+Tax Information Authority Law (2016 Revision)
+132
 the fund or scheme can be readily purchased, sold or redeemed
 “by the public” if the purchase, sale or redemption is not
 implicitly or explicitly restricted to a limited group of investors;
@@ -6480,9 +6573,6 @@ in the requested Party.
 If the information in the possession of the competent authority of the
 requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
-
-Tax Information Authority Law (2014 Revision)
-135
 provide the applicant Party with the information requested, notwithstanding that
 the requested Party may not need such information for its own tax purposes.
 3.
@@ -6490,6 +6580,9 @@ If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
+
+Tax Information Authority Law (2016 Revision)
+133
 4.
 Each Contracting Party shall ensure that its competent authorities for the
 purposes specified in Article 1 of the Agreement, have the authority to obtain and
@@ -6541,9 +6634,6 @@ Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
-
-Tax Information Authority Law (2014 Revision)
-136
 and, to the fullest extent possible:
 e)
 a statement of the information sought including its nature and the
@@ -6551,6 +6641,9 @@ form in which the applicant Party wishes to receive the
 information from the requested Party;
 f)
 the tax purpose for which the information is sought;
+
+Tax Information Authority Law (2016 Revision)
+134
 g)
 a statement that the applicant Party has pursued all means
 available in its own territory to obtain the information, except
@@ -6592,13 +6685,13 @@ made in conformity with this Agreement.
 2.
 The provisions of this Agreement shall not impose on a Party the obligation
 to supply information which is subject to legal privilege or would disclose any
-
-Tax Information Authority Law (2014 Revision)
-137
 trade, business, industrial, commercial or professional secret or trade process.
 Notwithstanding the foregoing, information of the type referred to in Article 5,
 paragraph 4 shall not be treated as such a secret or trade process merely because it
 meets the criteria in that paragraph.
+
+Tax Information Authority Law (2016 Revision)
+135
 3.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy.
@@ -6637,8 +6730,10 @@ Requests for assistance and answers thereto shall be drawn up in English.
 
 
 
-Tax Information Authority Law (2014 Revision)
-138
+
+
+Tax Information Authority Law (2016 Revision)
+136
 Article 11
 Mutual agreement procedure
 1.
@@ -6683,8 +6778,8 @@ its entry into force. In such event the Agreement shall cease to have effect for
 taxable years and periods beginning after the end of the calendar year in which
 the notice of termination has been given.
 
-Tax Information Authority Law (2014 Revision)
-139
+Tax Information Authority Law (2016 Revision)
+137
 In the event of termination, both Parties shall remain bound by the provision of
 Article 8 with respect to any information obtained under the Agreement.
 
@@ -6693,6 +6788,7 @@ respective Governments, have signed this Agreement.
 
 DONE at Willemstad, this 29th day of October, 2009, in duplicate, in the English
 language.
+
 
 FOR THE CAYMAN ISLANDS:
 FOR THE KINGDOM OF THE
@@ -6727,11 +6823,11 @@ between the Cayman Islands as authorised under the letter of entrustment dated 1
 September 2009 from the United Kingdom of Great Britain and Northern Ireland,
 and the Kingdom of the Netherlands, in respect of the Netherlands Antilles for the
 Exchange of Information with respect to Taxes (herein after referred to as “the
+
+Tax Information Authority Law (2016 Revision)
+138
 Agreement”) it is understood that the term “pursued all means available in its own
 territory” includes the requesting Party using exchange of information
-
-Tax Information Authority Law (2014 Revision)
-140
 mechanisms it has in force with any third country in which the information is
 located.
 
@@ -6779,11 +6875,11 @@ The receiving authority shall bear liability in accordance with its
 domestic laws in relation to any person suffering unlawful
 damage as a result of supply of data pursuant to this Agreement.
 In relation to the damaged person, the receiving authority may not
+
+Tax Information Authority Law (2016 Revision)
+139
 plead in its defence that the damage had been caused by the
 supplying agency;
-
-Tax Information Authority Law (2014 Revision)
-141
 g)
 If the domestic law of the supplying authority provided, with
 respect to the personal data supplied, for erasure within a certain
@@ -6833,11 +6929,11 @@ The competent authorities may initiate discussions in case:
 jurisdiction which provides for other forms of exchange of
 information;
 
+Tax Information Authority Law (2016 Revision)
+140
+
 (ii) the Kingdom of the Netherlands, in respect of the
 Netherlands Antilles, enters into an agreement with another
-
-Tax Information Authority Law (2014 Revision)
-142
 jurisdiction comparable to the Cayman Islands which
 provides for other forms of exchange of information;
 
@@ -6884,10 +6980,10 @@ by their respective Governments, have signed this Protocol.
 DONE at Willemstad, this 29th day of October, 2009, in duplicate, in the English
 language.
 
+Tax Information Authority Law (2016 Revision)
+141
 
 
-Tax Information Authority Law (2014 Revision)
-143
 
 FOR THE CAYMAN ISLANDS:
 FOR THE KINGDOM OF THE
@@ -6912,7 +7008,6 @@ Now, therefore, the Government of the Cayman Islands and the Government of
 Australia ("the Contracting Parties") have agreed to conclude the following
 Agreement which contains obligations on the part of the Cayman Islands and
 Australia only,
-
 Article 1
 Object and scope of this agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -6930,8 +7025,8 @@ in a manner that unduly prevents or delays effective exchange of information.
 
 
 
-Tax Information Authority Law (2014 Revision)
-144
+Tax Information Authority Law (2016 Revision)
+142
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
@@ -6954,18 +7049,21 @@ covered by this Agreement.
 3
 This Agreement shall not apply to taxes imposed by states, municipalities, or
 other political subdivisions, or possessions of a Contracting Party.
+
 Article 4
 Definitions
 1
 For the purposes of this Agreement, unless otherwise defined:
-(a) the term "Applicant Party" means the Contracting Party
+(a)
+the term "Applicant Party" means the Contracting Party
 requesting information;
 (b) the term "Cayman Islands" means the territory of the Cayman
 Islands and includes its territorial sea and any areas beyond its
 territorial sea within which sovereign rights with respect to the
 seabed and sub-soil and their natural resources may be exercised
 in accordance with international law;
-(c) the term "Australia", when used in a geographical sense, excludes
+(c)
+the term "Australia", when used in a geographical sense, excludes
 all external territories other than:
 
 (i) the Territory of Norfolk Island;
@@ -6978,10 +7076,10 @@ all external territories other than:
 
 (v) the Territory of Heard Island and McDonald Islands; and
 
-(vi) the Coral Sea Islands Territory,
+Tax Information Authority Law (2016 Revision)
+143
 
-Tax Information Authority Law (2014 Revision)
-145
+(vi) the Coral Sea Islands Territory,
 and includes any area adjacent to the territorial limits of Australia
 (including the Territories specified in this subparagraph) in
 respect of which there is for the time being in force, consistently
@@ -6998,7 +7096,8 @@ sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
 "by the public" if the purchase, sale or redemption is not
 implicitly or explicitly restricted to a limited group of investors;
-(e) the term "company" means any body corporate or any entity that
+(e)
+the term "company" means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
 (f)
 the term "competent authority" means in the case of the Cayman
@@ -7028,10 +7127,10 @@ shares representing a majority of the voting power and value of
 the company;
 (n) the term "publicly traded company" means any company whose
 principal class of shares is listed on a recognised stock exchange
-provided its listed shares can be readily purchased or sold by the
 
-Tax Information Authority Law (2014 Revision)
-146
+Tax Information Authority Law (2016 Revision)
+144
+provided its listed shares can be readily purchased or sold by the
 public. Shares can be purchased or sold "by the public" if the
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
@@ -7051,7 +7150,6 @@ Party, any term not defined therein shall, unless the context otherwise requires
 have the meaning that it has at that time under the law of that Party, any meaning
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
-
 
 Article 5
 Exchange of information upon request
@@ -7077,9 +7175,10 @@ Each Contracting Party shall ensure that its competent authority for the
 purposes specified in Article 1 of this Agreement, has the authority to obtain and
 provide upon request:
 
-Tax Information Authority Law (2014 Revision)
-147
-(a) information held by banks, other financial institutions, and any
+Tax Information Authority Law (2016 Revision)
+145
+(a)
+information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
 nominees and trustees;
 (b) information regarding the ownership of companies, partnerships,
@@ -7099,15 +7198,18 @@ The competent authority of the Applicant Party shall provide the following
 information to the competent authority of the Requested Party when making a
 request for information under this Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the Applicant Party wishes to receive the
 information from the Requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) the grounds for believing that the information requested is held in
 the Requested Party or is in the possession or control of a person
 within the jurisdiction of the Requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -7125,9 +7227,10 @@ The competent authority of the Requested Party shall forward the requested
 information as promptly as possible to the Applicant Party. To ensure a prompt
 response, the competent authority of the Requested Party shall:
 
-Tax Information Authority Law (2014 Revision)
-148
-(a) confirm receipt of a request in writing to the competent authority
+Tax Information Authority Law (2016 Revision)
+146
+(a)
+confirm receipt of a request in writing to the competent authority
 of the Applicant Party and shall notify the competent authority of
 the Applicant Party of deficiencies in the request, if any, within
 60 days of the receipt of the request; and
@@ -7171,8 +7274,8 @@ purposes of the administration or enforcement of its own tax laws. The competent
 authority of the Requested Party may decline to assist where the request is not
 made in conformity with this Agreement.
 
-Tax Information Authority Law (2014 Revision)
-149
+Tax Information Authority Law (2016 Revision)
+147
 2
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to supply information which would disclose any trade, business,
@@ -7185,7 +7288,8 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
-(a) produced for the purposes of seeking or providing legal advice; or
+(a)
+produced for the purposes of seeking or providing legal advice; or
 (b) produced for the purposes of use in existing or contemplated legal
 proceedings.
 4
@@ -7217,8 +7321,9 @@ written consent of the competent authority of the Requested Party.
 
 
 
-Tax Information Authority Law (2014 Revision)
-150
+
+Tax Information Authority Law (2016 Revision)
+148
 Article 9
 Costs
 The incidence of costs incurred in providing assistance shall be agreed by the
@@ -7251,7 +7356,8 @@ The Contracting Parties shall notify each other in writing through the appropria
 channel of the completion of their constitutional and legal procedures for the
 entry into force of this Agreement. This Agreement shall enter into force on the
 date of the last notification, and shall thereupon have effect:
-(a) for criminal tax matters from 1 July 2010; and
+(a)
+for criminal tax matters from 1 July 2010; and
 (b) for all other matters covered in Article 1 from 1 July 2010, but
 only in respect of taxable periods beginning on or after that date
 or, where there is no taxable period, all charges to tax arising on
@@ -7259,8 +7365,9 @@ or after that date.
 
 
 
-Tax Information Authority Law (2014 Revision)
-151
+
+Tax Information Authority Law (2016 Revision)
+149
 Article 13
 Termination
 1
@@ -7302,6 +7409,10 @@ AUSTRALIAN AMBASSADOR TO
 THE UNITED STATES
 
 
+
+
+Tax Information Authority Law (2016 Revision)
+150
 SCHEDULE 17
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -7313,9 +7424,6 @@ EXCHANGE OF INFORMATION WITH RESPECT TO TAXES
 
 The Government of the Cayman Islands and the Kingdom of the Netherlands, in
 respect of Aruba,
-
-Tax Information Authority Law (2014 Revision)
-152
 DESIRING to strengthen the relationship between them through cooperation in
 taxation matters,
 Have agreed as follows:
@@ -7343,6 +7451,12 @@ A requested Party is not obligated to provide information which is neither held 
 its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+151
 Article 3
 Taxes covered
 1.
@@ -7354,9 +7468,6 @@ of signature of the Agreement in addition to or in place of the existing taxes.
 This Agreement shall also apply to any substantially similar taxes imposed after
 the date of signature of the Agreement in addition to or in place of the existing
 taxes. The competent authorities of the Parties shall notify each other of any
-
-Tax Information Authority Law (2014 Revision)
-153
 substantial changes to the taxation and related information gathering measures
 covered by the Agreement.
 
@@ -7397,6 +7508,9 @@ the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided its listed shares can be readily purchased or sold by the
 public. Shares can be purchased or sold “by the public” if the
+
+Tax Information Authority Law (2016 Revision)
+152
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
 h)
@@ -7412,9 +7526,6 @@ the term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
 “public collective investment fund or scheme” means any
 collective investment fund or scheme provided the units, shares or
-
-Tax Information Authority Law (2014 Revision)
-154
 other interests in the fund or scheme can be readily purchased,
 sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
@@ -7449,6 +7560,13 @@ meaning that it has at that time under the law of that Party, any meaning under 
 applicable tax laws of the applicant state prevailing over a meaning given to the
 term under other laws of that state.
 
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+153
 Article 5
 Exchange of information upon request
 1.
@@ -7463,9 +7581,6 @@ requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
 provide the applicant Party with the information requested, notwithstanding that
 the requested Party may not need such information for its own tax purposes.
-
-Tax Information Authority Law (2014 Revision)
-155
 3.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
@@ -7507,6 +7622,9 @@ relevance of the information to the request:
 a)
 the identity of the person under examination or investigation and
 the tax period of the person concerned;
+
+Tax Information Authority Law (2016 Revision)
+154
 b)
 to the extent known, the name and address of any person believed
 to be in possession of the requested information;
@@ -7523,9 +7641,6 @@ be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 and, to the fullest extent possible:
-
-Tax Information Authority Law (2014 Revision)
-156
 e)
 a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
@@ -7559,6 +7674,9 @@ authority of the Party conducting the examination shall, as soon as possible,
 notify the competent authority of the other Party about the time and place of the
 examination, the authority or official designated to carry out the examination and
 the procedures and conditions required by the first-mentioned Party for the
+
+Tax Information Authority Law (2016 Revision)
+155
 conduct of the examination. All decisions with respect to the conduct of the tax
 examination shall be made by the Party conducting the examination.
 
@@ -7573,9 +7691,6 @@ made in conformity with this Agreement.
 2.
 The provisions of this Agreement shall not impose on a Party the obligation
 to supply information which is subject to legal privilege or would disclose any
-
-Tax Information Authority Law (2014 Revision)
-157
 trade, business, industrial, commercial or professional secret or trade process.
 Notwithstanding the foregoing, information of the type referred to in Article 5,
 paragraph 4 shall not be treated as such a secret or trade process merely because it
@@ -7606,6 +7721,9 @@ The information may not be disclosed to any other person or entity or authority 
 any other jurisdiction or used for any other purpose without the express written
 consent of the competent authority of the requested Party.
 
+
+Tax Information Authority Law (2016 Revision)
+156
 Article 9
 Costs
 Incidence of costs incurred in providing assistance shall be agreed by the
@@ -7615,9 +7733,6 @@ Article 10
 Language
 Requests for assistance and answers thereto shall be drawn up in English.
 
-
-Tax Information Authority Law (2014 Revision)
-158
 Article 11
 Mutual agreement procedure
 1.
@@ -7649,8 +7764,12 @@ January 1st, 2004; and
 b)
 for all other matters covered in Article 1 on that date, but only in
 respect of taxable periods beginning on or after that date or,
+
+Tax Information Authority Law (2016 Revision)
+157
 where there is no taxable period, all charges to tax arising on or
 after that date.
+
 
 Article 13
 Termination
@@ -7660,9 +7779,6 @@ Either Party may terminate the Agreement by giving notice of termination
 through diplomatic channel at least six months before the end of any calendar
 year after the expiration of a period of three years from the date of its entry into
 force. In such event the Agreement shall cease to have effect for taxable years and
-
-Tax Information Authority Law (2014 Revision)
-159
 periods beginning after the end of the calendar year in which the notice of
 termination has been given.
 2.
@@ -7674,6 +7790,7 @@ respective Governments, have signed this Agreement.
 
 DONE at Oranjestad, this 9th day of April 2010, and at Grand Cayman, this 20th of
 April 2010, in duplicate, in the English language.
+
 
 
 
@@ -7702,6 +7819,9 @@ ISLANDS AS AUTHORISED UNDER THE LETTER OF ENTRUSTMENT
 DATED 1 SEPTEMBER 2009 FROM THE UNITED KINGDOM OF
 GREAT BRITAIN AND NORTHERN IRELAND, AND THE KINGDOM
 OF THE NETHERLANDS, IN RESPECT OF ARUBA CONCERNING
+
+Tax Information Authority Law (2016 Revision)
+158
 THE INTERPRETATION AND APPLICATION OF THE AGREEMENT
 BETWEEN THE KINGDOM OF THE NETHERLANDS, IN RESPECT OF
 ARUBA, AND THE GOVERNMENT OF THE CAYMAN ISLANDS AS
@@ -7714,9 +7834,6 @@ The Kingdom of the Netherlands, in respect of Aruba, and Government of the
 Cayman Islands (the “Parties”),
 DESIRING to facilitate the exchange of information with respect to taxes,
 Have agreed as follows:
-
-Tax Information Authority Law (2014 Revision)
-160
 
 I.
 Ad Article 5(5)(g)
@@ -7749,6 +7866,9 @@ c)
 Personal data may be supplied only to the responsible agencies.
 Any subsequent supply to other agencies may be effected only
 with the prior approval of the supplying authority;
+
+Tax Information Authority Law (2016 Revision)
+159
 d)
 The supplying authority shall be obliged to take all reasonable
 care to ensure that the data to be supplied are accurate and that
@@ -7764,9 +7884,6 @@ Upon application the person concerned shall be informed of the
 supplied data relating to him and of the use to which such data are
 to be put. There shall be no obligation to furnish this information
 if on balance it turns out that the public interest in withholding it
-
-Tax Information Authority Law (2014 Revision)
-161
 outweighs the interest of the person concerned in receiving it. In
 all other respects, the right of the person concerned to be
 informed of the existing data relating to him shall be governed by
@@ -7787,8 +7904,8 @@ accordingly. Irrespective of such periods, supplied personal data
 shall be erased once they are no longer required for the purpose
 for which they were supplied;
 h)
-The supplying and the receiving authority shall be obliged to
-keep official records of the supply and receipt of personal data;
+The supplying and the receiving authority shall be obliged to keep
+official records of the supply and receipt of personal data;
 i)
 The supplying and the receiving authority shall be obliged to take
 effective measures to protect the personal data supplied against
@@ -7801,6 +7918,9 @@ In the event that a Party applies prejudicial or restrictive measures based on
 harmful tax practices to residents or nationals of the other Party, either Party may
 immediately initiate Competent Authority proceedings to resolve the matter. A
 prejudicial or restrictive measure based on harmful tax practices is a measure
+
+Tax Information Authority Law (2016 Revision)
+160
 applied by one Party to residents or nationals of either Party on the basis that any
 one or more of the following applies:
 a)
@@ -7816,9 +7936,6 @@ not limited solely to taxation matters and includes the denial of a deduction, c
 or exemption, the imposition of a tax, charge or levy, or special reporting
 requirements, but does not include any generally applicable measure, applied by
 either Party against, amongst others, members of the OECD generally.
-
-Tax Information Authority Law (2014 Revision)
-162
 
 IV.
 In the light of the experience of operating the Agreement, or to reflect changing
@@ -7853,9 +7970,11 @@ This Protocol shall form an integral part of the Agreement between the Kingdom
 of The Netherlands, in respect of Aruba, and the Government of the Cayman
 Islands as authorised under the letter of entrustment dated 1 September 2009 from
 the United Kingdom of Great Britain and Northern Ireland for the exchange of
+
+Tax Information Authority Law (2016 Revision)
+161
 information with respect to tax matters, and shall enter into force on the same date
 as the Agreement.
-
 VI.
 The Parties may, by mutual arrangement, amend this Protocol at any time in
 writing. Such amendment shall enter into force on the first day of the second
@@ -7866,14 +7985,8 @@ complied with.
 IN WITNESS WHEREOF the undersigned, being duly authorised thereto by their
 respective Governments, have signed this Protocol.
 
-
-Tax Information Authority Law (2014 Revision)
-163
 DONE at Oranjestad, this 9th day of April 2010, and at Grand Cayman, this 20th of
 April 2010, in duplicate, in the English language.
-
-
-
 
 
 FOR THE GOVERNMENT OF THE
@@ -7897,6 +8010,7 @@ AND ENERGY OF ARUBA
 
 
 
+
 SCHEDULE 18
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -7911,15 +8025,15 @@ referred to as “Parties”,
 Desiring to facilitate the Exchange of Information with respect to taxes,
 Have agreed as follows:
 
+Tax Information Authority Law (2016 Revision)
+162
+
 Article 1
 Scope of the agreement
 1.
 The competent authorities of the Parties shall provide assistance through
 exchange of information upon request as set forth in this Agreement. Such
 information shall:
-
-Tax Information Authority Law (2014 Revision)
-164
 a)
 Be foreseeably relevant to the administration and enforcement of
 the domestic laws of the Requesting Parties concerning taxes
@@ -7941,6 +8055,7 @@ Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
+
 Article 3
 Taxes covered
 1.
@@ -7954,6 +8069,9 @@ colectivas  IRC);
 iii.Local surtax on corporate income tax (Derrama);
 iv.Stamp duty on gratuitous transfers (Imposto do Selo sobre as
 transmissões gratuitas); and
+
+Tax Information Authority Law (2016 Revision)
+163
 b)
 In the Cayman Islands, any tax imposed by the Cayman Islands
 which is substantially similar to existing taxes of Portugal to
@@ -7966,10 +8084,6 @@ each other of any substantial changes to the taxation and related information
 gathering measures covered by the Agreement.
 
 
-
-
-Tax Information Authority Law (2014 Revision)
-165
 Article 4
 Definitions
 1.
@@ -8011,6 +8125,9 @@ g)
 The term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided its listed shares can be readily purchased or sold by the
+
+Tax Information Authority Law (2016 Revision)
+164
 public. Shares can be purchased or sold “by the public” if the
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
@@ -8025,9 +8142,6 @@ j)
 The term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
 “public collective investment fund or scheme” means any
-
-Tax Information Authority Law (2014 Revision)
-166
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
 sold or redeemed by the public. Units, shares or other interests in
@@ -8063,6 +8177,13 @@ meaning that it has at that time under the law of that Party, any meaning under 
 applicable tax laws of that Party prevailing over a meaning given to the term
 under other laws of that Party.
 
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+165
 Article 5
 Exchange of Information upon Request
 1.
@@ -8077,9 +8198,6 @@ requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
 provide the applicant Party with the information requested, notwithstanding that
 the requested Party may not need such information for its own tax purposes.
-
-Tax Information Authority Law (2014 Revision)
-167
 3.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
@@ -8113,6 +8231,9 @@ request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
 a)
 The identity of the person under examination or investigation;
+
+Tax Information Authority Law (2016 Revision)
+166
 b)
 A statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
@@ -8132,9 +8253,6 @@ administrative practices of the applicant Party, that if the
 requested information was within the jurisdiction of the applicant
 Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
-
-Tax Information Authority Law (2014 Revision)
-168
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 g)
@@ -8158,6 +8276,7 @@ information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
+
 Article 6
 Tax Examinations Abroad
 1.
@@ -8165,6 +8284,9 @@ A Party may allow representatives of the competent authority of the other
 Party to enter the territory of the first-mentioned Party to interview individuals
 and examine records with the written consent of the persons concerned. The
 competent authority of the second-mentioned Party shall notify the competent
+
+Tax Information Authority Law (2016 Revision)
+167
 authority of the first-mentioned Party of the time and place of the meeting with
 the individuals concerned.
 2.
@@ -8181,10 +8303,6 @@ the procedures and conditions required by the first-mentioned Party for the
 conduct of the examination. All decisions with respect to the conduct of the tax
 examination shall be made by the Party conducting the examination.
 
-
-
-Tax Information Authority Law (2014 Revision)
-169
 Article 7
 Possibility of Declining a Request
 1.
@@ -8224,6 +8342,9 @@ of the information would be contrary to public policy.
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+168
 6.
 The requested Party may decline a request for information if the information
 is requested by the applicant Party to administer or enforce a provision of the tax
@@ -8239,9 +8360,6 @@ Parties shall be kept confidential.
 2.
 Such information shall be disclosed only to persons or authorities (including
 courts and administrative bodies) concerned with the purposes specified in Article
-
-Tax Information Authority Law (2014 Revision)
-170
 1, and used by such persons or authorities only for such purposes, including the
 determination of any appeal. For these purposes, information may be disclosed in
 public court proceedings or in judicial decisions.
@@ -8271,18 +8389,15 @@ Implementation legislation
 The Parties shall enact any legislation necessary to comply with, and give effect
 to, the terms of this Agreement.
 
+
+Tax Information Authority Law (2016 Revision)
+169
 Article 11
 Language
 Requests for assistance and answers thereto shall be drawn up in English or any
 other language agreed bilaterally between the competent authorities of the Parties
 under Article 12.
 
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-171
 Article 12
 Mutual agreement procedure
 1.
@@ -8321,6 +8436,9 @@ The present Agreement shall remain in force for an unlimited period of time.
 2.
 Either Party may, at any time, terminate the present Agreement upon a prior
 notification in writing through diplomatic channels.
+
+Tax Information Authority Law (2016 Revision)
+170
 3.
 The present Agreement shall terminate six months after the receipt of such
 notification.
@@ -8328,9 +8446,6 @@ notification.
 Notwithstanding the termination, the Parties shall remain bound to the
 provisions of Article 8 of the present Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-172
 IN WITNESS WHEREOF the undersigned being duly authorised in that behalf
 by the respective Parties, have signed the Agreement.
 
@@ -8376,14 +8491,13 @@ terms of its Entrustment from the United Kingdom has the right to negotiate,
 conclude and perform a tax information exchange agreement with the
 Government of the Federal Republic of Germany;
 
+
+Tax Information Authority Law (2016 Revision)
+171
 Whereas the Contracting Parties have agreed that the following Agreement
 contains obligations on the part of the Contracting Parties only;
 
 Have agreed as follows:
-
-
-Tax Information Authority Law (2014 Revision)
-173
 Article 1
 Scope of the Agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -8424,14 +8538,12 @@ including the supplements levied thereon;
 taxes that are imposed after the date of signature of the Agreement in addition to
 or in place of the existing taxes if the Contracting Parties so agree. The competent
 authorities of the Contracting Parties shall notify each other of any substantial
+
+Tax Information Authority Law (2016 Revision)
+172
 changes to the taxation and related information gathering measures covered by the
 Agreement.
 
-
-
-
-Tax Information Authority Law (2014 Revision)
-174
 Article 4
 Definitions
 (1) For the purposes of this Agreement, unless otherwise defined:
@@ -8481,14 +8593,14 @@ investment fund or scheme” means any collective investment fund or
 scheme, provided the units, shares or other interests in the fund or
 scheme can be readily purchased, sold or redeemed by the public.
 Units, shares or other interests in the fund or scheme can be readily
+
+Tax Information Authority Law (2016 Revision)
+173
 purchased, sold or redeemed “by the public” if the purchase, sale or
 redemption is not implicitly or explicitly restricted to a limited group
 of investors,
 j)
 “tax” means any tax to which the Agreement applies,
-
-Tax Information Authority Law (2014 Revision)
-175
 k)
 “requesting Contracting Party” means the Contracting Party requesting
 information,
@@ -8531,13 +8643,13 @@ Contracting Party shall only make a request for information pursuant to this
 Article when it is unable to obtain the requested information by other means in its
 own territory, except where recourse to such means would give rise to
 disproportionate difficulty.
+
+Tax Information Authority Law (2016 Revision)
+174
 (2) If the information in the possession of the competent authority of the
 requested Contracting Party is not sufficient to enable it to comply with the
 request for information, that Contracting Party shall use at its own discretion all
 applicable information gathering measures necessary to provide the requesting
-
-Tax Information Authority Law (2014 Revision)
-176
 Contracting Party with the information requested, notwithstanding that the
 requested Contracting Party may not, at that time, need such information for its
 own tax purposes.
@@ -8583,13 +8695,13 @@ the reasons for believing that the information requested is foreseeably
 relevant to the administration and enforcement of the tax law of the
 requesting Contracting Party, with respect to the person identified in
 subparagraph a) of this paragraph,
+
+Tax Information Authority Law (2016 Revision)
+175
 f)
 grounds for believing that the information requested is held in the
 requested Contracting Party or is in the possession of or obtainable by
 a person within the jurisdiction of the requested Contracting Party,
-
-Tax Information Authority Law (2014 Revision)
-177
 g)
 to the extent known, the name and address of any person believed to be
 in possession of the requested information,
@@ -8631,10 +8743,10 @@ authority of the requested Contracting Party conducting the examination shall, a
 soon as possible, notify the competent authority of the requesting Contracting
 Party about the time and place of the examination, the authority or official
 designated to carry out the examination and the procedures and conditions
-required by the requested Contracting Party for the conduct of the examination.
 
-Tax Information Authority Law (2014 Revision)
-178
+Tax Information Authority Law (2016 Revision)
+176
+required by the requested Contracting Party for the conduct of the examination.
 All decisions with respect to the conduct of the tax examination shall be made by
 the requested Contracting Party conducting the examination.
 
@@ -8642,16 +8754,19 @@ Article 7
 Possibility of Declining a Request
 (1) The competent authority of the requested Contracting Party may decline to
 assist:
-(a) where the request is not made in conformity with this Agreement;
+(a)
+where the request is not made in conformity with this Agreement;
 (b) where the requesting Contracting Party has not pursued all means
 available in its own territory to obtain the information, except where
 recourse to such means would give rise to disproportionate difficulty;
 or
-(c) where the disclosure of the information requested would be contrary to
+(c)
+where the disclosure of the information requested would be contrary to
 the public policy of the requested Contracting Party.
 (2) This Agreement shall not impose upon a requested Contracting Party any
 obligation:
-(a) to provide items subject to legal privilege, or any trade, business,
+(a)
+to provide items subject to legal privilege, or any trade, business,
 industrial, commercial or professional secret or trade process, provided
 that information described in paragraph 4 of Article 5 shall not by
 reason of that fact alone be treated as such a secret or trade process; or
@@ -8674,8 +8789,8 @@ Contracting Party in the same circumstances.
 
 
 
-Tax Information Authority Law (2014 Revision)
-179
+Tax Information Authority Law (2016 Revision)
+177
 Article 8
 Confidentiality
 (1) All information provided and received by the competent authorities of the
@@ -8711,11 +8826,11 @@ shall endeavour to resolve the matter by mutual agreement.
 (2) In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
 used under Articles 5, 6 and 9.
-
-Tax Information Authority Law (2014 Revision)
-180
 (3) The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
+
+Tax Information Authority Law (2016 Revision)
+178
 (4) The Contracting Parties shall agree on procedures for dispute resolution
 should this become necessary.
 
@@ -8752,10 +8867,11 @@ Agreement.
 Done at Grand Cayman, this 27th day of May, 2010, in duplicate in the English
 and German languages, each text being equally authentic.
 
-Tax Information Authority Law (2014 Revision)
-181
 
 
+
+Tax Information Authority Law (2016 Revision)
+179
 FOR THE GOVERNMENT OF THE
 CAYMAN ISLANDS:
 FOR THE GOVERNMENT OF THE
@@ -8808,12 +8924,12 @@ information may be used for other purposes, if under the law of
 both Contracting Parties it may be used for these other purposes
 and the competent authority of the supplying Contracting Party
 has agreed to this use. Use for other purposes without the prior
-
-Tax Information Authority Law (2014 Revision)
-182
 approval of the supplying Contracting Party is permissible only if
 it is needed to avert in the individual case at hand an imminent
 threat to a person of loss of life, bodily harm or loss of liberty, or
+
+Tax Information Authority Law (2016 Revision)
+180
 to protect significant assets and there is danger inherent in any
 delay. In such a case the competent authority of the supplying
 Contracting Party must be asked without delay for retroactive
@@ -8867,12 +8983,12 @@ damage in connection with the supply of data under the exchange
 of data pursuant to this Agreement. In relation to the damaged
 person, the receiving agency may not plead to its discharge that
 the damage had been caused by the supplying agency.
-
-Tax Information Authority Law (2014 Revision)
-183
 h)
 The supplying and the receiving agencies shall be obliged to keep
 official records of the supply and receipt of personal data.
+
+Tax Information Authority Law (2016 Revision)
+181
 i)
 Where the law applicable to the supplying agency contains
 special provisions for the deletion of the personal data supplied,
@@ -8925,10 +9041,10 @@ connection with or pursuant to the provisions of the Agreement entered into will
 be in writing directly to the competent authority of the other Contracting Party at
 the addresses given below, or such other address as may be notified by one
 Contracting Party to the other from time to time. Any subsequent communications
-
-Tax Information Authority Law (2014 Revision)
-184
 regarding requests for information will be either in writing or verbally, whichever
+
+Tax Information Authority Law (2016 Revision)
+182
 is most practical, between the earlier-mentioned competent authorities or their
 authorised entities.
 a)
@@ -8950,6 +9066,10 @@ Cayman Islands
 
 In respect of criminal tax matters:
 The above-mentioned competent authority.
+
+
+
+
 SCHEDULE 20
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -8974,14 +9094,14 @@ THE
 GOVERNMENT OF CANADA, desiring to facilitate the exchange of
 information with respect to taxes, have agreed as follows:
 
+Tax Information Authority Law (2016 Revision)
+183
+
 Article 1
 Object and Scope of this Agreement
 1.
 The competent authorities of the Parties shall provide assistance through
 exchange of information that is foreseeably relevant to the administration and
-
-Tax Information Authority Law (2014 Revision)
-185
 enforcement of the domestic laws of the Parties concerning taxes covered by this
 Agreement. Such information shall include information that is foreseeably
 relevant to the determination, assessment and collection of such taxes, the
@@ -9012,7 +9132,11 @@ Article 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
-(a) the term “Party” means the Cayman Islands or Canada as the
+
+Tax Information Authority Law (2016 Revision)
+184
+(a)
+the term “Party” means the Cayman Islands or Canada as the
 context requires;
 (b) the term “competent authority” means:
 
@@ -9021,14 +9145,13 @@ the Minister’s authorised representative;
 
 (ii) in the case of the Cayman Islands, the Tax Information
 Authority or its authorised representative;
-
-Tax Information Authority Law (2014 Revision)
-186
-(c) the term “person” includes an individual, a company, a
+(c)
+the term “person” includes an individual, a company, a
 partnership and any other body of persons;
 (d) the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-(e) the term “publicly traded company” means any company whose
+(e)
+the term “publicly traded company” means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided that its listed shares can be readily purchased and sold
 by the public. Shares can be purchased or sold “by the public” if
@@ -9063,15 +9186,15 @@ administrative or judicial procedures that enable a Party to obtain
 and provide the requested information; and
 (m) the term “information” means any fact, statement or record in any
 form whatever.
+
+Tax Information Authority Law (2016 Revision)
+185
 2.
 As regards the application of this Agreement at any time by a Party, any
 term not defined therein shall, unless the context otherwise requires, have the
 meaning that it has at that time under the law of that Party, any meaning under the
 applicable tax laws of that Party prevailing over a meaning given to the term
 under other laws of that Party.
-
-Tax Information Authority Law (2014 Revision)
-187
 Article 5
 Exchange of Information upon Request
 1.
@@ -9095,7 +9218,8 @@ depositions of witnesses and authenticated copies of original records.
 Each Party shall ensure that its competent authority for the purposes
 specified in Article 1 of this Agreement, has the authority to obtain and provide
 upon request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
 nominees and trustees;
 (b) information regarding the ownership of companies, partnerships,
@@ -9110,23 +9234,26 @@ information with respect to publicly traded companies or public
 collective investment funds or schemes unless such information
 can be obtained without giving rise to disproportionate
 difficulties.
+
+Tax Information Authority Law (2016 Revision)
+186
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under this Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-
-Tax Information Authority Law (2014 Revision)
-188
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought:
+(c)
+the tax purpose for which the information is sought:
 (d) grounds for believing that the information requested is held in the
 territory of the requested Party or is in the possession or control
 of a person within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -9143,13 +9270,15 @@ those that would give rise to disproportionate difficulties.
 The competent authority of the requested Party shall immediately confirm
 receipt of a request in writing to the competent authority of the applicant Party
 and shall:
-(a) notify the competent authority of the applicant Party, within 60
+(a)
+notify the competent authority of the applicant Party, within 60
 days of receiving the request, of any deficiencies in the request;
 (b) notify the competent authority of the applicant Party, within 90
 days of receiving the request, of the intention to refuse the request
 or of any obstacle preventing the requested Party from fulfilling
 the request;
-(c) inform the competent authority of the applicant Party of the
+(c)
+inform the competent authority of the applicant Party of the
 grounds for the refusal of the request or the nature of the
 obstacles to processing the request;
 (d) provide the requested information within 90 days of receiving the
@@ -9157,14 +9286,15 @@ request or, in the event that there is an obstacle to fulfilling the
 request, advise the competent authority of the applicant Party of
 the estimated additional time required to fulfill the request.
 
+
+
+Tax Information Authority Law (2016 Revision)
+187
 Article 6
 Tax Examinations Abroad
 1.
 A Party may allow representatives of the competent authority of the other
 Party to enter the territory of the first-mentioned Party to interview individuals
-
-Tax Information Authority Law (2014 Revision)
-189
 and examine records with the written consent of the persons concerned. The
 competent authority of the second-mentioned Party shall notify the competent
 authority of the first-mentioned Party of the time and place of the meeting with
@@ -9211,14 +9341,15 @@ reveal
 confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are produced for the purposes of:
-(a) seeking or providing legal advice, or
+(a)
+seeking or providing legal advice, or
 (b) use in existing or contemplated legal proceedings.
+
+Tax Information Authority Law (2016 Revision)
+188
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-190
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -9228,6 +9359,7 @@ is requested by the applicant Party to administer or enforce a provision of the 
 law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
+
 
 Article 8
 Confidentiality
@@ -9242,25 +9374,28 @@ information may not otherwise be disclosed to any other person or entity or
 authority or any other jurisdiction without the express written consent of the
 competent authority of the requested Party.
 
+
 Article 9
 Costs
 Incidence of costs incurred in providing assistance shall be agreed by the
 competent authorities of the Parties.
+
 
 Article 10
 Implementation Legislation
 The Parties shall enact any legislation necessary to comply with, and give effect
 to, the terms of this Agreement.
 
+
+
+
+Tax Information Authority Law (2016 Revision)
+189
 Article 11
 Other International Agreements or Arrangements
 The possibilities of assistance provided by this Agreement do not limit, nor are
 they limited by, those contained in existing international agreements or other
 arrangements between the Parties which relate to co-operation in tax matters.
-
-
-Tax Information Authority Law (2014 Revision)
-191
 
 Article 12
 Mutual Agreement Procedure
@@ -9288,7 +9423,8 @@ be exchanged as soon as possible.
 2.
 This Agreement shall enter into force on the date of the later of the
 notifications under paragraph 1. Upon entry into force, it shall have effect:
-(a) for tax matters involving intentional conduct which is liable to
+(a)
+for tax matters involving intentional conduct which is liable to
 prosecution under the criminal laws of the Applicant Party
 (irrespective of whether contained in the tax laws, the criminal
 code or other statutes), on that date, but only in respect of taxable
@@ -9300,11 +9436,8 @@ respect of taxable periods beginning on or after that date, or
 where there is no taxable period, all charges to tax arising on or
 after that date.
 
-
-
-
-Tax Information Authority Law (2014 Revision)
-192
+Tax Information Authority Law (2016 Revision)
+190
 
 Article 14
 Termination
@@ -9357,11 +9490,11 @@ provisions which shall be an integral part of this Agreement.
 1.
 With reference to paragraph 2(a) of Article 13, if at the time of the
 submission of a request by a Party, or at any time thereafter, the competent
-
-Tax Information Authority Law (2014 Revision)
-193
 authority of the applicant Party is of the view that it is necessary to request
 supplemental information which predates January 1, 2004 which is related to its
+
+Tax Information Authority Law (2016 Revision)
+191
 primary request and is relevant to a criminal tax matter to which this Agreement
 refers, the requested party shall grant such a request.
 2.
@@ -9375,8 +9508,6 @@ signed this Protocol.
 
 SIGNED in duplicate at Grand Cayman this 24 day of June 2010, in the
 English and French languages, each version being equally authentic.
-
-
 
 
 FOR THE GOVERNMENT OF THE
@@ -9400,7 +9531,6 @@ CANADA TO JAMAICA
 
 
 
-
 SCHEDULE 21
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -9414,13 +9544,13 @@ Mexican States, desiring to conclude an Agreement on exchange of information
 on tax matters, have agreed as follows:
 
 
-
-Tax Information Authority Law (2014 Revision)
-194
 Article 1
 Object and Scope of the Agreement
 The competent authorities of the Contracting Parties shall provide assistance
 through exchange of information that is foreseeably relevant to the administration
+
+Tax Information Authority Law (2016 Revision)
+192
 and enforcement of the domestic laws of the Contracting Parties concerning taxes
 covered by this Agreement. Such information shall include information that is
 foreseeably relevant to the determination, assessment and collection of such taxes,
@@ -9436,8 +9566,6 @@ Jurisdiction
 A requested Party is not obligated to provide information which is neither held by
 its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
-
-
 Article 3
 Taxes Covered
 1.
@@ -9463,9 +9591,6 @@ competent authorities of the Contracting Parties shall notify each other of any
 substantial changes to the taxation and related information gathering measures
 covered by the Agreement.
 
-Tax Information Authority Law (2014 Revision)
-195
-
 Article 4
 Definitions
 1.
@@ -9473,6 +9598,9 @@ For the purposes of this Agreement, unless otherwise defined:
 a)
 the term “Contracting Party” means the Cayman Islands or
 Mexico as the context requires;
+
+Tax Information Authority Law (2016 Revision)
+193
 b)
 the term "the Cayman Islands” means the territory of the Cayman
 Islands and includes the territorial sea, areas within the maritime
@@ -9518,9 +9646,6 @@ h)
 the term “principal class of shares” means the class or classes of
 shares representing a majority of the voting power and value of
 the company;
-
-Tax Information Authority Law (2014 Revision)
-196
 i)
 the term “recognised stock exchange” means any stock exchange
 agreed upon by the competent authorities of the Contracting
@@ -9531,6 +9656,9 @@ pooled investment vehicle, irrespective of legal form. The term
 “public collective investment fund or scheme” means any
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
+
+Tax Information Authority Law (2016 Revision)
+194
 sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
 “by the public” if the purchase, sale or redemption is not
@@ -9572,9 +9700,6 @@ information for the purposes referred to in Article 1. Such information shall be
 exchanged without regard to whether the conduct being investigated would
 constitute a crime under the laws of the requested Party if such conduct occurred
 in the requested Party.
-
-Tax Information Authority Law (2014 Revision)
-197
 2.
 If the information in the possession of the competent authority of the
 requested Party is not sufficient to enable it to comply with the request for
@@ -9584,6 +9709,9 @@ the requested Party may not need such information for its own tax purposes.
 3.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
+
+Tax Information Authority Law (2016 Revision)
+195
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
 4.
@@ -9632,9 +9760,6 @@ d)
 grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-
-Tax Information Authority Law (2014 Revision)
-198
 e)
 to the extent known, the name and address of any person believed
 to be in possession of the requested information;
@@ -9646,6 +9771,9 @@ Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
+
+Tax Information Authority Law (2016 Revision)
+196
 g)
 a statement that the applicant Party has pursued all means
 available in its own territory to obtain the information, except
@@ -9668,6 +9796,7 @@ it shall immediately inform the applicant Party, explaining the
 reason for its inability, the nature of the obstacles or the reasons
 for its refusal.
 
+
 Article 6
 Tax Examinations Abroad
 1.
@@ -9682,9 +9811,6 @@ At the request of the competent authority of one Contracting Party, the
 competent authority of the other Contracting Party may allow representatives of
 the competent authority of the first-mentioned Party to be present at the
 appropriate part of a tax examination in the second-mentioned Party.
-
-Tax Information Authority Law (2014 Revision)
-199
 3.
 If the request referred to in paragraph 2 is acceded to, the competent
 authority of the Contracting Party conducting the examination shall, as soon as
@@ -9694,6 +9820,11 @@ examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
 
+
+
+
+Tax Information Authority Law (2016 Revision)
+197
 Article 7
 Possibility of Declining a Request
 1.
@@ -9732,9 +9863,6 @@ law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
 
-
-Tax Information Authority Law (2014 Revision)
-200
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -9743,6 +9871,9 @@ treated as confidential and may be disclosed only to persons or authorities
 Party concerned with the assessment or collection of, the enforcement or
 prosecution in respect of, or the determination of appeals in relation to, the taxes
 imposed by a Contracting Party. Such persons or authorities shall use such
+
+Tax Information Authority Law (2016 Revision)
+198
 information only for such purposes. They may disclose the information in public
 court proceedings or in judicial decisions. The information may not be disclosed
 to any other person or entity or authority or any other jurisdiction without the
@@ -9773,9 +9904,6 @@ Interpretation
 The competent authorities may take into consideration the commentaries
 pertaining to the 2002 Agreement on Exchange of Information on Tax Matters of
 the Organization for Economic Cooperation and Development (OECD Model
-
-Tax Information Authority Law (2014 Revision)
-201
 Agreement) when interpreting provisions of this Agreement that are identical to
 the provisions in that OECD Model Agreement.
 
@@ -9787,6 +9915,9 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect:
+
+Tax Information Authority Law (2016 Revision)
+199
 a)
 for criminal tax matters, on the date of entry into force, for
 taxable periods beginning on or after that date or, where there is
@@ -9822,11 +9953,6 @@ in Mexico City on this 17 day of August of two thousand and ten, in duplicate
 in the Spanish and English languages, both texts being equally authentic.
 
 
-Tax Information Authority Law (2014 Revision)
-202
-
-
-
 FOR THE GOVERNMENT OF THE
 CAYMAN ISLANDS WITH THE
 AUTHORISATION OF THE
@@ -9850,6 +9976,8 @@ AND
 PUBLIC
 CREDIT FOR MEXICO”.
 
+Tax Information Authority Law (2016 Revision)
+200
 
 SCHEDULE 22
 
@@ -9873,10 +10001,8 @@ Article 1
 GENERAL DEFINITIONS
 1.
 For the purposes of this Agreement, unless the context otherwise requires:
-
-Tax Information Authority Law (2014 Revision)
-203
-(a) the term “Japan”, when used in a geographical sense, means all
+(a)
+the term “Japan”, when used in a geographical sense, means all
 the territory of Japan, including its territorial sea, in which the
 laws relating to Japanese tax are in force, and all the area beyond
 its territorial sea, including the seabed and subsoil thereof, over
@@ -9887,16 +10013,21 @@ sense, means the Islands of Grand Cayman, Cayman Brac and
 Little Cayman, and all the area around them, over which the
 Cayman Islands may exercise its jurisdiction in accordance with
 its laws and regulations and international law;
-(c) the term “Contracting Party” means the Cayman Islands or Japan
+(c)
+the term “Contracting Party” means the Cayman Islands or Japan
 as the context requires;
 (d) the term “competent authority” means:
 
 (i) in the case of Japan, the Minister of Finance or his
 authorised representative; and
 
+Tax Information Authority Law (2016 Revision)
+201
+
 (ii) in the case of the Cayman Islands, the Tax Information
 Authority or an individual or authority designated by it;
-(e) the term “person” includes an individual, a company and any
+(e)
+the term “person” includes an individual, a company and any
 other body of persons;
 (f)
 the term “company” means any body corporate or any entity that
@@ -9926,9 +10057,6 @@ restricted to a limited group of investors;
 the term “principal class of shares” means the class or classes of
 shares representing a majority of the voting power and value of a
 company;
-
-Tax Information Authority Law (2014 Revision)
-204
 (j)
 the term “recognised stock exchange” means:
 
@@ -9948,6 +10076,9 @@ collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
 sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
+
+Tax Information Authority Law (2016 Revision)
+202
 “by the public” if the purchase, sale or redemption is not
 implicitly or explicitly restricted to a limited group of investors;
 (l)
@@ -9966,7 +10097,6 @@ Party, any term not defined therein shall, unless the context otherwise requires
 have the meaning that it has at that time under the laws of that Contracting Party,
 any meaning under the applicable tax laws of that Contracting Party prevailing
 over a meaning given to the term under other laws of that Contracting Party.
-
 Chapter 2
 EXCHANGE OF INFORMATION
 Article 2
@@ -9975,9 +10105,6 @@ The competent authorities of the Contracting Parties shall provide assistance
 through exchange of information that is foreseeably relevant for the carrying out
 of this Agreement or to the administration and enforcement of the laws of the
 Contracting Parties concerning taxes referred to in Article 4. Such information
-
-Tax Information Authority Law (2014 Revision)
-205
 shall include information that is foreseeably relevant to the determination,
 assessment and collection of such taxes, the recovery and enforcement of tax
 claims, or the investigation or prosecution of tax matters. Information shall be
@@ -9993,6 +10120,9 @@ JURISDICTION
 The Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
+
+Tax Information Authority Law (2016 Revision)
+203
 
 Article 4
 TAXES COVERED
@@ -10019,9 +10149,6 @@ If the information in the possession of the competent authority of the
 Requested Party is not sufficient to enable it to comply with the request for
 information, the Requested Party shall use all relevant information gathering
 measures to provide the Applicant Party with the information requested,
-
-Tax Information Authority Law (2014 Revision)
-206
 notwithstanding that the Requested Party may not need such information for its
 own tax purposes.
 3.
@@ -10033,7 +10160,8 @@ copies of original records.
 Each Contracting Party shall ensure that its competent authority for the
 purposes specified in Article 2, has the authority to obtain and provide upon
 request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
 nominees and trustees; and
 (b) information regarding the ownership of companies, partnerships,
@@ -10041,6 +10169,9 @@ trusts, foundations and other persons, including, within the
 constraints of Article 3, ownership information on all such
 persons in an ownership chain; in the case of trusts, information
 on settlors, trustees and beneficiaries; and in the case of
+
+Tax Information Authority Law (2016 Revision)
+204
 foundations, information on founders, members of the foundation
 council and beneficiaries. This Agreement does not create an
 obligation on the Contracting Parties to obtain or provide
@@ -10060,23 +10191,23 @@ The competent authority of the Applicant Party shall provide the following
 information to the competent authority of the Requested Party when making a
 request for information under this Agreement to demonstrate the foreseeable
 relevance of the information sought to the request:
-(a) the identity of the person under examination;
+(a)
+the identity of the person under examination;
 (b) a statement of the information requested including its nature and
 the form in which the Applicant Party wishes to receive the
 information from the Requested Party;
-(c) the tax purposes for which the information requested is sought;
+(c)
+the tax purposes for which the information requested is sought;
 (d) grounds for believing that the information requested is held by the
 Requested Party or is in the possession or control of a person who
 is within the territorial jurisdiction of the Requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession or control of the information requested;
 (f)
 a statement that the request is in conformity with the laws and
 administrative practices of the Applicant Party, that the Applicant
 Party would be able to obtain the information under the laws or in
-
-Tax Information Authority Law (2014 Revision)
-207
 the normal course of administrative practices of the Applicant
 Party in similar circumstances and that the request is in
 conformity with the Agreement; and
@@ -10088,7 +10219,8 @@ disproportionate difficulties.
 The competent authority of the Requested Party shall forward the
 information requested as promptly as possible to the Applicant Party. To ensure a
 prompt response, the competent authority of the Requested Party shall:
-(a) confirm receipt of a request in writing to the competent authority
+(a)
+confirm receipt of a request in writing to the competent authority
 of the Applicant Party and shall notify the competent authority of
 the Applicant Party of deficiencies in the request, if any, within
 sixty days of the receipt of the request; and
@@ -10096,6 +10228,9 @@ sixty days of the receipt of the request; and
 to obtain and provide the information within ninety days of the
 receipt of the request, including if it encounters obstacles in
 furnishing the information or it refuses to furnish the information,
+
+Tax Information Authority Law (2016 Revision)
+205
 immediately inform the Applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
@@ -10117,12 +10252,6 @@ for the conduct of the examination. All decisions with respect to the conduct of
 the examination shall be made by the Requested Party conducting the
 examination.
 
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-208
 Article 7
 POSSIBILITY OF DECLINING A REQUEST
 1.
@@ -10146,6 +10275,9 @@ trade process merely because it meets the criteria in that paragraph.
 The Requested Party may decline a request for information if the disclosure
 of the information requested would be contrary to public policy (ordre public) of
 the Requested Party.
+
+Tax Information Authority Law (2016 Revision)
+206
 4.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
@@ -10156,6 +10288,7 @@ provision of the tax laws of the Applicant Party, or any requirement connected
 therewith, which discriminates against a national of the Requested Party as
 compared with a national of the Applicant Party in the same circumstances.
 
+
 Article 8
 CONFIDENTIALITY
 Any information received by a Contracting Party under this Agreement shall be
@@ -10165,9 +10298,6 @@ with the assessment or collection of, the enforcement or prosecution in respect 
 or the determination of appeals in relation to, the taxes covered by the Agreement.
 Such persons or authorities shall use such information only for such purposes.
 They may disclose the information in public court proceedings or in judicial
-
-Tax Information Authority Law (2014 Revision)
-209
 decisions. The information may not be disclosed to any other person or authority,
 including those in non-Contracting Parties, without the express written consent of
 the Requested Party.
@@ -10177,12 +10307,19 @@ COSTS
 Incidence of costs incurred in providing assistance shall be agreed by the
 competent authorities of the Contracting Parties.
 
+
+
 Chapter 3
 ALLOCATION OF RIGHTS OF TAXATION
 Article 10
 PERSONS COVERED
 This Chapter shall apply to individuals who are residents of one or both of the
 Contracting Parties.
+
+
+
+Tax Information Authority Law (2016 Revision)
+207
 
 Article 11
 TAXES COVERED
@@ -10205,10 +10342,8 @@ RESIDENT
 1.
 For the purposes of this Chapter, the term “resident of a Contracting Party”
 means:
-
-Tax Information Authority Law (2014 Revision)
-210
-(a) in the case of Japan, any individual who, under the laws of Japan,
+(a)
+in the case of Japan, any individual who, under the laws of Japan,
 is liable to tax therein by reason of his domicile, residence or any
 other criterion of a similar nature except any individual who is
 liable to tax in Japan in respect only of income from sources in
@@ -10219,7 +10354,8 @@ the Cayman Islands.
 2.
 Where by reason of paragraph 1 an individual is a resident of both
 Contracting Parties, then his status shall be determined as follows:
-(a) he shall be deemed to be a resident only of the Contracting Party
+(a)
+he shall be deemed to be a resident only of the Contracting Party
 in which he has a permanent home available to him; if he has a
 permanent home available to him in both Contracting Parties, he
 shall be deemed to be a resident only of the Contracting Party
@@ -10230,7 +10366,11 @@ interests cannot be determined, or if he has not a permanent home
 available to him in either Contracting Party, he shall be deemed to
 be a resident only of the Contracting Party in which he has an
 habitual abode;
-(c) if he has an habitual abode in both Contracting Parties or in
+
+Tax Information Authority Law (2016 Revision)
+208
+(c)
+if he has an habitual abode in both Contracting Parties or in
 neither of them, the competent authorities of the Contracting
 Parties shall settle the question by mutual agreement.
 
@@ -10249,9 +10389,6 @@ services rendered to that Contracting Party or political subdivision or local
 authority, in the discharge of functions of a governmental nature, shall be taxable
 only in that Contracting Party. However, such salaries, wages and other similar
 remuneration shall be taxable only in the other Contracting Party if the services
-
-Tax Information Authority Law (2014 Revision)
-211
 are rendered in that other Contracting Party and the individual is a resident of that
 other Contracting Party who did not become a resident of that other Contracting
 Party solely for the purpose of rendering the services.
@@ -10275,6 +10412,9 @@ who is present in the first-mentioned Contracting Party solely for the purpose o
 his education or training receives for the purpose of his maintenance, education or
 training shall not be taxed in the first-mentioned Contracting Party, provided that
 such payments arise from sources outside the first-mentioned Contracting Party.
+
+Tax Information Authority Law (2016 Revision)
+209
 The exemption provided by this Article shall apply to a business apprentice only
 for a period not exceeding one year from the date on which he first begins his
 training in the first-mentioned Contracting Party.
@@ -10291,9 +10431,6 @@ Parties, present his case to the competent authority of the Contracting Party of
 which he is a resident. The case must be presented within three years from the
 first notification of the action resulting in taxation not in accordance with that
 Chapter.
-
-Tax Information Authority Law (2014 Revision)
-212
 2.
 The competent authority of a Contracting Party shall endeavour, if the
 objection appears to it to be justified and if it is not itself able to arrive at a
@@ -10319,6 +10456,9 @@ The headings of the Chapters and the Articles of this Agreement are inserted for
 convenience of reference only and shall not affect the interpretation of the
 Agreement.
 
+
+Tax Information Authority Law (2016 Revision)
+210
 Article 18
 ENTRY INTO FORCE
 1.
@@ -10331,12 +10471,10 @@ This Agreement shall be applicable for taxes levied on or after the date on
 which the Agreement enters into force.
 3.
 Notwithstanding paragraph 2, Chapter 3 shall be applicable:
-(a) with respect to taxes withheld at source, for amounts taxable on
+(a)
+with respect to taxes withheld at source, for amounts taxable on
 or after 1 January in the calendar year next following that in
 which this Agreement enters into force; and
-
-Tax Information Authority Law (2014 Revision)
-213
 (b) with respect to taxes on income which are not withheld at source,
 as regards income for any taxable year beginning on or after 1
 January in the calendar year next following that in which this
@@ -10349,20 +10487,25 @@ Either Contracting Party may terminate the Agreement by giving written notice of
 termination at least six months before the end of any calendar year beginning after
 the expiry of five years from the date of entry into force of the Agreement. In
 such event, the Agreement shall cease to have effect:
-(a) with respect to taxes withheld at source, for amounts taxable on
+(a)
+with respect to taxes withheld at source, for amounts taxable on
 or after 1 January in the calendar year next following that in
 which the notice is given;
 (b) with respect to taxes on income which are not withheld at source,
 as regards income for any taxable year beginning on or after 1
 January in the calendar year next following that in which the
 notice is given; and
-(c) with respect to other taxes, as regards taxes levied on or after 1
+(c)
+with respect to other taxes, as regards taxes levied on or after 1
 January in the calendar year next following that in which the
 notice is given.
 
 IN WITNESS WHEREOF the undersigned, being duly authorised thereto by their
 respective Governments, have signed this Agreement.
 
+
+Tax Information Authority Law (2016 Revision)
+211
 DONE in duplicate at London this seventh day of February, 2011, in the English
 and Japanese languages, each text being equally authentic.
 
@@ -10379,10 +10522,6 @@ MR. HITOSHI NODA
 
 
 
-
-
-Tax Information Authority Law (2014 Revision)
-214
 SCHEDULE 23
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -10409,6 +10548,9 @@ administrative practice of the Requested Party remain applicable to the extent t
 they do not unduly prevent or delay effective exchange of information.
 
 
+
+Tax Information Authority Law (2016 Revision)
+212
 Article 2
 Jurisdiction
 Information shall be exchanged in accordance with this Agreement without regard
@@ -10417,13 +10559,6 @@ information is held by, a resident of a Contracting Party. However, a Requested
 Party is not obliged to provide information which is neither held by its authorities
 nor is in the possession or control of persons who are within its territorial
 jurisdiction.
-
-
-
-
-Tax Information Authority Law (2014 Revision)
-215
-
 Article 3
 Taxes Covered
 1.
@@ -10441,7 +10576,8 @@ Article 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
-(a) the term “Cayman Islands” means the territory of the Cayman
+(a)
+the term “Cayman Islands” means the territory of the Cayman
 Islands and includes its territorial sea and any areas beyond its
 territorial sea within which sovereign rights may be exercised in
 accordance with international law including the UN Convention
@@ -10452,25 +10588,27 @@ zone in which India has sovereign rights, other rights and
 jurisdiction, according to the Indian law and in accordance with
 international law, including the UN Convention on the Law of the
 Sea;
-(c) the term "Contracting Party" means the Cayman Islands or India
+(c)
+the term "Contracting Party" means the Cayman Islands or India
 as the context requires;
 (d) the term "competent authority" means:
 
 i) in the case of the Cayman Islands, the Tax Information
 Authority or its authorised representative;
 
+Tax Information Authority Law (2016 Revision)
+213
+
 ii) in the case of India, the Finance Minister, Government of
 India, or its authorised representative;
-(e) the term "person" includes an individual, a company, a body of
+(e)
+the term "person" includes an individual, a company, a body of
 persons and any other entity which is treated as a taxable unit
 under the taxation laws in force in the respective Contracting
 Parties;
 (f)
 the term "company" means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-
-Tax Information Authority Law (2014 Revision)
-216
 (g) the term "publicly traded company" means any company whose
 principal class of shares is listed on a recognised stock exchange
 provided its listed shares can be readily purchased or sold by the
@@ -10513,6 +10651,9 @@ information;
 (o) the term “information gathering measures" means laws and
 administrative or judicial procedures that enable a Contracting
 Party to obtain and provide the requested information;
+
+Tax Information Authority Law (2016 Revision)
+214
 (p) the term "information" means any fact, statement, document or
 record in whatever form.
 2.
@@ -10520,9 +10661,6 @@ As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires or
 the competent authorities agree to a common meaning pursuant to the provisions
 of Article 10 of this Agreement, have the meaning that it has at that time under
-
-Tax Information Authority Law (2014 Revision)
-217
 the law of that Party, any meaning under the applicable tax laws of that Party
 prevailing over a meaning given to the term under other laws of that Party.
 
@@ -10549,7 +10687,8 @@ depositions of witnesses and authenticated copies of original records.
 4.
 Each Contracting Party shall ensure that its competent authority, for the
 purposes of this Agreement, has the authority to obtain and provide upon request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person, including nominees and trustees, acting in an agency or
 fiduciary capacity;
 (b) information regarding the legal and beneficial ownership of
@@ -10560,15 +10699,16 @@ such persons in an ownership chain; in the case of collective
 investment funds or schemes, information on shares, units and
 other interests; in the case of trusts, information on settlors,
 trustees and beneficiaries; in the case of foundations, information
-on founders, members of the foundation council and
+on founders,
+members of the foundation council and
+
+Tax Information Authority Law (2016 Revision)
+215
 beneficiaries; and equivalent information in case of entities that
 are neither trusts nor foundations.
 5.
 This Agreement does not create an obligation on the Contracting Parties to
 obtain or provide ownership information with respect to publicly traded
-
-Tax Information Authority Law (2014 Revision)
-218
 companies or public collective investment funds or schemes unless such
 information can be obtained without giving rise to disproportionate difficulties.
 6.
@@ -10576,12 +10716,15 @@ The competent authority of the Requesting Party shall provide the following
 information to the competent authority of the Requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) the period for which information is requested;
-(c) the nature of the information requested and the form in which the
+(c)
+the nature of the information requested and the form in which the
 Requesting Party would prefer to receive it;
 (d) the tax purpose for which the information is sought;
-(e) grounds for believing that the information requested is present in
+(e)
+grounds for believing that the information requested is present in
 the Requested Party or is in the possession or control of a person
 within the jurisdiction of the Requested Party;
 (f)
@@ -10601,7 +10744,8 @@ those that would give rise to disproportionate difficulties.
 The competent authority of the Requested Party shall forward the requested
 information as promptly as possible to the Requesting Party.  To ensure a prompt
 response, the competent authority of the Requested Party shall:
-(a) confirm receipt of a request in writing to the competent authority
+(a)
+confirm receipt of a request in writing to the competent authority
 of the Requesting Party and shall notify the competent authority
 of the Requesting Party of deficiencies in the request, if any,
 within 60 days of the receipt of the request; and
@@ -10610,12 +10754,12 @@ to obtain and provide the information within 90 days of receipt of
 the request, including if it encounters obstacles in furnishing the
 information or it refuses to furnish the information, it shall
 immediately inform the Requesting Party, explaining the reason
+
+Tax Information Authority Law (2016 Revision)
+216
 for its inability, the nature of the obstacles or the reasons for its
 refusal.
 
-
-Tax Information Authority Law (2014 Revision)
-219
 Article 6
 Tax Examinations Abroad
 1.
@@ -10643,24 +10787,27 @@ Article 7
 Possibility of Declining a Request for Information
 1.
 The competent authority of the Requested Party may decline to assist:
-(a) where the request is not made in conformity with this Agreement;
+(a)
+where the request is not made in conformity with this Agreement;
 (b) where the Requesting Party has not pursued all means available in
 its own territory to obtain the information, except where recourse
 to such means would give rise to disproportionate difficulty; or
-(c) where disclosure of the information would be contrary to public
+(c)
+where disclosure of the information would be contrary to public
 policy (ordre public) of the Requested Party.
 2.
 This Agreement shall not impose on a Contracting Party the obligation:
-(a) to supply information which would disclose any trade, business,
+(a)
+to supply information which would disclose any trade, business,
 industrial, commercial or professional secret or trade process,
 provided that information described in paragraph 4 of Article 5
 shall not be treated as such a secret or trade process merely
 because it meets the criteria in that paragraph;
+
+Tax Information Authority Law (2016 Revision)
+217
 (b) to obtain or provide information which would reveal confidential
 communications between a client and an attorney, solicitor or
-
-Tax Information Authority Law (2014 Revision)
-220
 other admitted legal representative where such communications
 are:
 
@@ -10669,7 +10816,8 @@ advice; or
 
 ii) produced for the purposes of use in existing or contemplated
 legal proceedings.
-(c) to carry out administrative measures at variance with its laws and
+(c)
+to carry out administrative measures at variance with its laws and
 administrative practices, provided nothing in this subparagraph
 shall affect the obligations of a Contracting Party under paragraph
 4 of Article 5.
@@ -10705,9 +10853,9 @@ authority of the Requested Party.
 
 
 
+Tax Information Authority Law (2016 Revision)
+218
 
-Tax Information Authority Law (2014 Revision)
-221
 Article 9
 Implementation Legislation
 The Contracting Parties shall enact any legislation necessary to comply with, and
@@ -10748,18 +10896,20 @@ costs and overhead expenses incurred by the Requested Party in reviewing and
 responding to information requests submitted by the Requested Party. Examples
 of extraordinary costs incurred in providing assistance include, but are not limited
 to the following:
-
-Tax Information Authority Law (2014 Revision)
-222
-(a) reasonable fees charged by third parties for copying documents
+(a)
+reasonable fees charged by third parties for copying documents
 on behalf of the Requested Party;
+
+Tax Information Authority Law (2016 Revision)
+219
 (b) reasonable costs of engaging interpreters, translators or other
 agreed experts;
-(c) reasonable costs of conveying documents to the Requesting Party;
+(c)
+reasonable costs of conveying documents to the Requesting Party;
 (d) reasonable litigation costs of the Requested Party in relation to a
 specific request for information; and
-(e) reasonable costs for obtaining depositions or testimony.
-
+(e)
+reasonable costs for obtaining depositions or testimony.
 
 Article 12
 Entry into Force
@@ -10791,9 +10941,6 @@ provisions of the Agreement.
 In witness whereof, the undersigned being duly authorised thereto, have signed
 this Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-223
 DONE in duplicate at Grand Cayman this 21st day of March 2011, each in the
 English and Hindi languages, all texts being equally authentic. In case of
 divergence of interpretation, the English text shall prevail.
@@ -10801,6 +10948,9 @@ divergence of interpretation, the English text shall prevail.
 
 
 
+
+Tax Information Authority Law (2016 Revision)
+220
 For the Government of the Cayman
 Islands:
 For the Government of the Republic of
@@ -10809,6 +10959,7 @@ HON. W. MCKEEVA BUSH OBE,
 JP
 HIS EXCELLENCY
 MOHINDER S. GROVER
+
 
 
 
@@ -10837,9 +10988,6 @@ The Parties through their competent authorities shall provide assistance through
 exchange of information that is foreseeably relevant to the administration and
 enforcement of the domestic laws of the Parties concerning the taxes covered by
 this Agreement, including information that is foreseeably relevant to the
-
-Tax Information Authority Law (2014 Revision)
-224
 determination, assessment, enforcement or collection of tax with respect to
 persons subject to such taxes, or to the investigation of tax matters or the
 prosecution of criminal tax matters in relation to such persons. A requested Party
@@ -10847,6 +10995,9 @@ is not obliged to provide information which is neither held by its authorities n
 the possession of or obtainable by persons who are within its territorial
 jurisdiction. The rights and safeguards secured to persons by the laws or
 administrative practice of the requested Party remain applicable. The requested
+
+Tax Information Authority Law (2016 Revision)
+221
 Party shall use its best endeavours to ensure that the effective exchange of
 information is not unduly prevented or delayed.
 
@@ -10880,7 +11031,8 @@ ARTICLE 3
 GENERAL DEFINITIONS
 1.
 In this Agreement:
-(a) the term “Cayman Islands” means the territory of the Cayman
+(a)
+the term “Cayman Islands” means the territory of the Cayman
 Islands and includes the territorial sea, areas within the maritime
 boundaries of the Cayman Islands and any area within which in
 accordance with international law the rights of the Cayman
@@ -10889,16 +11041,17 @@ resources may be exercised; and
 (b) the term “South Africa” means the Republic of South Africa and,
 when used in a geographical sense, includes the territorial sea
 thereof as well as any area outside the territorial sea, including the
-
-Tax Information Authority Law (2014 Revision)
-225
 continental shelf, which has been or may hereafter be designated,
 under the laws of South Africa and in accordance with
 international law, as an area within which South Africa may
 exercise sovereign rights of jurisdiction;
-(c) the term “company” means any body corporate or any entity that
+(c)
+the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
 (d) the term "competent authority" means:
+
+Tax Information Authority Law (2016 Revision)
+222
 
 (i) in the case of the Cayman Islands, the Tax Information
 Authority or its authorised representative; and
@@ -10906,7 +11059,8 @@ Authority or its authorised representative; and
 (ii) in the case of South Africa, the Commissioner of the South
 African Revenue Service or an authorised representative of
 the Commissioner;
-(e) the term “criminal laws” means all criminal laws designated as
+(e)
+the term “criminal laws” means all criminal laws designated as
 such under domestic law, irrespective of whether such are
 contained in the tax laws, the criminal code or other statutes;
 (f)
@@ -10942,9 +11096,6 @@ a limited group of investors;
 (n) the term "requested Party" means the Party to this Agreement
 which is requested to provide or has provided information in
 response to a request;
-
-Tax Information Authority Law (2014 Revision)
-226
 (o) the term "requesting Party" means the Party to this Agreement
 submitting a request for or having received information from the
 requested Party; and
@@ -10952,6 +11103,9 @@ requested Party; and
 2.
 As regards the application of this Agreement at any time by a Party, any
 term not defined therein shall, unless the context otherwise requires, have the
+
+Tax Information Authority Law (2016 Revision)
+223
 meaning that it has at that time under the laws of that Party, any meaning under
 the applicable tax laws of that Party prevailing over a meaning given to the term
 under other laws of that Party.
@@ -10985,32 +11139,37 @@ depositions of witnesses and authenticated copies of original records.
 Each Party shall ensure that it has the authority, subject to the terms of
 Article 1, to obtain and provide, through its competent authority and upon
 request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person, including nominees and trustees, acting in an agency or
 fiduciary capacity;
-
-Tax Information Authority Law (2014 Revision)
-227
 (b) information regarding the legal and beneficial ownership of
 companies, partnerships, foundations and other persons, including
 in the case of collective investment schemes, information on
 shares, units and other interests;
-(c) in the case of trusts, information on settlors, trustees and
+(c)
+in the case of trusts, information on settlors, trustees and
 beneficiaries.
 5.
 This Agreement does not create an obligation for a Party to obtain or
 provide ownership information with respect to publicly traded companies or
+
+Tax Information Authority Law (2016 Revision)
+224
 public collective investment schemes, unless such information can be obtained
 without giving rise to disproportionate difficulties.
 6.
 Any request for information shall be formulated with the greatest detail
 possible in specifying in writing:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) the period for which the information is requested;
-(c) the nature of the information requested and the form in which the
+(c)
+the nature of the information requested and the form in which the
 requesting Party would prefer to receive it;
 (d) the tax purpose for which the information is sought;
-(e) the reasons for believing that the information requested is
+(e)
+the reasons for believing that the information requested is
 foreseeably relevant to tax administration and enforcement of the
 requesting Party, with respect to the person identified in
 subparagraph (a) of this paragraph;
@@ -11037,9 +11196,6 @@ the request to the competent authority of the requesting Party and shall use its
 endeavours to forward the requested information to the requesting Party with the
 least possible delay.
 
-
-Tax Information Authority Law (2014 Revision)
-228
 ARTICLE 5
 TAX EXAMINATIONS ABROAD
 1.
@@ -11049,6 +11205,9 @@ enter the territory of the requested Party, to the extent permitted under its
 domestic laws, to interview individuals and examine records with the prior
 written consent of the individuals or other persons concerned. The competent
 authority of the requesting Party shall notify the competent authority of the
+
+Tax Information Authority Law (2016 Revision)
+225
 requested Party of the time and place of the intended meeting with the individuals
 concerned.
 2.
@@ -11069,11 +11228,13 @@ ARTICLE 6
 POSSIBILITY OF DECLINING A REQUEST
 1.
 The competent authority of the requested Party may decline to assist:
-(a) where the request is not made in conformity with this Agreement;
+(a)
+where the request is not made in conformity with this Agreement;
 (b) where the requesting Party has not pursued all means available in
 its own territory to obtain the information, except where recourse
 to such means would give rise to disproportionate difficulty; or
-(c) where the disclosure of the information requested would be
+(c)
+where the disclosure of the information requested would be
 contrary to public policy of the requested Party.
 2.
 This Agreement shall not impose upon a requested Party any obligation to
@@ -11084,9 +11245,6 @@ treated as such a secret or trade process.
 3.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
-
-Tax Information Authority Law (2014 Revision)
-229
 4.
 The requested Party shall not be required to obtain and provide information
 which, if the requested information was within the jurisdiction of the requesting
@@ -11099,6 +11257,9 @@ law of the requesting Party, or any requirement connected therewith, which
 discriminates against a national or citizen of the requested Party as compared with
 a national or citizen of the requesting Party in the same circumstances.
 
+Tax Information Authority Law (2016 Revision)
+226
+
 ARTICLE 7
 CONFIDENTIALITY
 1.
@@ -11110,7 +11271,8 @@ courts and administrative bodies) concerned with the purposes specified in Artic
 1, and used by such persons or authorities only for such purposes, including the
 determination of any appeal. For these purposes, information may be disclosed in
 public court proceedings or in judicial decisions:
-(a) Such information may not be used for any purpose other than for
+(a)
+Such information may not be used for any purpose other than for
 the purposes stated in Article 1 without the express written
 consent of the competent authority of the requested Party.
 (b) Information provided to a requesting Party under this Agreement
@@ -11128,10 +11290,6 @@ requested Party shall consult with the competent authority of the requesting Par
 in advance if the costs of providing information with respect to a specific request
 are expected to be significant.
 
-
-
-Tax Information Authority Law (2014 Revision)
-230
 ARTICLE 9
 MUTUAL AGREEMENT PROCEDURE
 1.
@@ -11145,16 +11303,19 @@ Articles 4, 5 and 8.
 3.
 The competent authorities of the Parties may communicate with each other
 directly for purposes of reaching agreement under this Article.
+
+Tax Information Authority Law (2016 Revision)
+227
 4.
 The Parties shall agree on other forms of dispute resolution should this
 become necessary.
-
 ARTICLE 10
 ENTRY INTO FORCE
 This Agreement shall enter into force 30 days after receipt of written notification
 by the latter Party of completion of all legal formalities required for entry into
 force. Upon the date of entry into force, it shall have effect:
-(a) for criminal tax matters on that date; and
+(a)
+for criminal tax matters on that date; and
 (b) for all other matters covered in Article 1 on that date, but only in
 respect of taxable periods beginning on or after that date or,
 where there is no taxable period, all charges to tax arising on or
@@ -11176,9 +11337,6 @@ If the Agreement is terminated the Parties shall remain bound by the
 provisions of Article 7 with respect to any information obtained under this
 Agreement.
 
-Tax Information Authority Law (2014 Revision)
-231
-
 IN WITNESS WHEREOF the undersigned, being duly authorised by their
 respective Governments, have signed and sealed this Agreement in two originals
 in the English language, both texts being equally authentic.
@@ -11194,6 +11352,11 @@ THE CAYMAN ISLANDS
 FOR THE GOVERNMENT OF THE
 REPUBLIC OF SOUTH AFRICA”.
 
+
+
+
+Tax Information Authority Law (2016 Revision)
+228
 
 SCHEDULE 25
 
@@ -11220,9 +11383,6 @@ exchange of information that is foreseeably relevant to the administration and
 enforcement of the domestic laws of the Parties concerning taxes covered by this
 Agreement, including information that is foreseeably relevant to the
 determination, assessment or collection of such taxes, the recovery and
-
-Tax Information Authority Law (2014 Revision)
-232
 enforcement of tax claims, or the investigation of tax matters or the prosecution of
 criminal tax matters. Information shall be exchanged in accordance with the
 provisions of this Agreement and shall be treated as confidential in the manner
@@ -11236,6 +11396,9 @@ Jurisdiction
 A requested Party is not obligated to provide information which is neither held by
 its authorities nor in the possession of or obtainable by persons who are within its
 territorial jurisdiction.
+
+Tax Information Authority Law (2016 Revision)
+229
 
 Article 3
 Taxes covered
@@ -11267,9 +11430,6 @@ a)
 and includes the territorial sea, areas within the maritime
 boundaries of the Cayman Islands and any area within which in
 accordance with international law the rights of the Cayman
-
-Tax Information Authority Law (2014 Revision)
-233
 Islands with respect to the seabed and sub-soil and their natural
 resources may be exercised;
 b)
@@ -11289,6 +11449,9 @@ explicitly restricted to a limited group of investors;
 d)
 “company” means any body corporate or any entity that is treated
 as a body corporate for tax purposes;
+
+Tax Information Authority Law (2016 Revision)
+230
 e)
 “competent authority” means:
 
@@ -11327,9 +11490,6 @@ m) “publicly traded company” means any company whose principal
 class of shares is listed on a recognised stock exchange provided
 its listed shares can be readily purchased or sold by the public.
 Shares can be purchased or sold “by the public” if the purchase or
-
-Tax Information Authority Law (2014 Revision)
-234
 sale of shares is not implicitly or explicitly restricted to a limited
 group of investors;
 n)
@@ -11350,6 +11510,9 @@ q)
 2.
 As regards the application of this Agreement at any time by a Party, any
 term not defined therein shall, unless the context otherwise requires, have the
+
+Tax Information Authority Law (2016 Revision)
+231
 meaning that it has at that time under the law of that Party, any meaning under the
 applicable tax laws of that Party prevailing over a meaning given to the term
 under other laws of that Party.
@@ -11377,9 +11540,6 @@ own tax purposes.
 3.
 If specifically requested by the competent authority of the requesting Party,
 the competent authority of the requested Party shall provide information under
-
-Tax Information Authority Law (2014 Revision)
-235
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
 4.
@@ -11409,6 +11569,9 @@ information on shares, units and other interests;
 protectors, enforcers and beneficiaries,
 provided that this Agreement does not create an obligation for a Party to obtain or
 provide ownership information with respect to publicly traded companies or
+
+Tax Information Authority Law (2016 Revision)
+232
 public collective investment funds or schemes, unless such information can be
 obtained without giving rise to disproportionate difficulties.
 5.
@@ -11443,9 +11606,6 @@ requesting Party then the competent authority of the requesting
 Party would be able to obtain the information under the laws of
 the requesting Party or in the normal course of administrative
 practice and that it is in conformity with this Agreement;
-
-Tax Information Authority Law (2014 Revision)
-236
 i)
 a statement that the requesting Party has pursued all means
 available in its own territory to obtain the information, except
@@ -11466,6 +11626,9 @@ to obtain and provide the information within 90 days of receipt of
 the complete request, including if it encounters obstacles in
 furnishing the information or it refuses to furnish the information,
 it shall immediately inform the competent authority of the
+
+Tax Information Authority Law (2016 Revision)
+233
 requesting Party, explaining the reason for its inability, the nature
 of the obstacles or the reasons for its refusal.
 
@@ -11494,9 +11657,6 @@ the procedures and conditions required by the first-mentioned Party for the
 conduct of the examination. All decisions with respect to the conduct of the tax
 examination shall be made by the Party conducting the examination.
 
-Tax Information Authority Law (2014 Revision)
-237
-
 Article 7
 Possibility of Declining a Request
 1.
@@ -11514,6 +11674,9 @@ contrary to public policy.
 This Agreement shall not impose on a requested Party the obligation to
 provide information subject to legal privilege or which would disclose any trade,
 business, industrial, commercial or professional secret or trade process, provided
+
+Tax Information Authority Law (2016 Revision)
+234
 that information of the type referred to in Article 5, paragraph 4 shall not by
 reason of that fact alone be treated as such a secret or trade process.
 3.
@@ -11542,9 +11705,6 @@ courts and administrative bodies) concerned with the purposes specified in Artic
 1, and used by such persons or authorities only for such purposes, including the
 determination of any appeal. For these purposes, information may be disclosed in
 public court proceedings or in judicial decisions.
-
-Tax Information Authority Law (2014 Revision)
-238
 3.
 Such information may not be used for any purpose other than for the
 purposes stated in Article 1 without the express written consent of the competent
@@ -11561,6 +11721,9 @@ advisors in connection with litigation or otherwise) shall be borne by the
 requesting Party. The respective competent authorities shall consult from time to
 time with regard to this Article, and in particular the competent authority of the
 requested Party shall consult with the competent authority of the requesting Party
+
+Tax Information Authority Law (2016 Revision)
+235
 in advance if the costs of providing information with respect to a specific request
 are expected to be significant.
 
@@ -11586,9 +11749,6 @@ procedures required by its law for the entry into force of this Agreement.
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect:
-
-Tax Information Authority Law (2014 Revision)
-239
 a)
 with respect to criminal tax matters for taxable periods beginning
 on or after 1 September 2005 or, where there is no taxable period,
@@ -11608,6 +11768,9 @@ This Agreement shall remain in force until terminated by a Party.
 2.
 Either Party may terminate the Agreement by giving written notice of
 termination to the other Party. In such case, the Agreement shall cease to have
+
+Tax Information Authority Law (2016 Revision)
+236
 effect on the first day of the month following the end of the period of six months
 after the date of receipt of notice of termination by the other Party.
 3.
@@ -11631,8 +11794,7 @@ JP
 MR. LYNDON TROTT
 
 
-Tax Information Authority Law (2014 Revision)
-240
+
 SCHEDULE 26
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -11648,6 +11810,9 @@ Desiring to provide a framework for cooperation and facilitate the exchange of
 information with respect to taxes,
 Have agreed as follows:
 
+
+Tax Information Authority Law (2016 Revision)
+237
 ARTICLE 1
 SCOPE OF AGREEMENT
 1.
@@ -11669,9 +11834,6 @@ A requested Party is not obliged to provide information which is neither held by
 its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
-
-Tax Information Authority Law (2014 Revision)
-241
 
 ARTICLE 3
 TAXES COVERED
@@ -11697,6 +11859,9 @@ or in place of, any of the existing taxes listed in paragraph 1.
 The taxes covered by this Agreement may be expanded or modified by
 mutual agreement of the Contracting Parties in the form agreed upon by both
 Contracting Parties.
+
+Tax Information Authority Law (2016 Revision)
+238
 4.
 The competent authorities of the Contracting Parties shall notify each other
 of any substantial changes to the taxation and related information gathering
@@ -11722,9 +11887,6 @@ boundaries of the Cayman Islands and any area within which in
 accordance with international law the rights of the Cayman
 Islands with respect to the seabed and sub-soil and their natural
 resources may be exercised;
-
-Tax Information Authority Law (2014 Revision)
-242
 c)
 the term “person” includes an individual, a company and any
 other body of persons;
@@ -11750,6 +11912,9 @@ Exchange or the Shenzhen Stock Exchange;
 
 (iii)  any other stock exchange which the competent authorities
 agree to recognize for the purposes of this Agreement;
+
+Tax Information Authority Law (2016 Revision)
+239
 f)
 the term “collective investment fund or scheme” means any
 pooled investment vehicle, irrespective of legal form. The term
@@ -11783,9 +11948,6 @@ l)
 the term “requested Party” means the Party to this Agreement
 which is requested to provide or has provided information in
 response to a request.
-
-Tax Information Authority Law (2014 Revision)
-243
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
@@ -11804,6 +11966,9 @@ would constitute a tax offence under the laws of the requested Party if it occur
 in the territory of the requested Party.  If the information received by the
 competent authority of the requested Party is not sufficient to enable it to comply
 with the request for information, it shall advise the competent authority of the
+
+Tax Information Authority Law (2016 Revision)
+240
 requesting Party of that fact and request such additional information as may be
 required to enable the effective processing of the request.
 2.
@@ -11831,9 +11996,6 @@ companies, partnerships, trusts, foundations and other persons,
 including, within the constraints of Article 2, ownership
 information on all such persons in an ownership chain; in the case
 of trusts, information on settlors, trustees, and beneficiaries; and
-
-Tax Information Authority Law (2014 Revision)
-244
 in the case of foundations, information on founders, members,
 beneficiaries and directors or other senior officers of the
 foundation.
@@ -11859,6 +12021,9 @@ and the form in which the requesting Party would prefer to
 receive the information;
 d)
 the tax purposes for which the information is sought;
+
+Tax Information Authority Law (2016 Revision)
+241
 e)
 grounds for believing that the information requested is present in
 the territory of the requested Party or is in the possession or
@@ -11887,9 +12052,6 @@ Party shall:
 a)
 confirm receipt of a request in writing to the competent authority
 of the requesting Party and shall notify the competent authority of
-
-Tax Information Authority Law (2014 Revision)
-245
 the requesting Party of any deficiencies in the request within 60
 days of receipt of the request; and
 b)
@@ -11910,6 +12072,9 @@ receipt of notice of a reasonable time from the requesting Party, allow
 representatives of the competent authority of the requesting Party to enter the
 territory of the requested Party in connection with a request to interview persons
 and examine records with the prior written consent of the persons concerned. The
+
+Tax Information Authority Law (2016 Revision)
+242
 competent authorities of the Contracting Parties shall agree on the time and place
 of the intended meeting with the persons concerned.
 2.
@@ -11934,9 +12099,6 @@ The competent authority of the requested Party may decline to assist:
 a)
 where the request is not made in conformity with  this
 Agreement;
-
-Tax Information Authority Law (2014 Revision)
-246
 b)
 where the requesting Party has not pursued all means available in
 its own territory to obtain the information, except where recourse
@@ -11962,6 +12124,9 @@ proceedings;
 b)
 Information held with the intention of furthering a criminal purpose is
 not subject to legal privilege, and nothing in this Article shall prevent a
+
+Tax Information Authority Law (2016 Revision)
+243
 professional legal advisor from providing the name and address of a
 client where doing so would not constitute a breach of legal privilege.
 4.
@@ -11986,9 +12151,6 @@ All information provided and received by the Competent Authorities of the
 Contracting Parties shall be treated as confidential in the same manner as
 information obtained under its domestic legislation; or according to the
 confidentiality conditions applicable in the jurisdiction of the Contracting Party
-
-Tax Information Authority Law (2014 Revision)
-247
 that provides such information if the latter conditions are more restrictive and
 shall be disclosed only to persons or authorities (including courts and
 administrative bodies) in the jurisdiction of the Contracting Parties officially
@@ -12008,6 +12170,9 @@ The rights and safeguards secured to persons by the laws or administrative
 practices of the requested Party remain applicable to the extent that they do not
 unduly prevent or delay effective exchange of information.
 
+
+Tax Information Authority Law (2016 Revision)
+244
 ARTICLE 10
 ADMINISTRATIVE COSTS
 Unless the competent authorities of the Contracting Parties otherwise agree,
@@ -12024,11 +12189,6 @@ ARTICLE 11
 LANGUAGE
 Requests for assistance and responses thereto shall be in English.
 
-
-
-
-Tax Information Authority Law (2014 Revision)
-248
 ARTICLE 12
 MUTUAL AGREEMENT PROCEDURE
 1.
@@ -12051,6 +12211,9 @@ ENTRY INTO FORCE
 The Contracting Parties shall notify each other in writing that they have
 completed the internal legal procedures necessary for the entry into force of this
 Agreement. This Agreement shall enter into force on the thirtieth day upon the
+
+Tax Information Authority Law (2016 Revision)
+245
 receipt of the latter notification. This Agreement shall have effect in respect of
 taxable years beginning on or after the date of entry into force.
 
@@ -12071,8 +12234,6 @@ Agreement. All requests received up to the effective date of termination shall b
 dealt with in accordance with the terms of this Agreement.
 
 
-Tax Information Authority Law (2014 Revision)
-249
 IN WITNESS whereof the undersigned, duly authorized thereto, have signed this
 Agreement.
 
@@ -12092,11 +12253,16 @@ MADAME SONG LAN
 
 
 
+
+
 SCHEDULE 27
 
 AGREEMENT BETWEEN THE CAYMAN ISLANDS AND THE
 REPUBLIC OF ARGENTINA ON EXCHANGE OF INFORMATION ON
 TAX MATTERS
+
+Tax Information Authority Law (2016 Revision)
+246
 
 The Cayman Islands and the Republic of Argentina, desiring to conclude an
 Agreement on exchange of information on tax matters, have agreed as follows:
@@ -12116,10 +12282,6 @@ administrative practice of the Requested Party remain applicable. The Requested
 Party shall use its best endeavours to ensure that the effective exchange of
 information is not unduly prevented or delayed.
 
-
-
-Tax Information Authority Law (2014 Revision)
-250
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
@@ -12144,6 +12306,9 @@ b)
 In the case of the Cayman Islands, any tax imposed by the
 Cayman Islands which is substantially similar to existing taxes of
 the Republic of Argentina to which this agreement applies.
+
+Tax Information Authority Law (2016 Revision)
+247
 2.
 This Agreement shall also apply to any identical or any substantially similar
 taxes imposed after the date of signature of the Agreement in addition to or in
@@ -12167,9 +12332,6 @@ the term "competent authority" means:
 
 (i) in the Cayman Islands, the Tax Information Authority or a
 person or authority designated by it;
-
-Tax Information Authority Law (2014 Revision)
-251
 
 (ii) in the Republic of Argentina, the Head of the Federal
 Administration of Public Revenues or his authorized
@@ -12201,6 +12363,9 @@ pooled investment vehicle, irrespective of legal form. The term
 “public collective investment fund or scheme” means any
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or  scheme can be readily purchased,
+
+Tax Information Authority Law (2016 Revision)
+248
 sold or redeemed by the public. Units, shares or other interests in
 the fund or scheme can be readily purchased, sold or redeemed
 “by the public” if the purchase, sale or redemption is not
@@ -12225,9 +12390,6 @@ the term “tax offences” means  crimes or offences that are
 committed within the tax field and that are considered as such
 under domestic laws, irrespective of whether contained in the tax
 laws, the Criminal Code or other statutes;
-
-Tax Information Authority Law (2014 Revision)
-252
 o)
 the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether contained in the
@@ -12253,6 +12415,9 @@ Requested Party is not sufficient to enable it to comply with the request for
 information, that Party shall use all relevant information gathering measures to
 provide the Applicant Party with the information requested, notwithstanding that
 the Requested Party may not need such information for its own tax purposes.
+
+Tax Information Authority Law (2016 Revision)
+249
 3.
 If specifically requested by the competent authority of an Applicant Party,
 the competent authority of the Requested Party shall provide information under
@@ -12274,9 +12439,6 @@ persons in an ownership chain; in the case of trusts, information
 on settlors, trustees and beneficiaries; and in the case of
 foundations, information on founders, members of the foundation
 council and beneficiaries. Further, this Agreement does not create
-
-Tax Information Authority Law (2014 Revision)
-253
 an obligation on the Contracting Parties to obtain or provide
 ownership information with respect to publicly traded companies
 or public collective investment funds or schemes unless such
@@ -12315,6 +12477,9 @@ administrative practices of the Applicant Party, that if the
 requested information was within the jurisdiction of the Applicant
 Party then the competent authority of the Applicant Party would
 be able to obtain the information under the laws of the Applicant
+
+Tax Information Authority Law (2016 Revision)
+250
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 g)
@@ -12336,9 +12501,6 @@ to obtain and provide the information within 90 days of receipt of
 the request, including if it encounters obstacles in furnishing the
 information or it refuses to furnish the information, it shall
 immediately inform the Applicant Party, explaining the reason for
-
-Tax Information Authority Law (2014 Revision)
-254
 its inability, the nature of the obstacles or the reasons for its
 refusal.
 7.
@@ -12366,6 +12528,9 @@ If the request referred to in paragraph 2 is acceded to, the competent
 authority of the Contracting Party conducting the examination shall, as soon as
 possible, notify the competent authority of the other Party about the time and
 place of the examination, the authority or official designated to carry out the
+
+Tax Information Authority Law (2016 Revision)
+251
 examination and the procedures and conditions required by the firstmentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
@@ -12382,9 +12547,6 @@ made in conformity with this Agreement.
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to supply information which would disclose any trade, business,
 industrial, commercial or professional secret or trade process. Notwithstanding
-
-Tax Information Authority Law (2014 Revision)
-255
 the foregoing, information of the type referred to in Article 5, paragraph 4 shall
 not be considered as such a secret or trade process merely because it meets the
 criteria set forth in that paragraph.
@@ -12412,6 +12574,13 @@ therewith, which discriminates against a national or a citizen of the Requested
 Party as compared with a national or a citizen of the Applicant Party in the same
 circumstances.
 
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+252
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -12428,10 +12597,6 @@ in judicial decisions. The information may not be disclosed to any other person 
 entity or authority or any other jurisdiction without the express written consent of
 the competent authority of the Requested Party.
 
-
-
-Tax Information Authority Law (2014 Revision)
-256
 Article 9
 Costs
 Ordinary costs incurred in providing assistance shall be borne by the Requested
@@ -12458,6 +12623,9 @@ used under Articles 5 and 6.
 The competent authorities of the Contracting Parties may communicate with
 each other directly for purposes of reaching agreement under this Article.
 
+Tax Information Authority Law (2016 Revision)
+253
+
 Article 11
 Entry into Force
 1.
@@ -12474,9 +12642,6 @@ date;
 b)
 for all other matters covered in Article 1, for taxable periods
 beginning on or after the first day of January of the year next
-
-Tax Information Authority Law (2014 Revision)
-257
 following the date on which the Agreement enters into force, or
 where there is no taxable period, for all charges to tax arising on
 or after the first day of January of the year next following the date
@@ -12505,6 +12670,9 @@ them in the Spanish and English languages, both texts being equally authentic.
 
 
 
+
+Tax Information Authority Law (2016 Revision)
+254
 For the Government of the Cayman
 Islands:
 For the Republic of Argentina:
@@ -12513,8 +12681,7 @@ JP
 DR. RICARDO ECHEGARAY”.
 
 
-Tax Information Authority Law (2014 Revision)
-258
+
 SCHEDULE 28
 
 
@@ -12550,15 +12717,15 @@ other competent authorities of the requested Party give consent to it in accorda
 with the laws of the requested Party if such consent is, under these laws,
 necessary.
 
+
+Tax Information Authority Law (2016 Revision)
+255
 Article 2
 Jurisdiction
 A Requested Party is not obligated to provide information which is neither held
 by its authorities nor in the possession or control of persons who are within its
 territorial jurisdiction.
 
-
-Tax Information Authority Law (2014 Revision)
-259
 Article 3
 Taxes Covered
 1.
@@ -12601,6 +12768,9 @@ as a body corporate for tax purposes;
 e)
 "publicly traded company" means any company whose principal
 class of shares is listed on a recognized stock exchange provided
+
+Tax Information Authority Law (2016 Revision)
+256
 its listed shares can be readily purchased or sold by the public.
 Shares can be purchased or sold "by the public" if the purchase or
 sale of shares is not implicitly or explicitly restricted to a limited
@@ -12609,9 +12779,6 @@ f)
 "principal class of shares" means the class or classes of shares
 representing a majority of the voting power and value of the
 company;
-
-Tax Information Authority Law (2014 Revision)
-260
 g)
 "recognized stock exchange" means any stock exchange agreed
 upon by the competent authorities of the Contracting Parties;
@@ -12657,12 +12824,12 @@ As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
 have the meaning that it has at that time under the law of that Contracting Party
 for the purposes of taxes to which the Agreement applies, any meaning under the
+
+Tax Information Authority Law (2016 Revision)
+257
 applicable tax law of that Contracting Party prevailing over a meaning given to
 the term under other laws of that Contracting Party.
 
-
-Tax Information Authority Law (2014 Revision)
-261
 Article 5
 Exchange of Information upon Request
 1.
@@ -12707,11 +12874,11 @@ disproportionate difficulties.
 The competent authority of the requesting Party shall provide the following
 information to the competent authority of the requested Party to demonstrate the
 foreseeable relevance of the information to the request:
+
+Tax Information Authority Law (2016 Revision)
+258
 a)
 the identity of the person under examination or investigation;
-
-Tax Information Authority Law (2014 Revision)
-262
 b)
 a statement of the information sought including its nature and the
 form in which the requesting Party wishes to receive the
@@ -12763,8 +12930,8 @@ the other Contracting Party to enter the territory of the first-mentioned Party 
 interview individuals and examine records with the prior written consent of the
 persons concerned. The competent authority of the second-mentioned Party shall
 
-Tax Information Authority Law (2014 Revision)
-263
+Tax Information Authority Law (2016 Revision)
+259
 notify the competent authority of the first-mentioned Party of the time and place
 of the meeting with the individuals concerned.
 2.
@@ -12809,12 +12976,12 @@ proceedings.
 4.
 The requested Party may decline a request for information if the disclosure
 of the information would be contrary to public policy (ordre public).
-
-Tax Information Authority Law (2014 Revision)
-264
 5.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+260
 6.
 The requested Party may decline a request for information if the information
 is requested by the requesting Party to administer or enforce a provision of the tax
@@ -12845,15 +13012,15 @@ Implementation measures
 The Contracting Parties shall enact and publish the laws, and regulations
 necessary to comply with, and give effect to, the terms of the Agreement.
 
-
-Tax Information Authority Law (2014 Revision)
-265
 Article 11
 Language
 Request for assistance and answers thereto shall be drawn up in English or any
 other language agreed bilaterally between the competent authorities of the
 Contracting Parties under Article 13.
 
+
+Tax Information Authority Law (2016 Revision)
+261
 Article 12
 Other International Agreements or Arrangements
 The possibilities of assistance provided by this Agreement do not limit, nor are
@@ -12885,9 +13052,6 @@ into force of this Agreement. The Agreement shall enter into force on the date o
 the later of these notifications and its provisions shall have effect:
 a)
 for criminal tax matters on that date; and
-
-Tax Information Authority Law (2014 Revision)
-266
 b)
 for all other matters covered in Article 1 in respect of any tax year
 beginning on or after the first day of January of the calendar year
@@ -12899,6 +13063,9 @@ Termination
 This Agreement shall remain in force until terminated by a Contracting
 Party. Either Contracting Party may terminate the Agreement, through the
 diplomatic channels, by giving written notice of termination. In such event, the
+
+Tax Information Authority Law (2016 Revision)
+262
 Agreement shall cease to have effect on the first day of the month following the
 expiration of a period of six months after the date of receipt of notice of
 termination by the other Contracting Party.
@@ -12922,8 +13089,7 @@ SAMUEL BULGIN QC, JP
 BLANKA FAJKUSOVÁ
 
 
-Tax Information Authority Law (2014 Revision)
-267
+
 SCHEDULE 29
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -12949,6 +13115,9 @@ through exchange of information that is foreseeably relevant to the administrati
 and enforcement of the domestic laws of the Contracting Parties concerning taxes
 covered by this Agreement. Such information shall include information that is
 foreseeably relevant to the determination, assessment and collection of such taxes,
+
+Tax Information Authority Law (2016 Revision)
+263
 the recovery and enforcement of tax claims, or the investigation or prosecution of
 tax matters. Information shall be exchanged in accordance with the provisions of
 this Agreement and shall be treated as confidential in the manner provided in
@@ -12966,11 +13135,9 @@ Article 3
 Taxes covered
 1.
 This Agreement shall apply to the following taxes imposed :
-(a) by the Cayman Islands - taxes of every kind and description,
+(a)
+by the Cayman Islands - taxes of every kind and description,
 (hereinafter referred to as “the Cayman Islands tax”);
-
-Tax Information Authority Law (2014 Revision)
-268
 (b) by the State of Qatar - taxes on income or profits, (hereinafter
 referred to as “Qatari tax”).
 2.
@@ -12994,6 +13161,9 @@ boundaries of the Cayman Islands and any area within which in
 accordance with international law the rights of the Cayman
 Islands with respect to the seabed and sub-soil and their natural
 resources may be exercised;
+
+Tax Information Authority Law (2016 Revision)
+264
 c)
 the term "Qatar" means the State of Qatar’s lands, internal waters,
 territorial sea including its bed and subsoil, the airspace over
@@ -13022,9 +13192,6 @@ provided its listed shares can be readily purchased or sold by the
 public. Shares can be purchased or sold “by the public” if the
 purchase or sale of shares is not implicitly or explicitly restricted
 to a limited group of investors;
-
-Tax Information Authority Law (2014 Revision)
-269
 h)
 the term “principal class of shares” means the class or classes of
 shares representing a majority of the voting power and value of
@@ -13054,6 +13221,9 @@ n)
 the term “information gathering measures” means laws and
 administrative or judicial procedures that enable a Contracting
 Party to obtain and provide the requested information;
+
+Tax Information Authority Law (2016 Revision)
+265
 o)
 the term “information” means any fact, statement or record in any
 form whatever;
@@ -13077,9 +13247,6 @@ Exchange of Information Upon Request
 1.
 The competent authority of the requested Party shall provide upon request
 information for the purposes referred to in Article 1. Such information shall be
-
-Tax Information Authority Law (2014 Revision)
-270
 exchanged without regard to whether the conduct being investigated would
 constitute a crime under the laws of the requested Party if such conduct occurred
 in the requested Party.
@@ -13106,6 +13273,9 @@ b)
 information regarding the ownership of companies, partnerships,
 trusts, foundation, and other persons, including, within the
 constraints of Article 2, ownership information on all such
+
+Tax Information Authority Law (2016 Revision)
+266
 persons in an ownership chain; in the case of trusts, information
 on settlors, trustees and beneficiaries; and in the case of
 foundations, information on founders, members of the foundation
@@ -13135,9 +13305,6 @@ form in which the applicant Party wishes to receive the
 information from the requested Party;
 c)
 the tax purpose for which the information is sought;
-
-Tax Information Authority Law (2014 Revision)
-271
 d)
 grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
@@ -13163,6 +13330,9 @@ acknowledge receipt of the request to the competent authority of the requesting
 Contracting Party and shall use its best endeavors to forward the requested
 information to the requesting Contracting Party with the least reasonable delay.
 
+
+Tax Information Authority Law (2016 Revision)
+267
 Article 6
 Tax Examinations Abroad
 1.
@@ -13186,9 +13356,6 @@ If the request referred to in paragraph 2 is acceded to, the competent
 authority of the requested Contracting Party conducting the examination shall, as
 soon as possible, notify the competent authority of the requesting Contracting
 Party about the time and place of the examination, the authority or official
-
-Tax Information Authority Law (2014 Revision)
-272
 designated to carry out the examination and procedures and conditions required
 by the requesting Contracting Party for the conduct of the examination. All
 decisions with respect to the conduct of the tax examination shall be made by the
@@ -13209,6 +13376,9 @@ industrial, commercial or professional secret or trade process. Notwithstanding
 the foregoing, information of the type referred to in Article 5, paragraph 4 shall
 not be treated as such a secret or trade process merely because it meets the criteria
 in that paragraph.
+
+Tax Information Authority Law (2016 Revision)
+268
 3.
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
@@ -13232,9 +13402,6 @@ law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
 
-
-Tax Information Authority Law (2014 Revision)
-273
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -13254,6 +13421,9 @@ Incidence of ordinary costs incurred in providing assistance shall be agreed by 
 Contracting Parties, and direct extraordinary costs incurred in providing
 assistance shall be borne by the requesting party.
 
+
+Tax Information Authority Law (2016 Revision)
+269
 Article 10
 Mutual agreement procedure
 1.
@@ -13274,9 +13444,6 @@ Entry into Force
 Each of the Parties shall notify the other in writing, through diplomatic
 channels, of the completion of the procedures required by its law for the entry into
 force of this Agreement.
-
-Tax Information Authority Law (2014 Revision)
-274
 2.
 The Agreement shall enter into force on the thirtieth day after the receipt of
 the later of these notifications and shall thereupon have effect:
@@ -13300,6 +13467,9 @@ Agreement by giving written notice, through diplomatic channels, of termination
 to the other Party. In such case, the Agreement shall cease to have effect on the
 first day of January of the calendar year immediately following the year in which
 the notice is given.
+
+Tax Information Authority Law (2016 Revision)
+270
 2.
 In the event of termination, both Parties shall remain bound by the
 provisions of Article 8 with respect to any information obtained under the
@@ -13325,9 +13495,6 @@ MOFTAH JASSIM AL MOFTAH
 
 
 
-
-Tax Information Authority Law (2014 Revision)
-275
 SCHEDULE 30
 
 AGREEMENT BETWEEN THE ITALIAN REPUBLIC AND THE
@@ -13348,6 +13515,9 @@ foreseeably relevant to the determination, assessment and collection of such tax
 the recovery and enforcement of tax claims, or the investigation or prosecution of
 tax matters. Information shall be exchanged in accordance with the provisions of
 this Agreement and shall be treated as confidential in the manner provided in
+
+Tax Information Authority Law (2016 Revision)
+271
 Article 8. The rights and safeguards secured to persons by the laws or
 administrative practice of the requested Party remain applicable to the extent that
 they do not unduly prevent or delay effective exchange of information.
@@ -13368,9 +13538,6 @@ in Italy:
 -the corporate income tax;
 -the regional tax on productive activities;
 -the value added tax;
-
-Tax Information Authority Law (2014 Revision)
-276
 -the inheritance tax;
 -the gift tax;
 -the substitute tax;
@@ -13390,6 +13557,9 @@ authorities of the Contracting Parties shall notify each other of any substantia
 changes to the taxation and related information gathering measures covered by the
 Agreement.
 
+
+Tax Information Authority Law (2016 Revision)
+272
 Article 4
 Definitions
 1.
@@ -13421,9 +13591,6 @@ Authority or a person or authority designated by it;
 e)
 the term “person” includes an individual, a company and any
 other body of persons;
-
-Tax Information Authority Law (2014 Revision)
-277
 f)
 the term “company” means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
@@ -13448,6 +13615,9 @@ pooled investment vehicle, irrespective of legal form. The term
 “public collective investment fund or scheme” means any
 collective investment fund or scheme provided the units, shares or
 other interests in the fund or scheme can be readily purchased,
+
+Tax Information Authority Law (2016 Revision)
+273
 sold or redeemed “by the public”. Units, shares or other interests
 in the fund or scheme can be readily purchased, sold or redeemed
 “by the public” if the purchase, sale or redemption is not
@@ -13477,9 +13647,6 @@ laws, the criminal code or other statutes.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
 have the meaning that it has at that time under the law of that Party, any meaning
-
-Tax Information Authority Law (2014 Revision)
-278
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
 
@@ -13500,6 +13667,9 @@ the requested Party may not need such information for its own tax purposes.
 3.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
+
+Tax Information Authority Law (2016 Revision)
+274
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
 4.
@@ -13530,9 +13700,6 @@ giving
 rise
 to
 disproportionate difficulties.
-
-Tax Information Authority Law (2014 Revision)
-279
 5.
 The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
@@ -13561,6 +13728,9 @@ Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
+
+Tax Information Authority Law (2016 Revision)
+275
 g)
 a statement that the applicant Party has pursued all means
 available in its own territory to obtain the information, except
@@ -13583,9 +13753,6 @@ immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
 
-
-Tax Information Authority Law (2014 Revision)
-280
 Article 6
 Tax Examinations Abroad
 1.
@@ -13610,6 +13777,9 @@ examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
 
+
+Tax Information Authority Law (2016 Revision)
+276
 Article 7
 Possibility of Declining a Request
 1.
@@ -13628,9 +13798,6 @@ in that paragraph.
 3.
 The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
-
-Tax Information Authority Law (2014 Revision)
-281
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
 a)
@@ -13659,6 +13826,9 @@ treated as confidential and may be disclosed only to persons or authorities
 Party concerned with the assessment or collection of, the enforcement or
 prosecution in respect of, or the determination of appeals in relation to, the taxes
 covered by this Agreement. Such persons or authorities shall use such information
+
+Tax Information Authority Law (2016 Revision)
+277
 only for such purposes. They may disclose the information in public court
 proceedings or in judicial decisions. The information may not be disclosed to any
 other person or entity or authority or any other jurisdiction without the express
@@ -13673,9 +13843,6 @@ advisers in connection with litigation or otherwise) shall be borne by the appli
 Party. The respective competent authorities shall consult from time to time with
 regard to this Article, and in particular the competent authority of the requested
 Party shall consult with the competent authority of the applicant Party if the costs
-
-Tax Information Authority Law (2014 Revision)
-282
 of providing information with respect to a specific request are expected to be
 significant.
 “Extraordinary costs” do not include ordinary administrative and overhead
@@ -13703,6 +13870,9 @@ each other directly for purposes of reaching agreement under this Article.
 4.
 The Contracting Parties may also agree on other forms of dispute resolution.
 
+Tax Information Authority Law (2016 Revision)
+278
+
 Article 12
 Entry into Force
 1.
@@ -13715,14 +13885,12 @@ that the respective internal procedures for entry into force have been completed
 Upon entry into force, it shall have effect:
 a)
 for criminal tax matters on that date; and
-
-Tax Information Authority Law (2014 Revision)
-283
 b)
 for all other matters covered in Article 1 on that date, but only in
 respect of taxable periods beginning on or after that date, or
 where there is no taxable period, all charges to tax arising on or
 after that date.
+
 
 Article 13
 Termination
@@ -13748,6 +13916,10 @@ English languages, both texts being equally authentic.
 
 
 
+
+
+Tax Information Authority Law (2016 Revision)
+279
 FOR THE GOVERNMENT OF THE
 ITALIAN REPUBLIC:
 FOR THE GOVERNMENT OF THE
@@ -13757,8 +13929,6 @@ ECONOMIDES
 W. MCKEEVA BUSH".
 
 
-Tax Information Authority Law (2014 Revision)
-284
 SCHEDULE 31
 
 PART 1
@@ -13790,13 +13960,13 @@ and obligations determined in accordance with a proper legal procedure should be
 recognised as applying to tax matters in all States and that States should
 endeavour to protect the legitimate interests of taxpayers, including appropriate
 protection against discrimination and double taxation;
+
+Tax Information Authority Law (2016 Revision)
+280
 Convinced therefore that States should carry out measures or supply information,
 having regard to the necessity of protecting the confidentiality of information, and
 taking account of international instruments for the protection of privacy and flows
 of personal data;
-
-Tax Information Authority Law (2014 Revision)
-285
 Considering that a new co-operative environment has emerged and that it is
 desirable that a multilateral instrument is made available to allow the widest
 number of States to obtain the benefits of the new co-operative environment and
@@ -13847,12 +14017,12 @@ i taxes on income, profits, capital gains or net wealth which
 are imposed on behalf of political subdivisions or local
 authorities of a Party,
 
+Tax Information Authority Law (2016 Revision)
+281
+
 ii compulsory social security contributions payable to general
 government or to social security institutions established
 under public law, and
-
-Tax Information Authority Law (2014 Revision)
-286
 
 iii taxes in other categories, except customs duties, imposed on
 behalf of a Party, namely:
@@ -13905,8 +14075,8 @@ b
 the term “tax” means any tax or social security contribution to
 which the Convention applies pursuant to Article 2;
 
-Tax Information Authority Law (2014 Revision)
-287
+Tax Information Authority Law (2016 Revision)
+282
 the term “tax claim” means any amount of tax, as well as interest
 thereon, related administrative fines and costs incidental to
 recovery, which are owed and not yet paid;
@@ -13952,12 +14122,12 @@ Article 5 – Exchange of information on request
 At the request of the applicant State, the requested State shall provide the
 applicant State with any information referred to in Article 4 which concerns
 particular persons or transactions.
-
-Tax Information Authority Law (2014 Revision)
-288
 2
 If the information available in the tax files of the requested State is not
 sufficient to enable it to comply with the request for information, that State shall
+
+Tax Information Authority Law (2016 Revision)
+283
 take all relevant measures to provide the applicant State with the information
 requested.
 Article 6 – Automatic exchange of information
@@ -14000,15 +14170,15 @@ participate in a particular simultaneous tax examination.
 For the purposes of this Convention, a simultaneous tax examination means
 an arrangement between two or more Parties to examine simultaneously, each in
 its own territory, the tax affairs of a person or persons in which they have a
-
-Tax Information Authority Law (2014 Revision)
-289
 common or related interest, with a view to exchanging any relevant information
 which they so obtain.
 Article 9 – Tax examinations abroad
 1
 At the request of the competent authority of the applicant State, the
 competent authority of the requested State may allow representatives of the
+
+Tax Information Authority Law (2016 Revision)
+284
 competent authority of the applicant State to be present at the appropriate part of a
 tax examination in the requested State.
 2
@@ -14042,9 +14212,6 @@ Parties concerned, where the claim may no longer be contested.
 3
 The obligation to provide assistance in the recovery of tax claims concerning
 a deceased person or his estate, is limited to the value of the estate or of the
-
-Tax Information Authority Law (2014 Revision)
-290
 property acquired by each beneficiary of the estate, according to whether the
 claim is to be recovered from the estate or from the beneficiaries thereof.
 Article 12 – Measures of conservancy
@@ -14055,6 +14222,9 @@ Article 13 – Documents accompanying the request
 1
 The request for administrative assistance under this section shall be
 accompanied by:
+
+Tax Information Authority Law (2016 Revision)
+285
 a
 a declaration that the tax claim concerns a tax covered by the
 Convention and, in the case of recovery that, subject to paragraph
@@ -14085,10 +14255,6 @@ the applicant State about such acts.
 In any case, the requested State is not obliged to comply with a request for
 assistance which is submitted after a period of 15 years from the date of the
 original instrument permitting enforcement.
-
-
-Tax Information Authority Law (2014 Revision)
-291
 Article 15 – Priority
 The tax claim in the recovery of which assistance is provided shall not have in the
 requested State any priority specially accorded to the tax claims of that State even
@@ -14104,6 +14270,9 @@ At the request of the applicant State, the requested State shall serve upon the
 addressee documents, including those relating to judicial decisions, which
 emanate from the applicant State and which relate to a tax covered by this
 Convention.
+
+Tax Information Authority Law (2016 Revision)
+286
 2
 The requested State shall effect service of documents:
 a
@@ -14128,10 +14297,6 @@ languages. Alternatively, it may ask the applicant State to have the document
 either translated into or accompanied by a summary in one of the official
 languages of the requested State, the Council of Europe or the OECD.
 
-
-
-Tax Information Authority Law (2014 Revision)
-292
 Chapter IV – Provisions relating to all forms of assistance
 Article 18 – Information to be provided by the applicant State
 1
@@ -14158,6 +14323,9 @@ f
 whether it is in conformity with the law and administrative
 practice of the applicant State and whether it is justified in the
 light of the requirements of Article 21.2.g.
+
+Tax Information Authority Law (2016 Revision)
+287
 2
 As soon as any other information relevant to the request for assistance
 comes to its knowledge, the applicant State shall forward it to the requested State.
@@ -14175,10 +14343,6 @@ If, with respect to a request for information, the applicant State has specified
 the form in which it wishes the information to be supplied and the requested State
 is in a position to do so, the requested State shall supply it in the form requested.
 
-
-
-Tax Information Authority Law (2014 Revision)
-293
 Article 21 –Protection of persons and limits to the obligation to provide
 assistance
 1
@@ -14212,6 +14376,9 @@ f
 to provide administrative assistance for the purpose of
 administering or enforcing a provision of the tax law of the
 applicant State, or any requirement connected therewith, which
+
+Tax Information Authority Law (2016 Revision)
+288
 discriminates against a national of the requested State as
 compared with a national of the applicant State in the same
 circumstances;
@@ -14230,9 +14397,6 @@ Convention, the requested State shall use its information gathering measures to
 obtain the requested information, even though the requested State may not need
 such information for its own tax purposes. The obligation contained in the
 preceding sentence is subject to the limitations contained in this Convention, but
-
-Tax Information Authority Law (2014 Revision)
-294
 in no case shall such limitations, including in particular those of paragraphs 1 and
 2, be construed to permit a requested State to decline to supply information solely
 because it has no domestic interest in such information.
@@ -14263,6 +14427,9 @@ If a Party has made a reservation provided for in sub-paragraph a. of
 paragraph 1 of Article 30, any other Party obtaining information from that Party
 shall not use it for the purpose of a tax in a category subject to the reservation.
 Similarly, the Party making such a reservation shall not use information obtained
+
+Tax Information Authority Law (2016 Revision)
+289
 under this Convention for the purpose of a tax in a category subject to the
 reservation.
 4
@@ -14272,13 +14439,11 @@ be used for such other purposes under the laws of the supplying Party and the
 competent authority of that Party authorises such use. Information provided by a
 Party to another Party may be transmitted by the latter to a third Party, subject to
 prior authorisation by the competent authority of the first-mentioned Party.
+
 Article 23 –Proceedings
 1
 Proceedings relating to measures taken under this Convention by the
 requested State shall be brought only before the appropriate body of that State.
-
-Tax Information Authority Law (2014 Revision)
-295
 2
 Proceedings relating to measures taken under this Convention by the
 applicant State, in particular those which, in the field of recovery, concern the
@@ -14309,6 +14474,9 @@ Where the requested State considers that the application of this Convention
 in a particular case would have serious and undesirable consequences, the
 competent authorities of the requested and of the applicant State shall consult
 each other and endeavour to resolve the situation by mutual agreement.
+
+Tax Information Authority Law (2016 Revision)
+290
 3
 A co-ordinating body composed of representatives of the competent
 authorities of the Parties shall monitor the implementation and development of
@@ -14323,9 +14491,6 @@ body as observers.
 4
 A Party may ask the co-ordinating body to furnish opinions on the
 interpretation of the provisions of the Convention.
-
-Tax Information Authority Law (2014 Revision)
-296
 5
 Where difficulties or doubts arise between two or more Parties regarding the
 implementation or interpretation of the Convention, the competent authorities of
@@ -14358,6 +14523,9 @@ relate to co-operation in tax matters.
 2
 Notwithstanding paragraph 1, those Parties which are member States of the
 European Union can apply, in their mutual relations, the possibilities of assistance
+
+Tax Information Authority Law (2016 Revision)
+291
 provided for by the Convention in so far as they allow a wider co-operation than
 the possibilities offered by the applicable European Union rules.
 Article 28 – Signature and entry into force of the Convention
@@ -14366,9 +14534,6 @@ This Convention shall be open for signature by the member States of the
 Council of Europe and the member countries of OECD. It is subject to
 ratification, acceptance or approval. Instruments of ratification, acceptance or
 approval shall be deposited with one of the Depositaries.
-
-Tax Information Authority Law (2014 Revision)
-297
 2
 This Convention shall enter into force on the first day of the month
 following the expiration of a period of three months after the date on which five
@@ -14408,18 +14573,19 @@ amended by the 2010 Protocol, entered into force in respect of a Party, or where
 there is no taxable period, for administrative assistance related to charges to tax
 arising on or after 1 January of the year following the one in which the
 Convention, as amended by the 2010 Protocol, entered into force in respect of a
+
+Tax Information Authority Law (2016 Revision)
+292
 Party. Any two or more Parties may mutually agree that the Convention, as
 amended by the 2010 Protocol, shall have effect for administrative assistance
 related to earlier taxable periods or charges to tax.
 7
 Notwithstanding paragraph 6, for tax matters involving intentional conduct
 which is liable to prosecution under the criminal laws of the applicant Party, the
-
-Tax Information Authority Law (2014 Revision)
-298
 provisions of this Convention, as amended by the 2010 Protocol, shall have effect
 from the date of entry into force in respect of a Party in relation to earlier taxable
 periods or charges to tax.
+
 Article 29 – Territorial application of the Convention
 1
 Each State may, at the time of signature, or when depositing its instrument
@@ -14456,15 +14622,15 @@ not to provide assistance in respect of any tax claim, which is in
 existence at the date of entry into force of the Convention in
 respect of that State or, where a reservation has previously been
 made under sub-paragraph a. or b. above, at the date of
+
+Tax Information Authority Law (2016 Revision)
+293
 withdrawal of such a reservation in relation to taxes in the
 category in question;
 d
 not to provide assistance in the service of documents for all taxes
 or only for taxes in one or more of the categories listed in
 paragraph 1 of Article 2;
-
-Tax Information Authority Law (2014 Revision)
-299
 e
 not to permit the service of documents through the post as
 provided for in paragraph 3 of Article 17;
@@ -14510,9 +14676,9 @@ Any Party which denounces the Convention shall remain bound by the
 provisions of Article 22 for as long as it retains in its possession any documents or
 information obtained under the Convention.
 
+Tax Information Authority Law (2016 Revision)
+294
 
-Tax Information Authority Law (2014 Revision)
-300
 Article 32 – Depositaries and their functions
 1
 The Depositary with whom an act, notification or communication has been
@@ -14567,8 +14733,8 @@ Mutual
 Administrative
 Assistance in Tax Matters, opened for
 
-Tax Information Authority Law (2014 Revision)
-301
+Tax Information Authority Law (2016 Revision)
+295
 signature in Strasbourg, on 25 January 1988
 (ETS No. 127), as amended by the 2010
 Protocol (CETS No. 208).
@@ -14681,8 +14847,8 @@ declares that the United Kingdom's ratification of the Convention as amended by
 its Protocol shall be extended to the territory of the Cayman Islands, for whose
 international relations the United Kingdom is responsible.
 
-Tax Information Authority Law (2014 Revision)
-302
+Tax Information Authority Law (2016 Revision)
+296
 Pursuant to Article 30, paragraph 1.a, of the Convention, the Government of
 the Cayman Islands will not provide any form of assistance in relation to the
 taxes of other Parties described in Article 2, paragraph 1.b(i), (ii) or (iv), of the
@@ -14714,6 +14880,7 @@ the provision of information in taxation matters, the principal Law is amended b
 inserting after Schedule 31 the following schedules -
 
 
+
 SCHEDULE 32
 
 AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
@@ -14728,8 +14895,8 @@ Information Agreements
 - Brazil, Malta and
 Poland
 
-Tax Information Authority Law (2014 Revision)
-303
+Tax Information Authority Law (2016 Revision)
+297
 Article 1
 Object and scope of the agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -14776,8 +14943,8 @@ Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
 
-Tax Information Authority Law (2014 Revision)
-304
+Tax Information Authority Law (2016 Revision)
+298
 a)
 the term “Contracting Party” means the Cayman Islands or Brazil
 as the context requires;
@@ -14837,8 +15004,8 @@ information;
 m) the term “requested Party” means the Contracting Party requested
 to provide information;
 
-Tax Information Authority Law (2014 Revision)
-305
+Tax Information Authority Law (2016 Revision)
+299
 n)
 the term “information gathering measures” means laws and
 administrative or judicial procedures that enable a Contracting
@@ -14892,8 +15059,8 @@ the requested Party may not need such information for its own tax purposes.
 If specifically requested by the competent authority of an applicant Party,
 the competent authority of the requested Party shall provide information under
 
-Tax Information Authority Law (2014 Revision)
-306
+Tax Information Authority Law (2016 Revision)
+300
 this Article, to the extent allowable under its domestic laws, in the form of
 depositions of witnesses and authenticated copies of original records.
 4.
@@ -14947,8 +15114,8 @@ requested information was within the jurisdiction of the applicant
 Party then the competent authority of the applicant Party would
 be able to obtain the information under the laws of the applicant
 
-Tax Information Authority Law (2014 Revision)
-307
+Tax Information Authority Law (2016 Revision)
+301
 Party or in the normal course of administrative practice and that it
 is in conformity with this Agreement;
 g)
@@ -14972,6 +15139,7 @@ information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 its inability, the nature of the obstacles or the reasons for its
 refusal.
+
 Article 6
 Tax Examinations Abroad
 1.
@@ -14997,8 +15165,8 @@ examination and the procedures and conditions required by the first-mentioned
 Party for the conduct of the examination. All decisions with respect to the conduct
 of the tax examination shall be made by the Party conducting the examination.
 
-Tax Information Authority Law (2014 Revision)
-308
+Tax Information Authority Law (2016 Revision)
+302
 Article 7
 Possibility of Declining a Request
 1.
@@ -15045,10 +15213,10 @@ Party concerned with the assessment or collection of, the enforcement or
 prosecution in respect of, or the determination of appeals in relation to, the taxes
 imposed by a Contracting Party. Such persons or authorities shall use such
 information only for such purposes. They may disclose the information in public
-
-Tax Information Authority Law (2014 Revision)
-309
 court proceedings or in judicial decisions. The information may not be disclosed
+
+Tax Information Authority Law (2016 Revision)
+303
 to any other person or entity or authority or any other jurisdiction without the
 prior express written consent of the competent authority of the requested Party.
 Article 9
@@ -15091,11 +15259,11 @@ This Agreement shall remain in force until terminated by a Party. Either
 Party may after one year from the date of its entry into force terminate the
 Agreement by giving written notice of termination to the other Party. In such
 case, the Agreement shall cease to have effect on the first day of the month
-
-Tax Information Authority Law (2014 Revision)
-310
 following the end of the period of six months after the date of receipt of notice of
 termination by the other Party.
+
+Tax Information Authority Law (2016 Revision)
+304
 2.
 In the event of termination, both Parties shall remain bound by the
 provisions of Article 8 with respect to any information obtained under the
@@ -15107,6 +15275,8 @@ Done at Brasilia, Brazil, in duplicate, this 19th day of March 2013, in the Engl
 and the Portuguese languages, both texts being equally authentic.
 
 
+
+
 FOR THE GOVERNMENT OF THE
 CAYMAN ISLANDS:
 FOR THE GOVERNMENT OF THE
@@ -15116,6 +15286,8 @@ OF
 BRAZIL:
 R. ANGLIN
 C.A.F. BARRETO
+
+
 
 
 SCHEDULE 33
@@ -15130,7 +15302,8 @@ have agreed as follows:
 Article 1
 Object and Scope of the Agreement
 The competent authorities of the Contracting Parties shall provide assistance
-through exchange of information
+through
+exchange of information
 that is foreseeably relevant to the
 administration and enforcement of the domestic laws of the Contracting
 Parties concerning taxes covered by this Agreement. Such information shall
@@ -15141,8 +15314,8 @@ in accordance with the provisions of this Agreement and shall be treated as
 confidential in the manner provided in Article 8. The rights and safeguards
 secured to persons by the laws or administrative practice of the requested Party
 
-Tax Information Authority Law (2014 Revision)
-311
+Tax Information Authority Law (2016 Revision)
+305
 remain applicable to the extent that they do not unduly prevent or delay
 effective exchange of information.
 Article 2
@@ -15170,7 +15343,8 @@ Article 4
 Definitions
 1.
 For the purposes of this Agreement, unless otherwise defined:
-(a) the term "the Cayman Islands" means the territory of the
+(a)
+the term "the Cayman Islands" means the territory of the
 Cayman Islands and includes the territorial sea, areas within the
 maritime boundaries of the Cayman Islands and any area
 within which in accordance with international law the rights
@@ -15186,13 +15360,15 @@ in accordance with international law and its national law,
 including its legislation relating to the exploration of the
 continental shelf and exploitation of its natural resources;
 
-Tax Information Authority Law (2014 Revision)
-312
-(c) the term "applicant Party" means the Contracting Party requesting
+Tax Information Authority Law (2016 Revision)
+306
+(c)
+the term "applicant Party" means the Contracting Party requesting
 information;
 (d) the term "company" means any body corporate or any entity that
 is treated as a body corporate for tax purposes;
-(e) the term "competent authority" means:
+(e)
+the term "competent authority" means:
 
 (i) in the case of the Cayman Islands: the Tax Information
 Authority or a person or its authorized representative
@@ -15237,8 +15413,8 @@ the fund or scheme can be readily purchased, sold or redeemed
 "by the public" if the purchase, sale or redemption is not
 implicitly or explicitly restricted to a limited group of investors;
 
-Tax Information Authority Law (2014 Revision)
-313
+Tax Information Authority Law (2016 Revision)
+307
 (o) the term "recognised stock exchange" means any stock exchange
 agreed upon by the competent authorities of the Contracting
 Parties;
@@ -15251,6 +15427,7 @@ Party, any term not defined therein shall, unless the context otherwise requires
 have the meaning that it has at that time under the law of that Party, any meaning
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
+
 Article 5
 Exchange of Information Upon Request
 1.
@@ -15274,7 +15451,8 @@ depositions of witnesses and authenticated copies of original records.
 Each Contracting Party shall ensure that its competent authorities for the
 purposes specified in Article 1 of the Agreement, have the authority to obtain and
 provide upon request:
-(a) information held by banks, other financial institutions, and any
+(a)
+information held by banks, other financial institutions, and any
 person acting in an agency or fiduciary capacity including
 nominees and trustees;
 (b) information regarding the ownership of companies, partnerships,
@@ -15284,8 +15462,8 @@ such persons in an ownership chain; in the case of trusts,
 information on settlers, trustees and beneficiaries; and in the case
 of foundations, information on founders, members of the
 
-Tax Information Authority Law (2014 Revision)
-314
+Tax Information Authority Law (2016 Revision)
+308
 foundation council and beneficiaries. Further, this Agreement
 does not create an obligation on the Contracting Parties to obtain
 or provide ownership information with respect to publicly traded
@@ -15297,15 +15475,18 @@ The competent authority of the applicant Party shall provide the following
 information to the competent authority of the requested Party when making a
 request for information under the Agreement to demonstrate the foreseeable
 relevance of the information to the request:
-(a) the identity of the person under examination or investigation;
+(a)
+the identity of the person under examination or investigation;
 (b) a statement of the information sought including its nature and the
 form in which the applicant Party wishes to receive the
 information from the requested Party;
-(c) the tax purpose for which the information is sought;
+(c)
+the tax purpose for which the information is sought;
 (d) grounds for believing that the information requested is held in the
 requested Party or is in the possession or control of a person
 within the jurisdiction of the requested Party;
-(e) to the extent known, the name and address of any person believed
+(e)
+to the extent known, the name and address of any person believed
 to be in possession of the requested information;
 (f)
 a statement that the request is in conformity with the law and
@@ -15322,7 +15503,8 @@ those that would give rise to disproportionate difficulties.
 The competent authority of the requested Party shall forward the requested
 information as promptly as possible to the applicant Party. To ensure a prompt
 response, the competent authority of the requested Party shall:
-(a) confirm receipt of a request in writing to the competent authority
+(a)
+confirm receipt of a request in writing to the competent authority
 of the applicant Party and shall notify the competent authority of
 the applicant Party of deficiencies in the request, if any, within 60
 days of the receipt of the request;
@@ -15332,8 +15514,8 @@ the request, including if it encounters obstacles in furnishing the
 information or it refuses to furnish the information, it shall
 immediately inform the applicant Party, explaining the reason for
 
-Tax Information Authority Law (2014 Revision)
-315
+Tax Information Authority Law (2016 Revision)
+309
 its inability, the nature of the obstacles or the reasons for its
 refusal.
 Article 6
@@ -15343,7 +15525,7 @@ A Contracting Party may allow representatives of the competent authority of
 the other Contracting Party to enter the territory of the first-mentioned Party to
 interview individuals and examine records with the written consent of the persons
 concerned. The competent authority of the second-mentioned Party shall notify
-the competent authority of the first- mentioned Party of the time and place of the
+the competent authority of the first­ mentioned Party of the time and place of the
 meeting with the individuals concerned.
 2.
 At the request of the competent authority of one Contracting Party, the
@@ -15378,10 +15560,11 @@ The provisions of this Agreement shall not impose on a Contracting Party
 the obligation to obtain or provide information, which would reveal confidential
 communications between a client and an attorney, solicitor or other admitted legal
 representative where such communications are:
+(a)
+produced for the purposes of seeking or providing legal advice; or
 
-Tax Information Authority Law (2014 Revision)
-316
-(a) produced for the purposes of seeking or providing legal advice; or
+Tax Information Authority Law (2016 Revision)
+310
 (b) produced for the purposes of use m existing or contemplated legal
 proceedings.
 4.
@@ -15396,6 +15579,7 @@ is requested by the applicant Party to administer or enforce a provision of the 
 law of the applicant Party, or any requirement connected therewith, which
 discriminates against a national of the requested Party as compared with a
 national of the applicant Party in the same circumstances.
+
 Article 8
 Confidentiality
 Any information received by a Contracting Party under this Agreement shall be
@@ -15424,8 +15608,8 @@ Where difficulties or doubts arise between the Contracting Parties regarding
 the implementation or interpretation of the Agreement, the competent authorities
 shall endeavour to resolve the matter by mutual agreement.
 
-Tax Information Authority Law (2014 Revision)
-317
+Tax Information Authority Law (2016 Revision)
+311
 2.
 In addition to the agreements referred to in paragraph 1, the competent
 authorities of the Contracting Parties may mutually agree on the procedures to be
@@ -15435,7 +15619,8 @@ Entry into Force
 This Agreement shall enter into force when each Party has notified the other in
 writing of the completion of its necessary internal procedures for entry into force.
 Upon entry into force, it shall have effect:
-(a) for criminal tax matters, as from that date; and
+(a)
+for criminal tax matters, as from that date; and
 (b) for all other matters covered in Article 1, as from that date, but
 only in respect of taxable periods beginning on or after the first
 day of January immediately following the date of entry into force
@@ -15470,9 +15655,9 @@ EDWARD SCICLUNA.
 
 
 
+Tax Information Authority Law (2016 Revision)
+312
 
-Tax Information Authority Law (2014 Revision)
-318
 SCHEDULE 34
 
 AGREEMENT BETWEEN THE CAYMAN ISLANDS AND THE
@@ -15494,6 +15679,7 @@ conditions governing the exchange of information with respect to taxes;
 Now, therefore, the Contracting Parties have agreed to conclude the following
 Agreement, which contains obligations on the part of the Cayman Islands and the
 Republic of Poland only.
+
 Article 1
 Object and Scope of the Agreement
 The competent authorities of the Contracting Parties shall provide assistance
@@ -15511,9 +15697,8 @@ unduly prevent or delay effective exchange of information.
 
 
 
-
-Tax Information Authority Law (2014 Revision)
-319
+Tax Information Authority Law (2016 Revision)
+313
 Article 2
 Jurisdiction
 A requested Party is not obligated to provide information which is neither held by
@@ -15568,8 +15753,8 @@ the term “competent authority” means:
 i) in the case of the Cayman Islands, the Tax Information
 Authority or a person or authority designated by it;
 
-Tax Information Authority Law (2014 Revision)
-320
+Tax Information Authority Law (2016 Revision)
+314
 
 ii) in the case of Poland, the Minister of Finance or his
 authorized representative.
@@ -15628,14 +15813,15 @@ the term “criminal laws” means all criminal laws designated as
 such under domestic law irrespective of whether such are
 contained in the tax laws, the criminal code or other statutes.
 
-Tax Information Authority Law (2014 Revision)
-321
+Tax Information Authority Law (2016 Revision)
+315
 2.
 As regards the application of this Agreement at any time by a Contracting
 Party, any term not defined therein shall, unless the context otherwise requires,
 have the meaning that it has at that time under the law of that Party, any meaning
 under the applicable tax laws of that Party prevailing over a meaning given to the
 term under other laws of that Party.
+
 Article 5
 Exchange of Information Upon Request
 1.
@@ -15677,8 +15863,8 @@ beneficiaries; and in the case of foundations, information on
 founders, members of the foundation council and
 beneficiaries;
 
-Tax Information Authority Law (2014 Revision)
-322
+Tax Information Authority Law (2016 Revision)
+316
 Provided that this Agreement does not create an obligation on the Contracting
 Parties to obtain or provide ownership information with respect to publicly traded
 companies or public collective investment funds or schemes unless such
@@ -15732,8 +15918,9 @@ its inability, the nature of the obstacles or the reasons for its
 refusal.
 
 
-Tax Information Authority Law (2014 Revision)
-323
+
+Tax Information Authority Law (2016 Revision)
+317
 Article 6
 Tax Examinations Abroad
 1.
@@ -15780,12 +15967,12 @@ In no case shall the provisions of this Agreement be construed so as to
 impose on a Contracting Party the obligation to supply information which is not
 obtainable under the laws or in the normal course of the administration of that or
 the other Contracting Party.
-
-Tax Information Authority Law (2014 Revision)
-324
 4.
 A request for information shall not be refused on the ground that the tax
 claim giving rise to the request is disputed.
+
+Tax Information Authority Law (2016 Revision)
+318
 5.
 The requested Party may decline a request for information if the information
 is requested by the applicant Party to administer or enforce a provision of the tax
@@ -15824,11 +16011,13 @@ Language
 Requests for assistance, the responses thereto and any other written
 communication between the competent authorities shall be drawn up in English.
 As regards other documents or files to be provided, the competent authorities
-
-Tax Information Authority Law (2014 Revision)
-325
 shall consult whether and to what extent translation into the English language is
 indeed required.
+
+
+
+Tax Information Authority Law (2016 Revision)
+319
 Article 11
 Mutual Agreement Procedure
 1.
@@ -15842,6 +16031,7 @@ used under Articles 5, 6, and 9.
 3.
 The Contracting Parties shall endeavour to agree on other forms of dispute
 resolution should this become necessary.
+
 Article 12
 Entry into Force
 1.
@@ -15852,6 +16042,7 @@ Agreement.
 This Agreement shall enter into force on the date of the later of the
 notifications referred to in paragraph 1 of this Article and shall thereupon have
 effect forthwith.
+
 Article 13
 Termination
 1.
@@ -15871,10 +16062,10 @@ Governments, have signed the Agreement.
 Done in duplicate at London this twenty-ninth day of November, 2013, in the
 English and Polish languages, both texts being equally authentic.
 
-Tax Information Authority Law (2014 Revision)
-326
 
 
+Tax Information Authority Law (2016 Revision)
+320
 
 
 FOR THE GOVERNMENT OF
@@ -15888,8 +16079,1500 @@ WAYNE PANTON
 WITOLD SOBKOW”.
 
 
-Publication in consolidated and revised form authorised by the Cabinet this 4th
-day of November, 2014.
+
+
+
+SCHEDULE 35
+
+AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
+ISLANDS AND THE GOVERNMENT OF THE REPUBLIC OF
+SEYCHELLES CONCERNING EXCHANGE OF INFORMATION
+RELATING TO TAXES
+The Government of the Cayman Islands and the Government of the Republic of
+Seychelles, desiring to facilitate the exchange of information with respect to
+certain taxes, have agreed as follows:
+Article 1
+Object and Scope of the Agreement
+The competent authorities of the Contracting Parties shall provide assistance
+through exchange of information that is foreseeably relevant to the administration
+and enforcement of the domestic laws of the Contracting Parties concerning taxes
+covered by this Agreement. Such information shall include information that is
+foreseeably relevant to the determination, assessment and collection of such taxes,
+the recovery and enforcement of tax claims, or the investigation or prosecution of
+tax matters. Information shall be exchanged in accordance with the provisions of
+this Agreement and shall be treated as confidential in the manner provided in
+Article 8. The rights and safeguards secured to persons by the laws or
+administrative practice of the requested Party remain applicable. The requested
+Party shall use its best endeavours to ensure that any such rights and safeguards
+are not applied in a manner that unduly prevents or delays effective exchange of
+information.
+Article 2
+Jurisdiction
+A requested Party is not obligated to provide information which is neither held by
+its authorities nor in the possession or control of persons who are within its
+territorial jurisdiction.
+
+
+Tax Information Authority Law (2016 Revision)
+321
+Article 3
+Taxes Covered
+1. This Agreement applies to existing taxes of every kind and description
+imposed by either Contracting Party.
+2. This Agreement shall also apply to any identical or substantially similar
+taxes imposed after the date of signature of this Agreement in addition
+to, or in place of, the existing taxes. The competent authorities of the
+Contracting Parties shall notify each other of any substantial changes to
+the taxation and related information gathering measures covered by this
+Agreement.
+Article 4
+Definitions
+1. For the purposes of this Agreement, unless otherwise defined:
+
+
+    a)    the term “Contracting Party” means the Cayman Islands or
+
+
+   Seychelles as the context requires;
+
+
+    b)    the term "the Cayman Islands” means the territory of the
+
+
+   Cayman Islands and includes the territorial sea, areas within the
+
+
+   maritime boundaries of the Cayman Islands and any area within
+
+
+   which in accordance with international law the rights of the
+
+
+   Cayman Islands with respect to the seabed and sub-soil and
+
+
+   their natural resources may be exercised;
+c) the term “Seychelles” means the territory of the Republic of
+Seychelles including its exclusive economic zone and
+continental shelf where Seychelles exercises sovereign rights
+and jurisdiction in conformity with the provisions of the United
+Nations Convention on the Law of the Sea;
+d) the term “Contracting Party” means the Cayman Islands or
+Seychelles as the context requires;
+e) the term “competent authority” means
+(i) in the case of Cayman Islands, the Tax Information
+Authority or a person or authority designated by it;
+(ii) in the case of Seychelles, the Minister responsible for
+Finance or his authorised representative;
+f)
+the term “person” includes an individual, a company and any
+other body of persons;
+g) the term “company” means any body corporate or any entity
+that is treated as a body corporate for tax purposes;
+h) the term “publicly traded company” means any company whose
+principal class of shares is listed on a recognised stock
+exchange provided its listed shares can be readily purchased or
+sold by the public. Shares can be purchased or sold “by the
+
+Tax Information Authority Law (2016 Revision)
+322
+public” if the  purchase or sale of shares is not implicitly or
+explicitly restricted to a limited group of investors;
+i)
+the term “principal class of shares” means the class or classes of
+shares representing a
+majority of the voting power and value
+of the company;
+j)
+the term “recognised stock exchange” means any stock
+exchange agreed upon by the competent authorities of the
+Contracting Parties;
+k) the term “collective investment fund or scheme” means any
+pooled investment vehicle, irrespective of legal form. The term
+“public collective investment fund or scheme” means any
+collective investment fund or scheme provided the units, shares
+or other interests in the fund or scheme can be readily
+purchased, sold or redeemed by the public. Units, shares or
+other interests in the fund or scheme can be readily purchased,
+sold or redeemed “by the public” if the purchase, sale or
+redemption is not implicitly or explicitly restricted to a limited
+group of investors;
+l)
+the term “tax” means any tax to which this Agreement applies;
+m) the term “applicant Party” means the Contracting Party
+requesting information;
+n) the term “requested Party” means the Contracting Party
+requested to provide information;
+o) the term “information gathering measures” means laws and
+administrative or judicial procedures that enable a Contracting
+Party to obtain and provide the requested information;
+p) the term “information” means any fact, statement or record in
+any form whatever;
+q) the term “criminal tax matters” means tax matters involving
+intentional conduct which is liable to prosecution under the
+criminal laws of the applicant Party;
+r)
+the term “criminal laws” means all criminal laws designated as
+such under domestic law irrespective of whether contained in
+the tax laws, the criminal code or other statutes;
+2.
+As regards the application of this Agreement at any time by a Contracting
+Party, any term not defined herein shall, unless the context otherwise requires,
+have the meaning that it has at that time under the law of that Contracting Party,
+any meaning under the applicable tax laws of that Contracting Party prevailing
+over a meaning given to the term under other laws of that Contracting Party.
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+323
+Article 5
+Exchange of Information Upon Request
+1. The competent authority of the requested Party shall provide upon
+request information for the purposes referred to in Article 1. Such
+information shall be exchanged without regard to whether the conduct
+being investigated would constitute a crime under the laws of the
+requested Party if such conduct occurred in the territory of the requested
+Party.
+2. If the information in the possession of the competent authority of the
+requested Party is not sufficient to enable it to comply with the request
+for information, that Party shall use all relevant information gathering
+measures to provide the applicant Party with the information requested,
+notwithstanding that the requested Party may not need such information
+for its own tax purposes.
+3. If specifically requested by the competent authority of an applicant
+Party, the competent authority of the requested Party shall provide
+information under this Article, to the extent allowable under its domestic
+laws, in the form of depositions of witnesses and authenticated copies of
+original records.
+4. Each Contracting Party shall ensure that its competent authorities for the
+purposes specified in Article 1 of this Agreement, have the authority to
+obtain and provide, upon request:
+a) information held by banks, other financial institutions, and any
+person acting in an  agency or fiduciary capacity including
+nominees and trustees;
+b) information
+regarding
+the
+ownership
+of
+companies,
+partnerships, trusts, foundations and other persons, including,
+within the constraints of Article 2, ownership information on all
+such persons in an ownership chain; in the case of trusts,
+information on settlors, trustees and beneficiaries; and in the
+case of foundations, information on founders, members of the
+foundation council and beneficiaries. Further, this Agreement
+does not create an obligation on the Contracting Parties to
+obtain or provide ownership information with respect to
+publicly traded companies or public collective investment funds
+or schemes unless such information can be obtained without
+giving rise to disproportionate difficulties.
+5. The competent authority of the applicant Party shall provide the
+following information in writing to the competent authority of the
+requested Party when making a request for information under the
+
+Tax Information Authority Law (2016 Revision)
+324
+Agreement to demonstrate the foreseeable relevance of the information
+to the request:
+a) the identity of the person under examination or investigation;
+b) a statement of the information sought including its nature and
+the form in which the applicant Party wishes to receive the
+information from the requested Party;
+c) the tax purpose for which the information is sought;
+d) the grounds for believing that the information requested is held
+in the territory of the requested Party or is in the possession or
+control of a person within the jurisdiction of the requested
+Party;
+e) to the extent known, the name and address of any person
+believed to be in possession of the requested information;
+f)
+a statement that the request is in conformity with the law and
+administrative practices of the applicant Party, that if the
+requested information was within the jurisdiction of the
+applicant Party then the competent authority of the applicant
+Party would be able to obtain the information under the laws of
+the applicant Party or in the normal course of its administrative
+practice and that it is in conformity with this Agreement; and
+g) a statement that the applicant Party has pursued all means
+available in its own territory to obtain the information, except
+those that would give rise to disproportionate difficulties.
+6. The competent authority of the requested Party shall forward the
+requested information as promptly as possible to the applicant Party. To
+ensure a prompt response, the competent authority of the requested Party
+shall:
+a) Confirm receipt of a request in writing to the competent
+authority of the applicant Party and shall notify the competent
+authority of the applicant Party of deficiencies in the request, if
+any, within 60 days of the receipt of the request.
+b) If the competent authority of the requested Party has been
+unable to obtain and provide the information within 90 days of
+receipt of the request, including if it encounters obstacles in
+furnishing the information or it refuses to furnish the
+information, it shall immediately inform the applicant Party,
+explaining the reason for its inability, the nature of the obstacles
+or the reasons for its refusal.
+Article 6
+Tax Examinations Abroad
+1. The requested Party may allow representatives of the competent
+authority of the applicant Party to enter the territory of the requested
+
+Tax Information Authority Law (2016 Revision)
+325
+Party to interview individuals and examine records with the written
+consent of the persons concerned. The competent authority of the
+applicant Party shall notify the competent authority of the requested
+Party of the time and place of the meeting with the individuals
+concerned.
+2. At the request of the competent authority of the applicant Party, the
+competent authority of the requested Party may allow representatives of
+the competent authority of the applicant Party to be present at the
+appropriate part of a tax examination in the territory of the requested
+Party.
+3. If the request referred to in paragraph 2 is acceded to, the competent
+authority of the requested Party conducting the examination shall, as
+soon as possible, notify the competent authority of the applicant Party
+about the time and place of the examination, the authority or official
+designated to carry out the examination and the procedures and
+conditions required by the requested Party for the conduct of the
+examination. All decisions with respect to the conduct of the tax
+examination shall be made by the requested Party conducting the
+examination.
+Article 7
+Possibility of Declining a Request
+1. The requested Party shall not be required to obtain or provide
+information that the applicant Party would not be able to obtain under its
+own laws for purposes of the administration or enforcement of its own
+tax laws. The Competent Authority of the requested Party may decline to
+assist where the request is not made in conformity with this Agreement.
+2. The provisions of this Agreement shall not impose on a Contracting
+Party the obligation to supply information which would disclose any
+trade, business, industrial, commercial or professional secret or trade
+process. Notwithstanding the foregoing, information of the type referred
+to in Article 5, paragraph 4 shall not be treated as such a secret or trade
+process merely because it meets the criteria in that paragraph.
+3. The provisions of this Agreement shall not impose on a Contracting
+Party the obligation to obtain or provide information, which would
+reveal confidential communications between a client and an attorney,
+solicitor
+or
+other
+admitted
+legal
+representative
+where
+such
+communications are:
+a) produced for the purposes of seeking or providing legal
+advice; or
+b) produced for the purposes of use in existing or
+contemplated legal proceedings.
+
+Tax Information Authority Law (2016 Revision)
+326
+4. The requested Party may decline a request for information if the
+disclosure of the information would be contrary to public policy.
+5. A request for information shall not be refused on the ground that the tax
+claim giving rise to the request is disputed.
+6. The requested Party may decline a request for information if the
+information is requested by the applicant Party to administer or enforce a
+provision of the tax law of the applicant Party, or any requirement
+connected therewith, which discriminates against a national of the
+requested Party as compared with a national of the applicant Party in the
+same circumstances.
+Article 8
+Confidentiality
+1. Any information received by a Contracting Party under this Agreement
+shall be treated as confidential and may be disclosed only to persons or
+authorities (including courts and administrative bodies) in the
+jurisdiction of the Contracting Party concerned with the assessment or
+collection of, the enforcement or prosecution in respect of, or the
+determination of appeals in relation to, the taxes covered by this
+Agreement. Such persons or authorities shall use such information only
+for such purposes. They may disclose the information in public court
+proceedings or in judicial decisions. The information may not be
+disclosed to any other person or entity or authority or any other
+jurisdiction without the express written consent of the competent
+authority of the requested Party.
+2. Where information provided pursuant to this Agreement for a criminal
+tax purpose is to be used subsequently for a non-criminal tax purpose
+(and vice versa) the Competent Authority which supplied the
+information shall be notified of this change either before the change is
+made where this does not give rise to disproportionate difficulties, or
+within a reasonable time of the change taking effect.
+Article 9
+Costs
+1. Each Contracting Party agrees to reimburse the other for all direct
+extraordinary costs incurred in providing assistance pursuant to this
+Agreement.
+Article 10
+Implementation Legislation
+The Contracting Parties shall enact any legislation necessary to comply
+with, and give effect to, the terms of this Agreement.
+
+Tax Information Authority Law (2016 Revision)
+327
+Article 11
+Mutual Agreement Procedure
+1. Where difficulties or doubts arise between the Contracting Parties
+regarding the implementation or interpretation of this Agreement, the
+competent authorities shall endeavour to resolve the matter by mutual
+agreement.
+2. In addition to the agreements referred to in paragraph 1, the competent
+authorities of the Contracting Parties may mutually agree on the
+procedures to be used under Articles 5, 6 and 9.
+3. The competent authorities of the Contracting Parties may communicate
+with each other directly for purposes of reaching agreement under this
+Article.
+Article 12
+Entry into Force
+Each of the Contracting Parties shall notify the other in writing of the
+completion of the procedures required by its law for the entry into force
+of this Agreement. This Agreement shall enter into force on the thirtieth
+day after the receipt of the later of these notifications and shall thereupon
+have effect:
+a) for criminal tax matters, on the date of entry into force, for all
+taxable periods beginning on or after that date or, where there is
+no taxable period, for all charges to tax arising on or after that
+date;
+b) with respect to all other matters covered in Article 1, for taxable
+periods beginning on or after the first day of January of the year
+next following the date on which the Agreement enters into
+force, or where there is no taxable period, for all charges to tax
+arising on or after the first day of January of the year next
+following the date on which the Agreement enters into force.
+Article 13
+Termination
+1. Either Contracting Party may terminate the Agreement by serving a
+notice of termination through diplomatic channels.
+2. Such termination shall become effective on the first day of the month
+following the expiration of a period of six months after the date of
+receipt of the notice of termination by the other Contracting Party.
+3. If the Agreement is terminated the Contracting Parties shall remain
+bound by the provisions of Article 8 with respect to any information
+obtained under the Agreement.
+
+Tax Information Authority Law (2016 Revision)
+328
+
+IN WITNESS WHEREOF, the undersigned, being duly authorised thereto by
+their respective Governments, have signed this Agreement.
+DONE in duplicate, this 12th day of February 2014.
+
+
+For the Government
+of the Cayman Islands:
+For the Government
+of the Republic of Seychelles:
+WAYNE PANTON
+P. LAPORTE
+
+
+
+SCHEDULE 36
+
+AGREEMENT BETWEEN THE CAYMAN ISLANDS AND THE
+KINGDOM OF BELGIUM FOR THE EXCHANGE OF INFORMATION
+ON TAX MATTERS
+DESIRING to conclude an Agreement for the exchange of information on tax
+matters, have agreed as follows:
+Article 1
+Object and scope of the Agreement
+The competent authorities of the Contracting Parties shall provide assistance
+through exchange of information that is foreseeably relevant to the administration
+and enforcement of the domestic laws of the Contracting Parties concerning taxes
+covered by this Agreement. Such information shall include information that is
+THE CAYMAN ISLANDS,
+on the one hand,
+AND
+THE KINGDOM OF BELGIUM,
+THE FLEMISH COMMUNITY,
+THE FRENCH COMMUNITY,
+THE GERMAN-SPEAKING COMMUNITY,
+THE FLEMISH REGION,
+THE WALLOON REGION,
+and THE BRUSSELS-CAPITAL REGION,
+on the other hand,
+
+Tax Information Authority Law (2016 Revision)
+329
+foreseeably relevant to the determination, assessment and collection of such taxes,
+the recovery and enforcement of tax claims, or the investigation or prosecution of
+tax matters. Information shall be exchanged in accordance with the provisions of
+this Agreement and shall be treated as confidential in the manner provided in
+Article 8. The rights and safeguards secured to persons by the laws or
+administrative practice of the requested Party remain applicable to the extent that
+they do not unduly prevent or delay effective exchange of information.
+Article 2
+Jurisdiction
+A Requested Party is not obligated to provide information which is neither held
+by its authorities nor in the possession or control of persons who are within its
+territorial jurisdiction.
+Article 3
+Taxes covered
+1.
+This Agreement shall apply to taxes of every kind and description imposed
+on behalf of the Contracting Parties, or of their political subdivisions or
+local authorities.
+2.
+This Agreement shall also apply to any identical taxes imposed after the
+date of signature of the Agreement in addition to or in place of the existing
+taxes. This Agreement shall also apply to any substantially similar taxes
+imposed after the date of signature of the Agreement in addition to or in
+place of the existing taxes if the competent authorities of the Contracting
+Parties so agree. The competent authorities of the Contracting Parties shall
+notify each other of any substantial changes to the taxation and related
+information gathering measures covered by the Agreement.
+Article 4
+Definitions
+3.
+For the purposes of this Agreement, unless otherwise defined:
+a)
+the term “Contracting Party” means the Cayman Islands or Belgium
+as the context requires;
+b)
+the term “the Cayman Islands” means the territory of the Cayman
+Islands and includes the territorial sea, areas within the maritime
+boundaries of the Cayman Islands and any area within which in
+accordance with international law the rights of the Cayman Islands
+with respect to the seabed and sub-soil and their natural resources
+may be exercised;
+c)
+the term “Belgium” means the Kingdom of Belgium; used in a
+geographical sense, it means the territory of the Kingdom of
+Belgium, including the territorial sea and any other area in the sea
+and in the air within which the Kingdom of Belgium, in accordance
+with international law, exercises sovereign rights or its jurisdiction;
+
+Tax Information Authority Law (2016 Revision)
+330
+d)
+the term “competent authority” means:
+(i)
+in the case of the Cayman Islands, the Tax Information
+
+Authority or a person or authority designated by it;
+(ii)
+ in the case of Belgium, as the case may be, the Minister of
+
+Finance of the Federal Government and/or of the
+
+Government of a Region and/or of a Community, or his
+
+authorised representative;
+e)
+the term “person” includes an individual, a company and any other
+body of persons;
+f)
+the term “company” means any body corporate or any entity that is
+treated as a body corporate for tax purposes;
+g)
+the term “publicly traded company” means any company whose
+principal class of shares is listed on a recognised stock exchange
+provided its listed shares can be readily purchased or sold by the
+public. Shares can be purchased or sold “by the public“ if the
+purchase or sale of shares is not implicitly or explicitly restricted to
+a limited group of investors;
+h)
+the term “principal class of shares” means the class or classes of
+shares representing a majority of the voting power and value of the
+company;
+i)
+the term “recognised stock exchange” means any stock exchange
+agreed upon by the competent authorities of the Contracting Parties;
+j)
+the term “collective investment fund or scheme” means any pooled
+investment vehicle, irrespective of legal form. The term “public
+collective investment fund or scheme“ means any collective
+investment fund or scheme provided the units, shares or other
+interests in the fund or scheme can be readily purchased, sold or
+redeemed by the public. Units, shares or other interests in the fund
+or scheme can be readily purchased, sold or redeemed “by the
+public“ if the purchase, sale or redemption is not implicitly or
+explicitly restricted to a limited group of investors;
+k)
+the term “tax” means any tax to which the Agreement applies;
+l)
+the term “applicant Party” means the Contracting Party requesting
+information;
+m)
+the term “requested Party” means the Contracting Party requested
+to provide  information;
+n)
+the term “information gathering measures” means laws and
+administrative or judicial procedures that enable a Contracting
+Party to obtain and provide the requested information;
+o)
+the term “information” means any fact, statement or record in any
+form whatever;
+p)
+the term “criminal tax matters” means tax matters involving
+intentional conduct which is liable to prosecution under the criminal
+laws of the applicant party;
+
+Tax Information Authority Law (2016 Revision)
+331
+q)
+the term “criminal laws” means all criminal laws designated as such
+under domestic law irrespective of whether contained in the tax
+laws, the criminal code or other statutes.
+4.
+As regards the application of this Agreement at any time by a Contracting
+Party, any term not defined therein shall, unless the context otherwise
+requires, have the meaning that it has at that time under the law of that
+Party, any meaning under the applicable tax laws of that Party prevailing
+over a meaning given to the term under other laws of that Party.
+
+Article 5
+Exchange of information upon request
+1.
+The competent authority of the requested Party shall provide upon request
+information for the purposes referred to in Article 1. Such information shall
+be exchanged without regard to whether the conduct being investigated
+would constitute a crime under the laws of the requested Party if such
+conduct occurred in the requested Party.
+
+2.
+If the information in the possession of the competent authority of the
+requested Party is not sufficient to enable it to comply with the request for
+information, that Party shall use all relevant information gathering measures
+to provide the applicant Party with the information requested,
+notwithstanding that the requested Party may not need such information for
+its own tax purposes.
+
+3.
+If specifically requested by the competent authority of an applicant Party,
+the competent authority of the requested Party shall provide information
+under this Article, to the extent allowable under its domestic laws, in the
+form of depositions of witnesses and authenticated copies of original
+records.
+
+4.
+Each Contracting Party shall ensure that its competent authorities for the
+purposes specified in Article 1 of the Agreement, have the authority to
+obtain and provide upon request:
+a)
+information held by banks, other financial institutions, and any
+person acting in an agency or fiduciary capacity including nominees
+and trustees;
+b)
+information regarding the ownership of companies, partnerships,
+trusts, foundations, “Anstalten“ and other persons, including, within
+the constraints of Article 2, ownership information on all such
+persons in an ownership chain; in the case of trusts, information on
+settlors, trustees and beneficiaries; and in the case of foundations,
+information on founders, members of the foundation council and
+
+Tax Information Authority Law (2016 Revision)
+332
+beneficiaries. Further, this Agreement does not create an obligation
+on the Contracting Parties to obtain or provide ownership
+information with respect to publicly traded companies or public
+collective investment funds or schemes unless such information can
+be obtained without giving rise to disproportionate difficulties.
+5.
+The competent authority of the applicant Party shall provide the following
+information to the competent authority of the requested Party when making
+a request for information under the Agreement to demonstrate the
+foreseeable relevance of the information to the request:
+
+a)
+the identity of the person under examination or investigation;
+
+b)
+a statement of the information sought including its nature and the
+
+form in which the applicant Party wishes to receive the information
+
+from the requested Party;
+
+c)
+the tax purpose for which the information is sought;
+
+d)
+grounds for believing that the information requested is held in the
+
+requested Party or is in the possession or control of a person within
+
+the jurisdiction of the requested Party;
+
+e)
+to the extent known, the name and address of any person believed
+
+to be in possession of the requested information;
+
+f)
+a statement that the request is in conformity with the law and
+
+administrative practices of the applicant Party, that if the requested
+
+information was within the jurisdiction of the applicant Party then
+
+the competent authority of the applicant Party would be able to  obtain
+
+the information under the laws of the applicant Party or in  the normal
+
+course of administrative practice and that it is in
+conformity with
+
+this Agreement;
+
+g)
+a statement that the applicant Party has pursued all means available
+
+in its own territory to obtain the information, except those that  would
+
+give rise to disproportionate difficulties.
+
+6.
+The competent authority of the requested Party shall forward the requested
+information as promptly as possible to the applicant Party. To ensure a
+prompt response,:
+
+a)
+the competent authority of the requested Party shall confirm receipt
+
+of a request in writing to the competent authority of the applicant
+
+Party and shall notify the competent authority of the applicant Party
+
+of deficiencies in the request, if any, within 60 days of the receipt of
+
+the request;
+
+b)
+if the competent authority of the requested Party has been unable to
+
+obtain and provide the information within 90 days of receipt of the
+
+request, including if it encounters obstacles in furnishing the
+
+information or it refuses to furnish the information, it shall
+
+immediately inform the applicant Party, explaining the reason for
+
+its inability, the nature of the obstacles or the reasons for its refusal.
+
+Tax Information Authority Law (2016 Revision)
+333
+Article 6
+Tax examinations abroad
+1.
+A Contracting Party may allow representatives of the competent authority of
+the other Contracting Party to enter the territory of the first-mentioned Party to
+interview individuals and examine records with the written consent of the
+persons concerned. The competent authority of the second-mentioned Party
+shall notify the competent authority of the first-mentioned Party of the time and
+place of the meeting with the individuals concerned.
+
+2.
+At the request of the competent authority of one Contracting Party, the
+competent authority of the other Contracting Party may allow representatives of
+the competent authority of the first-mentioned Party to  be
+present
+at
+the
+appropriate part of a tax examination in the second-mentioned Party.
+
+3.
+If the request referred to in paragraph 2 is acceded to, the competent authority
+of the Contracting Party conducting the examination shall, as soon as possible,
+notify the competent authority of the other Party about  the time and place of
+the examination, the authority or official designated to carry out the
+examination and the procedures and conditions required by the first-mentioned
+Party for the conduct of the examination. All decisions  with respect to the
+conduct of the tax examination shall be made by the Party conducting the
+examination.
+Article 7
+Possibility of declining a request
+1.
+The requested Party shall not be required to obtain or provide information
+that the applicant Party would not be able to obtain under its own laws for
+purposes of the administration or enforcement of its own tax laws. The
+competent authority of the requested Party may decline to assist where the
+request is not made in conformity with this Agreement.
+
+2.
+The provisions of this Agreement shall not impose on a Contracting Party
+the obligation to supply information which would disclose any trade,
+business, industrial, commercial or professional secret or trade process.
+Notwithstanding the foregoing, information of the type referred to in Article
+5, paragraph 4, shall not be treated as such a secret or trade process merely
+because it meets the criteria in that paragraph.
+
+3.
+The provisions of this Agreement shall not impose on a Contracting Party
+the obligation to obtain or provide information, which would reveal
+confidential communications between a client and an attorney, solicitor or
+other admitted legal representative where such communications are:
+
+a)
+produced for the purposes of seeking or providing legal advice or
+
+Tax Information Authority Law (2016 Revision)
+334
+
+b)
+produced for the purposes of use in existing or contemplated legal
+proceedings.
+
+4.
+The requested Party may decline a request for information if the disclosure
+of the information would be contrary to public policy.
+
+5.
+A request for information shall not be refused on the ground that the tax claim
+giving rise to the request is disputed.
+
+6.
+The requested Party may decline a request for information if the information is
+requested by the applicant Party to administer or enforce a provision of the tax
+law of the applicant Party, or any requirement connected therewith, which
+discriminates against a national of the requested Party as compared with a
+national of the applicant Party in the same circumstances.
+
+Article 8
+Confidentiality
+Any information received by a Contracting Party under this Agreement shall be
+treated as confidential and may be disclosed only to persons or authorities
+(including courts and administrative bodies) in the jurisdiction of the Contracting
+Party concerned with the assessment or collection of, the enforcement or
+prosecution in respect of, or the determination of appeals in relation to, the taxes
+covered by this Agreement. Such persons or authorities shall use such information
+only for such purposes. They may disclose the information in public court
+proceedings or in judicial decisions. The information may not be disclosed to any
+other person or entity or authority or any other jurisdiction without the express
+written consent of the competent authority of the requested Party.
+
+Article 9
+Costs
+Unless the competent authorities of the Contracting Parties otherwise agree,
+indirect costs incurred in providing assistance shall be borne by the requested
+Party, and direct costs incurred in providing assistance (including costs of
+engaging external advisers in connection with litigation or otherwise) shall be
+borne by the applicant Party. The respective competent authorities shall consult
+from time to time with regard to this Article, and in particular the competent
+authority of the requested Party shall consult with the competent authority of the
+applicant Party in advance where the costs of providing information with respect
+to a specific request are expected to be significant.
+
+
+Tax Information Authority Law (2016 Revision)
+335
+Article 10
+Implementation legislation
+The Contracting Parties shall enact any legislation necessary to comply with, and
+give effect to, the terms of the Agreement.
+
+Article 11
+Language
+Requests for assistance and answers thereto shall be drawn up in the English
+language.
+
+Article 12
+Other international agreements or arrangements
+The possibilities of assistance provided by this Agreement do not limit, nor are
+they limited by, those contained in existing international agreements or other
+arrangements between the Contracting Parties which relate to co-operation in tax
+matters.
+
+Article 13
+Mutual agreement procedure
+
+1.
+Where difficulties or doubts arise between the Parties regarding the
+implementation or interpretation of the Agreement, the competent
+authorities shall endeavour to resolve the matter by mutual agreement.
+
+2.
+In addition to the agreements referred to in paragraph 1, the competent
+authorities of the Contracting Parties may mutually agree on the procedures
+to be used under Articles 5, 6 and 9.
+
+3.
+The competent authorities of the Contracting Parties may communicate with
+each other directly for purposes of reaching agreement under this Article.
+4.
+The Contracting Parties may also agree on other forms of dispute resolution.
+5.
+
+Article 14
+Entry into force
+Each of the Contracting Parties shall notify to the other the completion of the
+procedures required by its law for the bringing into force of this Agreement. The
+
+Tax Information Authority Law (2016 Revision)
+336
+Agreement shall enter into force on the date of the later of these notifications, and
+shall have effect:
+a)
+for criminal tax matters on that date; and
+b)
+for all other matters covered in Article 1, on that date, but only in
+respect of taxable periods beginning on or after that date, or, where
+there is no taxable period, all charges to tax arising on or after that
+date.
+Article 15
+Termination
+1.
+Either Contracting Party may terminate the Agreement by serving a notice
+of termination either through diplomatic channels or by letter to the
+competent authority of the other Contracting Party.
+
+2.
+Such termination shall become effective on the first day of the month
+following the expiration of a period of six months after the date of receipt of
+notice of termination by the other Contracting Party. All requests for
+information received up to the effective date of termination will be dealt
+with in accordance with the terms of this Agreement.
+
+3.
+After termination of the Agreement, the Contracting Parties shall remain
+bound by the provisions of Article 8 with respect to any information
+obtained under the Agreement.
+
+IN WITNESS WHEREOF, the undersigned, being duly authorised thereto by
+their respective Governments, have signed this Agreement.
+DONE in duplicate at George Town, Grand Cayman, Cayman Islands on the
+twenty-fourth day of April 2014, in the English language.
+
+
+
+
+For the Cayman Islands:
+For the Kingdom Of Belgium:
+For the Flemish Community:
+For the French Community:
+For the German-Speaking Community:
+For the Flemish Region:
+For the Walloon Region:
+For the Brussels-Capital Region:
+WAYNE PANTON
+G. VAN DEN BERGH
+
+
+
+Tax Information Authority Law (2016 Revision)
+337
+SCHEDULE 37
+
+AGREEMENT BETWEEN THE GOVERNMENT OF THE CAYMAN
+ISLANDS AND THE GOVERNMENT OF THE ISLE OF MAN FOR THE
+EXCHANGE OF INFORMATION RELATING TO TAX MATTERS
+The Government of the Cayman Islands and the Government of the Isle of Man
+have agreed to conclude the following Agreement for the exchange of information
+relating to tax matters which contains obligations on the part of the Parties only:
+ARTICLE 1
+Object and scope of the agreement
+The Parties, through their competent authorities, shall provide assistance through
+exchange of information that is foreseeably relevant to the administration and
+enforcement of the domestic laws of the Parties concerning taxes covered by this
+Agreement, including information that is foreseeably relevant to the
+determination, assessment or collection of such taxes, the recovery and
+enforcement of tax claims, or the investigation of tax matters or the prosecution of
+criminal tax matters. Information shall be exchanged in accordance with the
+provisions of this Agreement and shall be treated as confidential in the manner
+provided in Article 10. The rights and safeguards secured to persons by the laws
+or administrative practice of the requested Party remain applicable to the extent
+that they do not unduly prevent or delay effective exchange of information.
+
+ARTICLE 2
+Jurisdiction
+A requested Party is not obligated to provide information which is neither held by
+its authorities nor in the possession or control of persons who are within its
+territorial jurisdiction.
+ARTICLE 3
+Taxes covered
+1.
+This Agreement shall apply to the following taxes imposed
+a)
+by the Isle of Man:
+(i)
+the Income Tax, and
+(ii)
+Value Added Tax,
+b)
+by the Cayman Islands, any tax imposed by the
+Cayman Islands which is substantially similar to
+existing taxes of the Isle of Man to which this
+Agreement applies.
+2.
+This Agreement shall also apply to any identical or any
+substantially similar taxes imposed after the date of signature of the
+
+Tax Information Authority Law (2016 Revision)
+338
+Agreement in addition to or in place of the existing taxes. The competent
+authority of each Party shall notify the other of any substantial changes
+to the taxation and related information gathering measures which may
+affect the obligations of that Party pursuant to this Agreement.
+ARTICLE 4
+Definitions
+1.
+For the purposes of this Agreement, unless the context
+otherwise requires:
+a)
+“the Cayman Islands” means the territory of the
+Cayman Islands and includes the territorial sea, areas
+within the maritime boundaries of the Cayman Islands
+and any area within which, in accordance with
+international law, the rights of the Cayman Islands
+with respect to the seabed and sub-soil and their
+natural resources may be exercised;
+b)
+“the Isle of Man” means the island of the Isle of Man,
+including its territorial sea, in accordance with
+international law;
+c)
+“collective investment fund or scheme” means any
+pooled investment vehicle, irrespective of legal form.
+The term “public collective investment fund or
+scheme” means any collective investment fund or
+scheme provided the units, shares or other interests in
+the fund or scheme can be readily purchased, sold or
+redeemed by the public. Units, shares or other interests
+in the fund or scheme can be readily purchased, sold or
+redeemed “by the public” if the purchase, sale or
+redemption is not implicitly or explicitly restricted to a
+limited group of investors;
+d)
+“company” means any body corporate or any entity
+that is treated as a body corporate for tax purposes;
+e)
+“competent authority” means:
+(i)
+in the case of the Cayman Islands, the Tax
+Information Authority or a person or authority
+designated by it;
+(ii)
+in the case of the Isle of Man, the Assessor of
+Income Tax or his or her delegate;
+f)
+“criminal laws” means all criminal laws designated as
+such under domestic law irrespective of whether such
+are contained in the tax laws, the criminal code or
+other statutes;
+
+Tax Information Authority Law (2016 Revision)
+339
+g)
+“criminal tax matters” means tax matters involving
+intentional conduct which is liable to prosecution
+under the criminal laws of the requesting Party;
+h)
+“information” means any fact, statement or record in
+any form whatever;
+i)
+ “information gathering measures” means laws and
+administrative or judicial procedures that enable a
+requested Party to obtain and provide the requested
+information;
+j)
+“Party” means the Cayman Islands or the Isle of Man
+as the context requires;
+k)
+“person” includes an individual, a company and any
+other body or group of persons;
+l)
+“principal class of shares” means the class or classes of
+shares representing a majority of the voting power and
+value of the company;
+m)
+“publicly traded company” means any company whose
+principal class of shares is listed on a recognised stock
+exchange provided its listed shares can be readily
+purchased or sold by the public. Shares can be
+purchased or sold “by the public” if the purchase or
+sale of shares is not implicitly or explicitly restricted to
+a limited group of investors;
+n)
+“recognised stock exchange” means any stock
+exchange agreed upon by the competent authorities of
+the Parties;
+o)
+“requested Party” means the Party to this Agreement
+requested to provide, or which has provided,
+information in response to a request;
+p)
+“requesting Party” means the Party to this Agreement
+submitting a request for information or having
+received information from the requested Party;
+q)
+“tax” means any tax to which the Agreement applies.
+2.
+As regards the application of this Agreement at any time by a
+Party, any term not defined therein shall, unless the context otherwise
+requires, have the meaning that it has at that time under the law of that
+Party, any meaning under the applicable tax laws of that Party prevailing
+over a meaning given to the term under other laws of that Party.
+ARTICLE 5
+Exchange of information upon request
+1.
+The competent authority of the requested Party shall provide
+upon request by the requesting Party information for the purposes
+
+Tax Information Authority Law (2016 Revision)
+340
+referred to in Article 1. Such information shall be exchanged without
+regard to whether the requested Party needs such information for its own
+tax purposes or the conduct being investigated would constitute a crime
+under the laws of the requested Party if it had occurred in the territory of
+the requested Party. The competent authority of the requesting Party
+shall only make a request for information pursuant to this Article when it
+is unable to obtain the requested information by other means within its
+own territory, except where recourse to such means would give rise to
+disproportionate difficulty.
+2.
+If the information in the possession of the competent authority
+of the requested Party is not sufficient to enable it to comply with the
+request for information, that Party shall use all relevant information
+gathering measures necessary to provide the requesting Party with the
+information requested, notwithstanding that the requested Party may not
+need such information for its own tax purposes.
+3.
+If specifically requested by the competent authority of the
+requesting Party, the competent authority of the requested Party shall
+provide information under this Article, to the extent allowable under its
+domestic laws, in the form of depositions of witnesses and authenticated
+copies of original records.
+4.
+Each Party shall ensure that it has the authority, subject to the
+terms of Article 1, and within the constraints of Article 2, to obtain and
+provide, through its competent authorities and upon request:
+a)
+information held by banks, other financial institutions,
+and any person, including nominees and trustees,
+acting in an agency or fiduciary capacity;
+b)
+(i)
+information
+regarding
+the
+beneficial
+ownership
+of
+companies,
+partnerships,
+foundations and other persons, including in
+the case of collective investment schemes,
+information on shares, units and other
+interests;
+(ii)
+in the case of trusts, information on settlors,
+trustees,
+protectors,
+enforcers
+and
+beneficiaries,
+provided that this Agreement does not create an obligation for a Party to
+obtain or provide ownership information with respect to publicly traded
+companies or public collective investment funds or schemes, unless such
+information can be obtained without giving rise to disproportionate
+difficulties.
+
+Tax Information Authority Law (2016 Revision)
+341
+5.
+Any request for information shall be formulated with the
+greatest detail possible and shall specify in writing:
+a)
+the identity of the person under examination or
+investigation;
+b)
+the period for which the information is requested;
+c)
+a statement of the information sought including its
+nature and the form in which the requesting Party
+wishes to receive it;
+d)
+the tax purpose for which the information is sought;
+e)
+the reasons for believing that the information requested
+is foreseeably relevant to tax administration and
+enforcement of the requesting Party, with respect to
+the person identified in subparagraph a) of this
+paragraph;
+f)
+the grounds for believing that the information
+requested is held in the requested Party or is in the
+possession of or obtainable by a person within the
+jurisdiction of the requested Party;
+g)
+to the extent known, the name and address of any
+person believed to be in possession of or able to obtain
+the requested information;
+h)
+a statement that the request is in conformity with the
+laws and administrative practices of the requesting
+Party, that if the requested information was within the
+jurisdiction of the requesting Party then the competent
+authority of the requesting Party would be able to
+obtain the information under the laws of the requesting
+Party or in the normal course of administrative practice
+and that it is in conformity with this Agreement;
+i)
+a statement that the requesting Party has pursued all
+means available in its own territory to obtain the
+information, except where that would give rise to
+disproportionate difficulty.
+6.
+The competent authority of the requested Party shall use its best
+endeavours to forward the requested information to the requesting Party
+with the least possible delay. To ensure a prompt response, the
+competent authority of the requested Party shall:
+a)
+confirm receipt of a request in writing to the competent
+authority of the requesting Party and shall notify the
+competent authority of the requesting Party of
+deficiencies in the request, if any, within 60 days of the
+receipt of the request,
+
+Tax Information Authority Law (2016 Revision)
+342
+b)
+if the competent authority of the requested Party has
+been unable to obtain and provide the information
+within 90 days of receipt of the complete request,
+including if it encounters obstacles in furnishing the
+information or it refuses to furnish the information, it
+shall immediately inform the competent authority of
+the requesting Party, explaining the reason for its
+inability, the nature of the obstacles or the reasons for
+its refusal.
+ARTICLE 6
+Tax examinations abroad
+1.
+With reasonable notice, the requesting Party may request that
+the requested Party allow representatives of the competent authority of
+the requesting Party to enter the territory of the requested Party, to the
+extent permitted under its domestic laws, to interview individuals and
+examine records with the prior written consent of the individuals or other
+persons concerned. The competent authority of the requesting Party shall
+notify the competent authority of the requested Party of the time and
+place of the intended meeting with the individuals concerned.
+2.
+At the request of the competent authority of the requesting
+Party, the competent authority of the requested Party may permit
+representatives of the competent authority of the requesting Party to
+attend a tax examination in the territory of the requested Party.
+3.
+If the request referred to in paragraph 2 is granted, the
+competent authority of the requested Party conducting the examination
+shall, as soon as possible, notify the competent authority of the
+requesting Party of the time and place of the examination, the authority
+or person authorised to carry out the examination and the procedures and
+conditions required by the requested Party for the conduct of the
+examination. All decisions regarding the conduct of the examination
+shall be made by the requested Party conducting the examination.
+ARTICLE 7
+Possibility of declining a request
+1.
+The competent authority of the requested Party may decline to
+assist:
+a)
+where the request is not made in conformity with this
+Agreement;
+b)
+where the requesting Party has not pursued all means
+available in its own territory to obtain the information,
+
+Tax Information Authority Law (2016 Revision)
+343
+except where recourse to such means would give rise
+to disproportionate difficulty; or
+c)
+where the disclosure of the information requested
+would be contrary to public policy.
+2.
+This Agreement shall not impose on a requested Party the
+obligation to provide information subject to legal privilege or which
+would disclose any trade, business, industrial, commercial or
+professional secret or trade process, provided that information of the type
+referred to in Article 5, paragraph 4 shall not by reason of that fact alone
+be treated as such a secret or trade process.
+3.
+A request for information shall not be refused on the ground
+that the tax claim giving rise to the request is disputed.
+4.
+The requested Party shall not be required to obtain or provide
+information which, if the requested information was within the
+jurisdiction of the requesting Party, the competent authority of the
+requesting Party would not be able to obtain under its own laws or in the
+normal course of administrative practice.
+5.
+The requested Party may decline a request for information if the
+information is requested by the requesting Party to administer or enforce
+a provision of the tax law of the requesting Party, or any requirement
+connected therewith, which discriminates against a national or citizen of
+the requested Party as compared with a national or citizen of the
+requesting Party in the same circumstances.
+ARTICLE 8
+Automatic exchange of information
+1.
+The competent authorities of the Parties may automatically
+transmit information to each other for the purposes referred to in Article
+1. The competent authorities shall determine the items of information to
+be exchanged pursuant to this Article and the procedures to be used to
+exchange such items of information.
+2.
+The competent authorities of the Parties may mutually agree on
+additional procedures to be used for the purposes of this Article.
+ARTICLE 9
+Spontaneous exchange of information
+The competent authority of a Party may spontaneously transmit to the competent
+authority of the other Party information that has come to the attention of the first-
+mentioned competent authority and that the first-mentioned competent authority
+supposes to be foreseeably relevant to the accomplishment of the purposes
+
+Tax Information Authority Law (2016 Revision)
+344
+referred to in Article 1. The competent authorities shall determine the procedures
+to be used to exchange such information.
+ARTICLE 10
+Confidentiality
+1.
+All information provided and received by the competent
+authorities of the Parties shall be kept confidential.
+2.
+Such information shall be disclosed only to persons or
+authorities (including courts and administrative bodies) concerned with the
+purposes specified in Article 1, and used by such persons or authorities only for
+such purposes, including the determination of any appeal. For these purposes,
+information may be disclosed in public court proceedings or in judicial decisions.
+3.
+Such information may not be used for any purpose other than
+for the purposes stated in Article 1 without the express written consent of the
+competent authority of the requested Party.
+4.
+Information provided to a requesting Party under this
+Agreement may not be disclosed to any other jurisdiction.
+
+ARTICLE 11
+Costs
+Unless the competent authorities of the Parties otherwise agree, indirect costs
+incurred in providing assistance shall be borne by the requested Party, and direct
+costs incurred in providing assistance (including costs of engaging external
+advisors in connection with litigation or otherwise) shall be borne by the
+requesting Party. The respective competent authorities shall consult from time to
+time with regard to this Article, and in particular the competent authority of the
+requested Party shall consult with the competent authority of the requesting Party
+in advance if the costs of providing information with respect to a specific request
+are expected to be significant.
+ARTICLE 12
+Mutual agreement procedure
+1.
+Where difficulties or doubts arise between the Parties regarding
+the implementation or interpretation of this Agreement, the respective
+competent authorities shall endeavour to resolve the matter by mutual
+agreement.
+2.
+In addition to the agreements referred to in paragraph 1, the
+competent authorities of the Parties may mutually agree on the
+procedures to be used under Articles 5, 6, 8, 9 and 11.
+
+Tax Information Authority Law (2016 Revision)
+345
+3.
+The competent authorities of the Parties may communicate with
+each other directly for purposes of reaching agreement under this Article.
+ARTICLE 13
+Entry into force
+1.
+Each of the Parties shall notify the other in writing of the
+completion of the procedures required by its law for the entry into force
+of this Agreement.
+2.
+The Agreement shall enter into force on the thirtieth day after
+the receipt of the later of these notifications and shall thereupon have
+effect:
+a)
+with respect to criminal tax matters for taxable periods
+beginning on or after 1 September 2005  or, where
+there is no taxable period, for all charges to tax arising
+on or after 1 September 2005;
+b)
+for all other matters covered in Article 1, for taxable
+periods beginning on or after the first day of January of
+the year next following the date on which the
+Agreement enters into force, or where there is no
+taxable period, for all charges to tax arising on or after
+the first day of January of the year next following the
+date on which the Agreement enters into force.
+ARTICLE 14
+Termination
+1.
+This Agreement shall remain in force until terminated by a
+Party.
+2.
+Either Party may terminate the Agreement by giving written
+notice of termination to the other Party. In such case, the Agreement
+shall cease to have effect on the first day of the month following the end
+of the period of six months after the date of receipt of notice of
+termination by the other Party.
+3.
+In the event of termination, both Parties shall remain bound by
+the provisions of Article 10 with respect to any information obtained
+under the Agreement.
+
+IN WITNESS WHEREOF the undersigned, being duly authorised thereto, have
+signed the Agreement.
+
+Tax Information Authority Law (2016 Revision)
+346
+DONE at George Town, Grand Cayman, Cayman Islands on this 10th day of
+September of two thousand and fifteen and at Douglas on this 22nd day of
+September of two thousand and fifteen, in duplicate in the English language.
+
+
+For the Government
+of the Cayman Islands:
+For the Government
+of the Isle of Man:
+WAYNE PANTON
+W. E. TEARE”.
+
+
+
+SCHEDULE 38
+
+PROTOCOL AMENDING THE AGREEMENT BETWEEN THE
+GOVERNMENT OF THE CAYMAN ISLANDS AND THE STATES OF
+GUERNSEY FOR THE EXCHANGE OF INFORMATION RELATING TO
+TAX MATTERS, SIGNED ON 29TH JULY 2011
+The Government of the Cayman Islands and the States of Guernsey (hereinafter
+“the Parties”),
+Desiring to amend the Agreement between the Government of the Cayman
+Islands and the States of Guernsey for the Exchange of Information Relating to
+Tax Matters, signed on 29th July 2011,
+Have agreed as follows:
+ARTICLE I
+The following shall be added after Article 5 (Exchange of Information Upon
+Request):
+ARTICLE 5A
+Automatic Exchange of Information
+1.
+The competent authorities of the Parties may automatically transmit
+information to each other for the purposes referred to in Article 1 (Object and
+Scope of the Agreement).  The competent authorities shall determine the items of
+information to be exchanged pursuant to this Article and the procedures to be
+used to exchange such items of information.
+2.
+The competent authorities of the Parties may mutually agree on additional
+procedures to be used for the purposes of this Article.
+
+
+Tax Information Authority Law (2016 Revision)
+347
+ARTICLE 5B
+Spontaneous Exchange of Information
+The competent authority of a Party may spontaneously transmit to the competent
+authority of the other Party information that has come to the attention of the first-
+mentioned competent authority and that the first-mentioned competent authority
+supposes to be foreseeably relevant to the accomplishment of the purposes
+referred to in Article 1 (Object and Scope of the Agreement).  The competent
+authorities shall determine the procedures to be used to exchange such
+information.”
+
+ARTICLE II
+Paragraph 2 of Article 10 (Mutual agreement procedure) is revised as follows:
+"In addition to the agreements referred to in paragraph 1, the competent
+authorities of the Parties may mutually agree on the procedures to be used under
+Articles 5, 5A, 5B, 6 and 8.".
+
+ARTICLE III
+The Parties shall notify each other in writing when their necessary internal
+procedures for entry into force of this Protocol have been completed.  This
+Protocol shall enter into force on the date of the later of such written notifications.
+
+In witness whereof, the undersigned being duly authorized thereto have signed
+this Protocol.
+Done at George Town, Grand Cayman, Cayman Islands on this 10th day of
+September 2015, and at St. Peter Port, Guernsey, this 8th day of October, 2015, in
+duplicate, in the English language.
+
+
+
+
+FOR THE GOVERNMENT
+OF THE CAYMAN ISLANDS:
+FOR THE STATES OF GUERNSEY
+WAYNE PANTON
+JP LE TOCQ
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+348
+
+SCHEDULE 39
+
+PROTOCOL AMENDING THE AGREEMENT BETWEEN THE
+GOVERNMENT OF THE CAYMAN ISLANDS AND THE
+GOVERNMENT OF THE ISLE OF MAN FOR THE EXCHANGE OF
+INFORMATION RELATING TO TAX MATTERS
+The Government of the Cayman Islands and the Government of the Isle of
+Man,
+Desiring to amend the Agreement between the Government of the Cayman
+Islands and the Government of the Isle of Man for the Exchange of
+Information Relating to Tax Matters, signed at George Town on 10
+September 2015 and at Douglas on 22 September 2015 (hereinafter referred to as
+"the TIEA''),
+Considering that the Cayman Islands and the Isle of Man have committed to
+automatically exchange information in/as of 2017 and that, in order to be able to
+automatically exchange information under Article 8 of the TIEA in accordance
+with the timeline to which they have committed, the Cayman Islands and the Isle of
+Man signed a bilateral Competent Authority Agreement on Automatic
+Exchange of Financial Account Information on 25 September 2015,
+Have agreed as follows:
+ARTICLE 1
+1.
+Paragraph 2.b) of Article 13 (Entry into force) of the TIEA shall be
+deleted and replaced with:
+“b) with respect to automatically transmitting information under
+Article 8 for periods beginning on or after 1January 2016; and”;
+2.
+After paragraph 2.b) of Article 13 (Entry into force) of the TIEA insert:
+“c) for all others matters covered in Article 1, for taxable periods
+beginning on or after 1 January 2016, or where there is no
+taxable period, for all charges to tax arising on or after 1
+January 2016.”.
+ARTICLE 2
+Each of the Parties shall notify the other in writing of the completion of the
+procedures required by its law for entry into force of this Protocol. The Protocol
+shall enter into force on the date of the later of such written notifications.
+
+
+
+Tax Information Authority Law (2016 Revision)
+349
+ARTICLE 3
+This Protocol, which shall form an integral part of the TIEA, shall remain in
+force as long as the TIEA remains in force and shall apply as long as the TIEA
+itself is applicable.
+
+IN WITNESS WHEREOF, the undersigned, being duly authorised thereto by
+their respective Governments, have signed this Protocol.
+Done at Douglas, Isle of Man on 2nd day of February of two thousand and sixteen and at
+George Town, Grand Cayman, Cayman Islands this 14th day of March of two
+thousand and sixteen, in duplicate in the English language.
+
+
+
+
+FOR THE GOVERNMENT
+OF THE CAYMAN ISLANDS:
+FOR THE GOVERNMENT OF THE
+ISLE OF MAN:
+G. WAYNE PANTON
+W. E. TEARE”.
+
+
+Publication in consolidated and revised form authorised by the Cabinet this 30th
+day of August, 2016.
 
 Kim Bullings
 Clerk of Cabinet
@@ -15897,15 +17580,13 @@ Clerk of Cabinet
 
 
 
-Tax Information Authority Law (2014 Revision)
-327
-
-Tax Information Authority Law (2014 Revision)
-328
+Tax Information Authority Law (2016 Revision)
+350
 
 
 
-
+Tax Information Authority Law (2016 Revision)
+351
 
 
 
@@ -15945,4 +17626,13 @@ Tax Information Authority Law (2014 Revision)
 
 
 
-(Price $ 65.60)
+
+
+
+
+
+
+Tax Information Authority Law (2016 Revision)
+352
+
+(Price $ 70.40)
