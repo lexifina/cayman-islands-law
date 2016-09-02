@@ -1,5 +1,5 @@
 # Information and Communications Technology Authority Act
 
-Item number 2002-0004. Version: 2011 Revision. In force from 2011-11-07.
+Item number 2002-0004. Version: 2016 Revision. In force from 2016-09-02.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0004/2002-0004_2011%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0004/2002-0004_2016%20Revision.pdf
