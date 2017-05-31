@@ -1,8 +1,4 @@
-Proceeds of Crime Law (2016 Revision)
-
-
-
-
+Proceeds of Crime Law (2017 Revision)
 
 
 
@@ -13,13 +9,14 @@ CAYMAN ISLANDS
 
 
 
-September, 2016.
+2017.
 
 PROCEEDS OF CRIME LAW
 
-(2016 Revision)
+(2017 Revision)
 
-Law 10 of 2008 consolidated with Laws 19 of 2012, 1 of 2015 and 20 of 2016.
+Law 10 of 2008 consolidated with Laws 19 of 2012, 1 of 2015, 20 of 2016, and
+40 of 2016.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
@@ -27,31 +24,27 @@ Originally enacted-
 Law 10 of 2008-30th June, 2008
 Law 19 of 2012-31st August, 2012
 Law 1 of 2015-17th April, 2015
-Law 20 of 2016-24th June, 2016.
+Law 20 of 2016-24th June, 2016
+Law 40 of 2016-24th October, 2016.
 
-Proceeds of Crime Law (2016 Revision)
 
-
+Proceeds of Crime Law (2017 Revision)
 2
-
-Consolidated and revised this 28th day of July, 2016.
-
-
-
+Consolidated and revised this 1st day of May, 2017.
+Note (not forming part of the Law): This revision replaces the 2016 Revision
+which should now be discarded.
 
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 3
 PROCEEDS OF CRIME LAW
-(2016 Revision)
+(2017 Revision)
 ARRANGEMENT OF SECTIONS
 Part I - Preliminary
 1.
 Short title and commencement
 2.
-Definitions and Interpretation
+Definitions and interpretation
 Part II - The Financial Reporting Authority
 3.
 Financial Reporting Authority
@@ -90,12 +83,10 @@ Part III - Confiscation
 29. No order made: reconsideration of benefit
 30. Order made: reconsideration of benefit
 31. Order made: reconsideration of available amount
-
-Proceeds of Crime Law (2016 Revision)
-
-
-4
 32. Inadequacy of available amount: variation of order
+
+Proceeds of Crime Law (2017 Revision)
+4
 33. Inadequacy of available amount: discharge of order
 34. Small amount outstanding: discharge of order
 35. Information
@@ -139,14 +130,10 @@ Proceeds of Crime Law (2016 Revision)
 73. Value of property obtained from conduct
 74. Value of tainted gifts
 75. Free property
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-5
 76. Realisable property and other property
+
+Proceeds of Crime Law (2017 Revision)
+5
 Part IV - Civil Recovery of the Proceeds, Etc., of Unlawful Conduct
 77. General purpose of this Part
 78. Unlawful conduct
@@ -188,13 +175,11 @@ Part IV - Civil Recovery of the Proceeds, Etc., of Unlawful Conduct
 114. Seizure of cash
 115. Detention of seized cash
 116. Interest
-
-Proceeds of Crime Law (2016 Revision)
-
-
-6
 117. Release of detained cash
 118. Forfeiture
+
+Proceeds of Crime Law (2017 Revision)
+6
 119. Appeal against forfeiture
 120. Application of forfeited cash
 121. Victims and other owners
@@ -235,15 +220,11 @@ Part VI - Investigations
 154. Government entities
 155. Supplementary: production orders and orders to grant entry
 156. Search and seizure warrants
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-7
 157. Requirements where production order not available
 158. Further provisions: general
+
+Proceeds of Crime Law (2017 Revision)
+7
 159. Further provisions: civil recovery
 160. Disclosure orders
 161. Requirements for the making of disclosure order
@@ -283,12 +264,10 @@ Part VIII - Co-Operation
 192. Satisfaction of confiscation order in a foreign country
 193. Currency conversion
 194. Rules of court
-
-Proceeds of Crime Law (2016 Revision)
-
-
-8
 195. Interpretation
+
+Proceeds of Crime Law (2017 Revision)
+8
 Part IX - Miscellaneous and General
 196. Extradition where Schedule 1 to the Extradition Act 1989 applies
 197. No third party claims for confiscated or forfeited property
@@ -304,20 +283,16 @@ Schedule 3: Powers of trustee for civil recovery
 Schedule 4: Regulated sector
 Schedule 5: Modifications to the Law when applied to external confiscation
 orders and related proceedings
-Schedule 6: List of activities falling within the definition of “Relevant Financial
+Schedule 6: Activities falling within the definition of “Relevant Financial
 Business”
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 9
 PROCEEDS OF CRIME LAW
-(2016 Revision)
+(2017 Revision)
 Part I - Preliminary
 1.
-(1) This Law may be cited as the Proceeds of Crime Law (2016 Revision).
+(1) This Law may be cited as the Proceeds of Crime Law (2017 Revision).
 
 (2) Section 45 (4A), (4B) and (4C) are deemed to have come into force on
 30th September, 2008.
@@ -326,7 +301,7 @@ Part I - Preliminary
 “Clerk of the Court” means the person appointed as such under section 7 of the
 Grand Court Law (2015 Revision);
 “constable” includes a person appointed to be an officer of Customs under section
-6 (1) of the Customs Law (2012 Revision);
+6 (1) of the Customs Law (2017 Revision);
 “court” means the Grand Court;
 “court of a foreign country” includes a court of any state or territory of a foreign
 country;
@@ -337,8 +312,8 @@ pursuant to section 3 (1) (a);
 receiving (and, as permitted, requesting), analysing and disseminating disclosures
 of financial information
 (a)
-concerning proceeds of criminal conduct or suspected proceeds
-of criminal conduct; or
+concerning proceeds of criminal conduct or suspected proceeds of
+criminal conduct; or
 (b) required by any law in order to counter money laundering,
 and includes a law enforcement agency;
 “Financial Reporting Authority” means the Financial Reporting Authority
@@ -353,17 +328,15 @@ any suspicion of the same and also an inchoate offence;
 Short title and
 commencement
 Definitions and
-Interpretation
+interpretation
 2015 Revision
-2012 Revision
+2017 Revision
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 10
-under section 5 (1) of the Monetary Authority Law (2016 Revision) and includes
-any employee of the Monetary Authority acting under the Monetary Authority’s
-authorisation;
+under section 5 (1) of the Monetary Authority Law (2016
+Revision) and includes any employee of the Monetary
+Authority acting under the Monetary Authority’s authorisation;
 “nominated officer” means a person nominated by the business concerned for the
 purpose of receiving (under Part V) reports relating to criminal conduct;
 “overseas financial intelligence unit” means a financial intelligence unit in a
@@ -384,9 +357,9 @@ the following -
 banking or trust business carried on by a person who is for the
 time being a licensee under the Banks and Trust Companies Law
 (2013 Revision);
-(b) acceptance by a building society of deposits made by any person
-(including the raising of money from members of the society by
-the issue of shares);
+(b) acceptance by a building society of deposits made by any person (including
+the raising of money from members of the society by the issue of
+shares);
 (c)
 business carried on by a co-operative society within the meaning
 of the Co-operative Societies Law (2001 Revision);
@@ -414,25 +387,21 @@ Law 32 of 2010
 2003 Revision
 Schedule 6
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 11
 “securities investment business” has the meaning assigned in the Securities
 Investment Business Law (2015 Revision);
 “Steering Group” means the Anti-Money Laundering Steering Group appointed
 pursuant to section 5; and
 “terrorism” has the meaning assigned thereto in section 2 of the Terrorism Law
-(2015 Revision).
+(2017 Revision).
 
 (2) This Law applies to property wherever situated.
 
-(3) Nothing in this Law confers any power on any court in connection
-with offences whose commission was completed before the 23rd December, 1996
-or proceedings against a person for an offence instituted before 23rd December
-1996 but -
+(3) Nothing in this Law confers any power on any court in connection with
+offences whose commission was completed before the 23rd December, 1996 or
+proceedings against a person for an offence instituted before 23rd December 1996
+but -
 (a)
 where an offence was committed in whole or in part before the
 commencement of this Law, the law and procedures applying
@@ -468,15 +437,17 @@ be in the Islands, outside the islands or at whereabouts unknown, or is known to
 be in existence at the time the alleged act was committed.
 
 (11) Terrorist property shall, without prejudice to the provisions of the
-Terrorism Law (2015 Revision), be subject to all orders that may be made under
+Terrorism Law (2017 Revision), be subject to all orders that may be made under
 2015 Revision
-2015 Revision
+2017 Revision
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 12
 this Law.
+
+(12) Schedule 6 may be amended by Order made by the Cabinet and the
+Order is subject to affirmative resolution of the Legislative Assembly.
+
 Part II - The Financial Reporting Authority
 3.
 (1) There shall continue to be established a financial intelligence unit
@@ -492,8 +463,8 @@ Reporting Authority.
 
 (2) The persons specified in paragraphs (a), (b), (c) and (d) of subsection
 (1) shall each be appointed in writing by the Governor acting in his discretion,
-after consultation with the Steering Group, and shall hold office for such period
-of time and subject to such terms and conditions as he may see fit.
+after consultation with the Steering Group, and shall hold office for such period of
+time and subject to such terms and conditions as he may see fit.
 
 (3) The Cabinet may make regulations to give effect to the provisions of
 subsections (1) and (2) and sections 4 to 12.
@@ -502,25 +473,18 @@ subsections (1) and (2) and sections 4 to 12.
 (and, as permitted, requesting), analysing and disseminating disclosures of
 information -
 (a)
-concerning proceeds of criminal conduct or suspected proceeds
-of criminal conduct; or
+concerning proceeds of criminal conduct or suspected proceeds of
+criminal conduct; or
 (b) required by any law in order to counter money laundering.
 
 (2) Without limiting subsection (1) and notwithstanding any other Law to
 the contrary, the Financial Reporting Authority -
 (a)
-shall
-receive
-all
-disclosures
-of
-information
-(including
-information from any overseas financial intelligence unit)
-which -
+shall receive all disclosures of information (including information
+from any overseas financial intelligence unit) which -
 (i)
-concern proceeds of criminal conduct, suspected proceeds
-of criminal conduct, money laundering, suspected money
+concern proceeds of criminal conduct, suspected proceeds of
+criminal conduct, money laundering, suspected money
 laundering, or the financing of terrorism;
 (ii) are relevant to its responsibilities as a financial intelligence
 unit;
@@ -530,20 +494,16 @@ where information is disclosed to the Financial Reporting
 Authority under this Law; or
 (ii) upon receipt of a request from an overseas financial
 intelligence unit,
-order any person to refrain from dealing with a person’s account
-for a period not exceeding twenty-one days if satisfied that there
 Financial Reporting
 Authority
 Powers, functions and
 duties of Financial
 Reporting Authority
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 13
+order any person to refrain from dealing with a person’s account
+for a period not exceeding twenty-one days if satisfied that there
 is reasonable cause to believe that the information or the request,
 as the case may be, relates to proceeds or suspected proceeds of
 criminal conduct;
@@ -582,8 +542,8 @@ shall collect, compile and annually publish, in such manner as the
 Financial Reporting Authority shall determine, statistical
 information relating to -
 (i)
-disclosures made to the Financial Reporting Authority
-under this Law; and
+disclosures made to the Financial Reporting Authority under
+this Law; and
 (ii) any onward disclosures of such financial information by the
 Financial Reporting Authority; and
 (g) shall have, exercise and perform such other responsibilities,
@@ -592,14 +552,12 @@ Reporting Authority by this or any other Law.
 
 (3) The power conferred by subsection (2) (b) is not exercisable unless the
 court, upon application by the Financial Reporting Authority, makes an order
+
+Proceeds of Crime Law (2017 Revision)
+14
 under this subsection permitting the exercise of that power.
 
 (4) Any person who without reasonable excuse fails or refuses to provide
-
-Proceeds of Crime Law (2016 Revision)
-
-
-14
 such information as is required by subsection (2) (c) commits an offence and is
 liable on summary conviction to a fine of fifty thousand dollars or to
 imprisonment for a term of two years, or to both.
@@ -629,9 +587,8 @@ inspection at its office.
 (9) The Cabinet may assign to the Financial Reporting Authority, a public
 sector body or a self-regulatory body the responsibility of monitoring compliance
 with money laundering regulations made under this Law in relation to persons
-conducting “relevant financial business”, as defined in those regulations, who are
-not otherwise subject to such monitoring by the Cayman Islands Monetary
-Authority.
+conducting “relevant financial business”, who are not otherwise subject to such
+monitoring by the Cayman Islands Monetary Authority.
 5.
 (1) There shall continue to be established a body called the Anti-Money
 Laundering Steering Group appointed by the Cabinet and consisting of -
@@ -653,17 +610,14 @@ Anti-Money Laundering
 Steering Group
 2016 Revision
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 15
-  (h) the Chief Officer or Director, as the case may be, of the
+(h) the Chief Officer or Director, as the case may be, of the
 department in Government charged with responsibility for
-monitoring compliance with anti-money laundering and counter
-terrorism measures for designated non-financial businesses and
-professions.
+monitoring compliance with Regulations made under section 145
+in relation to persons conducting “relevant financial business”
+who are not otherwise subject to such monitoring by the
+Monetary Authority.
 
 (2) The Steering Group is responsible for -
 (a)
@@ -683,15 +637,15 @@ enforcement agencies;
 monitoring interaction and co-operation with overseas financial
 intelligence units.
 
-(3) The Steering Group may regulate its own procedure
+(3) The Steering Group may regulate its own procedure.
 
 (3A) The Steering Group shall appoint a committee for the purposes set out
 in subsection (3B) whose members shall consist of the following persons -
 (a)
 the person at the head of the department of Government tasked
 with ensuring compliance with anti-money laundering, counter
-terrorism financing and anti-proliferation financing measures
-who shall be the Chairperson of the committee; and
+terrorism financing and anti-proliferation financing measures who
+shall be the Chairperson of the committee; and
 (b) a representative from the following -
 (i)
 the Financial Reporting Authority;
@@ -710,13 +664,11 @@ the purposes for which the committee is appointed.
 
 (3B) A committee appointed pursuant to subsection (3A) shall -
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 16
 (a)
-implement or cause the implementation of the policies
-established by the Steering Group;
+implement or cause the implementation of the policies established
+by the Steering Group;
 (b) facilitate the coordination and cooperation between  each
 statutory authority, department of Government or agency tasked
 with regulation for anti-money laundering, counter terrorism
@@ -756,11 +708,11 @@ omission was in bad faith or constituted wilful misconduct or negligence.
 9.
 (1) Without prejudice to any other provision of this Law, where a person
 discloses to a nominated officer of the Financial Reporting Authority information
-concerning proceeds of criminal conduct, suspected proceeds of criminal
-conduct, money laundering, suspected money laundering, terrorism or the
-financing of terrorism, the disclosure shall not be treated as a breach of any
-restriction upon the disclosure of information by any enactment or otherwise and
-the fact of such disclosure shall not give rise to any criminal or civil liability.
+concerning proceeds of criminal conduct, suspected proceeds of criminal conduct,
+money laundering, suspected money laundering, terrorism or the financing of
+terrorism, the disclosure shall not be treated as a breach of any restriction upon
+the disclosure of information by any enactment or otherwise and the fact of such
+disclosure shall not give rise to any criminal or civil liability.
 
 (2) For the purposes of this subsection having possession of any property
 shall be taken to be doing an act in relation to it.
@@ -777,11 +729,7 @@ disclosure of
 information to Financial
 Reporting Authority
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 17
 10. (1) A person who, being an employee or agent of the Financial Reporting
 Authority, obtains information in any form as a result of his connection with the
@@ -818,16 +766,16 @@ disclosures made to it under this Law.
 (2) The Financial Reporting Authority -
 (a) shall from time to time review any guidelines issued under
 subsection (1); and
-(b) may, with the approval of the Steering Group, issue an
-amendment or revocation of the guidelines.
+(b) may, with the approval of the Steering Group, issue an amendment
+or revocation of the guidelines.
 
 (3) The Financial Reporting Authority shall, without charge, make
-available for inspection at its office all guidelines issued under subsection (1),
-and all amendments to and revocations of the guidelines.
-13. (1) Persons who have functions relating to the investigation or prosecution
-of offences shall co-operate with the Director in the exercise of his functions; and
-the Director shall co-operate with those persons in the exercise of functions they
-have under this Law.
+available for inspection at its office all guidelines issued under subsection (1), and
+all amendments to and revocations of the guidelines.
+13. (1) Persons who have functions relating to the investigation or
+prosecution of offences shall co-operate with the Director in the exercise of his
+functions; and the Director shall co-operate with those persons in the exercise of
+functions they have under this Law.
 Unauthorised disclosure
 by employees of
 Financial Reporting
@@ -838,9 +786,7 @@ Authority
 Guidelines
 Co-operation
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 18
 
 (2) Without limiting the generality of subsection (1), Schedule 1 shall
@@ -877,32 +823,28 @@ lifestyle, shall decide whether he has benefited from his particular
 criminal conduct.
 
 (4) Where the court or summary court decides under subsection (3) (b) or
-(c) that the defendant has benefited from the conduct referred to it shall decide
-the recoverable amount and make a confiscation order requiring him to pay the
+(c) that the defendant has benefited from the conduct referred to it shall decide the
+recoverable amount and make a confiscation order requiring him to pay the
 amount.
 
 (5) When considering whether to make a confiscation order the court or
-summary court may take into account any information that has been placed
-before it showing that a victim of an offence to which the proceedings relate has
-instituted, or intends to institute, civil proceedings against the defendant in
-respect of loss, injury or damage sustained in connection with the offence.
+summary court may take into account any information that has been placed before
+it showing that a victim of an offence to which the proceedings relate has
+instituted, or intends to institute, civil proceedings against the defendant in respect
+of loss, injury or damage sustained in connection with the offence.
 Advice and assistance
 Conditions for making
 of order
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 19
 
 (6) The court or summary court shall decide any questions arising under
-subsection (4) or (5) on a balance of probabilities.
+subsection (3) or (4) on a balance of probabilities.
 
 (7) Subject to section 37, subsection (2) (a) does not apply if the defendant
 absconds but nothing in this Law shall prejudice the operation of any provision in
-the Criminal Procedure Code (2014 Revision) allowing proceedings to take place
+the Criminal Procedure Code (2017 Revision) allowing proceedings to take place
 in the absence of a defendant.
 
 (8) References in this Part to the offence or offences concerned are to the
@@ -946,19 +888,17 @@ shall not be taken into account.
 (4) Where the court or summary court decides the available amount, it
 shall include in the confiscation order a statement of the matters it took into
 account in deciding the available amount.
-17. (1) Where the court or summary court is proceeding under section 15 this
-section applies for the purpose of deciding whether the defendant has benefited
-from conduct and for deciding his benefit from the conduct.
+17. (1) Where the court or summary court is proceeding under section 15
+this section applies for the purpose of deciding whether the defendant has
+benefited from conduct and for deciding his benefit from the conduct.
 
 (2) The court or summary court shall take account of conduct occurring up
 to the time it makes its decision and shall take account of property obtained up to
-2014 Revision
+2017 Revision
 Recoverable amount
 Defendant’s benefit
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 20
 that time.
 
@@ -970,14 +910,14 @@ the amount ordered to be paid under each confiscation order
 previously made against the defendant; and
 (b) the amount ordered to be paid under each confiscation order
 previously made against him under the Misuse of Drugs Law
-(2014 Revision) or the prior Law.
+(2017 Revision) or the prior Law.
 
 (4) Subsection (3) does not apply to an amount which has been taken into
 account for the purposes of a deduction under that subsection on any earlier
 occasion.
 
 (5) The reference to general criminal conduct in the case of a confiscation
-order made under the Misuse of Drugs Law (2014 Revision) or the prior Law is a
+order made under the Misuse of Drugs Law (2017 Revision) or the prior Law is a
 reference to conduct in respect of which a court is required or entitled to make
 one or more assumptions for the purpose of assessing a person’s benefit from the
 conduct.
@@ -1000,27 +940,24 @@ debts if a defendant’s bankruptcy had commenced on the date of
 the confiscation order or his winding up had been ordered on that
 date.
 
+
 (3) “Preferential debts” has the meaning given by section 135 of the
 Bankruptcy Law (1997 Revision).
 19. (1) Where the court or summary court decides under section 15 that the
 defendant has a criminal lifestyle it shall make the following four assumptions
 specified in subsections (2) to (5) for the purpose of -
-(a)
-deciding whether he has benefited from his general criminal
-conduct; and
-2014 Revision
+2017 Revision
 Available amount
 1997 Revision
 Assumptions to be made
 in case of criminal
 lifestyle
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 21
+(a)
+deciding whether he has benefited from his general criminal
+conduct; and
 (b) deciding his benefit from the conduct.
 
 (2) The first assumption is that any property transferred to the defendant at
@@ -1058,8 +995,7 @@ started on different days, the earliest of those days.
 time during the period mentioned in subsection (8) -
 (a)
 the relevant day is the day when the defendant’s benefit was
-calculated for the purposes of the last such confiscation order;
-and
+calculated for the purposes of the last such confiscation order; and
 (b) the second assumption does not apply to any property, which was
 held by him on or before the relevant day.
 
@@ -1071,11 +1007,9 @@ concerned; or
 different dates, the date of the latest.
 
 
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 22
+
 20. (1) Subject to this section, the amount ordered to be paid under a
 confiscation order shall be paid on the date the order is made.
 
@@ -1102,8 +1036,8 @@ starting with the day on which the confiscation order is made.
 (2) or (4) unless it gives the Director of Public Prosecutions an opportunity to
 make representations.
 21. (1) Where the amount required to be paid by a person under a confiscation
-order is not paid when it is required to be paid, he shall pay interest on the
-amount for the period for which it remains unpaid.
+order is not paid when it is required to be paid, he shall pay interest on the amount
+for the period for which it remains unpaid.
 
 (2) The rate of interest under subsection (1) is that for the time being
 applying to a civil judgment debt.
@@ -1119,30 +1053,26 @@ confiscation order was made has not ended.
 
 (4) In applying this Part the amount of the interest shall be treated as part
 of amount to be paid under the confiscation order.
-22. (1) Where the court or summary court makes a confiscation order against
-a defendant in any proceedings, it shall be the duty of the court, in respect of any
-offence of which he is convicted in those proceedings, to take account of the
-order before -
-(a)
-imposing any fine on him;
+22. (1) Where the court or summary court makes a confiscation order against a
+defendant in any proceedings, it shall be the duty of the court, in respect of any
+offence of which he is convicted in those proceedings, to take account of the order
+before -
 Time for payment
 Interest on unpaid sums
 Effect of order on
 court’s other powers
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 23
+(a)
+imposing any fine on him;
 (b) making any order involving any payment by him, other than an
-order under section 33 of the Penal Code (2013 Revision)
+order under section 33 of the Penal Code (2017 Revision)
 (compensation orders);
 (c)
 making any order under section 30 of the Misuse of Drugs Law
-(2014 Revision); or
-(d) making an order under section 28 of the Terrorism Law (2015
+(2017 Revision); or
+(d) making an order under section 28 of the Terrorism Law (2017
 Revision) (forfeiture orders),
 but, subject to that, shall leave the order out of account in determining the
 appropriate sentence or other manner of dealing with him.
@@ -1150,10 +1080,10 @@ appropriate sentence or other manner of dealing with him.
 (2) Where -
 (a)
 the court or summary court makes both a confiscation order and
-an order under section 33 of the Penal Code (2013 Revision)
+an order under section 33 of the Penal Code (2017 Revision)
 against the same person in the same proceedings; and
-(b) the court believes he will not have sufficient means to satisfy
-both the orders in full,
+(b) the court believes he will not have sufficient means to satisfy both
+the orders in full,
 the court shall direct that so much of the compensation as it specifies is to be paid
 out of any sums recovered under the confiscation order; and the amount it
 specifies shall be the amount it believes will not be recoverable because of the
@@ -1167,8 +1097,8 @@ postpone proceedings under section 15 for a specified period.
 except in exceptional circumstances, a period of postponement including one as
 extended shall not end after the permitted period ends.
 
-(3) The permitted period is the period of two years starting with the date
-of conviction.
+(3) The permitted period is the period of two years starting with the date of
+conviction.
 
 (4) Where -
 (a)
@@ -1180,16 +1110,14 @@ found under subsection (3),
 the permitted period is that period of three months.
 
 (5) A postponement or extension may be made -
-(a) on application by the defendant;
-2013 Revision
-2014 Revision
-2015 Revision
+2017 Revision
+2017 Revision
+2017 Revision
 Postponement
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 24
+(a) on application by the defendant;
 (b) on application by the Director of Public Prosecutions; or
 (c)
 by the court or summary court of its own motion.
@@ -1204,8 +1132,8 @@ concerned; or
 (b) if there are two or more offences and the convictions were on
 different dates, the date of the latest.
 
-(8) References to appealing include references to appealing by way of
-case stated.
+(8) References to appealing include references to appealing by way of case
+stated.
 
 (9) A confiscation order shall not be quashed only on the ground that there
 was a defect or omission in the procedure connected with the application for or
@@ -1236,18 +1164,13 @@ for leave to appeal, a sentence shall be regarded as imposed or made on the day
 on which it is varied under subsection (3).
 
 (6) Where the court or summary court proceeds to sentence the defendant
-under subsection (1), section 15 has effect as if the defendant’s particular
-criminal conduct included conduct which constitutes offences which the court has
-taken into consideration in deciding his sentence for the offence or offences
+under subsection (1), section 15 has effect as if the defendant’s particular criminal
+conduct included conduct which constitutes offences which the court has taken
 Effect of postponement
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 25
-concerned.
+into consideration in deciding his sentence for the offence or offences concerned.
 
 (7) The postponement period is the period for which proceedings under
 section 15 are postponed.
@@ -1267,8 +1190,8 @@ whether the defendant has a criminal lifestyle;
 (c)
 his benefit from the conduct.
 
-(3) A statement under subsection (2) shall include information the
-Director of Public Prosecutions believes is relevant -
+(3) A statement under subsection (2) shall include information the Director
+of Public Prosecutions believes is relevant -
 (a) in connection with the making by the court of a required
 assumption under section 19; and
 (b) for the purpose of enabling the court to decide if the
@@ -1298,9 +1221,7 @@ Statement of information
 Defendant’s response to
 statement of information
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 26
 (a)
 to indicate, within the period it orders, the extent to which he
@@ -1343,9 +1264,9 @@ specified in the order.
 (3) An order under this section may require all or a specified part of the
 information to be given in a specified manner and before a specified date.
 
-(4) Where the defendant fails without reasonable excuse to comply with
-an order under this section the court or summary court may draw such inference
-as it believes is appropriate.
+(4) Where the defendant fails without reasonable excuse to comply with an
+order under this section the court or summary court may draw such inference as it
+believes is appropriate.
 
 (5) Subsection (4) does not affect any power of the court to deal with the
 defendant in respect of a failure to comply with an order under this section.
@@ -1355,11 +1276,7 @@ allegation made by the defendant -
 Provision of information
 by defendant
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 27
 (a)
 in giving information required by an order under this section; or
@@ -1392,8 +1309,8 @@ and subsections (3) to (8) of this section shall apply.
 
 (3) Where a court has already sentenced the defendant for the offence or
 any of the offences concerned, section 15 has effect as if the defendant’s
-particular criminal conduct included conduct which constitutes offences which
-the court has taken into consideration in deciding his sentence for the offence or
+particular criminal conduct included conduct which constitutes offences which the
+court has taken into consideration in deciding his sentence for the offence or
 offences concerned.
 
 (4) Where this section applies, section 17 (2) shall not apply and the court
@@ -1413,15 +1330,13 @@ section 19 apply in reconsideration cases.
 No order made:
 reconsideration of case
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 28
 as the court believes is just, but shall not exceed the amount found under section
 16.
 
-(7) In arriving at the just amount the court shall have regard in particular
-to -
+(7) In arriving at the just amount the court shall have regard in particular to
+-
 (a)
 the amount found under section 16;
 (b) any fine imposed on the defendant in respect of the offence (or
@@ -1433,13 +1348,12 @@ offences concerned and has not already been taken into account
 by the court in deciding what is the free property held by
 defendant for the purposes of section 18; and
 (d) an order, which has been made against him in respect of the
-offence (or any of the offences), concerned
-under section 33 of the Penal Code (2013
-Revision).
+offence (or any of the offences), concerned under section 33 of the Penal Code
+(2017 Revision).
 
 (8) Where an order for the payment of compensation under section 33 of
-the Penal Code (2013 Revision) has been made against the defendant in respect
-of the offence or offences concerned, section 22 (2) does not apply.
+the Penal Code (2017 Revision) has been made against the defendant in respect of
+the offence or offences concerned, section 22 (2) does not apply.
 
 (9) For the purposes of this section the relevant date is -
 (a)
@@ -1467,16 +1381,12 @@ for it to do so and -
 (i)
 there is evidence which was not available to the Director of
 Public Prosecutions when the court decided that the
-2013 Revision
+2017 Revision
 No order made:
 reconsideration of
 benefit
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 29
 defendant had not benefited from his general or particular
 criminal conduct;
@@ -1521,28 +1431,25 @@ section 19 apply in reconsideration cases.
 as the court believes is just, but such amount shall not exceed the amount found
 under section 16.
 
-(7) In arriving at the just amount the court shall have regard in particular
-to -
+(7) In arriving at the just amount the court shall have regard in particular to
+-
 (a)
 the amount found under section 16;
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 30
 (b) any fine imposed on the defendant in respect of the offence (or
 any of the offences) concerned; and
 (c)
 any order which falls within section 22 (1) and which has been
-made against the defendant in respect of the offence (or any of
-the offences) concerned and has not already been taken into
-account by the court in deciding what is the free property held by
-him for the purposes of section 18.
+made against the defendant in respect of the offence (or any of the
+offences) concerned and has not already been taken into account
+by the court in deciding what is the free property held by him for
+the purposes of section 18.
 
-(8) Where an order for the payment of compensation
-under section 33 of the Penal Code (2013 Revision) has been
-made against the defendant in respect of the offence or offences
-concerned section 22 (2) shall not apply.
+(8) Where an order for the payment of compensation under section 33 of
+the Penal Code (2017 Revision) has been made against the defendant in respect of
+the offence or offences concerned section 22 (2) shall not apply.
 
 (9) For the purposes of this section the date of conviction is the date found
 by applying section 28 (10).
@@ -1561,8 +1468,8 @@ Grand Court to consider the evidence; and
 (e)
 after considering the evidence the court believes it is appropriate
 for it to proceed under this section,
-the court shall make a new calculation of the defendant’s benefit from the
-conduct concerned and when it does so subsections (2) to (5) shall apply.
+the court shall make a new calculation of the defendant’s benefit from the conduct
+concerned and when it does so subsections (2) to (5) shall apply.
 
 (2) Where a court has already sentenced the defendant for the offence (or
 any of the offences) concerned section 15 has effect as if his particular criminal
@@ -1580,16 +1487,12 @@ confiscation order;
 take account of property obtained after that time if the property
 was obtained as a result of or in connection with conduct
 occurring before that time.
-2013 Revision
+2017 Revision
 Order made:
 reconsideration of
 benefit
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 31
 
 (4) In applying section 17 (5) the court shall not take into account a
@@ -1602,9 +1505,9 @@ section 19 apply in reconsideration cases.
 benefit exceeds the relevant amount the court -
 (a) shall make a new calculation of the recoverable amount for the
 purposes of section 15; and
-(b) if it exceeds the amount required to be paid under the
-confiscation order, may vary the order by substituting for the
-amount required to be paid such amount as it believes is just.
+(b) if it exceeds the amount required to be paid under the confiscation
+order, may vary the order by substituting for the amount required
+to be paid such amount as it believes is just.
 
 (7) In applying subsection (6) (a) the court shall -
 (a) take the new calculation of the defendant’s benefit; and
@@ -1627,8 +1530,8 @@ purposes of section 18.
 order falling within subsection (8) (b) if a court has made a direction under
 section 22 (2).
 
-(10) In deciding under this section whether one amount exceeds another,
-the court shall take account of any change in the value of money.
+(10) In deciding under this section whether one amount exceeds another, the
+court shall take account of any change in the value of money.
 
 (11) For the purposes of this section the relevant time is -
 (a) when the court calculated the defendant’s benefit for the purposes
@@ -1639,9 +1542,7 @@ pursuance of this section, if this section has applied previously.
 
 (12) For the purposes of this section the relevant amount is -
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 32
 (a) the amount found as the defendant’s benefit for the purposes of
 the confiscation order, if this section has not applied previously;
@@ -1654,8 +1555,8 @@ by applying section 18(10).
 31. (1) Where -
 (a)
 a court has made a confiscation order;
-(b) the amount required to be paid was the amount found under
-section 16 (2); and
+(b) the amount required to be paid was the amount found under section 16 (2);
+and
 (c)
 the Director of Public Prosecutions or a receiver appointed under
 section 52 applies to the court to make a new calculation of the
@@ -1684,8 +1585,8 @@ held by him for the purposes of section 19; and
 (b) shall not have regard to an order falling within paragraph (a) (ii)
 if a court has made a direction under section 23 (2).
 
-(4) In deciding under this section whether one amount exceeds another,
-the court shall take account of any change in the value of money.
+(4) In deciding under this section whether one amount exceeds another, the
+court shall take account of any change in the value of money.
 
 (5) For the purposes of this section the relevant amount is -
 (a) the amount found as the available amount for the purposes of the
@@ -1694,14 +1595,10 @@ Order made:
 reconsideration of
 available amount
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 33
-(b) the amount last found as the available amount in pursuance of
-this section, if this section had applied previously.
+(b) the amount last found as the available amount in pursuance of this
+section, if this section had applied previously.
 
 (6) The amount found as the defendant’s benefit from the conduct
 concerned is -
@@ -1755,9 +1652,7 @@ Inadequacy of available
 amount: discharge of
 order
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 34
 (c)
 the amount remaining to be paid under the order is less than one
@@ -1772,8 +1667,8 @@ were to the date of the calculation.
 finds that the available amount calculated in accordance with
 subsection (1) is inadequate to meet the amount remaining to be
 paid; and
-(b) is satisfied that the inadequacy is due wholly to a specified
-reason or a combination of specified reasons,
+(b) is satisfied that the inadequacy is due wholly to a specified reason
+or a combination of specified reasons,
 it may discharge the confiscation order.
 
 (3) The specified reasons referred to in subsection (2) are -
@@ -1811,11 +1706,7 @@ outstanding: discharge
 of order
 Information
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 35
 (ii) section
 25
@@ -1853,8 +1744,8 @@ representations;
 Director of Public Prosecutions has taken reasonable steps to
 contact the defendant;
 (c)
-section 15 (7) applies as if the reference to subsection (2) (a)
-were to subsection (1) (a) of this section;
+section 15 (7) applies as if the reference to subsection (2) (a) were
+to subsection (1) (a) of this section;
 (d) sections 29, 25(4), 26 and 27 shall not be taken into account; and
 (e)
 sections 28, 29 and 30 shall not be taken into account while the
@@ -1871,9 +1762,7 @@ effect as if subsection (1)(b) thereof read -
 Defendant convicted or
 committed
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 36
 “(b) there is evidence which was not available to the Director of
 Public Prosecutions on the relevant date,”.
@@ -1883,8 +1772,8 @@ proceedings for an offence or offences are started against a
 defendant but are not concluded;
 (b) the defendant absconds;
 (c)
-the period of two years (starting with the day the court believes
-he absconded) has ended; and
+the period of two years (starting with the day the court believes he
+absconded) has ended; and
 (d) the Director of Public Prosecutions applies to the Grand Court to
 proceed under this section and the court believes it is appropriate
 for it to do so,
@@ -1900,8 +1789,8 @@ representations;
 (b) the court shall not make an order under section 15 unless the
 Director of Public Prosecutions has taken reasonable steps to
 contact the defendant;
-(c) section 15 (7) applies as if the reference to subsection (2) (a)
-were to subsection (1) of this section;
+(c) section 15 (7) applies as if the reference to subsection (2) (a) were
+to subsection (1) of this section;
 (d) sections 20, 25 (4) and 26 to 29 shall not be taken into account;
 and
 (e)
@@ -1925,11 +1814,7 @@ section 16 does not apply so far as that conviction is concerned.
 Defendant neither
 convicted nor committed
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 37
 38. (1) Where -
 (a)
@@ -1985,9 +1870,7 @@ subsection (1)(b) does not apply; and
 Variation of order
 Discharge of order
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 38
 the court may discharge the order if it finds that -
 (i)
@@ -2013,10 +1896,10 @@ only with the leave of that Court.
 Part.
 41. (1) On an appeal under section 40 (1)-
 (a)
-the Grand Court of Court of Appeal may confirm, quash or vary
-the confiscation order; or
-(b) the Court of Appeal may confirm the decision, or if it believes
-the decision was wrong it may -
+the Grand Court of Court of Appeal may confirm, quash or vary the
+confiscation order; or
+(b) the Court of Appeal may confirm the decision, or if it believes the
+decision was wrong it may -
 (i)
 itself proceed under section 15 (ignoring subsection (1) to
 (3) thereof); or
@@ -2030,8 +1913,8 @@ Appeal may make.
 (3) Where a court makes or varies a confiscation order under this section
 or in pursuance of a direction under this section it shall -
 (a)
-have regard to any fine imposed on the defendant in respect of
-the offence (or any of the offences) concerned; and
+have regard to any fine imposed on the defendant in respect of the
+offence (or any of the offences) concerned; and
 (b) have regard to any order which falls within section 22 (1) and has
 been made against the defendant  in respect of the offence (or any
 of the offences) concerned, unless the order has already been
@@ -2042,11 +1925,7 @@ of Public Prosecutions
 Court’s powers on
 appeal
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 39
 
 (4) Where the Court of Appeal proceeds under section 15 or the Grand
@@ -2059,9 +1938,9 @@ defendant’s particular criminal conduct included conduct which constitutes the
 offence or offences concerned.
 
 (6) Where an order has been made against the defendant in respect of the
-offence or any of the offences under section 33 of the Penal Code (2013
-Revision) the court or summary court shall have regard to such compensation
-order and section 22 (2) shall not apply.
+offence or any of the offences under section 33 of the Penal Code (2017 Revision)
+the court or summary court shall have regard to such compensation order and
+section 22 (2) shall not apply.
 
 (7) Where this section applies, section 17 (2) shall not apply, and the court
 or summary court shall instead -
@@ -2082,10 +1961,10 @@ circumstances mentioned in subsection (1) of that section.
 (10) For the purposes of this section the relevant date is the date on which
 the Grand Court or summary court decided not to make a confiscation order.
 Enforcement as fines, etc.
-42. (1) Where the court or summary court orders a defendant to pay an
-amount under this Law, sections 28 and 30 of the Penal Code (2013 Revision)
-shall have effect as if that amount were a fine imposed on the defendant by the
-court or summary court.
+42. (1) Where the court or summary court orders a defendant to pay an amount
+under this Law, sections 28 and 30 of the Penal Code (2017 Revision) shall have
+effect as if that amount were a fine imposed on the defendant by the court or
+summary court.
 
 (2) Where -
 (a)
@@ -2097,14 +1976,12 @@ imprisonment; and
 term of imprisonment in respect of the offence,
 the term of imprisonment to be served in default of payment of the amount shall
 not begin to run until after the term mentioned in paragraph (b).
-2013 Revision
+2017 Revision
 Application of procedure
 for enforcing fines
-2013 Revision
+2017 Revision
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 40
 
 (3) For the purposes of subsection (2) -
@@ -2112,15 +1989,14 @@ Proceeds of Crime Law (2016 Revision)
 consecutive terms of imprisonment and terms of imprisonment
 which are wholly or partly concurrent shall be treated as a single
 term; and
-(b) any sentence suspended under section 24 of the Penal Code
-(2013 Revision) which has not taken effect at the time the
-defendant has defaulted as specified in the direction shall be
-disregarded.
+(b) any sentence suspended under section 24 of the Penal Code (2017
+Revision) which has not taken effect at the time the defendant has
+defaulted as specified in the direction shall be disregarded.
 
 (4) Where the defendant serves a term of imprisonment or detention in
-default of paying any amount due under a confiscation order, his serving that
-term does not prevent the confiscation order from continuing to have effect so far
-as any other method of enforcement is concerned.
+default of paying any amount due under a confiscation order, his serving that term
+does not prevent the confiscation order from continuing to have effect so far as
+any other method of enforcement is concerned.
 43. (1) Where -
 (a)
 a court varies a confiscation order under section 30, 31, 32, 38 or
@@ -2130,24 +2006,25 @@ imprisonment applicable in relation to the order; and
 (c)
 the result is that the maximum period is less than the term of
 imprisonment or detention fixed in respect of the order under
-section 30 of the Penal Code (2013 Revision),
+section 30 of the Penal Code (2017 Revision),
 the court shall fix a reduced term of imprisonment or detention in respect of the
 confiscation order in place of the term previously fixed.
 
-(2) Where subsection (1) (a) and (b) apply but not (c) the court may
-amend the term of imprisonment or detention fixed in respect of the confiscation
-order under section 30 of the Penal Code (2013 Revision).
+(2) Where subsection (1) (a) and (b) apply but not (c) the court may amend
+the term of imprisonment or detention fixed in respect of the confiscation order
+under section 30 of the Penal Code (2017 Revision).
 
 (3) Where the amount due under the confiscation order is increased by
 interest payable under section 21, the Director of Public Prosecutions may apply
 to the court to increase the term of imprisonment or detention in default.
+
 Restraint orders
 44. (1) The court may grant a restraint order in accordance with section 45 if
 any one of the following conditions is satisfied -
 (a)
-a criminal investigation has been started in the Islands with
-regard to an offence and there is reasonable cause to believe that
-the alleged offender has benefited from his criminal conduct;
+a criminal investigation has been started in the Islands with regard
+to an offence and there is reasonable cause to believe that the
+alleged offender has benefited from his criminal conduct;
 (b) proceedings for an offence have been started in the Islands and
 not concluded and there is reasonable cause to believe that the
 defendant has benefited from his criminal conduct;
@@ -2155,15 +2032,11 @@ defendant has benefited from his criminal conduct;
 either -
 Reconsideration, etc:
 variation of prison term
-2013 Revision
+2017 Revision
 Conditions for exercise
 of powers
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 41
 (i)
 an application by the Director of Public Prosecutions has
@@ -2179,8 +2052,8 @@ been made under section 30 and not concluded, or
 (ii) the court believes that such an application is to be made,
 and there is reasonable cause to believe that the court will decide
 under that section that the amount found under the new
-calculation of the defendant’s benefit exceeds the relevant
-amount (as defined in that section); or
+calculation of the defendant’s benefit exceeds the relevant amount
+(as defined in that section); or
 (e)
 either -
 (i)
@@ -2197,8 +2070,8 @@ Public Prosecutions does not intend to proceed.
 
 (3) Where subsection (1) (a) applies -
 (a)
-references in this Part to the defendant are to the alleged
-offender; and
+references in this Part to the defendant are to the alleged offender;
+and
 (b) section 70 (5) has effect as if proceedings for the offence had
 been started against the defendant when the investigation was
 started.
@@ -2213,9 +2086,7 @@ to all realisable property held by the specified person whether or
 not the property is described in the order; or
 Restraint orders
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 42
 (b) to realisable property transferred to the specified person after the
 order is made.
@@ -2224,8 +2095,8 @@ order is made.
 (a)
 make provision for reasonable living expenses and reasonable
 legal expenses; or
-(b) make provision for the purpose of enabling any person to carry
-on any trade, business, profession or occupation.
+(b) make provision for the purpose of enabling any person to carry on
+any trade, business, profession or occupation.
 
 (4) An exception to a restraint order shall not provide for any legal
 expenses of the defendant or the recipient of a tainted gift where such expenses
@@ -2265,8 +2136,8 @@ application of the Director of Public Prosecutions, make such other order as it
 believes is appropriate for the purpose of ensuring that the restraint order is
 effective.
 
-(6) A restraint order does not affect property for the time being subject to
-a charge under section 11 of the prior Law.
+(6) A restraint order does not affect property for the time being subject to a
+charge under section 11 of the prior Law.
 
 (7) For the purposes of this section “dealing with property” includes
 removing it from the Islands.
@@ -2275,11 +2146,7 @@ removing it from the Islands.
 Application, discharge
 and variation
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 43
 (a)
 may be made only on an application by the Director of Public
@@ -2293,16 +2160,16 @@ order;
 shall be discharged when proceedings for the offence are
 concluded.
 
-(2) An application for the discharge or variation of a restraint order may
-be made by any person affected by it and, for the purpose of clarification, it is
-declared that once proceedings are concluded, the order shall stand discharged
-but without prejudice to the effect of the decision made upon the conclusion of
-the matter.
+(2) An application for the discharge or variation of a restraint order may be
+made by any person affected by it and, for the purpose of clarification, it is
+declared that once proceedings are concluded, the order shall stand discharged but
+without prejudice to the effect of the decision made upon the conclusion of the
+matter.
 
 (3) Where the condition in section 44, which was satisfied, was that
-proceedings were started or an application was made, the court shall discharge
-the order on the conclusion of the proceedings or of the application, as the case
-may be.
+proceedings were started or an application was made, the court shall discharge the
+order on the conclusion of the proceedings or of the application, as the case may
+be.
 
 (4) Where the condition in section 44 which was satisfied was that an
 investigation was started or an application was to be made, the court shall
@@ -2313,9 +2180,9 @@ make one, the Director of Public Prosecutions may appeal to the Court of Appeal
 against the decision.
 
 (2) Where an application is made under section 46 (2) in relation to a
-restraint order or an order under section 45 (2) the Director of Public
-Prosecutions or any person affected by the order may appeal to the Court of
-Appeal in respect of the court’s decision on the application.
+restraint order or an order under section 45 (2) the Director of Public Prosecutions
+or any person affected by the order may appeal to the Court of Appeal in respect
+of the court’s decision on the application.
 
 (3) On an appeal under subsection (1) or (2) the Court of Appeal may
 either confirm the decision or make such order as it believes is appropriate.
@@ -2334,9 +2201,7 @@ Appeal
 Seizure
 Hearsay evidence
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 44
 
 (3) Restraint proceedings are proceedings -
@@ -2353,8 +2218,8 @@ matters stated.
 (5) Nothing in this section affects the admissibility of evidence which is
 admissible apart from this section.
 50. (1) In estimating the weight (if any) to be given to hearsay evidence in
-civil proceedings the court shall have regard to any circumstances from which
-any inference can reasonably be drawn as to the reliability or otherwise of the
+civil proceedings the court shall have regard to any circumstances from which any
+inference can reasonably be drawn as to the reliability or otherwise of the
 evidence.
 
 (2) Regard may be had, in particular, to the following -
@@ -2362,8 +2227,8 @@ evidence.
 whether it would have been reasonable and practicable for the
 party by whom the evidence was adduced to have produced the
 maker of the original statement as a witness;
-(b) whether the original statement was made contemporaneously
-with the occurrence or existence of the matters stated;
+(b) whether the original statement was made contemporaneously with
+the occurrence or existence of the matters stated;
 (c)
 whether the evidence involves multiple hearsay;
 (d) whether any person involved had any motive to conceal or
@@ -2386,9 +2251,9 @@ charge;
 particulars of the land, lease or charge thereby affected shall be
 sent to the Registrar of Lands who shall register it in the Land
 Register maintained under section 9 of the Registered Land Law
-(2004 Revision) in respect of the land in question, and no
-restraint order shall bind or affect the land, lease or charge until it
-has been registered; and
+(2004 Revision) in respect of the land in question, and no restraint
+order shall bind or affect the land, lease or charge until it has been
+registered; and
 Considerations relevant
 to weighing of hearsay
 evidence
@@ -2399,15 +2264,12 @@ orders
 
 2004 Revision
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 45
 (c)
 so long as the restraint order remains registered, no instrument
 which is inconsistent with it shall be registered.
+
 Receivers
 52. (1) The court, upon the application of the Director of Public Prosecutions,
 may order a management receivership (to be performed by the Official Receiver)
@@ -2464,9 +2326,7 @@ receivership and
 enforcement
 receivership
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 46
 payment as the court specifies in respect of a beneficial interest
 held by the defendant or the recipient of a tainted gift; or
@@ -2519,11 +2379,7 @@ court.
 Application of proceeds
 of enforcement
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 47
 
 (3) The receipt of any sum by the Accountant General on account of an
@@ -2548,8 +2404,8 @@ of compensation and of other outgoings -
 the person entitled to the compensation shall be liable to pay to
 the revenues of the Islands such an amount as bears to the
 remuneration or expenses the same proportion as the amount
-payable in accordance with the direction under section 33 bears
-to the total amount payable under the confiscation order;
+payable in accordance with the direction under section 33 bears to
+the total amount payable under the confiscation order;
 (b) the Accountant General shall deduct from the amount falling to
 be applied in payment of the compensation an amount equal to
 the amount of any  liability arising by virtue of paragraph (a);
@@ -2576,12 +2432,10 @@ Payment of receiver’s
 fees where no assets
 Effect of restraint order
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 48
-paragraph (c) except with the leave of the court and subject to
-any terms the court may impose;
+paragraph (c) except with the leave of the court and subject to any
+terms the court may impose;
 (c)
 a right is within this paragraph if it is a right of forfeiture by
 peaceable re-entry in relation to the premises in respect of any
@@ -2592,9 +2446,9 @@ property is satisfied that a restraint order has been applied for or
 made in respect of the property, the court may either stay the
 proceedings or allow them to continue on any terms it thinks fit.
 
-(2) The court, before exercising any power conferred by subsection (1)
-(d), shall give the Director of Public Prosecutions and any receiver appointed
-under previous sections an opportunity to be heard.
+(2) The court, before exercising any power conferred by subsection (1) (d),
+shall give the Director of Public Prosecutions and any receiver appointed under
+previous sections an opportunity to be heard.
 Receivers: further provisions
 56. Where a receiver appointed under section 52 -
 (a)
@@ -2630,11 +2484,7 @@ Protection
 Further applications
 Discharge and variation
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 49
 (a)
 if the condition in section 44 which was satisfied was that
@@ -2670,9 +2520,9 @@ incidental order as it believes is appropriate.
 the court decides not to make an order, the person who applied for the order may
 appeal to the Court of Appeal against the decision.
 
-(2) If the court makes an order under section 52 the person who applied
-for the order or any person affected by the order may appeal to the Court of
-Appeal in respect of the court's decision.
+(2) If the court makes an order under section 52 the person who applied for
+the order or any person affected by the order may appeal to the Court of Appeal in
+respect of the court's decision.
 
 (3) Where on an application for an order under section 57 the court
 decides not to make an order, the person who applied for the order may appeal to
@@ -2690,9 +2540,7 @@ discharge
 Appeal to Court of
 Appeal
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 50
 
 (5) The following persons may appeal to the Court of Appeal against a
@@ -2749,11 +2597,7 @@ Seized money
 
 2014 Revision
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 51
 Exercise of powers
 62. (1) This section applies to -
@@ -2806,9 +2650,7 @@ receiver
 Committal by summary
 court
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 52
 (b) the Director of Public Prosecutions asks the court to commit the
 defendant to the Grand Court with a view to a confiscation order
@@ -2830,14 +2672,14 @@ any other court; and
 or offences -
 (a)
 section 15 applies accordingly; and
-(b) the committal operates as a committal of the defendant to be
-dealt with by the Grand Court in accordance with section 64.
+(b) the committal operates as a committal of the defendant to be dealt
+with by the Grand Court in accordance with section 64.
 
 (4) Where a committal is made under this section in respect of an offence
 triable either way for which (apart from this section) the summary court could
 have committed the defendant for sentence under section 7 of the Criminal
-Procedure Code (2014 Revision), the court shall state whether it would have
-done so.
+Procedure Code (2017 Revision), the court shall state whether it would have done
+so.
 
 (5) A committal under this section may be in custody or on bail.
 64. (1) Where a defendant is committed to the Grand Court under section 63
@@ -2853,31 +2695,27 @@ shall inquire into the circumstances of the case; and
 with him if he had just been convicted of the offence on
 indictment before it.
 
-(3) In the case of any other offence other than an offence triable either
-way the Grand Court shall inquire into the circumstances of the case, and may
-deal with the defendant in any way in which the summary court could deal with
-him if it had just convicted him of the offence.
+(3) In the case of any other offence other than an offence triable either way
+the Grand Court shall inquire into the circumstances of the case, and may deal
+with the defendant in any way in which the summary court could deal with him if
+it had just convicted him of the offence.
 
-2014 Revision
+2017 Revision
 Sentencing by Grand
 Court
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 53
 Compensation
 65. (1) Where -
 (a)
-a criminal investigation has been started with regard to an
-offence and proceedings are not started for the offence and-
+a criminal investigation has been started with regard to an offence
+and proceedings are not started for the offence and-
 (i)
 in the criminal investigation there has been a serious default
 by a person mentioned in subsection (2); and
-(ii) the investigation would not have continued if the default
-had not occurred; or
+(ii) the investigation would not have continued if the default had
+not occurred; or
 (b) proceedings for an offence are started against a person and -
 (i)
 they do not result in his conviction for the offence; or
@@ -2898,7 +2736,7 @@ the court may order the payment of such compensation as it believes is just.
 (2) Compensation under this section is payable to the applicant out of the
 revenues of the Islands if the person in default was a person concerned in the
 investigation or prosecution of the offence concerned.
-66. (1) Where -
+66. (1) Where –
 (a)
 the court varies a confiscation order under section 38 or
 discharges one under section 39; and
@@ -2918,9 +2756,7 @@ Order varied or
 discharged
 Enforcement abroad
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 54
 (b) the Director of Public Prosecutions believes that realisable
 property is situated in a country or territory outside the Islands
@@ -2951,8 +2787,8 @@ discharged or quashed.
 the request for assistance to the government of the receiving country.
 
 (6) Where property is realised in pursuance of a request under subsection
-(3) the amount ordered to be paid under the confiscation order shall be taken to
-be reduced by an amount equal to the proceeds of realisation.
+(3) the amount ordered to be paid under the confiscation order shall be taken to be
+reduced by an amount equal to the proceeds of realisation.
 
 (7) A certificate purporting to be issued by or on behalf of the requested
 government is admissible as evidence of the facts it states if it states -
@@ -2964,35 +2800,31 @@ subsection (3);
 the proceeds of realisation.
 
 (8) If the proceeds of realisation made in pursuance of a request under
-subsection (3) are expressed in a currency other than Cayman Islands dollars,
-they shall be taken to be the Cayman Islands dollar equivalent calculated in
-accordance with the rate of exchange prevailing at the end of the day of
-realisation.
+subsection (3) are expressed in a currency other than Cayman Islands dollars, they
+shall be taken to be the Cayman Islands dollar equivalent calculated in accordance
+with the rate of exchange prevailing at the end of the day of realisation.
+
 Interpretation
 68. (1) A defendant has a criminal lifestyle only if the offence or any of the
 offences taken into account by the court satisfies any of these tests -
 Criminal lifestyle
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 55
 (a)
 it is specified in Schedule 1;
 (b) it constitutes conduct forming part of a course of criminal
 activity; or
 (c)
-it is an offence committed over a period of at least six months
-and the defendant has benefited from the conduct which
-constitutes the offence.
+it is an offence committed over a period of at least six months and
+the defendant has benefited from the conduct which constitutes
+the offence.
 
 (2) Conduct forms part of a course of criminal activity if the defendant has
 benefited from the conduct and -
 (a)
-in the proceedings in which he was convicted he was convicted
-of three or more other offences, each of three or more of them
+in the proceedings in which he was convicted he was convicted of
+three or more other offences, each of three or more of them
 constituting conduct from which he has benefited; or
 (b) in the period of six years ending with the day when those
 proceedings were started (or, if there is more than one such day,
@@ -3010,18 +2842,16 @@ benefit from conduct which constitutes the offence;
 criminal activity and which constitutes an offence of which the
 defendant has been convicted; or
 (c)
-benefit from conduct which constitutes an offence which has
-been or will be taken into consideration by the court in
-sentencing the defendant for an offence mentioned in paragraph
-(a) or (b).
+benefit from conduct which constitutes an offence which has been
+or will be taken into consideration by the court in sentencing the
+defendant for an offence mentioned in paragraph (a) or (b).
 
 (5) “Relevant benefit” for the purposes of subsection (1)(c) is -
 (a)
 benefit from conduct which constitutes the offence; or
-(b) benefit from conduct which constitutes an offence which has
-been or will be taken into consideration by the court in
-sentencing the defendant for the offence mentioned in paragraph
-(a).
+(b) benefit from conduct which constitutes an offence which has been
+or will be taken into consideration by the court in sentencing the
+defendant for the offence mentioned in paragraph (a).
 
 (6) The Cabinet may by order amend Schedule 1 and vary the amount for
 the time being specified in subsection (3).
@@ -3031,13 +2861,11 @@ constitutes an offence in the Islands; or
 (b) would constitute such an offence if it occurred in the Islands.
 
 (2) General criminal conduct of the defendant is all of his criminal
+conduct, and it is immaterial-
 Conduct and benefit
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 56
-conduct, and it is immaterial-
 (a)
 whether conduct occurred before or after the commencement of
 this Law; and
@@ -3072,8 +2900,7 @@ property obtained.
 70. (1) Whether or not a court has made a decision that a defendant has a
 criminal lifestyle a gift is tainted if -
 (a)
-it was made by the defendant at any time after the relevant day;
-or
+it was made by the defendant at any time after the relevant day; or
 (b) if it was made by the defendant at any time and was of property-
 (i)
 which was obtained by the defendant as a result of or in
@@ -3090,15 +2917,11 @@ time after -
 the date on which the offence concerned was committed; or
 Tainted gifts
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 57
-(b) if his particular criminal conduct consists of two or more
-offences and they were committed on different dates, the date of
-the earliest.
+(b) if his particular criminal conduct consists of two or more offences
+and they were committed on different dates, the date of the
+earliest.
 
 (3) For the purposes of subsection (2) -
 (a)
@@ -3147,9 +2970,7 @@ that interest; and
 Gifts and their recipients
 Value: the basic rule
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 58
 73. (1) This section applies for the purpose of deciding the value of property
 obtained by a person as a result of or in connection with his criminal conduct; and
@@ -3170,12 +2991,12 @@ under this subsection is that property;
 under this subsection is any property which directly or indirectly
 represents such property in his hands; or
 (c)
-if he holds part of the property obtained, the property found
-under this subsection is that part and any property which directly
-or indirectly represents the other part in his hands.
+if he holds part of the property obtained, the property found under
+this subsection is that part and any property which directly or
+indirectly represents the other part in his hands.
 
-(4) The references in subsection (2) (a) and (b) to the value are to the
-value found in accordance with section 72.
+(4) The references in subsection (2) (a) and (b) to the value are to the value
+found in accordance with section 72.
 74. (1) The value at any time (“the material time”) of a tainted gift is the
 greater of the following -
 (a)
@@ -3188,32 +3009,29 @@ the property there mentioned.
 (a)
 the property which the recipient received (not being cash); or
 (b) property which, in whole or in part, directly or indirectly
-represents in the recipient’s hands the property which he
-received.
+represents in the recipient’s hands the property which he received.
 
-(3) The references in subsection (1) (a) and (b) to the value are to the
-value found in accordance with section 72.
+(3) The references in subsection (1) (a) and (b) to the value are to the value
+found in accordance with section 72.
 75. For the purposes of this Law property is free unless an order is in force in
 respect of it under -
 (a)
-section 29 of the Misuse of Drugs Law (2014 Revision);
-(b) section 28 of the Terrorism Law (2015 Revision) (forfeiture
+section 29 of the Misuse of Drugs Law (2017 Revision);
+(b) section 28 of the Terrorism Law (2017 Revision) (forfeiture
 orders); and
 (c)
 section 87, 96, 96 (2) or 118 (2) of this Law.
+
 Value of property
 obtained from conduct
 Value of tainted gifts
 Free property
-2014 Revision
-2015 Revision
+2017 Revision
+2017 Revision
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 59
+
 76. (1) For the purposes of this Law, realisable property is any free property
 held by the defendant and any free property held by the recipient of a tainted gift.
 
@@ -3243,6 +3061,7 @@ references to an interest, in relation to land in the Islands, are to
 any legal estate or equitable interest or power; and
 (g) references to an interest, in relation to property other than land,
 include references to a right (including a right to possession).
+
 Part IV - Civil Recovery of the Proceeds, Etc., of Unlawful Conduct
 INTRODUCTORY
 77. (1) This Part has effect for the purposes of -
@@ -3260,18 +3079,16 @@ property (including cash) whether or not any proceedings have been brought for
 an offence in connection with the property.
 78. (1) Conduct occurring in any part of the Islands is unlawful conduct if it is
 unlawful under the criminal laws of the Islands.
-
-(2) Conduct which -
 Realisable property and
 other property
 General purpose of this
 Part
 Unlawful conduct
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 60
+
+(2) Conduct which -
 (a)
 occurs in a country outside the Islands and is unlawful under the
 criminal law of that country; and
@@ -3291,13 +3108,13 @@ conduct or another's if he obtains property by or in return for the conduct.
 (2) In deciding whether any property was obtained through unlawful
 conduct -
 (a)
-it is immaterial whether or not any money, goods or services
-were provided in order to put the person in question in a position
-to carry out the conduct; and
+it is immaterial whether or not any money, goods or services were
+provided in order to put the person in question in a position to
+carry out the conduct; and
 (b) it is not necessary to show that the conduct was of a particular
-kind if it is shown that the property was obtained through
-conduct of one of a number of kinds, each of which would have
-been unlawful conduct.
+kind if it is shown that the property was obtained through conduct
+of one of a number of kinds, each of which would have been
+unlawful conduct.
 
 Proceedings for recovery orders
 80. (1) Proceedings for a recovery order may be taken by the Director of
@@ -3316,20 +3133,16 @@ wherever domiciled, resident or present in the Islands.
 
 (3) Where any property which the Director of Public Prosecutions wishes
 to be subject to a recovery order is not specified in the application it shall be
-described in the application in general terms and the application shall state
-whether it is alleged to be recoverable property or associated property.
 Property obtained
 through unlawful
 conduct
 Proceedings for recovery
 orders in the Islands
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 61
+described in the application in general terms and the application shall state
+whether it is alleged to be recoverable property or associated property.
 
 (4) The references in this section to the application include the particulars
 of claim, where they are served subsequently.
@@ -3361,9 +3174,9 @@ prohibits any person to whose property the order applies from in
 any way dealing with the property.
 
 (3) An application for a property freezing order may be made ex parte if
-the circumstances are such that notice of the application would prejudice any
-right of the Director of Public Prosecutions to obtain a recovery order in respect
-of any property.
+the circumstances are such that notice of the application would prejudice any right
+of the Director of Public Prosecutions to obtain a recovery order in respect of any
+property.
 
 (4) The court may make a property freezing order on an application if it is
 satisfied -
@@ -3375,17 +3188,15 @@ relates is or includes recoverable property; and
 (ii) that, if any of it is not recoverable property, it is associated
 property; and
 (b) that -
-(i)
-the property to which the application for the order relates
-includes property alleged to be associated property; and
 Associated property
 Application for property
 freezing order
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 62
+(i)
+the property to which the application for the order relates
+includes property alleged to be associated property; and
 (ii) the Director of Public Prosecutions has not established the
 identity of the person who holds it and the Director of
 Public Prosecutions has taken all reasonable steps to do so.
@@ -3431,22 +3242,18 @@ to meet his reasonable living expenses; or
 
 (4) An exclusion may be made subject to conditions.
 
-(5) If excluded property is not specified in the order it shall be described
-in the order in general terms.
-
-(6) The power to make exclusions shall, subject to subsection (5), be
+(5) If excluded property is not specified in the order it shall be described in
+the order in general terms.
 Variation and setting
 aside of order
 Exclusions
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 63
-exercised with a view to ensuring, so far as practicable, that the satisfaction of
-any right of the Director of Public Prosecutions to recover the property obtained
+
+(6) The power to make exclusions shall, subject to subsection (5), be
+exercised with a view to ensuring, so far as practicable, that the satisfaction of any
+right of the Director of Public Prosecutions to recover the property obtained
 through unlawful conduct is not unduly prejudiced.
 
 (7) Subsection (6) does not apply where the court is acting as required by
@@ -3456,8 +3263,8 @@ section 83 (3) or (4).
 the court may stay any action, execution or other legal process in
 respect of the property to which the order applies; and
 (b) no distress may be levied against the property to which the order
-applies except with the leave of the court and subject to any
-terms the court may impose.
+applies except with the leave of the court and subject to any terms
+the court may impose.
 
 (2) If a court (whether the Grand Court or any other court) in which
 proceedings are pending in respect of any property is satisfied that a property
@@ -3476,7 +3283,7 @@ to be heard) give such an opportunity to any person who may be affected by the
 court's decision.
 Official Receiver
 86. (1) In exercise of the powers contained in the Public Service Management
-Law (2013 Revision) but subject to subsection (2), there shall be appointed in the
+Law (2017 Revision) but subject to subsection (2), there shall be appointed in the
 Portfolio of Economics and Finance an Official Receiver who shall perform such
 functions as may be specified under this Law but otherwise be governed by that
 Law.
@@ -3490,17 +3297,15 @@ appointed.
 by a court, such receivership shall be read and construed as a receivership to be
 performed by the Official Receiver but where, in the opinion of the Official
 Receiver, it is inexpedient for the Official Receiver to perform that role in a
-particular case or class of cases, the Official Receiver shall notify the court and
 Restriction on
 proceedings and
 remedies
 Official Receiver
-2013 Revision
+2017 Revision
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 64
+particular case or class of cases, the Official Receiver shall notify the court and
 the court may appoint a receiver from the private sector.
 
 (4) Where a receiver from the private sector is so appointed, he shall have
@@ -3518,9 +3323,9 @@ the detention, custody or preservation of property; and
 (b) its placing under the Official Receiver on an interim basis.
 
 (3) An application for an interim receiving order may be made ex parte if
-the circumstances are such that notice of the application would prejudice any
-right of the Director of Public Prosecutions to obtain a recovery order in respect
-of any property.
+the circumstances are such that notice of the application would prejudice any right
+of the Director of Public Prosecutions to obtain a recovery order in respect of any
+property.
 
 (4) The court may make an interim receiving order on the application by
 the Director of Public Prosecutions if it is satisfied that the following conditions
@@ -3553,11 +3358,7 @@ Functions of Official
 Receiver during an
 interim receiving order
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 65
 for the purpose of securing the detention, custody or preservation of the property
 to which the order applies or of taking any steps under subsection (2).
@@ -3584,8 +3385,8 @@ caused by his negligence.
 applies in relation to interim receiving orders as it applies in
 relation to orders which affect land and are made by the court for
 the purpose of enforcing judgments or recognizances; and
-(b) applies in relation to applications for interim receiving orders as
-it applies in relation to other pending land actions.
+(b) applies in relation to applications for interim receiving orders as it
+applies in relation to other pending land actions.
 90. (1) An interim receiving order may require any person to whose property
 the order applies -
 (a)
@@ -3597,8 +3398,8 @@ Receiver for the preservation of the property.
 
 (2) An interim receiving order may require any person to whose property
 the order applies to bring any documents relating to the property which are in his
-possession or control to a place in the Islands specified by the Official Receiver
-or to place them in the custody of the Official Receiver.
+possession or control to a place in the Islands specified by the Official Receiver or
+to place them in the custody of the Official Receiver.
 
 (3) “document” means anything in which information of any description is
 recorded.
@@ -3611,9 +3412,7 @@ Supervision of Official
 Receiver and variation
 of order
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 66
 any action proposed to be taken by him, may at any time apply to the court for
 directions as to the exercise of the Official Receiver's functions.
@@ -3654,8 +3453,8 @@ not unduly prejudiced.
 the court may stay any action, execution or other legal process in
 respect of the property to which the order applies; and
 (b) no distress may be levied against the property to which the order
-applies except with the leave of the court and subject to any
-terms the court may impose.
+applies except with the leave of the court and subject to any terms
+the court may impose.
 
 (2) Where a court (whether the Grand Court or any other court) in which
 proceedings are pending in respect of any property is satisfied that an interim
@@ -3668,18 +3467,14 @@ Restriction on
 proceedings and
 remedies
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 67
 
-(3) Where the interim receiving order applies to a tenancy of any
-premises, no landlord or other person to whom rent is payable may exercise any
-right of forfeiture by peaceable re-entry in relation to the premises in respect of
-any failure by the tenant to comply with any term or condition of the tenancy,
-except with the leave of the court and subject to any terms the court may impose.
+(3) Where the interim receiving order applies to a tenancy of any premises,
+no landlord or other person to whom rent is payable may exercise any right of
+forfeiture by peaceable re-entry in relation to the premises in respect of any
+failure by the tenant to comply with any term or condition of the tenancy, except
+with the leave of the court and subject to any terms the court may impose.
 
 (4) Before exercising any power conferred by this section, the court shall
 (as well as giving the parties to any of the proceedings in question an opportunity
@@ -3695,23 +3490,23 @@ associated property if the court thinks that the satisfaction of any right of th
 Director of Public Prosecutions to recover the property obtained through unlawful
 conduct will not be prejudiced.
 
-(3) The court may exclude any property within subsection (2) on any
-terms or conditions applying while the interim receiving order has effect, which
-the court thinks necessary.
-95. (1) An interim receiving order shall require the Official Receiver to
-inform the Director of Public Prosecutions and the court as soon as reasonably
+(3) The court may exclude any property within subsection (2) on any terms
+or conditions applying while the interim receiving order has effect, which the
+court thinks necessary.
+95. (1) An interim receiving order shall require the Official Receiver to inform
+the Director of Public Prosecutions and the court as soon as reasonably
 practicable if he thinks that -
 (a)
-any property to which the order applies by virtue of a claim that
-it is recoverable property is not recoverable property;
-(b) any property to which the order applies by virtue of a claim that
-it is associated property is not associated property;
+any property to which the order applies by virtue of a claim that it
+is recoverable property is not recoverable property;
+(b) any property to which the order applies by virtue of a claim that it
+is associated property is not associated property;
 (c)
 any property to which the order does not apply is recoverable
 property (in relation to the same unlawful conduct) or associated
 property;
-(d) any property to which the order applies is held by a person who
-is different from the person it is claimed holds it; or
+(d) any property to which the order applies is held by a person who is
+different from the person it is claimed holds it; or
 (e)
 there has been any material change of circumstances.
 
@@ -3727,9 +3522,7 @@ which is not recoverable,
 etc.
 Reporting
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 68
 Vesting and realisation of recoverable property
 96. (1) Where in proceedings under this Part the court is satisfied that any
@@ -3752,8 +3545,8 @@ not believed he was going to obtain it;
 (c)
 when he took the steps, he had no notice that the property was
 recoverable; and
-(d) if a recovery order were made in respect of the property, it
-would, by reason of the steps, be detrimental to him.
+(d) if a recovery order were made in respect of the property, it would,
+by reason of the steps, be detrimental to him.
 
 (5) In deciding whether it would be just and equitable to make the
 provision in the recovery order where the conditions in subsection (4) are met, the
@@ -3765,8 +3558,8 @@ if the provision were made; and
 realised proceeds of the recoverable property.
 
 (6) A recovery order may sever any property and may impose conditions
-as to the manner in which the civil recovery may deal with any property vested
-by the order for the purpose of realising it.
+as to the manner in which the civil recovery may deal with any property vested by
+the order for the purpose of realising it.
 
 (7) This section is subject to sections 99 to 103.
 97. (1) The trustee for civil recovery shall be the Official Receiver appointed
@@ -3785,11 +3578,7 @@ Recovery orders
 Functions of the trustee
 for civil recovery
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 69
 
 (3) In performing his functions, the trustee acts on behalf of the
@@ -3821,8 +3610,8 @@ have effect as if the person in whom the property is vested were the same person
 in law as the person who held the property and as if no transfer of the property
 had taken place.
 
-(5) References to rights in subsections (2) and (3) do not include any
-rights in respect of which the recovery order was made.
+(5) References to rights in subsections (2) and (3) do not include any rights
+in respect of which the recovery order was made.
 
 (6) This section applies in relation to the creation of interests, or the doing
 of anything else, by a recovery order as it applies in relation to the vesting of
@@ -3846,14 +3635,12 @@ etc.
 Associated and joint
 property
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 70
-circumstances in which it would not be recoverable as against him; and
-references to the excepted joint owner’s share of the recoverable property are to
-so much of the recoverable property as would have been his if the joint tenancy
-had been severed.
+circumstances in which it would not be recoverable as against him; and references
+to the excepted joint owner’s share of the recoverable property are to so much of
+the recoverable property as would have been his if the joint tenancy had been
+severed.
 100. (1) Where this section applies, and the Director of Public Prosecutions and
 the person who holds the associated property or who is the excepted joint owner
 agree, the recovery order may, instead of vesting the recoverable property in the
@@ -3903,11 +3690,7 @@ Associated and joint
 property: default of
 agreement
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 71
 (b) in the case of an excepted joint owner, for the severance of his
 interest.
@@ -3925,10 +3708,10 @@ or for both.
 (3) In making any provision in a recovery order by virtue of subsection (1)
 or (2), the court shall have regard to -
 (a)
-the rights of any person who holds the associated property or
-who is an excepted joint owner and the value to him of that
-property or, as the case may be, of his share (including any value
-which cannot be assessed in terms of money); and
+the rights of any person who holds the associated property or who
+is an excepted joint owner and the value to him of that property
+or, as the case may be, of his share (including any value which
+cannot be assessed in terms of money); and
 (b) the interest of the Director of Public Prosecutions in receiving the
 realised proceeds of the recoverable property.
 
@@ -3958,9 +3741,7 @@ property to cease to be recoverable; and
 (b) make any further provision which the court thinks appropriate.
 Consent orders
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 72
 103. (1) Where the Director of Public Prosecutions seeks a recovery order of
 any kind, the court shall not make a recovery order if it thinks that the Director of
@@ -4013,11 +3794,7 @@ supplementary
 Applying realised
 proceeds
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 73
 (a)
 firstly, make any payment required to be made by him by virtue
@@ -4033,8 +3810,8 @@ or money paid to him, in pursuance of the agreement as it applies to property
 vested in him by a recovery order or money paid under section 100.
 Exemptions, etc.
 106. (1) In proceedings for a recovery order, a person who claims that any
-property alleged to be recoverable property, or any part of the property, belongs
-to him may apply for a declaration under this section.
+property alleged to be recoverable property, or any part of the property, belongs to
+him may apply for a declaration under this section.
 
 (2) Where the court finds that -
 (a)
@@ -4064,12 +3841,11 @@ that person holds by reason of his acting, or having acted, as an
 insolvency practitioner.
 
 
+
 Victims of theft, etc.
 Other exemptions
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 74
 Miscellaneous
 108. (1) Where, in the case of any property to which an interim receiving order
@@ -4122,11 +3898,7 @@ be subject to a recovery order is not less than the specified amount.
 Compensation
 Financial threshold
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 75
 
 (2) The power to make an order under subsection (1) is exercisable by
@@ -4147,16 +3919,16 @@ Searches
 premises has reasonable grounds for suspecting that there is on the premises
 cash -
 (a)
-which is recoverable property or is intended by any person for
-use in unlawful conduct; and
+which is recoverable property or is intended by any person for use
+in unlawful conduct; and
 (b) the amount of which is not less than the minimum amount,
 he may search for the cash there.
 
 (2) Where a customs officer or a constable has reasonable grounds for
 suspecting that a person (the suspect) is carrying cash -
 (a)
-which is recoverable property or is intended by any person for
-use in unlawful conduct; and
+which is recoverable property or is intended by any person for use
+in unlawful conduct; and
 (b) the amount of which is not less than the minimum amount,
 he may exercise the following powers conferred by this section.
 
@@ -4175,11 +3947,9 @@ of finding cash.; and
 grounds for suspecting that the unlawful conduct in question
 Searches
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 76
-relates to a matter arising under the Customs Law (2012
+relates to a matter arising under the Customs Law (2017
 Revision).
 
 (6) Cash means -
@@ -4209,8 +3979,8 @@ senior officer shall be necessary.
 
 (3) A senior officer means -
 (a)
-in relation to the exercise of the power by a constable, a
-constable of at least the rank of superintendent; or
+in relation to the exercise of the power by a constable, a constable
+of at least the rank of superintendent; or
 (b) in relation to the exercise of the powers by a customs officer, a
 customs officer of a rank designated by the Chief Customs
 Officer equivalent to that of a police officer of at least the rank of
@@ -4227,25 +3997,20 @@ officer or the constable to believe that the powers were exercisable, and it was
 practicable to obtain the approval of a judicial officer.
 112. (1) As soon as possible after the end of each financial year, the appointed
 person shall prepare a report for that year.
-2012 Revision
+
+(2) For the purposes of this section, “financial year” means -
+2017 Revision
 Prior approval
 Report on exercise of
 powers
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 77
-
-(2) For the purposes of this section, “financial year” means -
 (a)
 the period beginning with the day on which this section comes
 into force and ending with the next 30th June (which is the first
 financial year); and
-(b) each subsequent period of twelve months beginning with 1st
-July.
+(b) each subsequent period of twelve months beginning with 1st July.
 
 (3) In the report the appointed person shall give his opinion as to the
 circumstances and manner in which the powers conferred by section 110 are
@@ -4290,17 +4055,15 @@ code as they apply to the original code.
 
 (6) A failure by a customs officer or a constable to comply with a
 provision of the code does not of itself make him liable to criminal or civil
-Code of practice
-
-Proceeds of Crime Law (2016 Revision)
-
-
-78
 proceedings.
 
 (7) The code is admissible in evidence in criminal or civil proceedings and
-shall to be taken into account by a court or tribunal in any case in which it
-appears to the court or tribunal to be relevant.
+Code of practice
+
+Proceeds of Crime Law (2017 Revision)
+78
+shall to be taken into account by a court or tribunal in any case in which it appears
+to the court or tribunal to be relevant.
 Seizure and detention
 114. (1) A customs officer or a constable may seize any cash if he has
 reasonable grounds for suspecting that it is recoverable property or intended by
@@ -4312,7 +4075,8 @@ any person for use in unlawful conduct if it is not reasonably practicable to se
 only that part.
 115. (1) While the customs officer or constable continues to have reasonable
 grounds for his suspicion, cash seized under section 114 may be detained initially
-for a period of 48 hours.
+for a period of 48 hours which shall not include any Saturday or any excluded
+day.
 
 (2) The period for which the cash or any part of it may be detained may be
 extended by an order made by a summary court but the order may not authorise
@@ -4343,17 +4107,13 @@ intended to be used in criminal conduct and that either -
 (i)
 its continued detention is justified while its intended use is
 further investigated or consideration is given to bringing (in
+the Islands or elsewhere) proceedings against any person for
+an offence with which the cash is connected; or
 Seizure of cash
 Detention of seized cash
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 79
-the Islands or elsewhere) proceedings against any person for
-an offence with which the cash is connected; or
 (ii) proceedings against any person for an offence with which
 the cash is connected have been started and have not been
 concluded,
@@ -4394,19 +4154,16 @@ cash to be released.
 court under whose order cash is being detained, release the whole or any part of it
 if satisfied that the detention of the cash to be released is no longer justified.
 
-
-
-Interest
-Release of detained cash
-
-Proceeds of Crime Law (2016 Revision)
-
-
-80
 Forfeiture
 118. (1) While cash is detained under section 115, an application for the
 forfeiture of the whole or any part of it may be made to a summary court by the
 Director of Public Prosecutions.
+Interest
+Release of detained cash
+Forfeiture
+
+Proceeds of Crime Law (2017 Revision)
+80
 
 (2) The court may order the forfeiture of the cash or any part of it if
 satisfied that the cash or part is recoverable property or that it is intended by any
@@ -4449,23 +4206,18 @@ section 115 or 118 or at any other time.
 (a)
 the applicant was deprived of the cash to which the application
 relates, or of property which it represents, by unlawful conduct;
-Forfeiture
+(b) the property he was deprived of was not, immediately before he
+was deprived of it, recoverable property; and
+(c)
+that cash belongs to him,
 Appeal against forfeiture
 Application of forfeited
 cash
 Victims and other
 owners
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 81
-(b) the property he was deprived of was not, immediately before he
-was deprived of it, recoverable property; and
-(c)
-that cash belongs to him,
 the court may order the cash to which the application relates to be released to the
 applicant.
 
@@ -4497,10 +4249,10 @@ the amount the court thinks would have been earned in interest in the period in
 question if the cash had been held in an interest-bearing account.
 
 (4) If the court is satisfied that, taking account of any interest to be paid
-under section 116 or any amount to be paid under subsection (2), the applicant
-has suffered loss as a result of the detention of the cash and that the
-circumstances are exceptional, the court may order compensation (or additional
-compensation) to be paid to him.
+under section 116 or any amount to be paid under subsection (2), the applicant has
+suffered loss as a result of the detention of the cash and that the circumstances are
+exceptional, the court may order compensation (or additional compensation) to be
+paid to him.
 
 (5) The amount of compensation (or additional compensation) to be paid
 under subsection (4) shall be the amount the court thinks reasonable, having
@@ -4510,11 +4262,11 @@ regard to the loss suffered and any other relevant circumstances.
 
 (7) If a forfeiture order is made in respect only of a part of any cash
 detained under this Part, this section has effect in relation to the other part.
+
+
 Compensation
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 82
 GENERAL
 Recoverable property
@@ -4536,9 +4288,9 @@ property is also recoverable property.
 
 (2) Where a person enters into a transaction by which -
 (a)
-he disposes of recoverable property, whether the original
-property or property which (by virtue of this Part) represents the
-original property; and
+he disposes of recoverable property, whether the original property
+or property which (by virtue of this Part) represents the original
+property; and
 (b) he obtains other property in place of it,
 the other property represents the original property.
 
@@ -4569,11 +4321,7 @@ Mixing property
 Recoverable property:
 accruing profits
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 83
 property shall be considered as representing the property obtained through
 unlawful conduct.
@@ -4595,8 +4343,8 @@ in pursuance of a judgment in civil proceedings (whether in the
 Islands or elsewhere), the defendant makes a payment to the
 claimant or the claimant otherwise obtains property from the
 defendant;
-(b) the claimant's claim is based on the defendant's unlawful
-conduct; and
+(b) the claimant's claim is based on the defendant's unlawful conduct;
+and
 (c)
 apart from this subsection, the sum received, or the property
 obtained, by the claimant would be recoverable property,
@@ -4605,17 +4353,16 @@ the property ceases to be recoverable.
 (4) Where -
 (a)
 a payment is made to a person in pursuance of a compensation
-order under section 33 of the Penal Code (2013 Revision); and
-(b) apart from this subsection, the sum received would be
-recoverable property,
+order under section 33 of the Penal Code (2017 Revision); and
+(b) apart from this subsection, the sum received would be recoverable
+property,
 the property ceases to be recoverable.
 
 (5) Where -
 (a)
 a payment is made to a person in pursuance of a restitution order
-under section 264 of the Penal Code (2013 Revision) or a person
-otherwise obtains any property in pursuance of such an order,
-and
+under section 264 of the Penal Code (2017 Revision) or a person
+otherwise obtains any property in pursuance of such an order, and
 (b) apart from this subsection, the sum received, or the property
 obtained, would be recoverable property,
 the property ceases to be recoverable.
@@ -4623,17 +4370,15 @@ the property ceases to be recoverable.
 (6) Property is not recoverable while a restraint order is in force in relation
 to such property under -
 General exceptions
-2013 Revision
+2017 Revision
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 84
 (a)
 this Law;
 (b) the prior Law; or
 (c)
-the Misuse of Drugs Law (2014 Revision).
+the Misuse of Drugs Law (2017 Revision).
 
 (7) Property is not recoverable property if it has been taken into account in
 deciding the amount of a person's benefit from criminal conduct for the purpose
@@ -4642,15 +4387,15 @@ of making a confiscation order under -
 this Law;
 (b) the prior Law; or
 (c)
-the Misuse of Drugs Law (2014 Revision),
+the Misuse of Drugs Law (2017 Revision),
 and, in relation to an order mentioned in paragraph (b) and (c), the reference to
 the amount of a person's benefit from criminal conduct shall be read as a
 reference to the corresponding amount under the enactment in question.
 
 (8) Where -
 (a)
-a person enters into a transaction to which section 124 (2)
-applies; and
+a person enters into a transaction to which section 124 (2) applies;
+and
 (b) the disposal is one to which subsection (1) or (2) applies,
 this section does not affect the recoverability (by virtue of section 124 (2)) of any
 property obtained on the transaction in place of the property disposed of.
@@ -4678,15 +4423,11 @@ question whether the interest is also recoverable is to be determined in the sam
 manner as it is on any other disposal of recoverable property.
 
 (2) Pursuant to subsection (1), on a person’s granting an interest in the
-2014 Revision
+2017 Revision
 Other exemptions
 Granting interests
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 85
 property (“the property in question”) -
 (a)
@@ -4694,9 +4435,8 @@ where the property in question is property obtained through
 unlawful conduct, the interest is also to be treated as obtained
 through that conduct; and
 (b) where the property in question represents in the person’s hands
-property obtained through unlawful conduct, the interest is also
-to be treated as representing in his hands the property so
-obtained.
+property obtained through unlawful conduct, the interest is also to
+be treated as representing in his hands the property so obtained.
 Insolvency
 130. (1) Proceedings for a recovery order may not be taken or continued in
 respect of property to which subsection (3) applies unless the appropriate court
@@ -4712,8 +4452,8 @@ with it, if -
 (a)
 it is an asset of a company being wound up in pursuance of a
 resolution for voluntary winding up;
-(b) it is an asset of a company and a voluntary arrangement has
-effect in relation to the company;
+(b) it is an asset of a company and a voluntary arrangement has effect
+in relation to the company;
 (c)
 an order relating to interim receivership or interim trusteeship has
 effect in relation to the property;
@@ -4739,9 +4479,7 @@ subsection (3), is the court for the purposes of the applicable
 enactment; and
 Insolvency
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 86
 (b) acting as an insolvency practitioner has the same meaning as in
 section 186.
@@ -4754,8 +4492,8 @@ the disposal.
 (2) A person who makes a payment to another shall be considered as
 making a disposal of his property to the other, whatever form the payment takes.
 
-(3) Where a person's property passes to another under a will or intestacy
-or by operation of law, it shall be treated as disposed of by him to the other.
+(3) Where a person's property passes to another under a will or intestacy or
+by operation of law, it shall be treated as disposed of by him to the other.
 
 (4) A person shall only be considered as having obtained his property for
 value in a case where he gave unexecuted consideration if the consideration has
@@ -4771,8 +4509,8 @@ on the disposal.
 (2) A person who makes a payment to another shall be considered as
 making a disposal of his property to the other, whatever form the payment takes.
 
-(3) Where a person's property passes to another under a will or intestacy
-or by operation of law, it shall be considered as disposed of by him to the other.
+(3) Where a person's property passes to another under a will or intestacy or
+by operation of law, it shall be considered as disposed of by him to the other.
 
 (4) A person is considered as having obtained his property for value in a
 case where he gave unexecuted consideration if the consideration has become
@@ -4783,8 +4521,8 @@ any time (including times before commencement), it is to be assumed that this
 Part was in force at that and any other relevant time.
 
 (6) Any reference to a person's property (whether expressed as a reference
-to the property he holds or otherwise) is to be construed as set out in the
-following subsections.
+to the property he holds or otherwise) is to be construed as set out in the following
+subsections.
 
 (7) In relation to land, it is a reference to any interest which he holds in the
 land.
@@ -4794,11 +4532,7 @@ Obtaining and disposing
 of property
 General interpretation
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 87
 (a)
 to the property (if it belongs to him); or
@@ -4814,6 +4548,7 @@ be read in accordance with section 110.
 possession of it or removing it from the Islands;
 (b) “right to recover” shall be construed in accordance with the
 meaning of recoverable property in this Law.
+
 Part V
 Money Laundering and Other Criminal Conduct
 Offences
@@ -4850,9 +4585,7 @@ outside the Islands; and
 (b) the relevant criminal conduct -
 Concealing, etc
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 88
 (i)
 was not, at the time it occurred, unlawful under the criminal
@@ -4905,11 +4638,7 @@ outside the Islands; and
 (b) the relevant criminal conduct -
 Arrangements
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 89
 (i)
 was not, at the time it occurred, unlawful under the criminal
@@ -4928,10 +4657,10 @@ has possession of criminal property.
 
 (2) A person does not commit an offence under subsection (1) if -
 (a)
-he makes a disclosure to the Financial Reporting Authority or to
-a nominated officer of the entity in which he works or is
-employed, but this does not apply to the person who committed
-or is a party to the act from which the property derives;
+he makes a disclosure to the Financial Reporting Authority or to a
+nominated officer of the entity in which he works or is employed,
+but this does not apply to the person who committed or is a party
+to the act from which the property derives;
 (b) he intended to make such a disclosure to the Financial Reporting
 Authority or a nominated officer but had a reasonable excuse for
 not doing so;
@@ -4964,9 +4693,7 @@ consideration.
 Acquisition, use and
 possession
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 90
 (a)
 he knows, or believes on reasonable grounds, that the relevant
@@ -5019,11 +4746,7 @@ he has a reasonable excuse for not making the required
 disclosure;
 Failure to disclose
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 91
 (b) he is a professional legal adviser or other relevant professional
 adviser and the information or other matter came to him in
@@ -5032,14 +4755,14 @@ privileged circumstances; or
 he does not know or suspect that another person is engaged in
 money laundering and he has not been provided by his employer
 with such training as is specified in guidelines issued by the
-Monetary Authority and published in the Gazette for the
-purposes of this section.
+Monetary Authority and published in the Gazette for the purposes
+of this section.
 
 (3) Nor does a person commit an offence under this section if -
 (a)
 he knows, or believes on reasonable grounds, that the criminal
-conduct is occurring in a particular country or territory outside
-the Islands; and
+conduct is occurring in a particular country or territory outside the
+Islands; and
 (b) the criminal conduct -
 (i)
 is not unlawful under the criminal law applying in that
@@ -5078,9 +4801,7 @@ to receive disclosures under this section; and
 (7) But a disclosure which satisfies paragraphs (a) and (b) of subsection
 (6) is not to be taken as a disclosure to a nominated officer if the person making
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 92
 the disclosure -
 (a)
@@ -5095,8 +4816,8 @@ does not intend it to be a disclosure under this section.
 other relevant professional adviser in privileged circumstances if it is
 communicated or given to him -
 (a)
-by (or by a representative of) a client of his in connection with
-the giving by the adviser of legal advice to the client;
+by (or by a representative of) a client of his in connection with the
+giving by the adviser of legal advice to the client;
 (b) by (or by a representative of) a person seeking legal advice from
 the adviser; or
 (c)
@@ -5113,9 +4834,8 @@ regulated sector.
 who is a member of a professional body which is established for accountants,
 auditors or tax advisers (as the case may be) and which makes provision for -
 (a)
-testing the competence of those seeking admission to
-membership of such a body as a condition for such admission;
-and
+testing the competence of those seeking admission to membership
+of such a body as a condition for such admission; and
 (b) imposing and maintaining professional and ethical standards for
 its members, as well as imposing sanctions for non-compliance
 with those standards.
@@ -5133,19 +4853,15 @@ he does not make the required disclosure to the Financial
 Reporting Authority as soon as is practicable after the
 information or other matter mentioned in paragraph (b) comes to
 him; and
+(d) the required disclosure is a disclosure of -
 Failure to disclose:
 nominated officers
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 93
-(d) the required disclosure is a disclosure of -
 (i)
-the identity of the other person mentioned in paragraph (a)
-if he knows it;
+the identity of the other person mentioned in paragraph (a) if
+he knows it;
 (ii) the whereabouts of the property with respect to which the
 criminal conduct was committed, so far as he knows it; and
 (iii) the information or other matter mentioned in paragraph (b),
@@ -5164,8 +4880,8 @@ specified by the Cabinet by order for the purposes of this section.
 (3) Nor does a person commit an offence under this section if -
 (a)
 he knows, or believes on reasonable grounds, that the criminal
-conduct is occurring in a particular country or territory outside
-the Islands, and
+conduct is occurring in a particular country or territory outside the
+Islands, and
 (b) the criminal conduct -
 (i)
 is not unlawful under the criminal law applying in that
@@ -5187,17 +4903,15 @@ persons likely to be affected by it.
 trade, profession, business or employment.
 138. (1) The Financial Reporting Authority -
 (a)
-shall, where it has cause to suspect that criminal conduct has
-been committed, disclose, without obtaining the consent of the
-Attorney General, any information received under this Law to
-any law enforcement agency in the Islands;
+shall, where it has cause to suspect that criminal conduct has been
+committed, disclose, without obtaining the consent of the
+Attorney General, any information received under this Law to any
+law enforcement agency in the Islands;
 Disclosure by the
 Financial Reporting
 Authority
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 94
 (b) may, where it has cause to suspect that criminal conduct has been
 committed, disclose, without having to obtain the consent of the
@@ -5221,8 +4935,7 @@ disclosed;
 respecting the matter disclosed;
 (iv) facilitate the effective regulation of the financial services
 industry; or
-(v) generally give effect to the purposes of this or any other
-law.
+(v) generally give effect to the purposes of this or any other law.
 
 (2) Where information is disclosed to the Financial Reporting Authority
 under this Law, the Financial Reporting Authority shall not further disclose the
@@ -5251,17 +4964,13 @@ referred to in paragraph (a).
 2016 Revision
 Tipping off
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 95
 (a)
 he did not know or suspect that the disclosure was likely to be
 prejudicial as mentioned in subsection (1);
-(b) the disclosure is made in carrying out a function he has relating
-to the enforcement of any provision of this Law or of any other
+(b) the disclosure is made in carrying out a function he has relating to
+the enforcement of any provision of this Law or of any other
 enactment relating to a criminal conduct  or benefit from a
 criminal conduct ; and
 (c)
@@ -5309,9 +5018,7 @@ Penalties
 Vicarious criminal
 liability
 
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 96
 of that offence and shall be liable to be proceeded against and punished
 accordingly.
@@ -5347,8 +5054,8 @@ occurred there.
 (3) Property is criminal property if -
 (a)
 it constitutes a person's benefit from a criminal conduct or it
-represents such a benefit (in whole or part and whether directly
-or indirectly); and
+represents such a benefit (in whole or part and whether directly or
+indirectly); and
 (b) the alleged offender knows or suspects that it constitutes or
 represents such a benefit,
 and includes terrorist property.
@@ -5363,11 +5070,7 @@ Form and manner of
 disclosures
 Interpretation
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
+Proceeds of Crime Law (2017 Revision)
 97
 
 (6) If a person obtains a pecuniary advantage as a result of or in
@@ -5379,8 +5082,8 @@ the pecuniary advantage.
 connection with a criminal conduct include references to property or a pecuniary
 advantage obtained in both that connection and some other.
 
-(8) If a person benefits from conduct his benefit is the property obtained
-as a result of or in connection with the act.
+(8) If a person benefits from conduct his benefit is the property obtained as
+a result of or in connection with the act.
 
 (9) The following rules apply in relation to property -
 (a)
@@ -5405,26 +5108,51 @@ if done in the Islands.
 (11) For the purposes of a disclosure to a nominated officer -
 (a)
 references to a person's employer include any body, association
-or organisation (including a voluntary organisation) in
-connection with whose activities the person exercises a function
-(whether or not for gain or reward); and
+or organisation (including a voluntary organisation) in connection
+with whose activities the person exercises a function (whether or
+not for gain or reward); and
 (b) references to employment shall be construed accordingly.
-145. (1) The Cabinet may, upon the recommendation of the Monetary
-Authority and the Financial Reporting Authority, make regulations prescribing
-measures to be taken to prevent the use of the financial system for the purposes of
-criminal conduct.
+145. (1) The Cabinet may, upon the recommendation of the Anti-Money
+Laundering Steering Group, the Monetary Authority and the Financial Reporting
+Authority, make regulations prescribing measures to be taken to prevent the use
+of the financial system and any other facilities provided in or from within the
+Islands for the purposes of  criminal conduct including measures –
+(a)
+to utilise systems and train employees to prevent money
+laundering;
+(b) to manage and mitigate any risks that may be involved in the
+course of business;
+Regulations
+
+Proceeds of Crime Law (2017 Revision)
+98
+(c)
+to conduct the appropriate and adequate due diligence of a
+customer or a person with whom business is conducted;
+(d) to ensure that proper and adequate records are kept;
+(e)
+that may be required to be utilized in matters involving specific
+types of customers or activities which may include a politically
+exposed person or the transfer of currency;
+(f)
+to maintain the prescribed obligations of a financial institution or
+a designation non-financial business or profession in the
+prevention of money laundering; and
+(g) to ensure that proper and adequate reports are made to the
+relevant Authority in the Islands regarding any suspicious activity
+related to money laundering
+.
 
 (2) Regulations made under subsection (1) may -
 (a)
-make different provisions for different circumstances or cases
-and may contain incidental, supplementary and transitional
+make different provisions for different circumstances or cases and
+may
+contain
+incidental,
+supplementary
+and
+transitional
 provisions;
-Regulations
-
-Proceeds of Crime Law (2016 Revision)
-
-
-98
 (b) provide that the contravention of any provision of those
 regulations constitutes an offence and may prescribe penalties for
 any such offence -
@@ -5437,6 +5165,9 @@ c)
 prescribe the manner in which an administrative penalty system
 with a maximum penalty of two hundred and fifty thousand
 dollars may be implemented.
+
+
+
 Part VI - Investigations
 Introduction
 146. (1) For the purposes of this Part -
@@ -5452,6 +5183,10 @@ conduct; and
 whether property is recoverable property or associated
 property;
 (ii) who holds the property; or
+Investigations
+
+Proceeds of Crime Law (2017 Revision)
+99
 (iii) its extent or whereabouts.
 
 (2) An investigation is not a civil recovery investigation if -
@@ -5474,16 +5209,6 @@ which is being or is about to be conducted.
 (a)
 he makes a disclosure which is likely to prejudice the
 investigation; or
-Investigations
-Offences of prejudicing
-investigation
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-99
 (b) he falsifies, conceals, destroys or otherwise disposes of, or causes
 or permits the falsification, concealment, destruction or disposal
 of, documents which are relevant to the investigation.
@@ -5492,10 +5217,10 @@ of, documents which are relevant to the investigation.
 (a)
 he does not know or suspect that the disclosure is likely to
 prejudice the investigation;
-(b) the disclosure is made in the exercise of a function under this
-Law or any other enactment relating to money laundering or
-benefit from money laundering or in compliance with a
-requirement imposed under or by virtue of this Law; or
+(b) the disclosure is made in the exercise of a function under this Law
+or any other enactment relating to money laundering or benefit
+from money laundering or in compliance with a requirement
+imposed under or by virtue of this Law; or
 (c)
 he is a professional legal adviser and the disclosure falls within
 subsection (4).
@@ -5512,17 +5237,22 @@ contemplated legal proceedings.
 intention of furthering a criminal purpose.
 
 (6) A person does not commit an offence under subsection (2) (b) where -
+Offences of prejudicing
+investigation
+
+Proceeds of Crime Law (2017 Revision)
+100
 (a)
 he does not know or suspect that the documents are relevant to
 the investigation; or
 (b) he does not intend to conceal any facts disclosed by the
-documents from any appropriate officer or proper person
-carrying out the investigation.
+documents from any appropriate officer or proper person carrying
+out the investigation.
 
 (7) A person who commits an offence under subsection (2) is liable -
 (a)
-on summary conviction, to imprisonment for a term of six
-months or to a fine of four thousand dollars, or to both; or
+on summary conviction, to imprisonment for a term of six months
+or to a fine of four thousand dollars, or to both; or
 (b) on conviction on indictment, to imprisonment for a term of five
 years or to a fine, or to both.
 
@@ -5533,12 +5263,6 @@ a confiscation investigation;
 (b) an investigation relating to money laundering; or
 (c)
 a civil recovery investigation,
-Judges
-
-Proceeds of Crime Law (2016 Revision)
-
-
-100
 reference to the court is to the Grand Court and to a judge is to a judge of the
 Grand Court.
 Production orders
@@ -5565,14 +5289,19 @@ investigation; and
 the order is sought for the purposes of the investigation; and
 (d) the order is sought in relation to material, or material of a
 description, specified in the application; and
+Judges
+Production orders
+
+Proceeds of Crime Law (2017 Revision)
+101
 (e)
 a person specified in the application appears to be in possession
 or control of the material.
 
 (4) The period stated in a production order shall be a period of seven days
 beginning with the day on which the order is made, unless it appears to the judge
-by whom the order is made that a longer or shorter period would be appropriate
-in the particular circumstances.
+by whom the order is made that a longer or shorter period would be appropriate in
+the particular circumstances.
 
 (5) Where a judge makes a production order under this section, the order
 need not be served on the person who is under investigation.
@@ -5584,24 +5313,13 @@ in the case of a confiscation investigation, the person whom
 the application for the order specifies as being subject to the
 investigation has benefited from his criminal conduct;
 (ii) in the case of a civil recovery investigation, the property
-which the application for the order specifies as being
-subject to the investigation is recoverable property or
-associated property; and
-Production orders
-Requirements for
-making of production
-order
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-101
+which the application for the order specifies as being subject
+to the investigation is recoverable property or associated
+property; and
 (iii) in the case of a money laundering investigation, the person
-whom the application for the order specifies as being
-subject to the investigation has committed a money
-laundering offence;
+whom the application for the order specifies as being subject
+to the investigation has committed a money laundering
+offence;
 (b) there are reasonable grounds for believing that the person whom
 the application specifies as appearing to be in possession or
 control of the material so specified is in possession or control of
@@ -5625,6 +5343,13 @@ application made to him by an appropriate officer and specifying the premises,
 make an order to grant entry in relation to the premises.
 
 (2) An order to grant entry is an order requiring any person who appears to
+Requirements for
+making of production
+order
+Order to grant entry
+
+Proceeds of Crime Law (2017 Revision)
+102
 an appropriate officer to be entitled to grant entry to the premises to allow him to
 enter the premises to obtain access to the material.
 152. (1) A production order shall -
@@ -5646,13 +5371,6 @@ produced, or to which access is given, in compliance with a production order and
 such material may be retained for so long as it is necessary to retain it (in its
 original form) in connection with the investigation for the purposes of which the
 order was made.
-Order to grant entry
-Further provisions
-
-Proceeds of Crime Law (2016 Revision)
-
-
-102
 
 (4) Notwithstanding subsection (3), where an appropriate officer has
 reasonable grounds for believing that -
@@ -5679,6 +5397,12 @@ possession or control of a government entity.
 (2) An order made in accordance with subsection (1) may require any
 officer of the entity (whether named in the order or not) who may for the time
 being be in possession or control of the material to comply with it and such order
+Further provisions
+Computer information
+Government entities
+
+Proceeds of Crime Law (2017 Revision)
+103
 shall be served as if the proceedings were civil proceedings against the entity.
 
 (3) Where an order contains such a requirement -
@@ -5700,26 +5424,14 @@ made ex parte to a judge in chambers.
 
 (2) The Rules Committee of the Grand Court may make rules providing
 for the practice and procedure to be followed in connection with proceedings
-Computer information
-Government entities
-Supplementary:
-production orders and
-orders to grant entry
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-103
 relating to production orders and orders to grant entry.
 
 (3) An application to discharge or vary a production order or an order to
 grant entry may be made to the court by the person who applied for the order or
 any person affected by the order.
 
-(4) The court may discharge or vary a production order or an order to
-grant entry.
+(4) The court may discharge or vary a production order or an order to grant
+entry.
 
 (5) Where a constable or a customs officer applies for a production order
 or an order to grant entry, an application to discharge or vary the order need not
@@ -5727,6 +5439,7 @@ be by the same constable or customs officer.
 
 (6) References to a person who applied for a production order or an order
 to grant entry shall be construed accordingly.
+
 Search and seizure warrants
 156. (1) A judge may, on an application made to him by a constable, issue a
 search and seizure warrant if he is satisfied that either of the requirements for the
@@ -5737,6 +5450,14 @@ person -
 (a)
 to enter and search the premises specified in the application for
 the warrant; and
+Supplementary:
+production orders and
+orders to grant entry
+Search and seizure
+warrants
+
+Proceeds of Crime Law (2017 Revision)
+104
 (b) to seize and retain any material found there which is likely to be
 of substantial value (whether or not by itself) to the investigation
 for the purposes of which the application is made.
@@ -5753,21 +5474,14 @@ the warrant is sought in relation to the premises specified in
 the application; and
 (ii) the warrant is sought in relation to material specified in the
 application, or that there are reasonable grounds for
-believing that there is material falling within section 157
-(2), (3) or (4) on the premises.
+believing that there is material falling within section 157 (2),
+(3) or (4) on the premises.
 
 (4) An appropriate person is a constable or a customs officer or a person
 employed in the Financial Reporting Authority for the purpose of receiving
 reports under this Law.
 
 (5) The requirements for the issue of a search and seizure warrant are -
-Search and seizure
-warrants
-
-Proceeds of Crime Law (2016 Revision)
-
-
-104
 (a)
 that a production order made in relation to material has not been
 complied with and there are reasonable grounds for believing that
@@ -5792,6 +5506,12 @@ material.
 
 (3) In the case of a confiscation investigation, material falls within this
 subsection if it cannot be identified at the time of the application but it -
+Requirements where
+production order not
+available
+
+Proceeds of Crime Law (2017 Revision)
+105
 (a)
 relates to the person specified in the application, the question
 whether he has benefited from his criminal conduct or any
@@ -5818,16 +5538,6 @@ investigation for the purposes of which the warrant is sought.
 
 (5) In the case of a money laundering investigation, material falls within
 this subsection if it cannot be identified at the time of the application but it -
-Requirements where
-production order not
-available
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-105
 (a)
 relates to the person specified in the application or the question
 whether he has committed a money laundering offence; and
@@ -5843,20 +5553,27 @@ privileged or excluded material.
 (2) Privileged material is any material which a person would be entitled to
 refuse to produce on grounds of legal professional privilege in proceedings in the
 Grand Court.
-159. (1) An application for a search and seizure warrant sought for the purposes
-of civil recovery investigations may be made ex parte to a judge in chambers and
-such warrant may be issued subject to conditions.
+159. (1) An application for a search and seizure warrant sought for the
+purposes of civil recovery investigations may be made ex parte to a judge in
+chambers and such warrant may be issued subject to conditions.
 
 (2) A warrant -
 (a)
 shall continue in force until the end of the period of one month
 starting with the day on which it is issued; and
-(b) authorises the person it names to require any information which
-is held in a computer and is accessible from the premises
-specified in the application for the warrant, and which the named
-person believes relates to any matter relevant to the investigation,
-to be produced in a form in which it can be taken away and in
-which it is visible and legible.
+Further provisions:
+general
+Further provisions: civil
+recovery
+
+Proceeds of Crime Law (2017 Revision)
+106
+(b) authorises the person it names to require any information which is
+held in a computer and is accessible from the premises specified
+in the application for the warrant, and which the named person
+believes relates to any matter relevant to the investigation, to be
+produced in a form in which it can be taken away and in which it
+is visible and legible.
 
 (3) Where the Commissioner of Police gives written authority for a
 constable to accompany the person a warrant names when executing it and a
@@ -5874,19 +5591,10 @@ so long as it is necessary to retain it in connection with the investigation for
 purposes of which the warrant was issued.
 
 (7) Notwithstanding subsection (6), if the Commissioner of Police has
-reasonable grounds for believing that the material seized may have to be
-produced for the purposes of any legal proceedings, and the material might
-otherwise be unavailable for those purposes, it may be retained until the
-Further provisions:
-general
-Further provisions: civil
-recovery
-
-Proceeds of Crime Law (2016 Revision)
-
-
-106
-proceedings are concluded.
+reasonable grounds for believing that the material seized may have to be produced
+for the purposes of any legal proceedings, and the material might otherwise be
+unavailable for those purposes, it may be retained until the proceedings are
+concluded.
 Disclosure orders
 160. (1) A judge may, on an application made to him by the Director of Public
 Prosecutions, make a disclosure order if he is satisfied that each of the
@@ -5908,6 +5616,10 @@ the notice, either at or by a time so specified or at once, and in a
 manner so specified.
 
 (3) An application for a disclosure order shall not be made in relation to a
+Disclosure orders
+
+Proceeds of Crime Law (2017 Revision)
+107
 money laundering investigation.
 
 (4) The application for a disclosure order shall state that -
@@ -5932,17 +5644,6 @@ need not be served on the person who is under investigation.
 161. A court may make a disclosure order if -
 (a)
 there are reasonable grounds for suspecting that -
-Disclosure orders
-Requirements for the
-making of disclosure
-order
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-107
 (i)
 in the case of a confiscation investigation, the person
 specified in the application for the order has benefited from
@@ -5968,6 +5669,15 @@ summary conviction to a fine of four thousand dollars or imprisonment for a term
 of six months, or to both.
 
 (3) A person commits an offence if, in purported compliance with a
+Requirements for the
+making of disclosure
+order
+Offences: failure to
+comply with disclosure
+order
+
+Proceeds of Crime Law (2017 Revision)
+108
 requirement imposed on him under a disclosure order, he -
 (a)
 makes a statement which he knows to be false or misleading in a
@@ -5981,9 +5691,9 @@ on summary conviction to a fine of four thousand dollars or to
 imprisonment for a term of six months, or to both; or
 (b) on conviction on indictment, to imprisonment for a term of two
 years, to a fine, or to both.
-163. (1) A statement made by a person in response to a requirement imposed
-on him under a disclosure order may not be used in evidence against him in
-criminal proceedings.
+163. (1) A statement made by a person in response to a requirement imposed on
+him under a disclosure order may not be used in evidence against him in criminal
+proceedings.
 
 (2) Subsection (1) does not apply -
 (a)
@@ -5992,16 +5702,6 @@ in the case of proceedings under Part III;
 (c)
 on a prosecution for an offence of perjury or making false
 statements; or
-Offences: failure to
-comply with disclosure
-order
-Statements: disclosure
-orders
-
-Proceeds of Crime Law (2016 Revision)
-
-
-108
 (d) on a prosecution for some other offence where, in giving
 evidence, the person makes a statement inconsistent with the
 statement mentioned in subsection (1).
@@ -6026,6 +5726,13 @@ proceedings in the Grand Court.
 (4) A disclosure order shall not confer the right to require a person to
 produce excluded material and has effect notwithstanding any restriction on the
 disclosure of information however imposed.
+Statements: disclosure
+orders
+Further provisions:
+disclosure orders
+
+Proceeds of Crime Law (2017 Revision)
+109
 
 (5) A constable of or above the rank of Inspector may take copies of any
 documents produced in compliance with a requirement to produce them which is
@@ -6051,21 +5758,11 @@ person holds in confidence; or
 journalistic material which a person holds in confidence and
 which consists of documents and of records other than
 documents.
-Further provisions:
-disclosure orders
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-109
 165. (1) An application for a disclosure order may be made ex parte to a judge
 in chambers.
 
 (2) The Rules Committee may make rules of court providing for the
-practice and procedure to be followed in proceedings relating to disclosure
-orders.
+practice and procedure to be followed in proceedings relating to disclosure orders.
 
 (3) An application to discharge or vary a disclosure order may be made to
 the court by the Director of Public Prosecutions or any person affected by the
@@ -6073,17 +5770,25 @@ order.
 
 (4) The court may discharge or vary a disclosure order.
 
-(5) Subsections (2) to (4) do not apply to orders made for the purposes of
-a civil recovery investigation.
+(5) Subsections (2) to (4) do not apply to orders made for the purposes of a
+civil recovery investigation.
 Customer information orders
 166. (1) A judge may, on an application made to him by an appropriate officer,
 make a customer information order if he is satisfied that each of the requirements
 set out in subsection (3) for the making of the order is fulfilled.
 
 (2) A customer information order is an order that a financial institution
-covered by the application for the order shall, on being required to do so by
-notice in writing given by an appropriate officer, provide any such customer
-information as it has relating to the person specified in the application.
+covered by the application for the order shall, on being required to do so by notice
+in writing given by an appropriate officer, provide any such customer information
+as it has relating to the person specified in the application.
+Supplementary:
+applications for
+disclosure orders
+Customer information
+orders
+
+Proceeds of Crime Law (2017 Revision)
+110
 
 (3) The application for a customer information order shall state that -
 (a)
@@ -6103,30 +5808,13 @@ all financial institutions;
 (b) a particular description, or particular descriptions, of financial
 institutions; or
 (c)
-a
-particular
-financial
-institution
-or
-particular
-financial
-institutions.
+a particular financial institution or particular financial institutions.
 
 (5) A financial institution which is required to provide information under a
 customer information order shall provide the information to an appropriate officer
 in such manner, and at or by such time, as an appropriate officer requires.
 
 (6) Where a financial institution on which a requirement is imposed by a
-Supplementary:
-applications for
-disclosure orders
-Customer information
-orders
-
-Proceeds of Crime Law (2016 Revision)
-
-
-110
 notice given under a customer information order requires the production of
 evidence of authority to give the notice, it is not bound to comply with the
 requirement unless evidence of the authority has been produced to it.
@@ -6154,6 +5842,11 @@ the account number or numbers;
 (b) the person's full name;
 (c)
 his date of birth;
+Meaning of customer
+information
+
+Proceeds of Crime Law (2017 Revision)
+111
 (d) his most recent address and any previous addresses;
 (e)
 the date or dates on which he began to hold the account or
@@ -6178,31 +5871,22 @@ the account number or numbers;
 a description of any business which the person carries on;
 (d) the country or territory in which the person is incorporated or
 otherwise established and any number assigned to it under
-Meaning of customer
-information
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-111
 
 section 26 of the Companies Law (2016 Revision) or
 corresponding legislation of any country or territory outside the
 Islands;
 (e)
-the person’s registered office, and any previous registered
-offices, under the Companies Law (2016 Revision) or anything
-similar under corresponding legislation of any country or
-territory outside the Islands;
+the person’s registered office, and any previous registered offices,
+under the Companies Law (2016 Revision) or anything similar
+under corresponding legislation of any country or territory outside
+the Islands;
 (f)
-the person’s registered office, and any previous registered
-offices, under the Partnership Law (2013 Revision) or anything
-similar under corresponding legislation of any country or
-territory outside the Islands;
-(g) the date or dates on which the person began to hold the account
-or accounts and, if it has ceased to hold the account or any of the
+the person’s registered office, and any previous registered offices,
+under the Partnership Law (2013 Revision) or anything similar
+under corresponding legislation of any country or territory outside
+the Islands;
+(g) the date or dates on which the person began to hold the account or
+accounts and, if it has ceased to hold the account or any of the
 accounts, the date or dates on which it did so;
 (h) such evidence of the person’s identity as was obtained by the
 financial institution under or for the purposes of any legislation
@@ -6215,6 +5899,11 @@ account or any of the accounts.
 (4) The Cabinet may by order provide for information of a description
 specified in the order to be customer information or no longer to be customer
 information.
+2016 Revision
+2013 Revision
+
+Proceeds of Crime Law (2017 Revision)
+112
 
 (5) Money laundering is an act which -
 (a)
@@ -6238,16 +5927,6 @@ the property;
 (c)
 in the case of a money laundering investigation, there are
 reasonable grounds for suspecting that the person specified in the
-2016 Revision
-2013 Revision
-Requirements for
-making of customer
-information order
-
-Proceeds of Crime Law (2016 Revision)
-
-
-112
 application for the order has committed a money laundering
 offence;
 (d) in the case of any investigation, there are reasonable grounds for
@@ -6274,6 +5953,15 @@ false or misleading in a material particular.
 (4) A financial institution which commits an offence under subsection (3)
 is liable on summary conviction, to a fine of fifteen thousand dollars or on
 conviction on indictment, to a fine.
+Requirements for
+making of customer
+information order
+Offences: failure to
+comply with customer
+information order
+
+Proceeds of Crime Law (2017 Revision)
+113
 170. (1) A statement made by a financial institution in response to a customer
 information order may not be used in evidence against it in criminal proceedings.
 
@@ -6292,21 +5980,6 @@ to it is asked by or on behalf of the financial institution in the proceedings a
 out of the prosecution.
 171. A customer information order has effect notwithstanding any restriction on
 the disclosure of information however imposed.
-Offences: failure to
-comply with customer
-information order
-Statements: customer
-information orders
-Disclosure of
-information
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-113
-
 172. (1) An application for a customer information order may be made ex parte
 to a judge in chambers.
 
@@ -6331,10 +6004,24 @@ accordingly.
 customer information order or an application to vary such an order unless he is a
 senior appropriate officer or he is authorised to do so by a senior appropriate
 officer.
+
 Account monitoring orders
 173. (1) A judge may, on an application made to him by an appropriate officer,
 make an account monitoring order if he is satisfied that each of the requirements
 set out in subsection (3) for the making of the order is fulfilled.
+Statements: customer
+information orders
+Disclosure of
+information
+Supplementary:
+applications for
+customer information
+orders
+Account monitoring
+orders
+
+Proceeds of Crime Law (2017 Revision)
+114
 
 (2) An account monitoring order is an order that the financial institution
 specified in the application for the order shall, for the period stated in the order,
@@ -6351,20 +6038,9 @@ investigation and a person specified in the application appears to
 hold the property; and
 (c)
 the order is sought for the purposes of the investigation; and
-Supplementary:
-applications for
-customer information
-orders
-Account monitoring
-orders
-
-Proceeds of Crime Law (2016 Revision)
-
-
-114
-(d) the order is sought against the financial institution specified in
-the application in relation to account information of the
-description so specified.
+(d) the order is sought against the financial institution specified in the
+application in relation to account information of the description
+so specified.
 
 (4) Account information is information relating to an account or accounts
 held at the financial institution specified in the application by the person so
@@ -6397,6 +6073,12 @@ the property;
 (c)
 in the case of a money laundering investigation, there are
 reasonable grounds for suspecting that the person specified in the
+Requirements for
+making of account
+monitoring order
+
+Proceeds of Crime Law (2017 Revision)
+115
 application for the order has committed a money laundering
 offence;
 (d) in the case of any investigation, there are reasonable grounds for
@@ -6411,18 +6093,6 @@ information to be provided, having regard to the benefit likely to
 accrue to the investigation if the information is obtained.
 175. (1) A statement made by a financial institution in response to an account
 monitoring order may not be used in evidence against it in criminal proceedings.
-Requirements for
-making of account
-monitoring order
-Statements: account
-monitoring orders
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-115
 
 (2) Subsection (1) does not apply -
 (a)
@@ -6452,10 +6122,20 @@ affected by the order.
 (3) The court may vary or discharge an account monitoring order.
 
 (4) Where a constable or a customs officer applies for an account
-monitoring order, an application to discharge or vary the order does not have to
-be made by the same officer of the Financial Reporting Authority, constable or
+monitoring order, an application to discharge or vary the order does not have to be
+made by the same officer of the Financial Reporting Authority, constable or
 customs officer; and references to a person who applied for an account
 monitoring order shall be construed accordingly.
+Statements: account
+monitoring orders
+Applications
+Disclosure of
+information
+Supplementary: account
+monitoring orders
+
+Proceeds of Crime Law (2017 Revision)
+116
 Evidence overseas
 179. (1) This section applies where there is an investigation touching a matter
 arising under this Law.
@@ -6463,24 +6143,13 @@ arising under this Law.
 (2) A judge on the application of the Director of Public Prosecutions or a
 person subject to the investigation may issue a letter of request if he thinks that
 there is evidence in a country or territory outside the Islands of the commission of
-a criminal offence, criminal conduct or unlawful conduct and that such person
-has benefited from his criminal conduct or there is evidence of the extent or
+a criminal offence, criminal conduct or unlawful conduct and that such person has
+benefited from his criminal conduct or there is evidence of the extent or
 whereabouts of that person's benefit from his criminal offence, criminal conduct
 or unlawful conduct.
 
 (3) A letter of request is a letter requesting assistance in obtaining outside
 the Islands such evidence as is specified in the letter for use in the investigation.
-Applications
-Disclosure of
-information
-Supplementary: account
-monitoring orders
-Evidence overseas
-
-Proceeds of Crime Law (2016 Revision)
-
-
-116
 
 (4) If the Governor believes it is appropriate to do so he may forward a
 letter received under subsection (4) -
@@ -6507,6 +6176,13 @@ other articles.
 (8) The Rules Committee may make rules of court providing for the
 practice and procedure to be followed in connection with proceedings relating to
 the issue of letters of request by a judge under this section.
+
+
+
+Evidence overseas
+
+Proceeds of Crime Law (2017 Revision)
+117
 Code of practice
 180. (1) The Cabinet shall, upon the recommendation of the Commissioner of
 Police and the Collector of Customs, prepare a code of practice as to the exercise
@@ -6522,21 +6198,13 @@ appoint by order.
 
 (4) A person specified in subsection (1) shall comply with a code of
 practice which is in operation under this section in the exercise of any function he
-has under this Part; and where such a person fails to comply with any provision
-of such a code of practice he is not by reason only of that failure liable in any
+has under this Part; and where such a person fails to comply with any provision of
+such a code of practice he is not by reason only of that failure liable in any
 criminal or civil proceedings.
 
 (5)  Notwithstanding subsection (4), the code of practice is admissible in
 evidence in criminal or civil proceedings and a court may take account of any
 failure to comply with its provisions in determining any question in the
-Code of practice
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-117
 proceedings.
 
 (6) The Cabinet may from time to time revise a code previously brought
@@ -6561,6 +6229,14 @@ information which relates to a time when the person was a financial institution.
 
 (3) References to a business in the regulated sector shall be construed in
 accordance with Schedule 4.
+Code of practice
+Money laundering
+offences
+Other interpretative
+provisions
+
+Proceeds of Crime Law (2017 Revision)
+118
 
 (4) References to notice in writing include references to notice given by
 electronic means.
@@ -6580,18 +6256,6 @@ Law (1997 Revision).
 conferred on the Grand Court to make restraint orders or to apply the proceeds of
 realisation and other sums or on a receiver by such order appointed shall not be
 exercised in relation to -
-Money laundering
-offences
-Other interpretative
-provisions
-Bankruptcy of
-defendant, etc.
-1997 Revision
-
-Proceeds of Crime Law (2016 Revision)
-
-
-118
 (a)
 property for the time being comprised in the property of the
 bankrupt for the purposes of the Bankruptcy Law (1997
@@ -6601,9 +6265,9 @@ bankrupt by virtue of a condition imposed under section 68 of
 that law.
 
 (3) Nothing in the Bankruptcy Law (1997 Revision) shall be taken as
-restricting, or enabling the restriction of, the exercise of the powers conferred on
-a receiver or on the Grand Court to make restraint orders or to apply the proceeds
-of realisation and such other sums.
+restricting, or enabling the restriction of, the exercise of the powers conferred on a
+receiver or on the Grand Court to make restraint orders or to apply the proceeds of
+realisation and such other sums.
 
 (4) Subsection (2) does not affect the enforcement of a charging order
 under the prior Law -
@@ -6618,6 +6282,12 @@ the Trustee in Bankruptcy constituted by section 12 of the
 Bankruptcy Law (1997 Revision) has been ordered to become the
 receiver or manager of the property or business of the debtor; and
 (b) any property of the debtor is subject to a restraint order,
+Bankruptcy of
+defendant, etc.
+1997 Revision
+
+Proceeds of Crime Law (2017 Revision)
+119
 the powers conferred on the Trustee by virtue of that law do not apply to property
 for the time being subject to the restraint order.
 
@@ -6628,8 +6298,8 @@ Bankruptcy Law (1997 Revision) shall not apply -
 in respect of the making of the gift at any time when proceedings
 for an offence to which this Law applies have been instituted
 against him and have not been concluded; or
-(b) when property of the person to whom the gift was made is
-subject to a restraint order or charging order.
+(b) when property of the person to whom the gift was made is subject
+to a restraint order or charging order.
 184. (1) Where realisable property is held by a company and an order for the
 winding up of the company has been made or a resolution has been passed by the
 company for the voluntary winding up, the functions of the liquidator (or any
@@ -6641,16 +6311,6 @@ before the relevant time; and
 time being in the hands of a receiver appointed under section 52.
 
 (2) Where, in the case of a company, such an order has been made or such
-Winding up of company
-holding realisable
-property
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-119
 a resolution has been passed, the powers conferred on the Grand Court under this
 Law to make restraint orders or to order the realisation of property on a receiver
 appointed by the order shall not be exercised in relation to any realisable property
@@ -6666,8 +6326,8 @@ liquidator) properly incurred in the winding up in respect of the
 property.
 
 (3) Subsection (2) does not affect the enforcement of a charging order
-made under the prior Law and made before the relevant time or on property
-which was subject to a restraint order at the relevant time.
+made under the prior Law and made before the relevant time or on property which
+was subject to a restraint order at the relevant time.
 
 (4) In this section “relevant time” means -
 (a)
@@ -6676,8 +6336,14 @@ made, the time of the passing of the resolution for voluntary
 winding up;
 (b) where such an order has been made and, before the presentation
 of the petition for the winding up of the company by the court,
-such a resolution had been passed by the company, the time of
-the passing of the resolution; and
+Winding up of company
+holding realisable
+property
+
+Proceeds of Crime Law (2017 Revision)
+120
+such a resolution had been passed by the company, the time of the
+passing of the resolution; and
 (c)
 in any other case where such an order has been made, the time of
 the making of the order.
@@ -6693,19 +6359,10 @@ reasonable grounds for believing, that he is entitled (whether in
 pursuance of an order of a court or otherwise) to seize or dispose
 of that property,
 he shall not be liable to any person in respect of any loss or damage resulting
-from the seizure or disposal except in so far as the loss or damage is caused by
-his  negligence in so acting, and he shall have a lien on the property, or the
-proceeds of its sale, for such of his  expenses as were incurred in connection with
-the bankruptcy or other proceedings in relation to which the seizure or disposal
-Property subject to
-interim order, restraint
-order or disposal dealt
-with by .trustee
-
-Proceeds of Crime Law (2016 Revision)
-
-
-120
+from the seizure or disposal except in so far as the loss or damage is caused by his
+negligence in so acting, and he shall have a lien on the property, or the proceeds
+of its sale, for such of his  expenses as were incurred in connection with the
+bankruptcy or other proceedings in relation to which the seizure or disposal
 purported to take place and for so much of his remuneration as may reasonably be
 assigned for his acting in connection with those proceedings.
 
@@ -6726,6 +6383,19 @@ external confiscation orders being made in foreign countries.
 188. (1) On an application made by the Director of Public Prosecutions on
 behalf of the Government of a foreign country, the Grand Court may, subject to
 subsection (3), register an external confiscation order made there if -
+Property subject to
+interim order, restraint
+order or disposal dealt
+with by .trustee
+Meaning of insolvency
+practitioner
+External requests and
+orders
+Registration of external
+confiscation orders
+
+Proceeds of Crime Law (2017 Revision)
+121
 (a)
 the amount payable under the external confiscation order is at
 least thirty thousand dollars, except that the court may register an
@@ -6749,19 +6419,6 @@ judgment; and
 
 (3) The Grand Court shall not register an external confiscation order made
 in a foreign country -
-Meaning of insolvency
-practitioner
-External requests and
-orders
-Registration of external
-confiscation orders
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-121
 (a)
 where the Director of Public Prosecutions has issued a certificate
 to the effect that the application to register the order is contrary to
@@ -6788,6 +6445,12 @@ shall be deemed without further proof to be a true copy.
 
 (2) A document purporting to be a copy of any order made or judgment
 given by a court of a foreign country is duly authenticated for the purpose of
+Proof of orders and
+judgments of courts of a
+foreign country
+
+Proceeds of Crime Law (2017 Revision)
+122
 paragraph (b) of subsection (1) if it purports to be certified by any person in his
 capacity as a judge, magistrate or officer of the court in question or by or on
 behalf of the appropriate authority of the foreign country.
@@ -6800,26 +6463,15 @@ country;
 (b) that an external confiscation order is in force and is not subject to
 appeal;
 (c)
-that all or a certain amount payable under an external
-confiscation order remains unpaid in the foreign country, or that
-other property recoverable under an external confiscation order
-remains unrecovered there;
+that all or a certain amount payable under an external confiscation
+order remains unpaid in the foreign country, or that other property
+recoverable under an external confiscation order remains
+unrecovered there;
 (d) that any person has been notified of any proceedings in
 accordance with the law of the foreign country; or
 (e)
 that an order (however described) made by a court of the foreign
 country has the purpose -
-Proof of orders and
-judgments of courts of a
-foreign country
-Evidence in relation to
-proceedings and orders
-in a foreign country
-
-Proceeds of Crime Law (2016 Revision)
-
-
-122
 (i)
 of recovering property obtained as result of or in connection
 with conduct to which this Law applies or the value of
@@ -6829,10 +6481,10 @@ shall, in any proceedings in the Grand Court, be admissible as evidence of the
 facts so stated.
 
 (2) In any such proceedings a statement contained in a document, duly
-authenticated, which purports to have been received in evidence or to be a copy
-of a document so received, or to set out or summarise evidence given in
-proceedings in a court of a foreign country, shall be admissible as evidence of
-any fact stated therein.
+authenticated, which purports to have been received in evidence or to be a copy of
+a document so received, or to set out or summarise evidence given in proceedings
+in a court of a foreign country, shall be admissible as evidence of any fact stated
+therein.
 
 (3) A document is duly authenticated for the purposes of subsection (2) if
 it purports to be certified by any person in his capacity as a judge, magistrate or
@@ -6846,6 +6498,15 @@ whether contained in any document or otherwise, which is admissible apart from
 this section.
 191. A request for assistance sent to the Director of Public Prosecutions by the
 appropriate authority of a foreign country shall -
+Evidence in relation to
+proceedings and orders
+in a foreign country
+Representation of
+government of a foreign
+country
+
+Proceeds of Crime Law (2017 Revision)
+123
 (a)
 be accompanied by a statement of the facts, either alleged or
 proved, in respect of which proceedings have been, or are about
@@ -6863,23 +6524,10 @@ the appropriate authority of a foreign country for assistance in
 enforcing that order; and
 (c)
 in execution of that request, property is recovered in that country,
-the amount payable under the confiscation order shall be treated as reduced by
-the value of the property so recovered.
+the amount payable under the confiscation order shall be treated as reduced by the
+value of the property so recovered.
 
 (2) For the purposes of subsection (1), and without prejudice to the
-Representation of
-government of a foreign
-country
-Satisfaction of
-confiscation order in a
-foreign country
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-123
 admissibility of any evidence which may be admissible apart from this
 subsection, a certificate purporting to be issued by or on behalf of the appropriate
 authority of a foreign country stating that property has been recovered there in
@@ -6889,9 +6537,9 @@ proceedings in a court in the Islands, be admissible as evidence of the facts so
 stated.
 193. (1) Where the value of property recovered as described in section 192 (1)
 is expressed in a currency other than that of the Islands, the extent to which the
-amount payable under the confiscation order is to be reduced under that
-paragraph shall be calculated on the basis of the exchange rate prevailing on the
-date on which the property was recovered in the foreign country concerned.
+amount payable under the confiscation order is to be reduced under that paragraph
+shall be calculated on the basis of the exchange rate prevailing on the date on
+which the property was recovered in the foreign country concerned.
 
 (2) Where an amount of money payable or remaining to be paid under an
 external confiscation order registered in the Grand Court under Part VIII is
@@ -6905,6 +6553,14 @@ signed by any person acting in his capacity as an officer of any bank holding a
 current valid class “A” licence, within the meaning of the Banks and Trust
 Companies Law (2013 Revision), and stating the exchange rate prevailing on a
 specified date shall be admissible as evidence of the facts so stated.
+Satisfaction of
+confiscation order in a
+foreign country
+Currency conversion
+2013 Revision
+
+Proceeds of Crime Law (2017 Revision)
+124
 194. The Rules Committee shall make rules of court for the purpose of external
 confiscation orders.
 195. (1) A request, when used in relation to an external confiscation order or
@@ -6921,20 +6577,11 @@ money.
 (3) An external investigation is an investigation by an overseas authority
 into -
 (a)
-whether property has been obtained as a result of or in
-connection with criminal conduct; or
+whether property has been obtained as a result of or in connection
+with criminal conduct; or
 (b) whether a money laundering offence has been committed.
 
 (4) Property is relevant property if there are reasonable grounds to believe
-Currency conversion
-2013 Revision
-Rules of court
-Interpretation
-
-Proceeds of Crime Law (2016 Revision)
-
-
-124
 that it may be needed to satisfy an external order which has been or which may be
 made.
 
@@ -6951,8 +6598,8 @@ property;
 obtained as a result of or in connection with criminal conduct;
 and
 (c)
-for carrying out an investigation into whether a money
-laundering offence has been committed.
+for carrying out an investigation into whether a money laundering
+offence has been committed.
 
 
 Part IX
@@ -6960,6 +6607,15 @@ Miscellaneous and General
 196. The offences to which an Order in Council under sections 32 and 34 (3) of
 the Extradition Act 1989 of the United Kingdom and section 2 of the Extradition
 Act of 1870 also of the United Kingdom can apply shall include -
+Rules of court
+Interpretation
+Extradition where
+Schedule 1 to the
+Extradition Act 1989
+applies
+
+Proceeds of Crime Law (2017 Revision)
+125
 (a)
 offences under this Law;
 (b) any conspiracy to commit such an offence; and
@@ -6981,21 +6637,6 @@ confiscation order;
 for a restraint order or related order;
 (iii) the Director of Public Prosecutions has made an application
 for an order under Part IV;
-Extradition where
-Schedule 1 to the
-Extradition Act 1989
-applies
-No third party claims on
-confiscated or forfeited
-property
-Costs
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-125
 (iv) the Director of Public Prosecutions, on behalf of the
 government of a foreign country, has made an application
 for an order under this Law,
@@ -7003,14 +6644,14 @@ and the Grand Court determines that it will not make the order
 concerned; or
 (b) where the Grand Court has varied or discharged an order made
 under this Law,
-unless it is shown to the satisfaction of the Grand Court that the Director of
-Public Prosecutions’ application in relation to the order concerned was made in
-bad faith or was frivolous or vexatious.
+unless it is shown to the satisfaction of the Grand Court that the Director of Public
+Prosecutions’ application in relation to the order concerned was made in bad faith
+or was frivolous or vexatious.
 199. Any person involved in the formation or operation of a company or other
 business entity (at whatever level) that is formed for a criminal purpose shall be
 deemed to fall within the provisions of this Law unless he can show on a balance
-of probabilities that he did not know or cannot be expected to have known that
-the company or business entity concerned was formed for a criminal purpose.
+of probabilities that he did not know or cannot be expected to have known that the
+company or business entity concerned was formed for a criminal purpose.
 200. Superseded by the Terrorism Law (2009 Revision).
 201. (1) The Cabinet may make regulations for giving effect to this Law and
 such regulations may -
@@ -7021,22 +6662,28 @@ restraint orders not exceeding seventy-two hours;
 (c)
 prescribe that confiscation orders be applied for only by such
 person as the regulations may specify;
+No third party claims on
+confiscated or forfeited
+property
+Costs
+Companies and other
+business entities formed
+for criminal purposes
+Implied repeal
+Regulations
+
+Proceeds of Crime Law (2017 Revision)
+126
 (d) specify the need or otherwise for a prosecuting attorney where an
 application is made for a production order, it being understood
 that in the absence of such regulations, prosecuting attorney need
 not be present;
 (e)
 limit, in exceptional circumstances, the recovery of costs of
-complying with orders of the Grand Court, subject only to
-section 198; and
+complying with orders of the Grand Court, subject only to section
+198; and
 (f)
-make
-supplementary,
-incidental,
-saving
-or
-transitional
-provisions.
+make supplementary, incidental, saving or transitional provisions.
 
 (2) Without limiting the generality of subsection (1) the Cabinet may by
 order make such provision as it considers appropriate for or in connection with -
@@ -7047,16 +6694,6 @@ in respect of an amount exceeding one hundred thousand dollars;
 (b) the appointment of an Official Receiver of property that may be
 confiscated or restrained under this Law, and such Official
 Receiver shall also be Trustee for Civil Recovery for purposes of
-Companies and other
-business entities formed
-for criminal purposes
-Implied repeal
-Regulations
-
-Proceeds of Crime Law (2016 Revision)
-
-
-126
 this Law, and, in the Cabinet’s discretion, may undertake this
 work exclusively or simultaneously with any other position he
 may hold in government.
@@ -7065,8 +6702,8 @@ may hold in government.
 Laundering Steering Group, by Order, designate a jurisdiction as one which has
 serious deficiencies in its compliance with recognized international standards for
 combating money laundering and the financing of terrorism and therefore require
-that no dealings be conducted with that jurisdiction or that enhanced due
-diligence be applied to -
+that no dealings be conducted with that jurisdiction or that enhanced due diligence
+be applied to -
 (a)
 transactions involving certain entities or classes of entities; or
 (b) certain transactions or classes of transaction.
@@ -7083,6 +6720,13 @@ Revision).
 Crime Law, 2008.
 
 (2) Notwithstanding section 202 -
+Repeals
+2007 Revision
+2000 Revision
+Savings
+
+Proceeds of Crime Law (2017 Revision)
+127
 (a)
 proceedings in respect of a criminal offence or a suspected
 criminal offence or relating to any matter provided for under the
@@ -7097,27 +6741,12 @@ criminal offence or relating to any matter provided for under the
 Criminal Justice (International Co-operation) Law (2004
 Revision) which had commenced before the date of the
 commencement of this Law shall proceed and be determined as if
-the Proceeds of Criminal Conduct Law (2007 Revision)
-continues to have effect, but this paragraph shall not be read so as
-to restrict the general operation of the Criminal Justice
-International Co-operation Law (2004 Revision) in relation to
-matters not falling within the scope of this Law; and
-Repeals
-2007 Revision
-2000 Revision
-Savings
-2007 Revision
+the Proceeds of Criminal Conduct Law (2007 Revision) continues
+to have effect, but this paragraph shall not be read so as to restrict
+the general operation of the Criminal Justice International Co-
+operation Law (2004 Revision) in relation to matters not falling
+within the scope of this Law; and
 
-2000 Revision
-
-2004 Revision
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-127
 (c)
 the Misuse of Drugs (Drug Trafficking Offences) (Designated
 Countries) Order, 1991 and any regulations made thereunder and
@@ -7141,15 +6770,24 @@ section 68
 Drug trafficking
 1.
 (1) An offence under any of the following provisions of the Misuse of
-Drugs Law (2014 Revision) -
+Drugs Law (2017 Revision) -
 (a)
 section 3(1) (a) to (k) and (m) and section 3(2);
+2007 Revision
+
+2000 Revision
+
+2004 Revision
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+128
 (b) section 4;
 (c)
 section 11; and
 (d) section 19.
 
-(2) An offence under section 53 or 56 of the Customs Law (2012
+(2) An offence under section 53 or 56 of the Customs Law (2017
 Revision).
 Money laundering
 2.
@@ -7160,24 +6798,15 @@ section 133 (concealing, etc., criminal property);
 
 Directing terrorism
 3.
-An offence under section 14 of the Terrorism Law (2015 Revision).
+An offence under section 14 of the Terrorism Law (2017 Revision).
 
-
-2014 Revision
-2012 Revision
-2015 Revision
-
-Proceeds of Crime Law (2016 Revision)
-
-
-128
 People trafficking
 4.
 An offence under section 78 (2) of the Immigration Law (2015 Revision)
 (assisting illegal entry, etc).
 Arms trafficking
 5.
-(1) An offence under section 53 or 54 of the Customs Law (2012
+(1) An offence under section 53 or 54 of the Customs Law (2017
 Revision) if it is committed in connection with a firearm or ammunition.
 
 (2) An offence under section 3(1), 8(3) or 8 (5) of the Firearms Law (2008
@@ -7188,7 +6817,7 @@ ammunition).
 the Firearms Law (2008 Revision).
 Counterfeiting and forgery
 6.
-An offence under section 295, 301 and 303 of the Penal Code (2013
+An offence under section 295, 301 and 303 of the Penal Code (2017
 Revision).
 Intellectual property
 7.
@@ -7200,12 +6829,21 @@ making or dealing in an article which infringes copyright;
 copy of a copyright work;
 (c)
 making or dealing in an illicit recording; or
+2017 Revision
+2017 Revision
+2015 Revision
+2017 Revision
+2008 Revision
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+129
 (d) making or dealing in unauthorised decoders.
 
-(2) An offence under section 317 of the Penal Code (2013 Revision).
+(2) An offence under section 317 of the Penal Code (2017 Revision).
 Pimps and brothels
 8.
-An offence under any of the following provisions of the Penal Code (2013
+An offence under any of the following provisions of the Penal Code (2017
 Revision) -
 (a)
 section 134;
@@ -7215,23 +6853,9 @@ section 137; and
 (d) section 138.
 Blackmail
 9.
-An offence under section 259 of the Penal Code (2013 Revision)
+An offence under section 259 of the Penal Code (2017 Revision)
 (blackmail).
 
-2015 Revision
-2012 Revision
-2008 Revision
-2013 Revision
-2013 Revision
-2013 Revision
-2013 Revision
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-129
 Inchoate offences
 10. (1) An offence of attempting, conspiring or inciting the commission of an
 offence specified in this Schedule.
@@ -7256,9 +6880,15 @@ of any restriction on the disclosure of information (however imposed).
 not be used in evidence against him in criminal proceedings.
 
 (4) Subparagraph (3) does not apply -
+2017 Revision
+2017 Revision
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+130
 (a)
 on a prosecution for an offence under section 101 of the Penal
-Code (2013 Revision) (perjury); or
+Code (2017 Revision) (perjury); or
 (b) on a prosecution for some other offence where, in giving
 evidence, he makes a statement inconsistent with it.
 
@@ -7275,12 +6905,6 @@ Entry, search, etc.
 enter any premises in the Islands to which the interim order
 applies; and
 (b) take any of the following steps -
-2013 Revision
-
-Proceeds of Crime Law (2016 Revision)
-
-
-130
 (i)
 to carry out a search for or inspection of anything described
 in the order;
@@ -7310,6 +6934,10 @@ Management
 (1) Power to manage any property to which the order applies.
 
 (2) Managing property includes -
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+131
 (a)
 selling or otherwise disposing of assets comprised in the property
 which are perishable or which ought to be disposed of before
@@ -7320,12 +6948,8 @@ business; and
 (c)
 incurring capital expenditure in respect of the property.
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-131
+Proceeds of Crime Law (2017 Revision)
+132
 SCHEDULE 3
 Powers of Trustee for Civil Recovery
 section 97
@@ -7365,15 +6989,12 @@ holding property;
 (ii) entering into contracts;
 (iii) suing and being sued;
 (iv) employing agents;
-(v) executing a power of attorney, deed or other instrument;
-and
+(v) executing a power of attorney, deed or other instrument; and
 (b) power to do any other act which is necessary.
 
+Proceeds of Crime Law (2017 Revision)
+133
 
-Proceeds of Crime Law (2016 Revision)
-
-
-132
 SCHEDULE 4
 Regulated Sector
 sections 136 and 181
@@ -7381,15 +7002,14 @@ Business in the regulated sector
 1.
 For the purposes of this Law “regulated sector” means that part of the
 business community in the Islands which is regulated by any one or more of the
-Laws listed below in this paragraph or any person who carries on any one or
-more of the activities regulated thereby or any person who carries on such
-relevant financial business as is referred to in paragraph 2 or may be prescribed
-under paragraph 3 of this Schedule -
+Laws listed below in this paragraph or any person who carries on any one or more
+of the activities regulated thereby or any person who carries on such relevant
+financial business or may be prescribed under paragraph 3 of this Schedule -
 (a)
 Banks and Trust Companies Law (2013 Revision);
 (b) Building Societies Law (2014 Revision);
 (c)
-Companies Management Law (2003 Revision);
+Companies Management Law (2017 Revision);
 (d) Cooperative Societies Law (2001 Revision);
 (e)
 Insurance Law, 2010;
@@ -7420,10 +7040,9 @@ Introductory
 This Schedule shall apply to external confiscation orders registered under
 this Law and to any proceedings which have been or are to be instituted and
 which may result in such external confiscation orders being made and, to the
-extent that it is at variance with this Law in relation to the administration and
 2013 Revision
 2014 Revision
-2003 Revision
+2017 Revision
 2001 Revision
 Law 32 of 2010
 2010 Revision
@@ -7432,14 +7051,12 @@ Law 32 of 2010
 2016 Revision
 Repealed
 
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-133
+Proceeds of Crime Law (2017 Revision)
+134
+extent that it is at variance with this Law in relation to the administration and
 enforcement of external confiscation orders and proceedings which may result in
 external confiscation orders, the terms of this Schedule shall prevail.
+
 General interpretation
 2.
 In this Schedule -
@@ -7486,16 +7103,14 @@ recovered, or the payment of any amount due, or otherwise).
 Definition of principal terms used
 3.
 (1) In this Schedule -
+
+Proceeds of Crime Law (2017 Revision)
+135
 (a)
 references to conduct to which this Schedule applies are
 references to conduct which constitutes an offence to which this
-
-Proceeds of Crime Law (2016 Revision)
-
-
-134
-Law applies or would constitute such an offence if it had
-occurred in the Islands; and
+Law applies or would constitute such an offence if it had occurred
+in the Islands; and
 (b) a person against whom an external confiscation order has been
 made, or a person against whom proceedings which may result in
 an external confiscation order being made have been, or are to be,
@@ -7514,7 +7129,7 @@ any property held by the defendant; and
 directly or indirectly made a gift caught by this Law.
 
 (3) Property is not realisable property if an order under section 30 of the
-Misuse of Drugs Law (2014 Revision) is in force in respect of the property.
+Misuse of Drugs Law (2017 Revision) is in force in respect of the property.
 
 (4) A gift (including a gift made before the 23rd December, 1996) is
 caught by this Schedule if -
@@ -7526,10 +7141,10 @@ the gift into account.
 
 Pecuniary advantage - equivalence
 4.
-Where a person derives a pecuniary advantage as a result of or in
-connection with conduct to which this Schedule applies, he is to be treated for the
-purposes of this Schedule as if he had obtained, as a result of or in connection
-with the conduct, a sum of money equal to the value of the pecuniary advantage.
+Where a person derives a pecuniary advantage as a result of or in connection
+with conduct to which this Schedule applies, he is to be treated for the purposes of
+this Schedule as if he had obtained, as a result of or in connection with the
+conduct, a sum of money equal to the value of the pecuniary advantage.
 Cases in which restraint orders may be made
 5.
 (1) The powers conferred on the Grand Court by paragraph 6(1) are
@@ -7538,17 +7153,13 @@ exercisable where -
 proceedings have been instituted against the defendant in a
 foreign country;
 (b) the proceedings have not been concluded; and
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+136
 (c)
 either an external confiscation order has been made in the
 proceedings or it appears to the Grand Court that there are
-2014 Revision
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-135
 reasonable grounds for thinking that such an order may be made
 in them of at least the minimum amount.
 
@@ -7560,22 +7171,22 @@ subparagraph (2) -
 (a)
 the Director of Public Prosecutions shall notify the court
 immediately if proceedings have not been instituted; and
-(b) the court shall discharge the order if the proposed proceedings
-are not instituted.
+(b) the court shall discharge the order if the proposed proceedings are
+not instituted.
 Restraint orders
 6.
 (1) The Grand Court may, by order (referred to in this Schedule as a
 “restraint order”) prohibit any person from dealing with any realisable property,
 subject to such conditions and exceptions as may be specified in the order.
 
-(2) Without prejudice to subparagraph (1), a restraint order shall be
-subject to section 45.
+(2) Without prejudice to subparagraph (1), a restraint order shall be subject
+to section 45.
 
 (3) A restraint order may apply -
 (a)
-where an application under subparagraph (5) relates to an
-external confiscation order made in respect of specified property,
-to property which is specified in that order; and
+where an application under subparagraph (5) relates to an external
+confiscation order made in respect of specified property, to
+property which is specified in that order; and
 (b) in any other case -
 (i)
 to all realisable property held by a specified person, whether
@@ -7598,19 +7209,17 @@ notwithstanding anything in Order 11 of the Grand Court Rules,
 persons affected by the order in such manner as the Grand Court
 may direct.
 
+Proceeds of Crime Law (2017 Revision)
+137
+
 (5) A restraint order -
-
-Proceeds of Crime Law (2016 Revision)
-
-
-136
 (a)
 may be discharged or varied in relation to any property; and
 (b) shall be discharged when the proceedings in relation to which the
 order was made are concluded.
 
-(6) An application for the discharge or variation of a restraint order may
-be made by any person affected by it.
+(6) An application for the discharge or variation of a restraint order may be
+made by any person affected by it.
 
 (7) Where the Grand Court has made a restraint order, it may, at any time,
 appoint a receiver -
@@ -7629,9 +7238,9 @@ where a debt is owed to that person, making a payment to any
 person in reduction of the amount of the debt; and
 (b) removing the property from the Islands.
 
-(9) Where the Grand Court has made a restraint order, a constable may,
-for the purpose of preventing any realisable property being removed from the
-Islands, seize the property.
+(9) Where the Grand Court has made a restraint order, a constable may, for
+the purpose of preventing any realisable property being removed from the Islands,
+seize the property.
 
 (10) Property seized under subparagraph (10) shall be dealt with in
 accordance with the court’s directions.
@@ -7647,21 +7256,17 @@ particulars of the land, lease or charge thereby affected shall be
 sent to the Registrar of Lands who shall register it in the Land
 Register maintained under section 9 of the Registered Land Law
 (2004 Revision) in respect of the land in question and no restraint
-order shall bind or affect the land, lease or charge until it has
-been registered; and
+order shall bind or affect the land, lease or charge until it has been
+registered; and
 (c)
 so long as the restraint order remains registered no instrument
 which is inconsistent with it shall be registered.
 
-
 2004 Revision
 
+Proceeds of Crime Law (2017 Revision)
+138
 
-
-Proceeds of Crime Law (2016 Revision)
-
-
-137
 Applications for restraint and orders
 
 7.
@@ -7702,20 +7307,19 @@ the grounds for the belief that the property is realisable property;
 possession of the property; and
 (h) the names and addresses of any parties who may have an interest
 in that property, and the nature of their interest.
+
 Realisation of property
 8.
 Where an external confiscation order has been registered in the Grand Court
 under section 188, the Grand Court may, on the application of the Director of
 Public Prosecutions, exercise the following powers -
+
+Proceeds of Crime Law (2017 Revision)
+139
 (a)
 in respect of any sum of money payable under the external
 confiscation order, make a garnishee order as if the sum were due
 to the Crown in pursuance of a judgment or order of the Grand
-
-Proceeds of Crime Law (2016 Revision)
-
-
-138
 Court, but any such order shall direct that the sum payable be
 paid to the Grand Court;
 (b) appoint a receiver in respect of realisable property;
@@ -7735,8 +7339,8 @@ order any person holding an interest in realisable property to
 make such payment to the receiver in respect of any beneficial
 interest held by the defendant or, as the case may be, the recipient
 of a gift caught by this Schedule as the court may direct and the
-court may, on the payment being made, by order transfer, grant
-or extinguish any interest in the property
+court may, on the payment being made, by order transfer, grant or
+extinguish any interest in the property
 Application of proceeds of realisation and other sums
 9.
 (1) Subject to subparagraph (2), such of any sums, being property of the
@@ -7759,16 +7363,12 @@ Exercise of powers of Grand Court or receiver
 10. (1) This paragraph applies to the powers conferred on the Grand Court by
 paragraphs 6, 8 and 9 on the Official Receiver.
 
+Proceeds of Crime Law (2017 Revision)
+140
+
 (2) Subject to subparagraphs (3) to (6), the powers shall be exercised with
 a view to recovering property which is liable to be recovered under an external
 confiscation order registered in the Grand Court or, as the case may be, with a
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-139
 view to making available for recovery property which may become liable to be
 recovered under any external confiscation order which may be made in the
 defendant’s case.
@@ -7788,21 +7388,22 @@ by the Crown.
 (6) Subject to paragraph 3(2), in exercising those powers no account shall
 be taken of any obligations of the defendant or of the recipient of any such gift
 which conflict with the obligation to satisfy the external confiscation order.
+
 Bankruptcy of defendant, etc.
 11. (1) Where any order for bankruptcy is made against a person who holds
 realisable property -
 (a)
 any property subject for the time being to a restraint order made
 before the order for bankruptcy; and
-(b) any proceeds of property realised by virtue of paragraph 6(8), or
-8 (e) or (f) for the time being in the hands of a receiver appointed
+(b) any proceeds of property realised by virtue of paragraph 6(8), or 8
+(e) or (f) for the time being in the hands of a receiver appointed
 under paragraph 6 or 8,
 is excluded from the property of the bankrupt for the purposes of the Bankruptcy
 Law (1997 Revision).
 
 (2) Where any order for bankruptcy is made against a person, the powers
-conferred on the Grand Court by paragraphs 6, 8 and 9 or on a receiver
-appointed by such order shall not be exercised in relation to -
+conferred on the Grand Court by paragraphs 6, 8 and 9 or on a receiver  appointed
+by such order shall not be exercised in relation to -
 (a)
 property for the time being comprised in the property of the
 bankrupt for the purposes of the Bankruptcy Law (1997
@@ -7810,18 +7411,16 @@ Revision);
 (b) property which is to be applied for the benefit of creditors of the
 bankrupt by virtue of a condition imposed under section 70 of
 that law.
+1997 Revision
+
+Proceeds of Crime Law (2017 Revision)
+141
 
 (3) Nothing in the Bankruptcy Law (1997 Revision) shall be taken as
 restricting, or enabling the restriction of, the exercise of the enabling powers
 conferred on the Grand Court by paragraphs 6, 7, 9 and 10 or on a receiver.
 
 (4) Where in the case of a debtor -
-1997 Revision
-
-Proceeds of Crime Law (2016 Revision)
-
-
-140
 (a)
 the Trustee in Bankruptcy constituted by section 12 of the
 Bankruptcy Law (1997 Revision) has been ordered to become the
@@ -7862,24 +7461,21 @@ liquidator) properly incurred in the winding up in respect of the
 property.
 
 (3) In this paragraph “relevant time” means -
+
+Proceeds of Crime Law (2017 Revision)
+142
 (a)
 where no order for the winding up of the company has been
 made, the time of the passing of the resolution for voluntary
 winding up;
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-141
 (b) where such an order has been made and, before the presentation
 of the petition for the winding up of the company by the court,
-such a resolution had been passed by the company, the time of
-the passing of the resolution; and
+such a resolution had been passed by the company, the time of the
+passing of the resolution; and
 (c)
 in any other case where such an order has been made, the time of
 the making of the order.
+
 Receivers: supplementary provisions
 13. (1) Where the Official Receiver takes any action -
 (a)
@@ -7894,9 +7490,10 @@ from his action except insofar as the loss or damage is caused by his negligence
 receiver so appointed shall, if no sum is available to be supplied in payment of it
 under paragraph 9 (3), be paid by the person on whose application the receiver
 was appointed.
+
 Application of procedure for enforcing fines
 14. (1) Where the Grand Court orders the defendant to pay an amount under
-this Schedule, sections 28 and 30 of the Penal Code (2013 Revision) shall have
+this Schedule, sections 28 and 30 of the Penal Code (2017 Revision) shall have
 effect as if that amount were a fine imposed on him by the Grand Court.
 
 (2) Where -
@@ -7910,24 +7507,22 @@ the term of imprisonment to be served in default of payment of the amount shall
 not begin to run until after the term mentioned in sub-subparagraph (b).
 
 (3) For the purposes of subparagraph (2) -
+2017 Revision
+
+Proceeds of Crime Law (2017 Revision)
+143
 (a)
 consecutive terms of imprisonment and terms of imprisonment
 which are wholly or partly concurrent shall be treated as a single
 term; and
 (b) there shall be disregarded any sentence suspended under section
-24 of the Penal Code (2013 Revision) which has not taken effect
-2013 Revision
-
-Proceeds of Crime Law (2016 Revision)
-
-
-142
+24 of the Penal Code (2017 Revision) which has not taken effect
 at the time the defendant has defaulted as specified in the
 direction.
 SCHEDULE 6
 section 2
-List of activities falling within the Definition of “Relevant Financial
-Business”
+Activities falling within the Definition of “Relevant Financial Business”
+Any activity related but not limited to -
 1.
 Acceptance of deposits and other repayable funds from the
 public.
@@ -7936,26 +7531,28 @@ Lending.
 3.
 Financial leasing.
 4.
-Money transmission services.
+Money or value transfer services.
 5.
-Issuing and administering means of payment (e.g. credit cards,
-travellers cheques and bankers drafts).
+Issuing and managing means of payment (e.g. credit and debit
+cards, cheques, traveller’s cheques, money orders and bankers’
+drafts, electronic money).
 6.
-Guarantees and commitments.
+Financial guarantees and commitments.
 7.
-Trading for own account or for account of customers in -
-(a)
-money market instruments (cheques, bills, CDs,
-etc.);
+Trading in –
+(a) money market instruments (cheques, bills, certificates
+of deposit, derivatives etc.);
 (b) foreign exchange;
-(c)
-financial futures and options;
-(d) exchange and interest rate instruments; or
-(e)
-transferable securities.
+(c) exchange, interest rate and index instruments;
+(d) transferable securities; or
+(e) commodity futures trading.
+
 8.
-Participation in securities issues and the provision of services
-related to such issues.
+Participation in securities issues and the provision of financial
+services related to such issues.
+
+Proceeds of Crime Law (2017 Revision)
+144
 9.
 Advice to undertakings on capital structure, industrial strategy
 and related questions and advice and services relating to
@@ -7963,16 +7560,10 @@ mergers and the purchase of undertakings.
 10.
 Money broking.
 11.
-Portfolio management and advice.
+Individual and collective portfolio management advice.
 12.
-Safekeeping and administration of securities.
-
-
-
-Proceeds of Crime Law (2016 Revision)
-
-
-143
+Safekeeping and administration of cash or liquid securities on
+behalf of other persons.
 13.
 Safe custody services.
 14.
@@ -7998,30 +7589,40 @@ Rules respectively.
 16.
 The conduct of securities investment business.
 17.
-Dealing in precious metals or precious stones, when engaging in
-a cash transaction of fifteen thousand dollars or more.
 
 18.
+
+
+19.
+Dealing in precious metals or precious stones, when engaging in
+a cash transaction of fifteen thousand dollars or more.
 The provision of registered office services to a private trust
 company by a company that holds a Trust licence under section
 6(5)(c) of the Banks and Trust Companies Law (2013 Revision).
 
+Otherwise investing, administering or managing funds or money
+on behalf of other persons.
+
+Proceeds of Crime Law (2017 Revision)
+145
+
+20.
+Underwriting and placement of life insurance and other
+investment related insurance.
+
+
+Publication in consolidated and revised form authorised by the Cabinet this 22nd
+day of May, 2017.
 
 
 
 
-Publication in consolidated and revised form authorised by the Cabinet this 30th
-day of August, 2016.
 
-Kim Bullings
+
 Clerk of Cabinet
 
 
 
-Proceeds of Crime Law (2016 Revision)
-
-
-144
 
 
 
@@ -8049,6 +7650,8 @@ Proceeds of Crime Law (2016 Revision)
 
 
 
+Proceeds of Crime Law (2017 Revision)
+146
 
 
 
@@ -8064,4 +7667,91 @@ Proceeds of Crime Law (2016 Revision)
 
 
 
-(Price $ 28.80)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Proceeds of Crime Law (2017 Revision)
+147
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Proceeds of Crime Law (2017 Revision)
+148
+
+
+
+
+
+
+
+
+(Cost $29.60)
