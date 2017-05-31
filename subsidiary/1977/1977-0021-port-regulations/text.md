@@ -1,4 +1,4 @@
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 
@@ -13,12 +13,12 @@ CAYMAN ISLANDS
 
 
 
-September, 2016.
+2017.
 
 PORT AUTHORITY LAW
 (1999 Revision)
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 The Port Regulations made the 26th April, 1977 consolidated with Law 4 of 1997
@@ -27,7 +27,7 @@ Port (Amendment) Regulations, 1977 made the 19th July, 1977
 Port (Amendment) Regulations, 1978 made the 10th January, 1978
 Port (Amendment) (No.2) Regulations, 1978 made the 2nd May, 1978
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 2
 Port (Amendment) (No.3) Regulations, 1978 made the 16th May, 1978
 Port (Amendment) (No.4) Regulations, 1978 made the 8th August, 1978
@@ -68,23 +68,24 @@ Port (Amendment) Regulations, 2007 made the 14th August, 2007
 Port (Amendment) Regulations, 2010 made the 9th March, 2010
 Port (Amendment) Regulations, 2012 made the 7th September, 2012
 Port (Amendment) Regulations, 2013 made the 3rd May, 2013
-Port (Amendment) Regulations, 2016 made the 17th May, 2016.
+Port (Amendment) Regulations, 2016 made the 17th May, 2016
+Port (Amendment) (No.2) Regulations, 2016 made the 14th October, 2016.
 
 
-Consolidated and revised this 28th day of July, 2016.
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 3
-Note (not forming part of the Regulations): This revision replaces the 2013
+Consolidated and revised this 1st day of May, 2017.
+Note (not forming part of the Regulations): This revision replaces the 2016
 Revision which should now be discarded.
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 4
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 ARRANGEMENT OF REGULATIONS
 PART I - Preliminary
 1.
@@ -134,7 +135,7 @@ PART II - Navigation
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 5
 35. Unauthorised berthing
@@ -180,7 +181,7 @@ PART III - Control of Ports
 74. Cleanliness of premises
 75. Damage to facilities
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 6
 76. Sanitary arrangements in port
 77. No combustible material to be boiled on board ships
@@ -227,7 +228,7 @@ PART IV - Port Dues
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 7
 116. Cargo dues
@@ -270,7 +271,7 @@ PART VII - Licence Fees: Local Vessels
 148. Licence fees: local vessels
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 8
 PART VIII - Crane Services
 149. Crane Services in Grand Cayman
@@ -296,16 +297,16 @@ Schedule 9: Navigational channels
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 9
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 PART I - Preliminary
 1.
-These regulations may be cited as the Port Regulations (2016 Revision).
+These Regulations may be cited as the Port Regulations (2017 Revision).
 2.
-In these regulations-
+In these Regulations-
 “aggregate” includes clay, sand, granite, glass, shale, sandstone, gravel or other
 stone commonly used for road-making, building construction or land filling;
 “animal” means an animate creature other than a human being;
@@ -336,7 +337,7 @@ Citation
 Definitions
 2008 Revision
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 10
 “facility” includes any craft, dock, jetty, buoy, marker, machinery, light, building
 or land under the control of the Authority;
@@ -377,7 +378,7 @@ addition to sail or manpower to an extent in excess of 5 B.H.P.;
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 11
 “tailgate” has reference to the delivery of cargo by the Authority from the place of
@@ -397,7 +398,7 @@ of the Authority;
 “tonnage dues” means the charge for the use of wharf but does not include a
 charge for any other service;
 “transit shed” has the meaning ascribed to it by section 2 of the Customs Law
-(2012 Revision) and in addition includes any place so prescribed by these
+(2017 Revision) and in addition includes any place so prescribed by these
 Regulations or designated as such by the Authority;
 “usage” means the use of the terminal facilities by operators for a purpose for
 which a charge is N.O.S.;
@@ -420,12 +421,12 @@ and other users of such facilities to pay all charges specified and be governed
 generally by these Regulations.
 
 
-2012 Revision
+2017 Revision
 Application to persons
 User creates a binding
 covenant
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 12
 5.
 To the extent that the Director derives his powers and responsibility from
@@ -491,7 +492,7 @@ Abandoned cargo
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 13
 (c)
@@ -548,7 +549,7 @@ No debtor substitution
 allowed
 Deposits or bonds
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 14
 
 15. Vessels and other users of ports and facilities are required to permit
@@ -607,7 +608,7 @@ Lights at night
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 15
 
@@ -666,7 +667,7 @@ Erection of marks,
 laying of buoys
 2013 Revision
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 16
 
 (3) Permanent moorings for public use shall be marked with a white buoy
@@ -725,7 +726,7 @@ Power boats
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 17
 reasonable likelihood of other persons being present in or coming
@@ -781,7 +782,7 @@ unloading of vessels
 Schedule 3
 Director to assign berth
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 18
 
 (2) Vessels shall not proceed alongside any wharf without the permission
@@ -836,7 +837,7 @@ to move
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 19
 
@@ -898,7 +899,7 @@ Conditions of working
 ships
 Supervising cargo
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 20
 
 (2) No load shall be left suspended from a crane, derrick or other machine.
@@ -960,7 +961,7 @@ landed
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 21
 57. No explosives shall be loaded from, brought into or deposited upon any
@@ -1024,7 +1025,7 @@ aggregate
 Permits to land
 aggregate
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 22
 
 (2) No person shall land, load or unload aggregate except in accordance
@@ -1082,7 +1083,7 @@ Smoking
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 23
 72. It is an offence to solicit or carry on any business on the Authority’s
@@ -1144,7 +1145,7 @@ regulations 76 to 80
 Safety equipment on
 vessels of 8-20 feet
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 24
 Provided that where the Director is satisfied that any vessel or class of vessel
 is of such a type that it is not intended, or that it is not necessary, to carry all or
@@ -1202,7 +1203,7 @@ feet
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 25
 (b) one dry-chemical extinguisher of not less than six and one quarter
@@ -1264,7 +1265,7 @@ Powers of inspection of
 safety equipment
 Offences
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 26
 include the person in charge of the vessel or boat or, if no person is in charge
 thereof, all persons using it.
@@ -1324,7 +1325,7 @@ leaky condition
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 27
 defective packages at the expense of the vessel, and may refill any package from
@@ -1383,7 +1384,7 @@ Ship passes
 Labourers and visitors to
 wear identification
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 28
 102. (l)
 No person may load or cause to be loaded into any vehicle any parcel,
@@ -1445,7 +1446,7 @@ property
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 29
 PART IV - Port Dues
@@ -1513,7 +1514,7 @@ Pratique
 Aids to navigation
 Berthing charges
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 30
 
 (2) Anchorage or lay-up charges at the rate of fifteen cents per foot of the
@@ -1577,7 +1578,7 @@ charges
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 31
 116. (1) Cargo delivered to a port for export and not loaded on a vessel berthed
@@ -1647,7 +1648,7 @@ Charges for handling
 goods from or to vessel
 hook
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 32
 (a)
 for cargo in a container, for each twenty feet
@@ -1732,7 +1733,7 @@ charges, for containers
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 33
 (d) Various
@@ -1802,7 +1803,7 @@ Handling of vessels
 Containers and trailers
 Coopering and sorting
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 34
 
 (2) Additional labour found necessary to effect the handling of damaged
@@ -1861,7 +1862,7 @@ Storage charges
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 35
 
@@ -1926,7 +1927,7 @@ Garbage disposal
 charges
 Miscellaneous charges
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 36
 
 (3) The charge for the use of forklifts in the hold of a vessel or for other
@@ -2004,7 +2005,7 @@ Customs
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 37
 that is, from the date the documents are stopped by Customs until the date of
@@ -2063,7 +2064,7 @@ Shipping Law
 Submersibles
 Licences generally
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 38
 forwarding goods within a port area, without submitting proof to the Authority
 that he is the holder of a licence issued by the proper authority to carry on such
@@ -2122,7 +2123,7 @@ Divers
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 39
 (b) by night display the lights prescribed in Schedule 5.
@@ -2175,7 +2176,7 @@ Swim areas
 Licence fees: local
 vessels
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 40
 Local vessels over fifty feet but not over sixty feet
 $3,000
@@ -2227,7 +2228,7 @@ Cayman
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 41
 
@@ -2272,7 +2273,7 @@ Elevation 72 Ft.
 Visibility 12 Miles.
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 42
 CAYMAN BRAC
 North East Point
@@ -2313,14 +2314,14 @@ any other item of cargo ordered by the Director to be treated as dangerous.
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 43
 SCHEDULE 3
 FORMS
 Form PA. 1
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 regulation 32
 To Port Director_________________________________________________
 NOTICE OF ARRIVAL AND APPLICATION FOR A BERTH
@@ -2352,7 +2353,7 @@ Date______________________________Signed_________________________
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 44
 MASTER / AGENT
 * Delete whichever is not applicable.
@@ -2360,7 +2361,7 @@ MASTER / AGENT
 
 PORT REGULATIONS
 Form PA. 2
-(2016 Revision)
+(2017 Revision)
 regulation 138
 REQUISITION FOR PORT SERVICES
 Date__________________
@@ -2398,7 +2399,7 @@ _________________________________________________________________
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 45
 To be completed in the Department.
@@ -2415,7 +2416,7 @@ PORT DIRECTOR
 
 Form PA. 3
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 NOTICE OF DEPARTURE OF A SHIP
 regulation 43
 TO:_________________________________                    ___________________
@@ -2443,7 +2444,7 @@ Cargo discharged, B/L Tons_______________cu. ft._________________
 11. Cargo loaded, B/L tons__________________cu. ft.__________________
 12. Date and time sailed___________________________________________
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 46
 13. Draft forward________________________aft.______________________
 14. Remarks_____________________________________________________
@@ -2455,13 +2456,13 @@ _____________________________________________________________
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 47
 
 PORT REGULATIONS
-(2016 Revision)
+(2017 Revision)
 PRE-ARRIVAL NOTIFICATION VESSEL INFORMATION
 regulation 11(1)
 
@@ -2494,9 +2495,9 @@ name of your vessel and the date the notice is for) and choose a place to save i
 Pre-Arrival Notifications’).
 5.      The file can then be e-mailed to the Port Facility Security Officer at
 jwoods@caymanport.com.
+
 
-
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 48
 
@@ -2542,7 +2543,7 @@ imprisonment, confiscation of vessel.
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 49
@@ -2638,7 +2639,7 @@ Vessel Information
 Completed worksheet may be
 emailed to pfso@caymanport.com
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 50
 
@@ -2725,7 +2726,7 @@ If yes, attach DCM.
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 51
@@ -2813,7 +2814,7 @@ Port Authority of the Cayman Islands
 Pre-Arrival Notification
 Services Required
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 52
 
@@ -2919,7 +2920,7 @@ emailed to pfso@caymanport.com
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 53
@@ -2954,13 +2955,13 @@ regulation 140
 Port of George Town
 British Admiralty Chart No. 462
 The limits of the Port of George Town are defined as follows-
-From latitude 19° 22' 12" N. longitude 81° 25' W, thence in the true direction of
-180° T. for 6.2 miles to latitude 19 °15' 57" N. longitude 81 °25' 00" W., thence
-in the true direction 090° T. for 1.6 miles to South West Pt. light. latitude. 19°
-15'57" N. longitude 81° 23' 18" W., thence along the foreshore at the average
+From latitude 19 22' 12" N. longitude 81 25' W, thence in the true direction of
+180 T. for 6.2 miles to latitude 19 15' 57" N. longitude 81 25' 00" W., thence
+in the true direction 090 T. for 1.6 miles to South West Pt. light. latitude. 19
+15'57" N. longitude 81 23' 18" W., thence along the foreshore at the average
 high water mark to South West Point, thence along to George Town including
 all marine works, wharves and property vested in the Crown thence along to
-Low Pt. and thence along the foreshore to latitude 19° 22' 12" N. longitude 81°
+Low Pt. and thence along the foreshore to latitude 19 22' 12" N. longitude 81
 25' 00"W., being the area that includes waters and ocean bed to the average
 high water mark of George Town Harbour lying within the defined limits so
 described.
@@ -2972,23 +2973,23 @@ the boundaries of parcels 5, 77 and 78 in Block 109B, Cayman
 Brac East, and
 (b) an area bounded by a line starting at a point on the average high
 water mark being the boundary between parcels 5 and 9 in
-Block 109B, Cayman Brac East, latitude 19° 44' 42" N., 79° 46'
+Block 109B, Cayman Brac East, latitude 19 44' 42" N., 79 46'
 6" W., thence along the average high water mark in a north-
 easterly direction for a distance of approximately .78 miles to a
 point on the average high water mark being the boundary
 between parcels 5 and 6 in Block 108D, Cayman Brac East,
-latitude 19° 45" 19", longitude 79° 45' 26", thence on a bearing
+latitude 19 45" 19", longitude 79 45' 26", thence on a bearing
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 54
 of true North for a distance of .16 miles to a point being latitude
-19°45’19”, longitude 79°45' 26", thence on a bearing of 245°
-for a distance of 3.46 miles to a point being latitude 19° 43' 3"
-longitude 79° 48' 46", thence on a bearing of south for a
+1945’19”, longitude 7945' 26", thence on a bearing of 245
+for a distance of 3.46 miles to a point being latitude 19 43' 3"
+longitude 79 48' 46", thence on a bearing of south for a
 distance of .16 miles to a point on the average high water mark
 being the boundary between parcel 24 in Block 101C, Cayman
-Brac East, and the road, latitude 19° 43' 43" longitude 79° 48'
+Brac East, and the road, latitude 19 43' 43" longitude 79 48'
 46", thence in a north-easterly direction along the average high
 water mark for a distance of approximately 2.75 miles to the
 starting point.
@@ -2997,9 +2998,9 @@ starting point.
 SCHEDULE 5
 DIVERS DOWN FLAG
 regulation 144
-•
-BLUE
-WHITE
+
+B L U E
+W H IT E
 
 OR
 
@@ -3019,7 +3020,7 @@ RED
 
 
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 
 55
@@ -3046,7 +3047,7 @@ Either 15-inch equilateral triangles with reflectors lined up on each
 side of the channel
 OR
 flashing green lights 0   0   0   0   0   0
-from open sea →                  LAND
+from open sea                   LAND
 flashing red lights 0    0    0    0    0   0
 
 SCHEDULE 7
@@ -3054,27 +3055,22 @@ PORT ANCHORAGE AREA
 regulation 141
 The following area is designated the port anchorage area for the Port of George
 Town-
-From Lat 19° 18' 36" N, and Long 81° 23' 19" W, thence in a westerly direction
-to a point at Lat 19° 18' 36" N and Long 81° 23' 48" W, thence in a southerly
-direction to a point at Lat 19° 17' 34" N and Long 81° 23' 38" S, thence in an
-easterly direction to a point on the shore at Lat 19° 17' 34" N, and Long 81° 23'
-7" W and thence along the Foreshore to Lat 19° 18' 36"N and Long 81° 23' 19"
+From Lat 19 18' 36" N, and Long 81 23' 19" W, thence in a westerly direction
+to a point at Lat 19 18' 36" N and Long 81 23' 48" W, thence in a southerly
+direction to a point at Lat 19 17' 34" N and Long 81 23' 38" S, thence in an
+easterly direction to a point on the shore at Lat 19 17' 34" N, and Long 81 23'
+7" W and thence along the Foreshore to Lat 19 18' 36"N and Long 81 23' 19"
 W.
 Being all that area that includes waters and ocean bed to the average high water
 mark of George Town Harbour lying within the defined limits so described.
 
-Port Regulations (2016 Revision)
+Port Regulations (2017 Revision)
 
 56
 
 SCHEDULE 8
 WATERSPORTS AREAS
 regulation 146
-WEST BAY BEACH
-North of the Public Beach parcel 11D-8 at Lat 19° 20' 57" N Long 81° 23' 05"
-W, then out 600 ft. to Lat 19° 20' 57" N Long 81° 23' 11" W, then north l/2 mile
-to Lat 19° 21' 21" N Long 81° 23' 23" W, then in 600 ft. to shore to Lat 19° 21'
-21" N Long 81° 23' 16" W.
 SOUTH SOUND
 600 ft. east of the Channel through the reef at Lat 19° 16' 05" N Long 81° 21'
 24" W, then north west to the coast to Lat 19° 16' 33" N Long 81° 21' 36" W,
@@ -3102,16 +3098,16 @@ the reef to Lat 19° 22' 13" N Long 81° 15' 54" W, north west along the reef to
 Lat 19° 22' 33" N Long 81° 16' 12" W.
 
 
-
-
-Port Regulations (2016 Revision)
-
-
-57
-
 WATER POINT
 The south east tip of Public Beach at Lat 19° 21' 16" N Long 81° 16' 34" W,
 due south for 600 ft. to Lat 19° 21' 10" N Long 81° 16' 14" W, then east and
+
+
+
+Port Regulations (2017 Revision)
+
+
+57
 north east parallel to the shore to Lat 19° 21' 17" N Long 81° 17' 07" W, then
 600 ft. northerly to the shore to Lat 19° 21' 22" N Long 81° 17' 05" W.
 DUCK POND BIGHT
@@ -3120,11 +3116,11 @@ W, then south west to Head Sound to Lat 19° 18' 12" N Long 81° 18' 29" W,
 then south east, north east and westerly, along the shoreline of Duck Pond
 Bight, back to the starting point on Duck Pond Cay.
 CAYMAN BRAC
-Commencing at The Rock at Lat 19° 42' 24" N and Long 79° 51' 00" W, thence
-easterly along the Foreshore to Lat 19° 42' 50" N and Long 79° 50' 00" W to the
-Stake Bay Launching Ramp, thence northerly to Lat 19° 43' 10" N and
-Longitude 79° 50' 00" W thence westerly to Latitude 19° 42' 42" N and
-Longitude 79° 51' 10" W.
+Commencing at The Rock at Lat 19 42' 24" N and Long 79 51' 00" W, thence
+easterly along the Foreshore to Lat 19 42' 50" N and Long 79 50' 00" W to the
+Stake Bay Launching Ramp, thence northerly to Lat 19 43' 10" N and
+Longitude 79 50' 00" W thence westerly to Latitude 19 42' 42" N and
+Longitude 79 51' 10" W.
 SCHEDULE 9
 NAVIGATIONAL CHANNELS
 regulations 21, 144(1) and 145(1)
@@ -3168,10 +3164,6 @@ EAST END
 19°17'40"N
 81°05'28"W
 
-Port Regulations (2016 Revision)
-
-58
-
 BREAKERS
 19°17'44"N
 81°12'16"W
@@ -3181,6 +3173,10 @@ BREAKERS
 
 19°17'18"N
 81°12'10"W
+
+Port Regulations (2017 Revision)
+
+58
 
 19°17'18"N
 81°11'52"W
@@ -3231,10 +3227,10 @@ NORTH SOUND
 81°19'25"W
 
 19°22'48"N
-81°19'28"W
+8119'28"W
 
 19°22'46"N
-81°19'52"W
+8119'52"W
 
 RUM POINT
 19°23'03"N
@@ -3262,13 +3258,6 @@ BLUFF BAY
 19°21'18"N
 81°07'19"W
 
-
-
-
-Port Regulations (2016 Revision)
-
-
-59
 BRINKLEYS
 19°21'00"N
 81°14'12"W
@@ -3281,6 +3270,13 @@ BRINKLEYS
 
 19°21'18"N
 81°14'18"W
+
+
+
+Port Regulations (2017 Revision)
+
+
+59
 
 IRONSHORE
 FLAT
@@ -3334,6 +3330,41 @@ POINT
 
 19°16'00"N
 81°23'11"W
+
+NORTH SMB
+CHANNEL
+19° 21' 4.9" N
+19° 21' 4.1" N
+81° 23' 13.2" W
+81° 23' 12.6" W
+
+19° 21' 6.4" N
+81° 23' 7.2" W
+
+19° 21' 5.6" N
+81° 23' 6.6" W
+
+SOUTH SMB
+CHANNEL
+19° 21' 0.5" N
+19° 20' 59.6" N
+81° 23' 10.4" W
+81° 23' 9.9" W
+
+19° 21' 2.1" N
+81° 23' 4.4" W
+
+19° 21' 1.2" N
+81° 23' 3.9" W
+
+
+
+
+
+
+Port Regulations (2017 Revision)
+
+60
 CAYMAN BRAC
 CAYMAN BRAC
 19°44'42"N
@@ -3360,11 +3391,6 @@ SOUTH WEST
 
 19°40'36"N
 79°53'12"W
-
-Port Regulations (2016 Revision)
-
-60
-
 LITTLE CAYMAN
 LITTLE CAYMAN
 19°42'36"N
@@ -3406,14 +3432,9 @@ DOCK CHANNEL
 80°06'36"W
 
 Publication in consolidated and revised form authorised by the Cabinet this
-30th day of August, 2016.
+22nd day of May, 2017.
 
-
-Kim Bullings
  Clerk of Cabinet
-
-
-
 
 
 
