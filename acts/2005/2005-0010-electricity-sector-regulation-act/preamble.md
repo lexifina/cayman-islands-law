@@ -3,8 +3,7 @@ CAYMAN ISLANDS
 
 ELECTRICITY SECTOR REGULATION
 LAW
-
-(2018 Revision)
+(2019 Revision)
 
 
 
@@ -12,19 +11,23 @@ LAW
 
 PUBLISHING DETAILS
 Law 10 of 2005 consolidated with Law 1 of 2008, Cayman Islands Constitution Order
-2009 (U.K.S.I. 2009 No. 1379), Law 15 of 2009 and Law 51 of 2016.
+2009 (U.K.S.I. 2009 No. 1379), Law 15 of 2009, Law 51 of 2016 and Law 12 of 2018.
+
 Revised under the authority of the Law Revision Law (1999 Revision).
-Originally enacted -
+
+Originally enacted —
 Law 10 of 2005-2nd March, 2005
 Law 1 of 2008-23rd January, 2008
 Law 15 of 2009-22nd July, 2009
-Law 51 of 2016-24th October, 2016.
-Originally enacted-U.K. Order-7th July, 2009.
-Consolidated and revised this 28th day of February, 2018.
-Note (not forming part of the Law):  This revision replaces the 2010 Revision which
+Law 51 of 2016-24th October, 2016
+Law 12 of 2018-29th June, 2018.
+
+Consolidated and revised this 1st day of January, 2019.
+
+Note (not forming part of the Law):  This revision replaces the 2018 Revision which
 should now be discarded.
 
-Electricity Sector Regulation Law
+Electricity Sector Regulation Law (2019 Revision)
 Arrangement of Sections
 
 
@@ -32,7 +35,7 @@ CAYMAN ISLANDS
 
 
 ELECTRICITY SECTOR REGULATION LAW
-(2018 Revision)
+(2019 Revision)
 Arrangement of Sections
 Section
 Page
@@ -80,7 +83,7 @@ Repealed .......................................................................
 Repealed ................................................................................................................................. 16
 
 Arrangement of Sections
-Electricity Sector Regulation Law
+Electricity Sector Regulation Law (2019 Revision)
 
 
 21.
@@ -164,7 +167,7 @@ Repealed .......................................................................
 58.
 Repealed ................................................................................................................................. 25
 
-Electricity Sector Regulation Law
+Electricity Sector Regulation Law (2019 Revision)
 Arrangement of Sections
 
 
@@ -200,7 +203,7 @@ PART X - Reconsideration of Decisions and Appeals
 71.
 Repealed ................................................................................................................................. 32
 72.
-Repealed ................................................................................................................................. 33
+Repealed ................................................................................................................................. 32
 73.
 Repealed ................................................................................................................................. 33
 PART XI - Offences
@@ -209,7 +212,7 @@ Inspections ....................................................................
 75.
 Engaging in licensed activities for reward without a licence - further penalties ......................... 33
 76.
-Malicious damage to apparatus ............................................................................................... 34
+Malicious damage to apparatus ............................................................................................... 33
 77.
 Obstruction of investigation by Office ....................................................................................... 34
 78.
@@ -231,7 +234,7 @@ Repealed .......................................................................
 86.
 Repealed ................................................................................................................................. 35
 87.
-Order for payment of compensation ......................................................................................... 36
+Order for payment of compensation ......................................................................................... 35
 88.
 Compliance with General Regulatory Principles ....................................................................... 36
 PART XII - General
@@ -241,21 +244,21 @@ Power to make regulations ......................................................
 Repealed ................................................................................................................................. 37
 
 Arrangement of Sections
-Electricity Sector Regulation Law
+Electricity Sector Regulation Law (2019 Revision)
 
 
 91.
 Service of notices .................................................................................................................... 37
 92.
-Conflict with other laws ............................................................................................................ 38
+Conflict with other laws ............................................................................................................ 37
 PART XIII - Dissolution of Authority
 92A. Dissolution of Authority ............................................................................................................ 38
 92B. Transfer of Employees to the Office ......................................................................................... 38
-92B. Pensions of transferred employees .......................................................................................... 39
+92C. Pensions of transferred employees .......................................................................................... 39
 92D. Medical care for employees of the Office and applicability of Health Insurance Law (2018
 Revision) ................................................................................................................................. 39
 93.
-Transitional provisions ............................................................................................................. 40
+Transitional provisions ............................................................................................................. 39
 94.
 Interpretation for the purposes of Part XIII ............................................................................... 40
 SCHEDULE
@@ -269,9 +272,13 @@ Promotion of stability .........................................................
 Promotion of transparency ................................................................................................................ 42
 Promotion of predictability ................................................................................................................. 43
 Promotion of cost effectiveness ......................................................................................................... 44
+ENDNOTES
+45
+Table of Legislation History: .............................................................................................................. 45
 
 
-Electricity Sector Regulation Law
+
+Electricity Sector Regulation Law (2019 Revision)
 Section 1
 
 
@@ -279,6 +286,6 @@ CAYMAN ISLANDS
 
 
 ELECTRICITY SECTOR REGULATION LAW
-(2018 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2019 Revision)
+
 PART I - Introductory
