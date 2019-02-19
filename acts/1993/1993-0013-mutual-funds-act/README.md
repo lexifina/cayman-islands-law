@@ -1,5 +1,5 @@
 # Mutual Funds Act
 
-Item number 1993-0013. Version: 2015 Revision. In force from 2015-07-17.
+Item number 1993-0013. Version: 2019 Revision. In force from 2019-02-19.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1993/1993-0013/1993-0013_2015%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1993/1993-0013/1993-0013_2019%20Revision.pdf
