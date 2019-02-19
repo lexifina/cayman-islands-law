@@ -1,17 +1,20 @@
 CAYMAN ISLANDS
 
 Postal Law
+(1997 Revision)
 POSTAL REGULATIONS
+(2019 Revision)
 
-(2007 Revision)
+
 
 
 
 
 PUBLISHING DETAILS
 Revised under the authority of the Law Revision Law (1999 Revision).
+
 The Postal Regulations made the 13th December, 1977 consolidated with the —
-Postal (Amendment) Regulations, 1982  made the 6th July, 1982
+Postal (Amendment) Regulations, 1982 made the 6th July, 1982
 Interpretation (No. 2) Order, 1982 made the 8th December, 1982
 Postal (Amendment) Regulations, 1983 made the 25th January, 1983
 Postal (Amendment) (No. 2) Regulations, 1983 made the 14th July, 1983
@@ -28,22 +31,28 @@ Postal (Amendment) (No. 2) Regulations, 1994 made the 30th August, 1994
 Postal (Amendment) Regulations, 1996 made the 20th February, 1996
 Postal (Amendment) Regulations, 1998 made the 12th May, 1998
 Postal (Amendment) (No.2) Regulations made the 22nd September, 1998
-Postal (Amendment) (Variation of Charges) Regulations, 2001 made the 10th April, 2001
+Postal (Amendment) (Variation of Charges) Regulations, 2001 made the 10th April,
+2001
 Postal (Amendment) Regulations, 2002 made the 1st October, 2002
-Postal (Amendment) Regulations, 2006 made the 30th May, 2006.
-Consolidated and revised this 19th day of June, 2007.
-Note (not forming part of the Regulations): This revision replaces the 2003 Revision
+Postal (Amendment) Regulations, 2006 made the 30th May, 2006
+Postal (Amendment) Regulations, 2018 made the 14th August, 2018.
+
+Consolidated and revised this 1st day of January, 2019.
+
+Note (not forming part of the Regulations): This revision replaces the 2007 Revision
 which should now be discarded.
 
-Postal Regulations
+Postal Regulations (2019 Revision)
 Arrangement of Regulations
 
+Revised as at1st January, 2019
 
 CAYMAN ISLANDS
 
 Postal Law
+(1997 Revison)
 POSTAL REGULATIONS
-(2007 Revision)
+(2019 Revision)
 Arrangement of Regulations
 Regulation
 Page
@@ -95,13 +104,13 @@ Return of undelivered registered postal packages................................
 Recall, detention or diversion of postal packages .................................................................... 12
 24.
 Packing of postal packages ..................................................................................................... 13
-25.
-Make up and inspection of postal packages ............................................................................. 13
 
 Arrangement of Regulations
-Postal Regulations
+Postal Regulations (2019 Revision)
 
 
+25.
+Make up and inspection of postal packages ............................................................................. 13
 26.
 Limits of weight and size .......................................................................................................... 13
 27.
@@ -141,7 +150,7 @@ Application to rent ............................................................
 44.
 Method of address ................................................................................................................... 23
 45.
-Transfer prohibited .................................................................................................................. 23
+Transfer prohibited .................................................................................................................. 24
 46.
 Termination ............................................................................................................................. 24
 47.
@@ -190,34 +199,53 @@ Accounts........................................................................
 U.P.U. ...................................................................................................................................... 31
 69.
 Practice of the United Kingdom Post Office applied ................................................................. 31
+FIRST SCHEDULE
+33
+Branch and Sub-Post Offices and Postal Agencies
+33
 
-Postal Regulations
+Postal Regulations (2019 Revision)
 Arrangement of Regulations
 
+Revised as at1st January, 2019
 
-FIRST SCHEDULE
-Branch and Sub-Post Offices and Postal Agencies
 SECOND SCHEDULE
+34
 Inland Post
+34
 THIRD SCHEDULE
+35
 International Post (Surface Mail)
+35
 FOURTH SCHEDULE
+36
 International Post (Air Mail)
+36
 FIFTH SCHEDULE
+39
 International Parcel Rates
+39
 SIXTH SCHEDULE
+49
 International Express Mail Service
+49
 SEVENTH SCHEDULE
+51
 Charges for Miscellaneous Services
+51
+ENDNOTES
+53
+Table of Legislation History: .............................................................................................................. 53
 
 
 
-Postal Regulations
+Postal Regulations (2019 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
 Postal Law
+(1997 Revision)
 POSTAL REGULATIONS
-(2007 Revision)
+(2019 Revision)
