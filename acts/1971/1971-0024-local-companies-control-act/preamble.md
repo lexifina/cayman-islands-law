@@ -2,18 +2,21 @@ CAYMAN ISLANDS
 
 
 LOCAL COMPANIES (CONTROL) LAW
+(2019 Revision)
 
-(2015 Revision)
+
 
 
 
 
 PUBLISHING DETAILS
 Law 24 of 1971 consolidated with Law 16 of 1974, 26 of 1977, 4 of 1979, 7 of 1980, 13
-of 1992 (part), 22 of 1992, 13 of 1993 (part), 6 of 1997, 12 of 2006, 2 of 2007 and 19 of
-2012.
-Revised under the authority of the Law Revision Law (1999 Revision)
-Originally enacted-
+of 1992 (part), 22 of 1992, 13 of 1993 (part), 6 of 1997, 12 of 2006, 2 of 2007,19 of 2012
+and 47 of 2018.
+
+Revised under the authority of the Law Revision Law (1999 Revision).
+
+Originally enacted —
 Law 24 of 1971-13th December, 1971
 Law 16 of 1974-15th October, 1974
 Law 26 of 1977-5th December, 1977
@@ -25,12 +28,15 @@ Law 13 of 1993-28th June, 1993
 Law 6 of 1997-17th April, 1997
 Law 12 of 2006-1st June, 2006
 Law 2 of 2007-23rd March, 2007
-Law 19 of 2012-31st August, 2012.
-Consolidated and revised this 2nd day of July, 2015.
-Note (not forming part of the Law): This revision replaces the 2007 Revision which now
+Law 19 of 2012-31st August, 2012
+Law 47 of 2018-17th December, 2018.
+
+Consolidated and revised this 1st day of January, 2019.
+
+Note (not forming part of the Law): This revision replaces the 2015 Revision which now
 should be discarded.
 
-Local Companies (Control) Law
+Local Companies (Control) Law (2019 Revision)
 Arrangement of Sections
 
 
@@ -38,7 +44,7 @@ CAYMAN ISLANDS
 
 
 LOCAL COMPANIES (CONTROL) LAW
-(2015 Revision)
+(2019 Revision)
 Arrangement of Sections
 Section
 Page
@@ -52,13 +58,13 @@ Construction of other expressions ..............................................
 4.
 Circumstances in which local business may be carried on .........................................................8
 5.
-Provisions to be complied with by local companies ....................................................................8
+Provisions to be complied with by local companies ....................................................................9
 6.
-Penalty for improper exercise of voting rights, etc. .....................................................................9
+Penalty for improper exercise of voting rights, etc. ................................................................... 10
 7.
 Return of shareholdings to be made before commencing business and annually ..................... 10
 8.
-Allotment and transfer of shares .............................................................................................. 11
+Allotment and transfer of shares .............................................................................................. 12
 9.
 Directors may make enquiries .................................................................................................. 12
 Part II - Licensing of companies to carry on business in the
@@ -66,50 +72,54 @@ Islands
 10.
 Application for licence .............................................................................................................. 13
 11.
-Granting and revocation of licence ........................................................................................... 13
+Granting and revocation of licence ........................................................................................... 14
 12.
-Reconstruction, etc., of licensed company ............................................................................... 14
+Reconstruction, etc., of licensed company ............................................................................... 15
 PART III - Supplementary provisions
 13.
-Annual licence fee ................................................................................................................... 15
+Annual licence fee ................................................................................................................... 16
 14.
 Company to supply information relating to control .................................................................... 16
 15.
-Appeal to the Grand Court ....................................................................................................... 17
-16.
-Onus of proof ........................................................................................................................... 17
+Appeal to the Grand Court ....................................................................................................... 18
 
 Arrangement of Sections
-Local Companies (Control) Law
+Local Companies (Control) Law (2019 Revision)
 
+Revised as at1st January, 2019
 
+16.
+Onus of proof ........................................................................................................................... 18
 17.
 Proof by certificate ................................................................................................................... 18
 18.
-Director of Public Prosecution’s fiat.......................................................................................... 18
+Director of Public Prosecution’s fiat.......................................................................................... 19
 19.
-Imprisonment in default of payment of fine ............................................................................... 18
+Imprisonment in default of payment of fine ............................................................................... 19
 20.
-Offences by officers, etc., of corporate bodies ......................................................................... 18
+Offences by officers, etc., of corporate bodies ......................................................................... 19
 21.
-Publication of orders ................................................................................................................ 18
+Publication of orders ................................................................................................................ 19
 22.
-Regulations ............................................................................................................................. 18
+Regulations ............................................................................................................................. 19
 23.
-Effect of infringement on business transactions ....................................................................... 19
+Effect of infringement on business transactions ....................................................................... 20
 24.
-Powers limited to those set out in incorporating documents ..................................................... 19
+Powers limited to those set out in incorporating documents ..................................................... 20
 25.
-Application ............................................................................................................................... 19
+Application ............................................................................................................................... 20
 26.
-Offences .................................................................................................................................. 19
+Offences .................................................................................................................................. 20
 27.
-Policy directions ....................................................................................................................... 20
+Policy directions ....................................................................................................................... 21
 28.
-Duty of confidentiality ............................................................................................................... 20
+Duty of confidentiality ............................................................................................................... 21
+ENDNOTES
+23
+Table of Legislation History: .............................................................................................................. 23
 
 
-Local Companies (Control) Law
+Local Companies (Control) Law (2019 Revision)
 Section 1
 
 
@@ -117,6 +127,6 @@ CAYMAN ISLANDS
 
 
 LOCAL COMPANIES (CONTROL) LAW
-(2015 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2019 Revision)
+
 Part I - Preliminary
