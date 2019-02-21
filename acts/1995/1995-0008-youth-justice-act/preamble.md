@@ -2,23 +2,28 @@ CAYMAN ISLANDS
 
 
 YOUTH JUSTICE LAW
+(2019 Revision)
 
-(2005 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Law 8 of 1995.
+Law 8 of 1995 consolidated with Law 1 of 2018.
+
 Revised under the authority of the Law Revision Law (1999 Revision).
-Originally enacted-
-Law 8 of 1995-13th September, 1995.
-Revised this 12th day of July, 2005.
-Note: (not forming part of the Law): This revision replaces the 2001 Revision which
+
+Originally enacted —
+Law 8 of 1995-13th September, 1995
+Law 1 of 2018-16th March, 2018.
+
+Revised this 1st day of January, 2019.
+
+Note: (not forming part of the Law): This revision replaces the 2005 Revision which
 should now be discarded.
 
-Youth Justice Law
+Youth Justice Law (2019 Revision)
 Arrangement of Sections
 
 
@@ -26,7 +31,7 @@ CAYMAN ISLANDS
 
 
 YOUTH JUSTICE LAW
-(2005 Revision)
+(2019 Revision)
 Arrangement of Sections
 Section
 Page
@@ -43,6 +48,7 @@ Constitution and jurisdiction of youth courts
 Constitution of youth courts .......................................................................................................8
 4.
 General jurisdiction of youth courts ............................................................................................8
+
 Assignment of charges to courts
 9
 5.
@@ -51,12 +57,14 @@ Assignment of summary charges to courts ........................................
 Trial of indictable offences and offences triable either way ....................................................... 10
 7.
 Power to order joint trial of young person with an adult ............................................................ 10
+
 Powers of courts relating to young persons
 10
 8.
 Determination of age of young persons.................................................................................... 10
 9.
 Power to hear case in absence of young person ...................................................................... 11
+
 Protection of welfare of young persons in criminal courts
 11
 10.
@@ -65,17 +73,17 @@ Sitting of youth courts, etc. ..................................................
 Separation of young persons from adults in police stations, etc. .............................................. 12
 12.
 Reporting restrictions ............................................................................................................... 12
+
+Arrangement of Sections
+Youth Justice Law (2019 Revision)
+
+
 Proceedings with respect to young persons
 12
 13.
 Duty of parent, etc., to attend court .......................................................................................... 12
 14.
 Bail or detention of young person ............................................................................................ 14
-
-Arrangement of Sections
-Youth Justice Law
-
-
 15.
 Remand ................................................................................................................................... 15
 16.
@@ -91,16 +99,19 @@ Punishment of offences
 17
 20.
 Punishment of offences ........................................................................................................... 17
+
 Orders imposed on parents of young persons
 18
 21.
 Power to order parent or guardian to pay fine, etc.................................................................... 18
 22.
 Binding over of parent or guardian, etc. ................................................................................... 19
+
 Probation orders
 21
 23.
 Probation orders ...................................................................................................................... 21
+
 Attendance orders
 22
 24.
@@ -109,10 +120,12 @@ Attendance orders ..............................................................
 Discharge and variation of attendance orders .......................................................................... 22
 26.
 Breach of attendance orders .................................................................................................... 23
+
 Youth rehabilitation orders
 24
 27.
 Youth rehabilitation orders ....................................................................................................... 24
+
 Cautions and conditional discharges
 25
 28.
@@ -140,31 +153,34 @@ Custodial sentences for offences punishable in the case of adults with imprisonm
 Sentences of detention at rehabilitation schools ................................................................................ 32
 Place and conditions of detention ...................................................................................................... 32
 Qualifications for custodial sentence under paragraph 3 ................................................................... 32
+
+Youth Justice Law (2019 Revision)
+Arrangement of Sections
+
+
 Consecutive sentences of detention .................................................................................................. 33
 SECOND SCHEDULE
 34
 Youth Rehabilitation Orders
 34
-Youth rehabilitation orders ................................................................................................................ 34
+Youth rehabilitation orders................................................................................................................. 34
 Supplementary provisions as to detention ......................................................................................... 34
 Offences ........................................................................................................................................... 35
 Suspension of youth rehabilitation order ............................................................................................ 36
-
-Youth Justice Law
-Arrangement of Sections
-
-
 Approval of rehabilitation schools ...................................................................................................... 37
 Provisions supplementary to approval of rehabilitation schools ......................................................... 38
 THIRD SCHEDULE
 39
 AMENDMENTS, REPEALS AND TRANSITIONAL PROVISIONS
 39
-Court orders made under section 9(1) of the Juveniles Law, 1990 (14 of 1990) ................................. 40
+Court orders made under section 9(1) of the Juveniles Law, 1990 (14 of 1990)Error! Bookmark not defined.
+ENDNOTES
+41
+Table of Legislation History: .............................................................................................................. 41
 
 
 
-Youth Justice Law
+Youth Justice Law (2019 Revision)
 Section 1
 
 
@@ -172,6 +188,6 @@ CAYMAN ISLANDS
 
 
 YOUTH JUSTICE LAW
-(2005 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2019 Revision)
+
 PART I - Introductory
