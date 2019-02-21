@@ -2,30 +2,35 @@ CAYMAN ISLANDS
 
 
 ROADS (NAMING AND NUMBERING)
-LAW, 1997
-
-(Law 1 of 1997)
-Supplement No 8 published with Gazette No 12 dated 9th June, 1997.
+LAW
+(2019 Revision)
 
 
 
 
-Law 1 of 1997
+
+
 
 PUBLISHING DETAILS
-Commencement: Unknown
+Law 1 of 1997 consolidated with Law 41 of 2018.
 
-Roads (Naming and Numbering) Law, 1997
+Revised under the authority of the Law Revision Law (1999 Revision)
+
+Originally enacted —
+Law 1 of 1997-14th March, 1997
+Law 41 of 2018-22nd November, 2018.
+
+Consolidated and revised this 1st day of January, 2019.
+
+Roads (Naming and Numbering) Law (2019 Revision)
 Arrangement of Sections
 
-Law 1 of 1997
 
 CAYMAN ISLANDS
 
 
-ROADS (NAMING AND NUMBERING) LAW,
-1997
-(Law 1 of 1997)
+ROADS (NAMING AND NUMBERING) LAW
+(2019 Revision)
 Arrangement of Sections
 Section
 Page
@@ -45,40 +50,43 @@ Power to erect street name plates...............................................
 Offences as to naming of streets ...............................................................................................7
 Part III - Numbering
 7.
-Power to number buildings ........................................................................................................7
+Power to number buildings ........................................................................................................8
 8.
-Offences as to numbering ..........................................................................................................8
+Offences as to numbering ..........................................................................................................9
 Part IV - General
 9.
 Official record of names and numbers .......................................................................................9
 10.
-Recovery of costs ......................................................................................................................9
+Recovery of costs .................................................................................................................... 10
 11.
-Registration of names and numbers ..........................................................................................9
+Registration of names and numbers ........................................................................................ 10
 12.
 Offences by bodies corporate .................................................................................................. 10
 13.
-Dates of service of notices ....................................................................................................... 10
+Dates of service of notices ....................................................................................................... 11
+13A. Regulations ............................................................................................................................. 11
+14.
+Amendments and repeals ........................................................................................................ 11
 
 Arrangement of Sections
-Roads (Naming and Numbering) Law, 1997
-
-Law 1 of 1997
-
-14.
-Amendments and repeals ........................................................................................................ 10
+Roads (Naming and Numbering) Law (2019 Revision)
 
 
-Roads (Naming and Numbering) Law, 1997
+14A. Transitional and validation provisions ...................................................................................... 11
+ENDNOTES
+13
+Table of Legislation History: .............................................................................................................. 13
+
+
+
+Roads (Naming and Numbering) Law (2019 Revision)
 Section 1
 
-Law 1 of 1997
 
 CAYMAN ISLANDS
 
 
-ROADS (NAMING AND NUMBERING) LAW,
-1997
-(Law 1 of 1997)
-ENACTED by the Legislature of the Cayman Islands.
+ROADS (NAMING AND NUMBERING) LAW
+(2019 Revision)
+
 Part 1 - Introductory
