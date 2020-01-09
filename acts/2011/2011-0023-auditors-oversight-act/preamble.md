@@ -2,28 +2,28 @@ CAYMAN ISLANDS
 
 
 AUDITORS OVERSIGHT LAW
+(2020 Revision)
 
-(2017 Revision)
 
 
 
 
 PUBLISHING DETAILS
-Law 23 of 2011 consolidated with Law 28 of 2016.
-
+Law 23 of 2011 consolidated with Laws 28 of 2016 and 21 of 2019.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
-
-
-Originally enacted –
-
+.
+Originally enacted —
 Law 23 of 2011-30th September, 2011
-Law 28 of 2016-24th October, 2016.
+Law 28 of 2016-24th October, 2016
+Law 21 of 2019-26th July, 2019.
 
+Consolidated and revised this 31st day of December, 2019.
 
-Consolidated and revised this 1st day of May, 2017.
+Note (not forming part of the Law): This revision replaces the 2017 Revision which
+should now be discarded.
 
-Auditors Oversight Law(2017 Revision)
+Auditors Oversight Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -31,7 +31,7 @@ CAYMAN ISLANDS
 
 
 AUDITORS OVERSIGHT LAW
-(2017 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -71,7 +71,7 @@ Delegation .....................................................................
 Qualification for appointment as auditor ................................................................................... 14
 17A. Voluntary registration of auditors ............................................................................................. 15
 18.
-Register of recognized auditors ............................................................................................... 15
+Register of recognised auditors ............................................................................................... 16
 19.
 Eligibility for entry on register ................................................................................................... 16
 20.
@@ -83,7 +83,7 @@ Annual confirmation of entry on register .......................................
 23.
 Notifications ............................................................................................................................. 18
 24.
-Content of register ................................................................................................................... 18
+Content of register ................................................................................................................... 19
 25.
 Public inspection of register ..................................................................................................... 19
 
@@ -102,17 +102,20 @@ Rules ..........................................................................
 30.
 Monitoring of compliance ......................................................................................................... 21
 31.
-Obligations of recognized auditors ........................................................................................... 22
+Obligations of recognised auditors ........................................................................................... 22
 32.
 Notification by person to whom functions of Authority are delegated ........................................ 22
-32A. Memorandum of understanding ............................................................................................... 22
+32A. Memorandum of understanding ............................................................................................... 23
 32B. Disclosure to the Authority ....................................................................................................... 23
 32C. Assisting an overseas auditor oversight body .......................................................................... 23
 33.
 Regulations ............................................................................................................................. 24
+ENDNOTES
+27
+Table of Legislation History: .............................................................................................................. 27
 
 
-Auditors Oversight Law
+Auditors Oversight Law (2020 Revision)
 Section 1
 
 
@@ -120,5 +123,4 @@ CAYMAN ISLANDS
 
 
 AUDITORS OVERSIGHT LAW
-(2017 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2020 Revision)
