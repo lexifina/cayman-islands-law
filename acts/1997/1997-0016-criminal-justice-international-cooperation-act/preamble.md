@@ -3,41 +3,39 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) LAW
+(2020 Revision)
 
-(2015 Revision)
 
 
 
 
 PUBLISHING DETAILS
-(originally enacted as the Misuse of Drugs (International Cooperation) Law)
-
-Law 16 of 1997 consolidated with Law 29 of 2003, Law 1 of 2010 and 19 of 2012, and
-the Misuse of Drugs (International Cooperation) Order, 1998.
-
+(Originally enacted as the Misuse of Drugs (International Cooperation) Law)
+Law 16 of 1997 consolidated with Law 29 of 2003, Law 1 of 2010 and 19 of 2012 (part),
+the Misuse of Drugs (International Cooperation) Order, 1998, the Criminal Justice
+(International Cooperation) (Amendment of Schedule) Order, 2019 (SL # 23 of 2019) and
+the Criminal Justice (International Cooperation) (Amendment of Schedule) (No. 2) Order,
+2019 (SL # 50 of 2019).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
-
-Originally enacted-
-
+Originally enacted —
 Law 16 of 1997-19th June, 1997
 Law 29 of 2003-3rd December, 2003
 Law 1 of 2010-24th February, 2010
-Law 19 of 2012-31st August, 2012.
+Law 19 of 2012-31st August, 2012. (part)
 
-Originally made-
+Originally made —
+Order, 1998-10th February, 1998
+Order, 2019-7th May, 2019
+Order, 2019-17th Decemebr, 2019.
 
-Order, 1998-10th February, 1998.
+Consolidated and revised this 31st December, 2019.
 
-
-Consolidated and revised this 2nd day of July, 2015.
-
-
-Note (not forming part of the Law): This revision replaces the 2010 Revision which
+Note (not forming part of the Law): This revision replaces the 2015 Revision which
 should now be discarded.
 
-Criminal Justice (International Cooperation) Law (2015 Revision)
+Criminal Justice (International Cooperation) Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -46,7 +44,7 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) LAW
-(2015 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -63,7 +61,7 @@ Contents of request ............................................................
 6.
 Use of requested information by Authority .................................................................................7
 7.
-Confidentiality of Authority .........................................................................................................8
+Confidentiality of Authority .........................................................................................................7
 8.
 Refusal of mutual legal assistance .............................................................................................8
 9.
@@ -79,7 +77,7 @@ Authentication of official documents ...........................................
 14.
 Protection of persons appearing in response to a request ........................................................ 12
 15.
-Protection of persons disclosing confidential information ......................................................... 13
+Protection of persons disclosing confidential information ......................................................... 12
 16.
 Restriction of application of laws .............................................................................................. 13
 17.
@@ -100,11 +98,11 @@ Conflict of laws ...............................................................
 Application of certain provisions of the Proceeds of Crime Law ............................................... 15
 
 Arrangement of Sections
-Criminal Justice (International Cooperation) Law
+Criminal Justice (International Cooperation) Law (2020 Revision)
 
 
 25.
-Amendment of° Schedule 1 ..................................................................................................... 15
+Amendment of Schedule 1 ....................................................................................................... 15
 SCHEDULE 1
 17
 COUNTRIES OR TERRITORIES TO WHICH MUTUAL LEGAL ASSISTANCE MAY BE
@@ -115,9 +113,12 @@ SCHEDULE 2
 UNITED NATIONS CONVENTION AGAINST ILLICIT TRAFFIC IN NARCOTIC DRUGS AND
 PSYCHOTROPIC SUBSTANCES
 20
+ENDNOTES
+51
+Table of Legislation History: .............................................................................................................. 51
 
 
-Criminal Justice (International Cooperation) Law (2015 Revision)
+Criminal Justice (International Cooperation) Law (2020 Revision)
 Section 1
 
 
@@ -126,5 +127,4 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) LAW
-(2015 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2020 Revision)
