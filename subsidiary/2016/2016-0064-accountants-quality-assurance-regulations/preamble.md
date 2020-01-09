@@ -1,0 +1,95 @@
+CAYMAN ISLANDS
+
+Accountants Law
+(2020 Revision)
+
+ACCOUNTANTS (QUALITY ASSURANCE)
+REGULATIONS
+(2020 Revision)
+
+
+
+
+
+PUBLISHING DETAILS
+Revised under the authority of the Law Revision Law (1999 Revision).
+
+The Accountants (Quality Assurance) Regulations, 2016 made 23rd November, 2016.
+
+Consolidated with —
+Accountants (Quality Assurance) (Amendment) Regulations, 2019 made 20th
+September, 2019.
+
+Consolidated and revised this 31st day of December, 2019.
+
+Accountants (Quality Assurance) Regulations (2020 Revision)
+Arrangement of Regulations
+
+
+CAYMAN ISLANDS
+
+Accountants Law
+(2020 Revision)
+
+ACCOUNTANTS (QUALITY ASSURANCE)
+REGULATIONS
+(2020 Revision)
+Arrangement of Regulations
+Regulation
+Page
+1.
+Citation ......................................................................................................................................5
+2.
+Definitions ..................................................................................................................................5
+3.
+Quality assurance reviews of public practice firms .....................................................................7
+4.
+Objection to appointment of quality assurance review team .......................................................7
+5.
+Professional standards and conduct of assurance work .............................................................8
+6.
+Quality control standards ...........................................................................................................8
+7.
+Ethical standards .......................................................................................................................9
+8.
+Quality assurance review process..............................................................................................9
+9.
+Appointment of the quality assurance review team ....................................................................9
+10.
+Confidentiality .......................................................................................................................... 10
+11.
+Review methodology ............................................................................................................... 10
+12.
+Duty to cooperate in quality assurance reviews ....................................................................... 11
+13.
+Failure to cooperate ................................................................................................................. 12
+14.
+Reporting ................................................................................................................................. 12
+15.
+Quality assurance review report ............................................................................................... 13
+16.
+Fees ........................................................................................................................................ 14
+17.
+Imposing conditions ................................................................................................................. 14
+18.
+Referrals for investigation ........................................................................................................ 15
+
+Arrangement of Regulations
+Accountants (Quality Assurance) Regulations
+
+
+ENDNOTES
+17
+Table of Legislation History: .............................................................................................................. 17
+
+
+Accountants (Quality Assurance) Regulations (2020 Revision)
+Regulation 1
+
+
+CAYMAN ISLANDS
+
+Accountants Law
+(2020 Revision)
+ACCOUNTANTS (QUALITY ASSURANCE)
+REGULATIONS
