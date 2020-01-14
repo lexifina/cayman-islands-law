@@ -2,8 +2,8 @@ CAYMAN ISLANDS
 
 
 LAW REVISION LAW
+(2020 Revision)
 
-(1999 Revision)
 
 
 
@@ -12,14 +12,14 @@ PUBLISHING DETAILS
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 
-Originally enacted-
+Originally enacted —
 
 Law 19 of 1975-3rd September, 1975.
 
 
-Revised this 1st day of June, 1999.
+Revised this 31st day of December, 2019.
 
-Law Revision Law (1999 Revision)
+Law Revision Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -27,7 +27,7 @@ CAYMAN ISLANDS
 
 
 LAW REVISION LAW
-(1999 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -36,13 +36,16 @@ Short title ....................................................................
 2.
 Definitions ..................................................................................................................................5
 3.
-Governor may authorise republication of laws in revised form ....................................................5
+Cabinet may authorise republication of laws in revised form ......................................................5
 4.
-Powers of Governor ...................................................................................................................5
+Powers of Cabinet .....................................................................................................................5
+ENDNOTES
+9
+Table of Legislation History: ................................................................................................................9
 
 
 
-Law Revision Law (1999 Revision)
+Law Revision Law (2020 Revision)
 Section 1
 
 
@@ -50,5 +53,4 @@ CAYMAN ISLANDS
 
 
 LAW REVISION LAW
-(1999 Revision)
-ENACTED by the Legislature of the Cayman Islands.
+(2020 Revision)
