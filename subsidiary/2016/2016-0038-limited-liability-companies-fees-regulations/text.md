@@ -1,28 +1,37 @@
 CAYMAN ISLANDS
 
 Limited Liability Companies Law
+(2020 Revision)
 LIMITED LIABILITY COMPANIES (FEES)
-REGULATIONS, 2016
-
-(SL 38 of 2016)
+REGULATIONS
+(2020 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
+Revised under the authority of the Law Revision Law (1999 Revision).
 
+The Limited Liability Companies (Fees) Regulations, 2016 made 5th July, 2016
 
-Limited Liability Companies (Fees) Regulations, 2016
+Consolidated with —
+Limited Liability Companies (Fees) (Amendment) Regulations, 2019 made 17th
+September, 2019.
+
+Consolidated and revised this 31st day of December, 2019.
+
+Limited Liability Companies (Fees) Regulations (2020 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
 Limited Liability Companies Law
+(2020 Revision)
 LIMITED LIABILITY COMPANIES (FEES)
-REGULATIONS, 2016
-(SL 38 of 2016)
+REGULATIONS
+(2020 Revision)
 Arrangement of Regulations
 Regulation
 Page
@@ -34,34 +43,37 @@ SCHEDULE
 7
 FEES
 7
+ENDNOTES
+9
+Table of Legislation History: ................................................................................................................9
 
 
 
-Limited Liability Companies (Fees) Regulations, 2016
+Limited Liability Companies (Fees) Regulations (2020 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
 Limited Liability Companies Law
+(2020 Revision)
 LIMITED LIABILITY COMPANIES (FEES)
-REGULATIONS, 2016
-(SL 38 of 2016)
-In exercise of the powers conferred by section 69 of the Limited Liability Companies
-Law, 2016 [Law 2 of 2016], the Cabinet makes the following Regulations —
+REGULATIONS
+(2020 Revision)
+
 1.
 Citation
 1.
 These Regulations may be cited as the Limited Liability Companies (Fees)
-Regulations, 2016.
+Regulations (2020 Revision).
 2.
 Fees
 2.
 The prescribed fee for the item specified in column 1 of the Table of Fees in the
-Schedule is the amount specified in column 2 or 3 opposite that item.
+Schedule is the amount specified in column 2 opposite that item.
 
 
-Limited Liability Companies (Fees) Regulations, 2016
+Limited Liability Companies (Fees) Regulations (2020 Revision)
 SCHEDULE
 
 
@@ -69,79 +81,196 @@ SCHEDULE
 (regulation 2)
 FEES
 Description
-Fee
-CI $
-Fee
-US $
+Fee CI$
 Registration Fee under section 5(2)
 800
-975.61
 LLC: 7 days name reservation fee under section 6(3)(b)
 30
-36.59
 LLC: 30 days name reservation fee under section 6(3)(b)
 60
-73.17
 LLC: 60 days name reservation fee under section 6(3)(b)
 80
-97.56
 LLC: 90 days name reservation fee under section 6(3)(b)
 120
-146.34
 LLC: 120 days name reservation fee under section 6(3)(b)
 160
-195.12
 Each amendment to the registration statement fee under section 8(1)
 75
-91.46
-Merger fees (per constituent entity) under section
+Merger fees (per constituent entity) under section 46(11)
 600
-731.71
-46(11)
-
-
 Registration by continuation-registration fee under section 54(2)(b)
 800
-975.61
 Re-registration fee under section 56(4)
 800
-975.61
 Annual Fee under section 57(1)
 800
-975.61
 Express fee with respect to registrations, reregistrations, mergers &
 consolidations
 400
-487.8
 Express fee – other
 100
-121.95
 File any document
 75
-91.46
 Copy of any document
 125
-152.44
 Certification fee
 125
-152.44
 Issue any certificate
 125
-152.44
 General search fee
 30
-36.59
 Filing an application in respect of a dual foreign name
 100
-121.95
 Strike off filing fee
 75
-91.46
+Inspection fee under section 34A(2)
+50
 
 SCHEDULE
-Limited Liability Companies (Fees) Regulations, 2016
+Limited Liability Companies (Fees) Regulations (2020 Revision)
 
 
-Made in Cabinet the 5 th day of July, 2016.
+Publication in consolidated and revised form authorised by the Cabinet this 7th day
+of January, 2020.
 Kim Bullings
-Clerk of the Cabinet.
+Clerk of the Cabinet
+
+
+Limited Liability Companies (Fees) Regulations (2020 Revision)
+ENDNOTES
+
+
+ENDNOTES
+Table of Legislation History:
+SL #
+Law #
+Legislation
+Commencement
+Gazette
+36/2019
+
+Limited Liability Companies  (Fees) (Amendment) Regulations,
+2019
+19-Sep-19 LG34/2019/s3
+38/2016
+
+Limited Liability Companies  (Fees) Regulations, 2016
+13-Jul-16 GE53/2016/s2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ENDNOTES
+Limited Liability Companies (Fees) Regulations (2020 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Limited Liability Companies (Fees) Regulations (2020 Revision)
+ENDNOTES
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ENDNOTES
+Limited Liability Companies (Fees) Regulations (2020 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Price: $2.40)
