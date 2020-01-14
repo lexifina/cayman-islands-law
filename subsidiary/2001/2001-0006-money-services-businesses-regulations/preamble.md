@@ -1,0 +1,87 @@
+CAYMAN ISLANDS
+
+Money Services Law
+(2010 Revision)
+MONEY SERVICES BUSINESSES
+REGULATIONS
+(2020 Revision)
+
+
+
+
+PUBLISHING DETAILS
+
+Revised under the authority of the Law Revision Law (1999 Revision).
+
+The Money Services Business Regulations, 2001 made 23rd January, 2001.
+
+Consolidated with —
+Money Services Business (Amendment) Regulations, 2009 made 1st December,
+2009
+Money Services Business (Amendment) Regulations, 2019 made 17th December,
+2019.
+
+Consolidated and revised this 31st day of December, 2019.
+
+
+
+Money Services Businesses Regulations (2020 Revision)
+Arrangement of Regulations
+
+
+CAYMAN ISLANDS
+
+Money Services Law
+(2010 Revision)
+MONEY SERVICES BUSINESSES
+REGULATIONS
+(2020 Revision)
+Arrangement of Regulations
+Regulation
+Page
+1.
+Citation ......................................................................................................................................7
+2.
+Definitions ..................................................................................................................................7
+3.
+Particulars to be contained in application ...................................................................................7
+4.
+Form of licence ..........................................................................................................................7
+5.
+Fees ..........................................................................................................................................8
+6.
+Report on licensee’s sub-agent ..................................................................................................8
+7.
+Authority may require independent assessment .........................................................................8
+8.
+Information from a sub-agent .....................................................................................................8
+FIRST SCHEDULE
+11
+INFORMATION TO BE CONTAINED IN, AND TO ACCOMPANY, AN APPLICATION FOR
+THE GRANT OF A LICENCE
+11
+SECOND SCHEDULE
+14
+FORM OF LICENCE
+14
+THIRD SCHEDULE
+15
+FEES
+15
+ENDNOTES
+17
+Table of Legislation History: .............................................................................................................. 17
+
+
+
+Money Services Businesses Regulations (2020 Revision)
+Regulation 1
+
+
+CAYMAN ISLANDS
+
+Money Services Law
+(2010 Revision)
+MONEY SERVICES BUSINESSES
+REGULATIONS
+(2020 Revision)
