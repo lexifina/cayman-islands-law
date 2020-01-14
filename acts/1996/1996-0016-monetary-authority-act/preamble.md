@@ -2,8 +2,7 @@ CAYMAN ISLANDS
 
 
 MONETARY AUTHORITY LAW
-
-(2018 Revision)
+(2020 Revision)
 
 
 
@@ -11,12 +10,13 @@ MONETARY AUTHORITY LAW
 
 PUBLISHING DETAILS
 Law 16 of 1996 consolidated with Laws 14 of 1997, 7 of 1998, 6 of 2000, 12 of 2000, 22
-of 2001, 34 of 2002, 35 of 2003, 20 of 2007, 32 of 2009, 9 of 2010, 5 of 2013, 11 of 2015
-and 27 of 2016 and as amended by the Monetary Authority (Fees) Regulations, 2012.
+of 2001, 34 of 2002, 35 of 2003, 20 of 2007, 32 of 2009, 9 of 2010, 5 of 2013, 11 of
+2015, 27 of 2016, 29 of 2018 (part), 6 of 2019 and 20 of 2019 and as amended by the
+Monetary Authority (Fees) Regulations, 2012.
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
-Originally enacted  —
+Originally enacted —
 Law 16 of 1996-20th September, 1996
 Law 14 of 1997-10th June, 1997
 Law 7 of 1998-16th March, 1998
@@ -31,16 +31,19 @@ Law 9 of 2010-1st March, 2010
 Law 5 of 2013-15th March, 2013
 Law 11 of 2015-12th August, 2015
 Law 27 of 2016-24th October, 2016
+Law 29 of 2018-16th November, 2018 (part)
+Law 6 of 2019-10th April, 2019
+Law 20 of 2019-26th July, 2019.
 
-and as consolidated with  —
-The Monetary Authority (Fees) Regulations, 2012 made the 13th November, 2012.
+and consolidated with —
+Monetary Authority (Fees) Regulations, 2012 made the 13th November, 2012.
 
-Consolidated and revised this 28th day of February, 2018.
+Consolidated and revised this 31st day of December, 2019.
 
-Note (not forming part of the Law): This revision replaces the 2016 Revision which
+Note (not forming part of the Law): This revision replaces the 2018 Revision which
 should now be discarded.
 
-Monetary Authority Law
+Monetary Authority Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -48,7 +51,7 @@ CAYMAN ISLANDS
 
 
 MONETARY AUTHORITY LAW
-(2018 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -58,7 +61,7 @@ Short title ....................................................................
 2.
 Definitions ..................................................................................................................................7
 2A.
-References to Law includes regulations and rules ................................................................... 10
+References to Law include regulations and rules ..................................................................... 10
 3.
 Determination of fitness and propriety ...................................................................................... 11
 4.
@@ -95,7 +98,7 @@ Additional committees ..........................................................
 Pecuniary interest of director or committee member ................................................................ 19
 
 Arrangement of Sections
-Monetary Authority Law
+Monetary Authority Law (2020 Revision)
 
 
 19.
@@ -114,13 +117,13 @@ Sole right of currency issue ...................................................
 25.
 Obligation to deal in United States dollars ................................................................................ 22
 26.
-Provisions relating to issue of currency .................................................................................... 22
+Provisions relating to issue of currency .................................................................................... 23
 27.
 Denominations and forms of currency ...................................................................................... 23
 28.
 Legal tender ............................................................................................................................ 23
 29.
-Calling-in of currency ............................................................................................................... 23
+Calling-in of currency ............................................................................................................... 24
 30.
 Mutilated, etc., currency ........................................................................................................... 24
 31.
@@ -151,16 +154,16 @@ Independent review of Authority’s performance ................................
 42.
 Surplus .................................................................................................................................... 33
 PART VIA - Administrative Fines
-42A. Authority’s power to fine .......................................................................................................... 33
+42A. Authority’s power to fine .......................................................................................................... 34
 42B. Fine amounts ........................................................................................................................... 34
 42C. Declaratory provisions for power to fine ................................................................................... 34
-42D. Limitation period ...................................................................................................................... 34
+42D. Limitation period ...................................................................................................................... 35
 42E. Relationship with penalties ...................................................................................................... 35
 42F. Criteria for making fine decision ............................................................................................... 35
 42G. Authority’s rule-making power for Part ..................................................................................... 36
 42H. Other Regulation-making powers for Part ................................................................................ 36
 
-Monetary Authority Law
+Monetary Authority Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -168,43 +171,46 @@ PART VII - General
 43.
 Immunity .................................................................................................................................. 36
 44.
-Indemnity ................................................................................................................................. 36
+Indemnity ................................................................................................................................. 37
 45.
 Exemption ............................................................................................................................... 37
 46.
 Regulations ............................................................................................................................. 37
 47.
-Rules ....................................................................................................................................... 37
+Rules ....................................................................................................................................... 38
 48.
-Regulatory handbook ............................................................................................................... 37
+Regulatory handbook ............................................................................................................... 38
 49.
 Additional powers .................................................................................................................... 38
 50.
-Confidentiality .......................................................................................................................... 38
+Confidentiality .......................................................................................................................... 39
 51.
-Memoranda of understanding .................................................................................................. 41
+Memoranda of understanding .................................................................................................. 42
 52.
-Disclosure to regulators ........................................................................................................... 41
-PART VIII – Transitional
+Disclosure to regulators ........................................................................................................... 42
+PART VIII – Savings and Transitional
 53.
-Transitional provision for Monetary Authority (Amendment) Law, 2016 .................................... 42
+Savings of the Cayman Islands Currency Order, 1974 ............................................................. 42
+54.
+Transitional provision for the Monetary Authority (Amendment) Law, 2016 [Law 27 of
+2016] ....................................................................................................................................... 42
 SCHEDULE 1
 43
-Regulation of Banks, Trust Companies, Company Management, Insurance Companies,
-Mutual Funds, Money Services Businesses, Credit Unions and Building Societies
-43
+Regulation of Banks, Trust Companies, Company Management, Insurance Companies, Mutual
+Funds, Money Services Businesses, Credit Unions and Building Societies .............................. 43
 SCHEDULE 2
 44
-Fees
-44
+Fees … ............................................................................................................................................. 44
 SCHEDULE 3
 45
-Private Sector Associations
-45
+Private Sector Associations ............................................................................................................... 45
+ENDNOTES
+47
+Table of Legislation History: .............................................................................................................. 47
 
 
 
-Monetary Authority Law
+Monetary Authority Law (2020 Revision)
 Section 1
 
 
@@ -212,6 +218,6 @@ CAYMAN ISLANDS
 
 
 MONETARY AUTHORITY LAW
-(2018 Revision)
+(2020 Revision)
 
 PART I - Preliminary
