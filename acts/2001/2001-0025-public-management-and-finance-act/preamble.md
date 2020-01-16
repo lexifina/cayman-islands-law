@@ -3,8 +3,7 @@ CAYMAN ISLANDS
 
 PUBLIC MANAGEMENT AND FINANCE
 LAW
-
-(2018 Revision)
+(2020 Revision)
 
 
 
@@ -12,14 +11,14 @@ LAW
 
 PUBLISHING DETAILS
 Law 25 of 2001 consolidated with Laws 18 of 2002, 4 of 2004, 23 of 2004, 9 of 2009, 23
-of 2009, 14 of 2010, 19 of 2011, 23 of 2012, 18 of 2015, 24 of 2017 and 28 of 2017 and
-as amended by the Cayman Islands (Constitution) (Amendment) Order 2003 (U.K.S.I.
-2003 No. 1515) and the Cayman Islands Constitution Order 2009 (U.K.S.I. 2009 No.
-1379).
+of 2009, 14 of 2010, 19 of 2011, 23 of 2012, 18 of 2015, 24 of 2017, 28 of 2017 and 22 of
+2019 and as amended by the Cayman Islands (Constitution) (Amendment) Order 2003
+(U.K.S.I. 2003 No. 1515) and the Cayman Islands Constitution Order 2009 (U.K.S.I. 2009
+No. 1379).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
-Originally enacted  —
+Originally enacted —
 Law 25 of 2001-26th September, 2001
 Law 18 of 2002-7th November, 2002
 Law 4 of 2004-17th March, 2004
@@ -31,18 +30,19 @@ Law 19 of 2011-3rd August, 2011
 Law 23 of 2012-15th November, 2012
 Law 18 of 2015-15th October, 2015
 Law 24 of 2017-27th March, 2017
-Law 28 of 2017-27th March, 2017.
+Law 28 of 2017-27th March, 2017
+Law 22 of 2019-26th July, 2019.
 
 Originally made —
 U.K. Order-12th June, 2003
-U.K. Order-7th July, 2009.
+U.K. Order-10th June, 2009.
 
-Consolidated and revised this 28th day of February, 2018.
+Consolidated and revised this 31st day of December, 2019.
 
-Note (not forming part of the Law): This revision replaces the 2017 Revision which
+Note (not forming part of the Law): This revision replaces the 2018 Revision which
 should now be discarded.
 
-Public Management and Finance Law
+Public Management and Finance Law (2020 Revision)
 Arrangement of Sections
 
 
@@ -50,7 +50,7 @@ CAYMAN ISLANDS
 
 
 PUBLIC MANAGEMENT AND FINANCE LAW
-(2018 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -81,24 +81,26 @@ Permanent appropriations .......................................................
 Authorisation in advance of appropriation ................................................................................ 16
 12.
 Advance approval of executive expenses and capital expenditure ........................................... 17
+
 Extension Power in Emergency or for Exceptional Circumstance
 18
 12A. Power to extend ....................................................................................................................... 18
 PART III - Cabinet - Powers and Duties of the Cabinet
 13.
 Emergency expenditure ........................................................................................................... 18
-14.
-Responsible financial management ......................................................................................... 19
 
 Arrangement of Sections
-Public Management and Finance Law
+Public Management and Finance Law (2020 Revision)
 
 
+14.
+Responsible financial management ......................................................................................... 19
 14A. Compliance with the Framework .............................................................................................. 20
 15.
 Shareholding arrangements for government companies .......................................................... 20
 16.
 Cabinet’s power to direct ......................................................................................................... 20
+
 Government Budgeting
 21
 17.
@@ -123,6 +125,7 @@ Supplementary plan and estimates ...............................................
 Pre-election economic and financial update ............................................................................. 26
 27.
 Information to be included in forecasts ..................................................................................... 27
+
 Government Reporting
 27
 28.
@@ -130,12 +133,14 @@ Repealed .......................................................................
 29.
 Government quarterly report .................................................................................................... 27
 29A. Government annual reports ..................................................................................................... 28
+
 Agreeing Output and Ownership Performance
 29
 30.
 Agreement and monitoring of output delivery ........................................................................... 29
 31.
 Agreement and monitoring of ownership performance ............................................................. 30
+
 Powers and Duties of Minister of Finance
 30
 32.
@@ -155,6 +160,7 @@ Duties of ministries and portfolios ............................................
 38.
 Duties of Chief Officer of a ministry or portfolio ........................................................................ 34
 38A. Requirement to have chief financial officer ............................................................................... 34
+
 Powers of Ministries, Portfolios and Chief Officers
 35
 39.
@@ -163,12 +169,18 @@ Powers of Chief Officer of a ministry or portfolio .............................
 Delegation by Chief Officer ...................................................................................................... 35
 41.
 Further duties and powers of, and prohibitions on, ministries and portfolios ............................. 36
+
 Performance Specification and Reporting
 37
 42.
 Budget statement .................................................................................................................... 37
 43.
 Repealed ................................................................................................................................. 39
+
+Public Management and Finance Law (2020 Revision)
+Arrangement of Sections
+
+
 44.
 Annual reports ......................................................................................................................... 39
 45.
@@ -177,17 +189,13 @@ Application of Part IV to Office of the Ombudsman ..............................
 PART V - Statutory Authorities and Government Companies
 Duties and Powers of Statutory Authorities and Government Companies
 41
-
-Public Management and Finance Law
-Arrangement of Sections
-
-
 46.
 Duties of statutory authorities and government companies ...................................................... 41
 47.
 Duties of board ........................................................................................................................ 42
 48.
 Acquisition and disposal of subsidiaries ................................................................................... 42
+
 Performance Specification and Reporting
 42
 49.
@@ -202,9 +210,9 @@ Annual reports .................................................................
 Exclusion of commercially sensitive matters ............................................................................ 46
 PART VI - Financial Secretary and Chief Officer of Finance
 53A. Financial Secretary’s functions ................................................................................................ 46
-53B. Chief Officer of Finance ........................................................................................................... 46
+53B. Chief Officer of finance ............................................................................................................ 46
 54.
-Additional functions of Chief Officer of Finance ........................................................................ 46
+Additional functions of Chief Officer of finance ......................................................................... 46
 55.
 Executive bank account ........................................................................................................... 48
 56.
@@ -218,6 +226,7 @@ PART VII - Audit Office - Auditor General
 Independence of Auditor General ............................................................................................ 50
 59.
 Appointment of acting Auditor General..................................................................................... 50
+
 Powers and Duties of Auditor General
 50
 60.
@@ -232,6 +241,7 @@ Obligations of Auditor General .................................................
 Investigatory powers of Auditor General .................................................................................. 52
 65.
 Appointment of contractors ...................................................................................................... 54
+
 Accountability Arrangements in Relation to Audit Office
 54
 66.
@@ -242,34 +252,36 @@ Application of Part IV to Audit Office .........................................
 Fees and charges .................................................................................................................... 55
 69.
 Annual report of Audit Office .................................................................................................... 55
+
+Arrangement of Sections
+Public Management and Finance Law (2020 Revision)
+
+
 PART VIII - General Provisions - Trust Assets
 70.
 Trust assets to be separately accounted for ............................................................................. 56
 71.
-Trust bank accounts ................................................................................................................ 56
+Trust bank accounts ................................................................................................................ 57
 72.
 Deposit of trust assets consisting of money ............................................................................. 57
 73.
 Transfer of trust assets ............................................................................................................ 57
 74.
-Unclaimed trust assets............................................................................................................. 57
+Unclaimed trust assets ............................................................................................................ 57
 75.
 Bona vacantia .......................................................................................................................... 58
+
 Offences
 58
 76.
 Offences and penalties ............................................................................................................ 58
-
-Arrangement of Sections
-Public Management and Finance Law
-
-
 77.
 Offences by corporations ......................................................................................................... 59
+
 Miscellaneous Provisions
 59
 78.
-Law not to affect independence of Governor ............................................................................ 59
+Law not to affect the independence of Governor ...................................................................... 59
 79.
 Law not to affect constitutional independence of Attorney General or Director of Public
 Prosecutions ............................................................................................................................ 59
@@ -279,7 +291,7 @@ Law not to affect constitutional independence of Judiciary .....................
 Law not to affect constitutional independence of Ombudsman ................................................. 60
 81A. Repealed ................................................................................................................................. 60
 82.
-Public documents under this Law ............................................................................................ 60
+Public documents under this Law ............................................................................................ 61
 83.
 Access to public documents .................................................................................................... 61
 Part IX - Transitional Provisions
@@ -296,6 +308,7 @@ FORECAST FINANCIAL STATEMENTS
 SCHEDULE 3
 66
 Repealed
+66
 SCHEDULE 4
 67
 ANNUAL FINANCIAL STATEMENTS
@@ -306,11 +319,14 @@ OWNERSHIP PERFORMANCE MEASURES
 69
 SCHEDULE 6
 71
-CAYMAN ISLANDS GOVERNMENT: FRAMEWORK FOR FISCAL RESPONSIBILITY
+FRAMEWORK FOR FISCAL RESPONSIBILITY
 71
+ENDNOTES
+85
+Table of Legislation History: .............................................................................................................. 85
 
 
-Public Management and Finance Law
+Public Management and Finance Law (2020 Revision)
 Section 1
 
 
@@ -318,6 +334,6 @@ CAYMAN ISLANDS
 
 
 PUBLIC MANAGEMENT AND FINANCE LAW
-(2018 Revision)
+(2020 Revision)
 
 PART I - Preliminary
