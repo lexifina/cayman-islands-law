@@ -1,28 +1,33 @@
 CAYMAN ISLANDS
 
 
-PUBLIC LANDS LAW, 2017
-
-(Law 35 of 2017)
-
+PUBLIC LANDS LAW
+(2020 Revision)
 
 
 
-Law 35 of 2017
+
 
 PUBLISHING DETAILS
-Commenced: 1st day of June, 2017
+Law 35 of 2017 consolidated with erratum 7 of 2017 and Law 24 of 2019.
 
-Public Lands Law, 2017
+Revised under the authority of the Law Revision Law (1999 Revision).
+
+Originally enacted —
+Law 35 of 2017-27th March, 2017
+Law 24 of 2019-26th July, 2019.
+
+Consolidated and revised this 31st December, 2019.
+
+Public Lands Law (2020 Revision)
 Arrangement of Sections
 
-Law 35 of 2017
 
 CAYMAN ISLANDS
 
 
-PUBLIC LANDS LAW, 2017
-(Law 35 of 2017)
+PUBLIC LANDS LAW
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -35,17 +40,17 @@ PART 2 -THE PUBLIC LANDS COMMISSION
 3.
 Minister’s responsibility in relation to public lands ......................................................................6
 4.
-Establishment of Commission ....................................................................................................7
+Establishment of Commission ....................................................................................................6
 5.
 Commission’s mandate..............................................................................................................7
 6.
 Membership of the Commission .................................................................................................7
 7.
-Meetings ....................................................................................................................................7
+Meetings ....................................................................................................................................8
 8.
 Powers of the Commission ........................................................................................................8
 9.
-Posting signs and advertisements..............................................................................................8
+Posting signs and advertisements..............................................................................................9
 10.
 Commission’s budget ................................................................................................................9
 11.
@@ -65,18 +70,17 @@ Granting a vendor’s permit ...................................................
 Renewal of vendor’s permit ..................................................................................................... 11
 
 Arrangement of Sections
-Public Lands Law, 2017
+Public Lands Law (2020 Revision)
 
-Law 35 of 2017
 
 18.
 Late application for renewal ..................................................................................................... 11
 19.
 Deemed extension of vendor’s permit ...................................................................................... 11
 20.
-Public display of permit ............................................................................................................ 11
+Public display of permit ............................................................................................................ 12
 21.
-Cancellation or suspension of vendor’s permit ......................................................................... 11
+Cancellation or suspension of vendor’s permit ......................................................................... 12
 PART 4 – ENFORCEMENT AND OFFENCES
 Enforcement
 12
@@ -87,7 +91,8 @@ Search of premises or persons ..................................................
 24.
 Seizure of items by inspector or deputy inspector .................................................................... 13
 25.
-Prevention of damage to public land or facilities ...................................................................... 13
+Prevention of damage to public land or facilities ...................................................................... 14
+
 Summary conviction offences
 14
 26.
@@ -97,7 +102,8 @@ Carrying on a commercial activity on public land without a permit ..............
 28.
 Contravention of Regulations ................................................................................................... 14
 29.
-Obstruction .............................................................................................................................. 14
+Obstruction .............................................................................................................................. 15
+
 Ticketable offences
 15
 30.
@@ -131,20 +137,19 @@ SCHEDULE
 21
 FORM OF TICKET
 21
+ENDNOTES
+25
+Table of Legislation History: .............................................................................................................. 25
 
 
-Public Lands Law, 2017
+Public Lands Law (2020 Revision)
 Section 1
 
-Law 35 of 2017
 
 CAYMAN ISLANDS
 
 
-PUBLIC LANDS LAW, 2017
-(Law 35 of 2017)
-A LAW TO PROVIDE FOR BETTER REGULATION OF THE USE OF PUBLIC LAND; TO
-ESTABLISH A PUBLIC LANDS COMMISSION; AND FOR INCIDENTAL AND
-CONNECTED MATTERS
-ENACTED by the Legislature of the Cayman Islands.
+PUBLIC LANDS LAW
+(2020 Revision)
+
 PART 1 - PRELIMINARY
