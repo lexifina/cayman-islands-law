@@ -3,36 +3,37 @@ CAYMAN ISLANDS
 
 WILLS LAW
 
-(2004 Revision)
-
+(2020 Revision)
 
 
 
 
 PUBLISHING DETAILS
-Cap. 186 of the 1963 Revised Edition of the Laws consolidated with Laws 27 of 1997
-(part), 9 of 1995 (part) and 4 of 2003 (part).
+Cap. 186 [Jamaica Cap. 414] of the 1963 Revised Edition of the Laws consolidated with
+Laws 9 of 1995 (part), 27 of 1977 (part), and 4 of 2003 (part).
 
 Revised under the authority of the Law Revision Law (1999 Revision).
 
 Originally enacted —
 Cap. 186 -1st January, 1964
-Law 27 of 1997-5th December, 1997
+Law 27 of 1977-5th December, 1977
 Law 9 of 1995-13th September, 1995
 Law 4 of 2003-13th June, 2003.
 
-Consolidated and revised this 6th day of July, 2004.
+Consolidated and revised this 31st day of December, 2019.
 
-Note (not forming part of the Law): This revision replaces the 1997 Revision which
+Note (not forming part of the Law): This revision replaces the 2004 Revision which
 should now be discarded.
 
+Wills Law (2020 Revision)
+Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
 WILLS LAW
-(2004 Revision)
+(2020 Revision)
 Arrangement of Sections
 Section
 Page
@@ -51,7 +52,7 @@ Execution of wills .............................................................
 7.
 Appointments made by wills.......................................................................................................7
 8.
-Publication not necessary ..........................................................................................................7
+Publication not necessary ..........................................................................................................8
 9.
 Will not to be invalid for incompetency of attesting witness ........................................................8
 10.
@@ -69,7 +70,7 @@ Revocation .....................................................................
 16.
 Provision as to alterations made in will.......................................................................................9
 17.
-No will revoked to be revived otherwise that by re-execution or codicil.......................................9
+No will revoked to be revived otherwise than by re-execution or codicil......................................9
 18.
 Conveyance subsequent to execution of will ..............................................................................9
 19.
@@ -86,22 +87,25 @@ Devise without words of limitation to be construed to pass the fee .............
 How certain words are to be construed .................................................................................... 11
 25.
 Real estate devised to trustee or executor ............................................................................... 11
-26.
-Real estate devised to trustee without express limitation ......................................................... 11
 
 Arrangement of Sections
-Wills Law
+Wills Law (2020 Revision)
 
 
+26.
+Real estate devised to trustee without express limitation ......................................................... 11
 27.
 Devises of estate tail ................................................................................................................ 11
 28.
 Gifts to children who die leaving issue living at death of testator .............................................. 12
 29.
-What this Law not extend to ..................................................................................................... 12
+What this Law not to extend to ................................................................................................. 12
+ENDNOTES
+13
+Table of Legislation History: .............................................................................................................. 13
 
 
-Wills Law
+Wills Law (2020 Revision)
 Section 1
 
 
@@ -109,4 +113,4 @@ CAYMAN ISLANDS
 
 
 WILLS LAW
-(2004 Revision)
+(2020 Revision)
