@@ -1,20 +1,22 @@
 CAYMAN ISLANDS
 
-Development and Planning Law
-(2017 Revision)
+Development and Planning Act
+(2021 Revision)
 DEVELOPMENT AND PLANNING
 REGULATIONS
-(2020 Revision)
+(2021 Revision)
+
 
 
 
 
 
 PUBLISHING DETAILS
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
 The Development and Planning Regulations, 1977 made the 28th July, 1977 consolidated
-with Laws 18 of 1982 (part), 7 of 2003 (part), 31 of 2003 (part), and 8 of 2004 (part).
+with Laws 18 of 1982 (part), 7 of 2003 (part), 31 of 2003 (part),  8 of 2004 (part) and 56
+of 2020.
 
 Consolidated with —
 Development and Planning (Amendment) Regulations, 1977 made the 6th
@@ -49,7 +51,7 @@ November, 1997,
 Development and Planning (Amendment) (Temporary Provisions) Regulations,
 2001 made the 20th November, 2001,
 
-Development and Planning Regulations (2020 Revision)
+Development and Planning Regulations (2021 Revision)
 Publication Details Continued
 
 
@@ -80,23 +82,35 @@ Development and Planning (Amendment) Regulations, 2017 made the 10th January,
 Development and Planning (Amendment) Regulations, 2018 made the 19th June,
 2018.
 
-Consolidated and revised this 31st day of December, 2019.
+Originally enacted —
 
-Note (not forming part of these Regulations): This revision replaces the 2018 Revision
+Law 18 of 1982-9th December, 1982
+
+Law 7 of 2003-25th June, 2003
+
+Law 31 of 2003-4th December, 2003
+
+Law 8 of 2004-18th March, 2004
+
+Law 56 of 2020-7th December, 2020.
+
+Consolidated and revised this 31st day of December, 2020.
+
+Note (not forming part of these Regulations): This revision replaces the 2020 Revision
 which should now be discarded.
 
 
-Development and Planning Regulations (2020 Revision)
+Development and Planning Regulations (2021 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Development and Planning Law
-(2017 Revision)
+Development and Planning Act
+(2021 Revision)
 DEVELOPMENT AND PLANNING
 REGULATIONS
-(2020 Revision)
+(2021 Revision)
 Arrangement of Regulations
 Regulation
 Page
@@ -146,7 +160,7 @@ Agricultural/residential land ..................................................
 Authority may permit building on lot below minimum size .......................................................... 32
 
 Arrangement of Regulations
-Development and Planning Regulations (2020 Revision)
+Development and Planning Regulations (2021 Revision)
 
 
 23.
@@ -199,26 +213,26 @@ SCHEDULE 4
 HOTEL/TOURISM ZONES
 59
 SCHEDULE 5
-61
+62
 MISCELLANEOUS FEES
-61
+62
 SCHEDULE 6
-63
+64
 Infrastructure Fund - Area A1, Area A2, Area B and Area C
-63
+64
 ENDNOTES
 65
 Table of Legislation History: ................................................................................................................ 65
 
 
-Development and Planning Regulations (2020 Revision)
+Development and Planning Regulations (2021 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
-Development and Planning Law
-(2017 Revision)
+Development and Planning Act
+(2021 Revision)
 DEVELOPMENT AND PLANNING
 REGULATIONS
-(2020 Revision)
+(2021 Revision)
