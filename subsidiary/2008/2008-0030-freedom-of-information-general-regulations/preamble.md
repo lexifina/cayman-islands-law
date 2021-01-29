@@ -1,10 +1,11 @@
 CAYMAN ISLANDS
 
-Freedom of Information Law
+Freedom of Information Act
+(2021 Revision)
 FREEDOM OF INFORMATION (GENERAL)
-REGULATIONS, 2008
+REGULATIONS
+(2021 Revision)
 
-(SL 30 of 2008)
 
 
 
@@ -12,118 +13,132 @@ REGULATIONS, 2008
 
 PUBLISHING DETAILS
 
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Freedom of Information (General) Regulations, 2008
+The Freedom of Information (General) Regulations, 2008 made the 14th October, 2008
+as amended by Law 56 of 2020.
+
+Consolidated with —
+Freedom of Information (General) (Amendment) Regulations, 2020 made the 24th
+November, 2020
+
+Originally enacted —
+
+Law 56 of 2020-7th December, 2020
+
+
+Consolidated and revised this 31st day of December, 2020.
+
+Freedom of Information (General) Regulations (2021 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Freedom of Information Law
+Freedom of Information Act
+(2021 Revision)
 FREEDOM OF INFORMATION (GENERAL)
-REGULATIONS, 2008
-(SL 30 of 2008)
+REGULATIONS
+(2021 Revision)
 Arrangement of Regulations
 Regulation
 Page
 PART I - PRELIMINARY
 1.
-Citation ......................................................................................................................................5
+Citation ......................................................................................................................................... 5
 2.
-Definitions ..................................................................................................................................5
+Definitions ..................................................................................................................................... 5
 PART II - RIGHT OF ACCESS
 General
-7
+6
 3.
-Applying for access ....................................................................................................................7
+Repealed ...................................................................................................................................... 6
 4.
-Applications by third parties .......................................................................................................8
+Applications by third parties .......................................................................................................... 6
 5.
-Provision of access ....................................................................................................................8
+Provision of access ....................................................................................................................... 7
 6.
-Reasonable search ....................................................................................................................8
+Reasonable search ....................................................................................................................... 7
 7.
-Receipt and acknowledgement of requests ................................................................................8
+Receipt and acknowledgement of requests .................................................................................. 7
 8.
-Access to records during working hours.....................................................................................8
+Access to records during working hours....................................................................................... 7
 9.
-Transfer of requests ...................................................................................................................9
+Transfer of requests ..................................................................................................................... 7
 10.
-Unreasonable diversion of resources .........................................................................................9
+Unreasonable diversion of resources ........................................................................................... 8
 Personal information and third party rights
-10
+9
 11.
-Notice to third parties ............................................................................................................... 10
+Notice to third parties .................................................................................................................... 9
 12.
-Notification of decisions to grant access and right of appeal .................................................... 11
+Notification of decisions to grant access and right of appeal ..................................................... 10
 13.
-Application for access: personal information ............................................................................ 11
+Application for access: personal information .............................................................................. 10
 Fees
-12
+11
 14.
-Fees in general ........................................................................................................................ 12
-15.
-Waiver of fees .......................................................................................................................... 12
+Fees in general ........................................................................................................................... 11
 
 Arrangement of Regulations
-Freedom of Information (General) Regulations, 2008
+Freedom of Information (General) Regulations (2021 Revision)
 
 
+15.
+Waiver of fees ............................................................................................................................ 11
 16.
-Expedited service .................................................................................................................... 13
-PART III - AMENDMENT AND ANNOTATION
+Expedited service ....................................................................................................................... 11
+PART III - REPEALED
 17.
-Form of application .................................................................................................................. 13
+Repealed .................................................................................................................................... 12
 18.
-Manner of amending personal records ..................................................................................... 13
+Repealed .................................................................................................................................... 12
 19.
-Manner of annotating personal records .................................................................................... 14
+Repealed .................................................................................................................................... 12
 PART IV - INTERNAL REVIEW
 20.
-Internal review ......................................................................................................................... 14
+Internal review ............................................................................................................................ 12
 PART V - INFORMATION MANAGERS
 21.
-Functions of information managers .......................................................................................... 14
+Functions of information managers ............................................................................................ 13
 22.
-Delegation of functions ............................................................................................................ 15
+Delegation of functions .............................................................................................................. 14
 23.
-Sharing of information managers ............................................................................................. 16
+Sharing of information managers ............................................................................................... 14
 24.
-Duty to keep register of applications ........................................................................................ 16
+Duty to keep register of applications .......................................................................................... 14
 25.
-List of public authorities ........................................................................................................... 16
+List of public authorities ............................................................................................................. 15
 PART VI - MISCELLANEOUS
 26.
-Requests on behalf of minors .................................................................................................. 16
+Requests on behalf of minors .................................................................................................... 15
 SCHEDULE 1
-19
-PARTICULARS TO BE SET OUT IN THE FORM OF APPLICATION FOR ACCESS
-19
+17
+SCOPE OF “PERSONAL INFORMATION”
+17
 SCHEDULE 2
-20
-FORM OF LETTER OF ACKNOWLEDGEMENT
-20
+19
+FORM OF ACKNOWLEDGEMENT
+19
 SCHEDULE 3
-21
+20
 FEES
-21
-SCHEDULE 4
+20
+ENDNOTES
 23
-PARTICULARS TO BE SET OUT IN THE FORM OF APPLICATION FOR AMENDMENT OR
-ANNOTATION OF A PERSONAL RECORD
-23
+Table of Legislation history: ................................................................................................................. 23
 
 
-Freedom of Information (General) Regulations, 2008
+Freedom of Information (General) Regulations (2021 Revision)
 Regulations 1
 
 
 CAYMAN ISLANDS
 
-Freedom of Information Law
+Freedom of Information Act
+(2021 Revision)
 FREEDOM OF INFORMATION (GENERAL)
-REGULATIONS, 2008
-(SL 30 of 2008)
-In exercise of the powers conferred by sections 13 and 57 of the Freedom of Information
-Law, 2007, the Governor in Cabinet makes the following Regulations —
+REGULATIONS
+(2021 Revision)
+
 PART I - PRELIMINARY
