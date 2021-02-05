@@ -1,58 +1,67 @@
 CAYMAN ISLANDS
 
 
-TOBACCO PRODUCT AND
 INTOXICATING LIQUOR ADVERTISING
-LAW
+ACT
+(2021 Revision)
 
-(1998 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Revised under the authority of the Law Revision Law (19 of 1975).
+Law 21 of 1986 consolidated with Law 18 of 2008 (part) and Law 56 of 2020.
+
+Revised under the authority of the Law Revision Act (2020 Revision).
 
 Originally enacted —
-Law 21 of 1986-24th November, 1986.
-Revised this 27th day of January, 1998.
+Law 21 of 1986-24th November, 1986
+Law 18 of 2008-15th October, 2008 (part)
+Law 56 of 2020-7th December, 2020.
 
-Tobacco Product and Intoxicating Liquor Advertising Law
+Consolidated and revised this 31st December, 2020.
+
+
+Note (not forming part of this Act): This revision replaces the 1998 Revision which
+should now be discarded.
+
+Intoxicating Liquor Advertising Act (2021 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-TOBACCO PRODUCT AND INTOXICATING
-LIQUOR ADVERTISING LAW
-(1998 Revision)
+INTOXICATING LIQUOR ADVERTISING ACT
+(2021 Revision)
 Arrangement of Sections
 Section
 Page
 1.
-Short title ...................................................................................................................................5
+Short title ...................................................................................................................................... 5
 2.
-Definitions ..................................................................................................................................5
+Definitions ..................................................................................................................................... 5
 3.
-Health warning in advertisements of tobacco products...............................................................6
+Repealed ...................................................................................................................................... 6
 4.
-Restrictions on advertisements ..................................................................................................6
+Restrictions on advertisements .................................................................................................... 6
 5.
-Regulations ...............................................................................................................................6
+Regulations ................................................................................................................................... 6
 6.
-Offences ....................................................................................................................................6
+Offences ....................................................................................................................................... 6
+ENDNOTES
+7
+Table of Legislation history: ................................................................................................................... 7
 
 
 
-Tobacco Product and Intoxicating Liquor Advertising Law
+Intoxicating Liquor Advertising Act (2021 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-TOBACCO PRODUCT AND INTOXICATING
-LIQUOR ADVERTISING LAW
-(1998 Revision)
+INTOXICATING LIQUOR ADVERTISING ACT
+(2021 Revision)
