@@ -2,8 +2,8 @@ CAYMAN ISLANDS
 
 
 INTERNATIONAL TAX CO-OPERATION
-(ECONOMIC SUBSTANCE) LAW
-(2020 Revision)
+(ECONOMIC SUBSTANCE) ACT
+(2021 Revision)
 
 
 
@@ -12,24 +12,36 @@ INTERNATIONAL TAX CO-OPERATION
 
 
 PUBLISHING DETAILS
-Law 45 of 2018 consolidated with —
+Law 45 of 2018 consolidated with Laws 7 of 2020 and 56 of 2020 and with the
 International Tax Co-operation (Economic Substance) (Amendment of Schedule)
-Regulations, 2019 (SL#10 of 2019),
-International Tax Co-operation (Economic Substance) (Amendment of Schedule)
-(No. 2) Regulations, 2019 (SL#20 of 2019),
-International Tax Co-operation (Economic Substance) (Amendment of Schedule)
-(No.3) Regulations, 2019 (SL#33 of 2019).
+Regulations, 2019 (SL#10 of 2019), the International Tax Co-operation (Economic
+Substance) (Amendment of Schedule) (No. 2) Regulations, 2019 (SL#20 of 2019), the
+International Tax Co-operation (Economic Substance) (Amendment of Schedule) (No.3)
+Regulations, 2019 (SL#33 of 2019) and the International Tax Co-operation (Economic
+Substance) (Amendment of Schedule) Regulations, 2020 (SL#90 of 2020).
+
+Originally enacted —
+Law 45 of 2018-17th December, 2018
+Law 7 of 2020-31st January, 2020
+Law 56 of 2020-7th December, 2020.
 
 Originally made —
 Regulations, 2019-22nd February, 2019
 Regulations (No. 2), 2019-30th April, 2019
-Regulations (No. 3), 2019-10th September, 2019.
+Regulations (No. 3), 2019-10th September, 2019
+Regulations, 2020-9th July, 2020
+.
 
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Consolidated and revised this 31st December, 2019.
 
-International Tax Co-operation (Economic Substance) Law (2020
+Consolidated and revised this 31st December, 2020.
+
+
+Note (not forming part of this Act): This revision replaces the 2020 Revision which
+should now be discarded.
+
+International Tax Co-operation (Economic Substance) Act (2021
 Revision)
 Arrangement of Sections
 
@@ -38,52 +50,54 @@ CAYMAN ISLANDS
 
 
 INTERNATIONAL TAX CO-OPERATION
-(ECONOMIC SUBSTANCE) LAW
-(2020 Revision)
+(ECONOMIC SUBSTANCE) ACT
+(2021 Revision)
 Arrangement of Sections
 Section
 Page
 1.
-Short title ...................................................................................................................................5
+Short title ...................................................................................................................................... 5
 2.
-Interpretation .............................................................................................................................5
+Interpretation ................................................................................................................................ 5
 3.
-Functions of the Authority ..........................................................................................................6
+Functions of the Authority ............................................................................................................. 6
 4.
-Requirement to satisfy economic substance test .......................................................................6
+Requirement to satisfy economic substance test ......................................................................... 6
 5.
-Guidance ...................................................................................................................................8
+Guidance ...................................................................................................................................... 8
 6.
-Determination of whether economic substance test is satisfied ..................................................8
+Determination of whether economic substance test is satisfied ................................................... 8
 7.
-Requirement to provide information ...........................................................................................8
+Requirement to provide information ............................................................................................. 8
 8.
-Failure to satisfy economic substance test ............................................................................... 10
+Failure to satisfy economic substance test ................................................................................. 12
 9.
-Appeal ..................................................................................................................................... 13
+Appeal ........................................................................................................................................ 14
 10.
-Sharing of information .............................................................................................................. 13
+Sharing of information ................................................................................................................ 14
 11.
-Confidentiality .......................................................................................................................... 13
+Confidentiality ............................................................................................................................. 16
 12.
-Immunity .................................................................................................................................. 14
+Immunity ..................................................................................................................................... 16
 13.
-Misleading information ............................................................................................................. 14
+Misleading information ................................................................................................................ 16
 14.
-Offence by officers of a body corporate.................................................................................... 14
+Offence by officers of a body corporate ...................................................................................... 17
 15.
-Regulations ............................................................................................................................. 15
+Regulations ................................................................................................................................. 17
 16.
-Savings, transitional and consequential provisions .................................................................. 15
+Savings, transitional and consequential provisions .................................................................... 17
 SCHEDULE
-17
+19
+Construction of words and expressions
+19
 ENDNOTES
-25
-Table of Legislation History: .............................................................................................................. 25
+27
+Table of Legislation History: ................................................................................................................. 27
 
 
 
-International Tax Co-operation (Economic Substance) Law (2020
+International Tax Co-operation (Economic Substance) Act (2021
 Revision)
 Section 1
 
@@ -92,5 +106,5 @@ CAYMAN ISLANDS
 
 
 INTERNATIONAL TAX CO-OPERATION
-(ECONOMIC SUBSTANCE) LAW
-(2020 Revision)
+(ECONOMIC SUBSTANCE) ACT
+(2021 Revision)
