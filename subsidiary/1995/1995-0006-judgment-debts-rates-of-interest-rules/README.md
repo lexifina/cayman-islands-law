@@ -1,5 +1,5 @@
 # Judgment Debts (Rates of Interest) Rules
 
-Item number 1995-0006. Version: SL 6 of 1995. In force from 1995-05-01.
+Item number 1995-0006. Version: 2021 Revision. In force from 2021-02-05.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/1995/1995-0006/1995-0006_SL%206%20of%201995.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/1995/1995-0006/1995-0006_2021%20Revision.pdf
