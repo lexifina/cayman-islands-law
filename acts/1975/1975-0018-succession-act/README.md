@@ -1,5 +1,5 @@
 # Succession Act
 
-Item number 1975-0018. Version: 2006 Revision. In force from 2006-08-07.
+Item number 1975-0018. Version: 2021 Revision. In force from 2021-02-19.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0018/1975-0018_2006%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0018/1975-0018_2021%20Revision.pdf
