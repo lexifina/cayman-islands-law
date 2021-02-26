@@ -1,40 +1,38 @@
 2. Personalized Plates
 
 (i)
-“Islands in the Sun” with a white
-sandy beach background showing
-the portrait of a Cayman parrot and
-orchid;
-(ii) Yellow background and black
-letters;
-(iii) “Underwater Wonderland Cayman
-Islands”
-showing
-underwater
-scenery of coral, fish and turtle;
-(iv) “Preserve our Coral Reefs Cayman
-Islands”
-showing
-underwater
-scenery of coral, angel fish and
-turtle; and
-(v) “Islands in the Sun” with a white
-sandy beach background showing
-the portrait of a Cayman parrot.
+White background consisting of
+black
+letters
+or
+numbers
+or
+alphanumeric numbers;
+(ii) White background consisting of
+black numbers showing underwater
+scenery of three stingrays;
+(iii) White
+background
+with
+black
+numbers showing a pair of West
+Indian whistling ducks;
+(iv) White
+background
+with
+black
+letters showing underwater scenery
+of coral.
 3.
-Water Sport Plates (Public
-Transport only)
+Tour, omnibus, water sports and
+taxi plates (public transport
+only), school vehicles (public
+transport),
+station
+wagons
+licensed as taxis.
 3.
-Aqua background with white letters
-4.
-Tour Plates (Public Transport
-only)
-4.
-Red background with white letters
-5.
-Omnibus
-Plates
-(Public
-Transport only)
-5.
-Blue background with white letters
+White background consisting of red
+numbers showing graphic designs of
+three green stars with blue outlines and a
+green turtle with blue outlines.
