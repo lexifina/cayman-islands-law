@@ -1,5 +1,5 @@
 # Trusts Act
 
-Item number 1967-0006. Version: 2020 Revision. In force from 2020-01-16.
+Item number 1967-0006. Version: 2021 Revision. In force from 2021-02-26.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1967/1967-0006/1967-0006_2020%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/1967/1967-0006/1967-0006_2021%20Revision.pdf
