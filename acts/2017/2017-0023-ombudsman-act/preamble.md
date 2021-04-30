@@ -1,104 +1,98 @@
 CAYMAN ISLANDS
 
 
-OMBUDSMAN LAW, 2017
-
-(Law 23 of 2017)
-
+OMBUDSMAN ACT
+(2021 Revision)
 
 
 
-Law 23 of 2017
 
 PUBLISHING DETAILS
-Section 3 of the Ombudsman Law, 2017 shall come into force on 26th April, 2017
-The provisions of the Ombudsman Law, 2017 (except section 3 which came into force on
-26th April, 2017, Part 3 of Schedule 2 and section 8(2)(a) as it relates to Part 3 of
-Schedule 2) shall come into force on 13th September, 2017.
-The provisions of Part 3 of Schedule 2 of the Ombudsman Law, 2017, and section 8(2)(a)
-of the Ombudsman Law, 2017 as it relates to Part 3 of Schedule 2 shall come into force
-on the 17th day of January, 2018.
+Law 23 of 2017 consolidated with Law 56 of 2021 and with the Ombudsman Act, 2017
+(Amendment of Schedule 2) Order, 2019 (SL29 of 2021).
 
-Ombudsman Law, 2017
+Revised under the authority of the Law Revision Act (2020 Revision).
+
+Originally enacted —
+Law 23 of 2017-27th March, 2017
+Law 56 of 2020-7th December, 2020.
+
+Originally made —
+Order, 2021-22nd October, 2019.
+
+Consolidated and revised this 31st day of March, 2021.
+
+Ombudsman Act (2021 Revision)
 Arrangement of Sections
 
-Law 23 of 2017
 
 CAYMAN ISLANDS
 
 
-OMBUDSMAN LAW, 2017
-(Law 23 of 2017)
+OMBUDSMAN ACT
+(2021 Revision)
 Arrangement of Sections
 Section
 Page
 PART 1 - PRELIMINARY
 1.
-Short title and commencement ..................................................................................................5
+Short title ...................................................................................................................................... 5
 2.
-Interpretation .............................................................................................................................5
+Interpretation ................................................................................................................................ 5
 3.
-Appointment of Ombudsman .....................................................................................................6
+Appointment of Ombudsman ........................................................................................................ 5
 4.
-Oath of Office ............................................................................................................................7
+Oath of Office ............................................................................................................................... 6
 5.
-Salary and emoluments .............................................................................................................7
+Salary and emoluments ................................................................................................................ 6
 6.
-Independence ............................................................................................................................7
+Independence ............................................................................................................................... 7
 7.
-Staff ...........................................................................................................................................7
+Staff .............................................................................................................................................. 7
 8.
-Functions of Ombudsman and Deputy Ombudsmen ..................................................................7
+Functions of Ombudsman and Deputy Ombudsmen ................................................................... 7
 9.
-Alternative methods for resolution of matter ...............................................................................8
+Alternative methods for resolution of matter ................................................................................. 8
 10.
-Advisers.....................................................................................................................................8
+Advisers ........................................................................................................................................ 8
 11.
-Annual and extraordinary reports ...............................................................................................8
+Annual and extraordinary reports ................................................................................................. 8
 12.
-Immunity ....................................................................................................................................9
+Immunity ....................................................................................................................................... 9
 13.
-Indemnity ...................................................................................................................................9
+Indemnity ...................................................................................................................................... 9
 14.
-Use of title “Ombudsman” ..........................................................................................................9
+Use of title “Ombudsman” ............................................................................................................. 9
 15.
-Regulations ............................................................................................................................. 10
+Regulations ................................................................................................................................... 9
 16.
-Transitional provisions ............................................................................................................. 10
+Transitional provisions .................................................................................................................. 9
 SCHEDULE 1
 11
 OATH FOR THE DUE EXECUTION OF THE OFFICE OF OMBUDSMAN
 11
 SCHEDULE 2
 12
-LAWS IN RESPECT OF WHICH THE OMBUDSMAN HAS RESPONSIBILITY
+ACTS IN RESPECT OF WHICH THE OMBUDSMAN HAS RESPONSIBILITY
 12
 
+Arrangement of Sections
+Ombudsman Act (2021 Revision)
 
 
-Ombudsman Law, 2017
+ENDNOTES
+15
+Table of Legislation history: ................................................................................................................. 15
+
+
+Ombudsman Act (2021 Revision)
 Section 1
 
-Law 23 of 2017
 
 CAYMAN ISLANDS
 
 
-OMBUDSMAN LAW, 2017
-(Law 23 of 2017)
-A
-LAW
-TO
-CREATE
-THE
-OFFICE
-OF
-OMBUDSMAN
-CHARGED
-WITH
-RESPONSIBILITY FOR INVESTIGATING AND RESOLVING COMPLAINTS UNDER
-PRESCRIBED LAWS; TO CREATE THE OFFICE OF DEPUTY OMBUDSMAN FOR
-THE PURPOSE OF ASSISTING THE OMBUDSMAN IN THE PERFORMANCE OF
-THOSE RESPONSIBILITIES; AND TO MAKE PROVISION FOR RELATED MATTERS
-ENACTED by the Legislature of the Cayman Islands.
+OMBUDSMAN ACT
+(2021 Revision)
+
 PART 1 - PRELIMINARY
