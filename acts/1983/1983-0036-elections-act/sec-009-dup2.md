@@ -25,13 +25,13 @@ agent appointed.
 officer by the candidate’s election agent instead of by the candidate.
 (6) In this Part, references to agents shall be taken as references to agents whose
 appointments have been duly made and notified and, in the case of agents
-appointed under subrule (2), who are within the number authorised by the
-returning officer.
 
-Elections Act (2021 Revision)
+Elections Act (2022 Revision)
 SCHEDULE 3
 
 
+appointed under subrule (2), who are within the number authorised by the
+returning officer.
 (7) A candidate may themselves do any act or thing which any agent of that
 candidate, if appointed, would have been authorised to do, or may assist that
 person’s agent in doing any such act or thing.
@@ -39,11 +39,12 @@ person’s agent in doing any such act or thing.
 the presence of the candidates or their agents, the non-attendance of any such
 candidate or agent at the time and place appointed for the purpose shall not, if
 the act or thing is otherwise duly done, invalidate the act or thing done.
+10.
 Declaration of secrecy
 10. (1) Every person attending the proceedings on the issue or receipt of postal ballot
-papers shall make a declaration of secrecy in the Form E as set out in the
-Appendix, or in a form as near thereto as circumstances admit, before the issue
-of postal ballot papers:
+papers shall make a declaration of secrecy in  Form E as set out in the Appendix,
+or in a form as near thereto as circumstances admit, before the issue of postal
+ballot papers:
 Provided that if any person only attends the proceedings on the receipt of postal
 ballot papers that person need not make the declaration before the issue but shall
 make it before that person is permitted to attend the proceedings on the receipt
@@ -65,17 +66,18 @@ ballot papers and of the number of agents such candidate may appoint under rule
 shall notify each candidate as soon as practicable of the time and place at which
 that returning officer will make such subsequent issue and of the number of
 agents such candidate may appoint under rule 9(2) to attend such issue.
+
+SCHEDULE 3
+Elections Act (2022 Revision)
+
+
+12.
 Marking of postal ballot papers
 12. (1) Before the issue of a postal ballot paper the name and number of the elector shall
 be called out and such number shall be marked on the counterfoil and a mark
 shall be placed in the absent electors’ list against the number of the elector to
 denote that a ballot paper has been issued to the elector but without showing the
 particular ballot paper issued.
-
-SCHEDULE 3
-Elections Act (2021 Revision)
-
-
 (2) The number of a postal ballot paper shall be marked on the declaration of
 identity sent with that paper.
 13.
@@ -96,10 +98,12 @@ delivered by the returning officer to the nearest head post office, or such othe
 office as may be arranged with the Postmaster General and the Postmaster
 General shall stamp with the post office date stamp a form of receipt to be
 presented by the returning officer stating the number of envelopes so delivered
-and shall, by Cayman Islands Postal Service Express Mail Service, immediately
-forward such envelopes for delivery to the persons to whom they are addressed.
-(2) A postal elector shall, at the postal elector’s expense, return the postal elector’s
-postal ballot by a trackable courier service.
+and shall, by Cayman Islands Postal Service Express Mail Serviceor such other
+postal delivery or trackable courier service as may be determined by the
+Supervisor, immediately forward such envelopes for delivery to the persons to
+whom they are addressed.
+(2) The Elections Office shall provide to each postal elector, a prepaid return slip
+which the postal elector shall use to return the postal elector’s postal ballot.
 16.
 Provision of postal electors ballot boxes
 16. (1) The returning officer shall, at the proceedings on the original issue of postal
@@ -109,6 +113,11 @@ covering envelopes when returned by the postal electors.
 shall then be locked by the returning officer and sealed with the seal of the
 returning officer and the seals of such of the agents as desire to affix their seal
 in such manner as to prevent its being opened without breaking the seals.
+
+Elections Act (2022 Revision)
+SCHEDULE 3
+
+
 (3) Every such ballot box shall be marked “Postal electors ballot box” and with the
 name of the electoral district for which the election is held.
 (4) The returning officer shall make provision for the safe custody of every
@@ -118,11 +127,6 @@ Sealing up of absent electors’ lists and counterfoils
 17. (1) The returning officer as soon as practical after the completion of the issue of the
 postal ballot papers and in the presence of the agents, shall make up in separate
 packets —
-
-Elections Act (2021 Revision)
-SCHEDULE 3
-
-
 (a) a marked copy of the absent electors’ list; and
 (b) the counterfoils of those ballot papers which were issued,
 and shall seal such packets.
@@ -154,6 +158,11 @@ a ballot paper envelope or, there being no ballot paper envelope, a ballot paper
 that returning officer shall mark the covering envelope “Rejected”, attach
 thereto the contents (if any) of the covering envelope and place it in a separate
 receptacle (hereinafter referred to as “the receptacle for votes rejected”). If the
+
+SCHEDULE 3
+Elections Act (2022 Revision)
+
+
 covering envelope does not contain the declaration separately, the returning
 officer shall open the ballot paper envelope to ascertain if the declaration is
 inside that envelope.
@@ -164,11 +173,6 @@ been duly signed and authenticated and, if that returning officer is not so
 satisfied, that returning officer shall mark the declaration “Declaration rejected”,
 attach thereto the ballot paper envelope or, if there is no such envelope, the ballot
 paper, and place it in the receptacle for votes rejected:
-
-SCHEDULE 3
-Elections Act (2021 Revision)
-
-
 Provided that before so doing that returning officer shall show the declaration
 to the agents and, if any objection is made by any agent to that person’s decision,
 that returning officer shall add the words “Rejection objected”.
@@ -199,18 +203,19 @@ rejected,” attach thereto the ballot paper (if any) and place it in the
 receptacle for votes rejected.
 (8) Except for the purposes of ascertaining under subrule (3) whether a ballot paper
 envelope contains a declaration of identity or under subrule (7) whether the
+
+Elections Act (2022 Revision)
+SCHEDULE 3
+
+
 number on the declaration agrees with the number on the ballot paper, the
 returning officer shall not open the ballot paper envelopes before they are
 opened under rule 22.
+21.
 Sealing up rejected votes and declarations
 21. On the conclusion of the proceedings under rule 20, the returning officer shall put the
 contents of the receptacle for votes rejected and the contents of the receptacle for
 valid declarations of identity into two separate packets and shall seal up such packets.
-
-Elections Act (2021 Revision)
-SCHEDULE 3
-
-
 22.
 Opening of ballot paper envelopes
 22. (1) After sealing up the said packets the returning officer shall open separately each
@@ -231,6 +236,10 @@ Count of postal ballots
 23. The ballot box referred to in rule 20(1) and the ballot papers placed therein under
 rules 20 and 22 shall respectively be treated in all respects as a ballot box and ballot
 papers for the purposes of section 58.
+23A. Postal and mobile station ballot papers to be mixed prior to count
+23A. A returning officer shall not count the votes given on any ballot papers until postal
+ballot papers and mobile station ballot papers have been mixed with the ballot papers
+from at least one other ballot box.
 24.
 Forwarding of documents and handling of late ballots
 24. (1) The returning officer shall, at the same time as that returning officer forwards
@@ -238,6 +247,11 @@ the documents mentioned in section 61, forward to the Supervisor —
 (a) any packet referred to in rule 17, 21 or 22 endorsing on each packet a
 description of its contents, the date of the election to which it relates and
 the name of the electoral district for which the election was held; and
+
+SCHEDULE 3
+Elections Act (2022 Revision)
+
+
 (b) a statement of the number of postal ballot papers issued in such form and
 giving such other particulars with respect to such papers as the Supervisor
 may require.
@@ -253,8 +267,9 @@ Form 26 in the Schedule of the Act but that for the words “General Election”
 shall be prescribed the word “By-Election”.
 
 
+
+Elections Act (2022 Revision)
 APPENDIX
-Elections Act (2021 Revision)
 
 
 APPENDIX
@@ -273,22 +288,23 @@ If married or in a civil partnership, name and street address of the spouse or c
 If unmarried and parents deceased, name and street address of next-of-kin
 Name, sex and street address of person to be appointed registration agent
 Declaration By Applicant
-I,  of  , whose name appears on the Register of Electors, temporarily absent from these
-Islands solemnly and sincerely declare that I am not disqualified from voting under the
-Elections Act (2021 Revision) and that —
-I desire to appoint  of to be my registration agent for the purpose of putting my name on
-the revised list of electors.
+I,                                                  of                                                        , whose name appears
+on the Register of Electors, temporarily absent from these Islands solemnly and sincerely
+declare that I am not disqualified from voting under the Elections Act (2022 Revision) and
+that —
+I desire to appoint                                                      of                                     to be my
+registration agent for the purpose of putting my name on the revised list of electors.
 Signed________________________________________
 Witness_______________________________________
 Declaration By Registration Agent
-I,  of
+I,                                                                      of
 do solemnly and sincerely declare that the information contained in the above form is
 correct to the best of my knowledge and belief.
 Signed_______________________________
 Witness______________________________
 
-Elections Act (2021 Revision)
 FORM B
+Elections Act (2022 Revision)
 
 
 FORM B
@@ -309,42 +325,45 @@ Address to which postal ballot paper shall be sent______________________________
 ________________________________________________________________________
 ________________________________________________________________________
 Declaration By Applicant
-I, , of
+I,                                               , of
 do solemnly and sincerely declare that the information contained in the above form is
 correct to the best of my knowledge and belief.
 Signature of applicant______________________________________
-Signature of witness ______________________________________
+Signature of witness   ______________________________________
 Full name of witness  ______________________________________
 Date____________________________, 20______.
 Declaration By Person Who Assists An Applicant
 (To be completed by a person who has assisted the applicant to complete the form or who
 has signed the form on behalf of the applicant, or both, where the applicant was not able,
 because of physical or other disability, to complete or sign the form.)
-I, , of , do solemnly and sincerely declare that I assisted the applicant by filling out and/or
-signing the above form in the presence of the applicant and on behalf of the applicant, and
-that in doing so I did not influence the applicant in any way but accurately recorded therein
-the wishes, information and reasons stated by the applicant, and that the information
-contained in the above form is correct to the best of my knowledge and belief.
+I,                                             , of                                                 , do solemnly and sincerely
+declare that I assisted the applicant by filling out and/or signing the above form in the
+presence of the applicant and on behalf of the applicant, and that in doing so I did not
+influence the applicant in any way but accurately recorded therein the wishes, information
+and reasons stated by the applicant, and that the information contained in the above form
+is correct to the best of my knowledge and belief.
 Signature of person making declaration_________________________________
-Signature of witness_________________________________________________
 
+Elections Act (2022 Revision)
 FORM B
-Elections Act (2021 Revision)
 
 
+Signature of witness_________________________________________________
 Full name of witness________________________________________________
 Date__________________________________________________, 20________.
 
 
 
-Elections Act (2021 Revision)
+
 FORM C
+Elections Act (2022 Revision)
 
 
 FORM C
 (rule 3(1))
 APPLICATION TO BE TREATED AS AN ABSENT ELECTOR VOTING
 AT A MOBILE STATION
+
 Name in full
 Mr./Mrs./Miss____________________________________________________________
 Street address
@@ -376,31 +395,33 @@ Declaration By Person Who Assists An Applicant
 (To be completed by a person who has assisted the applicant to complete the form or who
 has signed the form on behalf of the applicant, or both, where the applicant was not able,
 because of physical or other disability, to complete or sign the form.)
-I, , of  do solemnly and sincerely declare that I assisted the applicant by filling out and/or
-signing the above form in the presence of the applicant and on behalf of the applicant, and
-that in doing so I did not influence the applicant in any way but accurately recorded therein
-the wishes, information and reasons stated by the applicant, and that the information
-contained in the above form is correct to the best of my knowledge and belief.
-Signature of person making declaration__________________________________
+I,                                             , of                                                  do solemnly and sincerely
+declare that I assisted the applicant by filling out and/or signing the above form in the
+presence of the applicant and on behalf of the applicant, and that in doing so I did not
+influence the applicant in any way but accurately recorded therein the wishes, information
+and reasons stated by the applicant, and that the information contained in the above form
+is correct to the best of my knowledge and belief.
 
+Elections Act (2022 Revision)
 FORM C
-Elections Act (2021 Revision)
 
 
+Signature of person making declaration__________________________________
 Signature of witness_________________________________________________
 Full name of witness_________________________________________________
 Date_________________________________________________, 20__.
 
 
 
-Elections Act (2021 Revision)
 FORM D
+Elections Act (2022 Revision)
 
 
 FORM D
 (rule 8)
 DECLARATION OF IDENTITY
 Front of Form
+
 Ballot Paper No.__________
 I hereby declare that I am the person to whom the ballot paper numbered as above and the
 envelope in which it was enclosed (both of which I now produce) were sent.
@@ -409,6 +430,7 @@ or name and mark
 The abovementioned, who is personally known to me, has produced the ballot paper and
 the envelope above referred to and has signed the above declaration in my presence.
 Signature of witness________________________________________________
+
 Full name of witness________________________________________________
 (Please print)
 (See instructions on the back of this Form)
@@ -420,21 +442,23 @@ Before marking the accompanying ballot paper you must produce —
 the ballot paper showing the number thereon;
 (ii) this declaration; and
 (iii) the envelope in which you received this declaration and the ballot paper,
-to some person to whom you are known (not being a candidate at the election or the agent
-of a candidate), who will witness the declaration of identity.
+
+to some person to whom you are known (not being a candidate at the election or the
+agent of a candidate), who will witness the declaration of identity.
 (See other side.)
 2.
 You must sign the declaration of identity in the presence of the witness.
 3.
-You may vote for only  candidate/s.
+You may vote for only            candidate/s.
 4.
 You vote by marking the ballot paper on the right-hand side with a cross opposite the
 name of the candidate for whom you vote, thus X.
-You should mark the ballot paper secretly; if you cannot vote without the assistance of
-some other person, that person must not disclose how you have voted.
 
+You should mark the ballot paper secretly; if you cannot vote without the assistance
+of some other person, that person must not disclose how you have voted.
+
+Elections Act (2022 Revision)
 FORM D
-Elections Act (2021 Revision)
 
 
 5.
@@ -453,39 +477,48 @@ post.
 
 
 
-Elections Act (2021 Revision)
 FORM E
+Elections Act (2022 Revision)
 
 
 FORM E
 (rule 10(1))
 DECLARATION OF SECRECY
-I, , of being a person attending the proceedings on the issue or receipt of postal ballot papers
-do solemnly and sincerely declare that I will keep secret all matters coming to my
-knowledge in the course of such proceedings, and that I will not divulge them to any person
-in any manner whatever save as required by the due process of law, and I realise that any
-breach of secrecy under this declaration makes me liable to the penalties prescribed in rule
-10(3) of the Elections Rules (2021 Revision).
+
+I,                                     , of                                                                         being a person
+attending the proceedings on the issue or receipt of postal ballot papers do solemnly and
+sincerely declare that I will keep secret all matters coming to my knowledge in the course
+of such proceedings, and that I will not divulge them to any person in any manner whatever
+save as required by the due process of law, and I realise that any breach of secrecy under
+this declaration makes me liable to the penalties prescribed in rule 10(3) of the Elections
+Rules (2022 Revision).
+
 Signed___________________________________
+
 Witness __________________________________
+
 Date ____________________20_____.
 
 
 
+Elections Act (2022 Revision)
 FORM F
-Elections Act (2021 Revision)
 
 
 FORM F
 Revoked
+
 Revoked by Rule 2(a) of the Election (Amendment) Rules, 2009.
 
 
 
 
 
-Elections Act (2021 Revision)
+
+
 SCHEDULE 4
+Elections Act (2022 Revision)
+
 
 
 SCHEDULE 4
@@ -527,32 +560,46 @@ notify the Supervisor of Elections, and the Supervisor of Elections shall thereu
 inform the elector of a date and time at which that person may attend at the Elections
 Office in order that the procedures for the issue of such electors registration card may
 be carried out.
+
+Elections Act (2022 Revision)
+SCHEDULE 4
+
+
 7.
 Each electors registration card shall be of a size no greater than 3 3/8” x 2 1/8” nor
 less than 2 7/8” x 1 7/8”, shall be produced by means of a system approved by the
 Supervisor of Elections and shall be so produced that the information, photograph
 and signatures contained thereon shall be incapable of alteration.
-
-SCHEDULE 4
-Elections Act (2021 Revision)
-
-
-Publication in consolidated and revised form authorised by the Cabinet this 5th day
-of January, 2020.
-Kim Bullings
+Publication in consolidated and revised form authorised by the Cabinet this 11th
+day of January, 2022.
+ Kim Bullings
 Clerk of Cabinet
 
-Elections Act (2021 Revision)
+
+
+Elections Act (2022 Revision)
 ENDNOTES
 
 
 ENDNOTES
 Table of Legislation history:
 SL #
-Law #
+Law/Act#
 Legislation
-Commencememt
+Commencement
 Gazette
+36/2021
+ Elections (Amendment) (No. 2) Rules, 2021
+13-Apr-2021
+LG28/2021/s1
+18/2021
+ Elections (Amendment) Rules, 2021
+1-Mar-2021
+LG20/2021/s1
+
+ Elections Act (2021 Revision)
+29-Jan-2021
+LG9/2021/s1
 
 56/2020 Citation of Acts of Parliament Act, 2020
 3-Dec-2020
@@ -639,8 +686,8 @@ GE11/1999/s2
 23-Nov-1998
 G24/1998/s1
 
-19/1996 Elections Law (1995 Revision) (Amendment) (Prohibition
-of Advertising, Etc.) Law, 1996
+19/1996 Elections Law (1995 Revision) (Amendment)
+(Prohibition of Advertising, Etc.) Law, 1996
 11-Nov-1996
 G23/1996/s5
 
@@ -658,7 +705,18 @@ G8/1995/s2
 
 10/1992 Elections (Amendment) Law, 1992
 2-Sep-1992
-GE12-Aug/1992/s1
+GE12-
+Aug/1992/s1
+
+ENDNOTES
+Elections Act (2022 Revision)
+
+
+SL #
+Law/Act#
+Legislation
+Commencement
+Gazette
 7/1992
  Elections (Amendment) Rules, 1992
 19-May-1992
@@ -673,16 +731,6 @@ G11/1990/s1
 22-Oct-1990
 G22/1990/s7
 
-ENDNOTES
-Elections Act (2021 Revision)
-
-
-SL #
-Law #
-Legislation
-Commencememt
-Gazette
-
 15/1988 Elections (Amendment) Law, 1988
 24-Oct-1988
 G22/1988/s7
@@ -692,8 +740,12 @@ G22/1988/s7
 G8/1987/s5
 
 36/1983 Elections Law, 1983
-11-Jan-1984
-GE11-Jan/1984/s2
+11-Jan-1984 GE11-Jan/1984/s2
+
+
+
+
+
 
 
 
@@ -717,4 +769,4 @@ phrase ‘under sentence of death, is spent.
 
 
 
-(Price: $31.20)
+(Price: $32.00)

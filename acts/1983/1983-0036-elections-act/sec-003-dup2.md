@@ -5,11 +5,6 @@ officer in Form B or C in the Appendix, or a form to the like effect. The form
 shall be completed by the applicant and signed by that elector in the presence of
 a witness, who must then also sign the form and write in that person’s full name
 in the spaces provided:
-
-SCHEDULE 3
-Elections Act (2021 Revision)
-
-
 Provided that if the applicant is not able, because of physical or other disability,
 to complete or sign the form without assistance it may be completed or signed,
 or both, in the presence of the applicant and in the applicant’s name by some
@@ -41,11 +36,13 @@ or to imprisonment for six months and such application is also void.
 (a) signs the declaration by the applicant or signs the declaration by a person
 who assists an applicant in Form B or C knowing or believing the
 declaration to be false; or
+
+Elections Act (2022 Revision)
+SCHEDULE 3
+
+
 (b) completes Form B or C on behalf of the applicant or signs Form B or C on
 behalf of the applicant, without also completing the declaration by a person
 who assists an applicant,
 commits an offence and is liable on conviction to a fine of five hundred dollars
 or to imprisonment for six months.
-
-Elections Act (2021 Revision)
-SCHEDULE 3
