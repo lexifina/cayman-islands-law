@@ -1,0 +1,5 @@
+3. Remuneration of receiver (O.30, r.3)
+
+A person appointed receiver shall be allowed such proper remuneration, if any, as
+may be authorised by the Court and the Court may direct that such remuneration shall
+be fixed by reference to such scales or rates of professional charges as it thinks fit.

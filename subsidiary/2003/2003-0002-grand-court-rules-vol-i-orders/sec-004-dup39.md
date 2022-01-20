@@ -1,0 +1,10 @@
+4. Account to be made, verified etc. (O.43, r.4)
+
+(1) Where an account has been ordered to be taken, the accounting party must make
+out the accounting party’s account and, unless the Court otherwise directs,
+verify it by an affidavit to which the account must be exhibited.
+(2) The items on each side of the account must be numbered consecutively.
+(3) Unless the order for the taking of the account otherwise directs, the accounting
+party must file the account with the Court and must at the same time notify the
+other parties that the accounting party has done so and of the filing of any
+affidavit verifying the account and of any supporting affidavit.

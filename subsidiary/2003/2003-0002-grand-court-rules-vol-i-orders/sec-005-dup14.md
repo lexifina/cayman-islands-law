@@ -1,0 +1,13 @@
+5. Court may order separate trials, etc. (O.15, r.5)
+
+(1) If claims in respect of two or more causes of action are included by a plaintiff
+in the same action or by a defendant in a counterclaim, or if two or more
+plaintiffs or defendants are parties to the same action, and it appears to the Court
+that the joinder of causes of action or of parties, as the case may be, may
+embarrass or delay the trial or is otherwise inconvenient, the Court may order
+separate trials or make such other order as may be expedient.
+(2) If it appears on the application of any party against who a counterclaim is made
+that the subject matter of the counterclaim ought for any reason be disposed of
+by a separate action, the Court may order the counterclaim to be struck out or
+may order it to be tried separately or may make such other order as may be
+expedient.

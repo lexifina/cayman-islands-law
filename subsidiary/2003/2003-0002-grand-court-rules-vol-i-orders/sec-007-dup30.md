@@ -1,0 +1,10 @@
+7. Delay in prosecution of accounts, etc. (O.43, r.7)
+
+(1) If it appears to the Court that there is undue delay in the prosecution of any
+accounts or inquiries, or any other proceedings under any judgment or order, the
+Court may require the party having the conduct of the proceedings or any other
+party to explain the delay and may then make such order for staying the
+proceedings or for expediting them or for the conduct thereof and for costs as
+the circumstances require.
+(2) The Court may direct any party to take over the conduct of the proceedings in
+question and to carry out any directions made by an order under this rule.

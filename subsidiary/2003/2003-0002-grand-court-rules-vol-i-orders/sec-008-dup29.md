@@ -1,0 +1,12 @@
+8. Distribution of fund before all persons entitled are ascertained (O.43, r.8)
+
+Where some of the persons entitled to share in a fund are ascertained, and difficulty
+or delay has occurred or is likely to occur in ascertaining the other persons so entitled,
+the Court may order or allow immediate payment of their shares to the persons
+ascertained without reserving any part of those shares to meet the subsequent costs of
+ascertaining those other persons.
+
+Grand Court Rules - Vol I (2022 Consolidation)
+ORDER 43
+
+Consolidated as at 31st December, 2021

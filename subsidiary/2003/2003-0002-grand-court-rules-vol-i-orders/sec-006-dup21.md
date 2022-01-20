@@ -1,0 +1,6 @@
+6. Applications affecting party who has not acknowledged service (O.28, r.6)
+
+Where in a cause or matter begun by originating summons an application is made to
+the Court for an order affecting a party who has failed to acknowledge service, the
+Court hearing the application may require to be satisfied in such manner as it thinks
+fit that the party has so failed.

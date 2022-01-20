@@ -1,0 +1,4 @@
+2. Personal service: how effected (O.65, r.2)
+
+Personal service of a document is effected by leaving a copy of the document with
+the person to be served.
