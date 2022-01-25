@@ -2,26 +2,29 @@ CAYMAN ISLANDS
 
 
 MENTAL HEALTH ACT
-(2021 Revision)
+(2022 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Law 10 of 2013 consolidated with Laws 40 of 2020 and 56 of 2020.
+Law 10 of 2013 consolidated with Law 40 of 2020 and as amended by Act 56 of 2020.
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
 Originally enacted —
 Law 10 of 2013-25th March, 2013
 Law 40 of 2020-4th September, 2020
-Law 56 of 2020-7th December, 2020.
+Act 56 of 2020-7th December, 2020.
 
 
-Consolidated and revised this 31st day of December, 2020.
+Consolidated and revised this 31st day of December, 2021.
 
-Mental Health Act (2021 Revision)
+Note (not forming part of the Regulations): This revision replaces the 2021 Revision
+which should now be discarded.
+
+Mental Health Act (2022 Revision)
 Arrangement of Sections
 
 
@@ -29,7 +32,7 @@ CAYMAN ISLANDS
 
 
 MENTAL HEALTH ACT
-(2021 Revision)
+(2022 Revision)
 Arrangement of Sections
 Section
 Page
@@ -82,7 +85,7 @@ Effects of certain provisions of the Criminal Procedure Code ...................
 Repeal ........................................................................................................................................ 15
 
 Arrangement of Sections
-Mental Health Act (2021 Revision)
+Mental Health Act (2022 Revision)
 
 
 ENDNOTES
@@ -90,7 +93,7 @@ ENDNOTES
 Table of Legislation history: ................................................................................................................. 17
 
 
-Mental Health Act (2021 Revision)
+Mental Health Act (2022 Revision)
 Section 1
 
 
@@ -98,4 +101,4 @@ CAYMAN ISLANDS
 
 
 MENTAL HEALTH ACT
-(2021 Revision)
+(2022 Revision)
