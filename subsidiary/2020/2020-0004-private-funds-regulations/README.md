@@ -1,5 +1,5 @@
 # Private Funds Regulations
 
-Item number 2020-0004. Version: SL 4 of 2020. In force from 2020-02-07.
+Item number 2020-0004. Version: 2022 Revision. In force from 2022-01-31.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2020/2020-0004/2020-0004_SL%204%20of%202020.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2020/2020-0004/2020-0004_2022%20Revision.pdf
