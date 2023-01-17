@@ -1,20 +1,22 @@
 CAYMAN ISLANDS
 
-Customs Law
-(2017 Revision)
-CUSTOMS (BONDED WAREHOUSES)
+Customs and Border Control Act
+(2022 Revision)
+CUSTOMS AND BORDER CONTROL
+(BONDED WAREHOUSES)
 REGULATIONS
-(2019 Revision)
+(2023 Revision)
 
 
 
 
 Publishing Details
-Customs (Bonded Warehouses) Regulations (2019 Revision)
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
 
 
 PUBLISHING DETAILS
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
 Consolidating the —
 Customs (Prescribed Warehouses) Regulations, 1973 made the 21st November,
@@ -49,18 +51,19 @@ made the 13th February, 1990
 Customs (Prescribed Warehouse) Regulations, 1990 made the 11th July, 1990
 Customs (Bonded Warehouse) (Big Daddy’s Liquors) Regulations, 1991 made the
 26th November, 1991
+Customs (Bonded Warehouse) (Shellections) Regulations, 1992 made the 14th July,
+1992
 
-Customs (Bonded Warehouses) Regulations (2019 Revision)
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
 Publishing Details
 
 
-Customs (Bonded Warehouse) (Shellections) Regulations, 1992 made the 14th July,
-1992
 Customs (Bonded Warehouse) (Jacques Scott) Regulations, 1992 made the 25th
 February, 1992
 Customs (Bonded Warehouse) (Caymania Airport Ltd) Regulations, 1993 made the
 24th August, 1993
-Customs (Grand Cayman Bottlers & Blenders) Regulations, 1994 made the 7th
+Customs (Grand Cayman Bottlers and Blenders) Regulations, 1994 made the 7th
 June, 1994
 Customs (Bonded Warehouse) Tortuga Rum Co. Ltd Regulations, 1995 made the
 14th March, 1995
@@ -72,7 +75,7 @@ Customs (Bonded Warehouse) (Natural Products Importing Co. Ltd.) Regulations,
 1996 made the 30th April, 1996
 Customs (Bonded Warehouse) (Big Daddy’s Liquors) (Amendment) Regulations,
 1996 made the 15th October, 1996
-Customs (Bonded Warehouse) (Grand Cayman Bottlers & Blenders) Regulations,
+Customs (Bonded Warehouse) (Grand Cayman Bottlers and Blenders) Regulations,
 1996 made the 29th October, 1996
 Customs (Bonded Warehouse) (Island Companies Ltd.) Regulations, 1996 made the
 10th December, 1996
@@ -93,15 +96,16 @@ Customs (Bonded Warehouse) (Jacques Scott) (Amendment) Regulations, 1998
 made the 1st September, 1998
 Customs (Bonded Warehouse) (Big Daddy’s Liquors and Snacks) (Amendment)
 Regulations, 2000 made the 25th October, 2000
-
-Publishing Details
-Customs (Bonded Warehouses) Regulations (2019 Revision)
-
-
 Customs (Bonded Warehouse) (Cayman Airways Ltd.) Regulations, 2000 made the
 1st November, 2000
 Customs (Bonded Warehouse) (Island Companies Ltd.) (Landmark Building)
 Regulations, 2003 made the 21st January, 2003
+
+Publishing Details
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
+
+
 Customs ((Bonded Warehouse) (Island Man Rum Shop) Regulations, 2005 made
 the 5th April, 2005
 Customs (Bonded Warehouse) (Tortuga Rum Company Limited) Regulations, 2006
@@ -137,173 +141,141 @@ December, 2016
 Customs (Bonded Warehouses) (Amendment) Regulations, 2018 made the 20th
 February, 2018.
 
+Consolidated and revised this 31st day of December, 2022.
 
-Customs (Bonded Warehouses) Regulations (2019 Revision)
-Publishing Details
-
-
-Consolidated and revised this 1st day of January, 2019.
-
-Note (not forming part of the Regulations): This revision replaces the 2017 Revision
+Note (not forming part of the Regulations): This revision replaces the 2019 Revision
 which should now be discarded.
 
-
-Customs (Bonded Warehouses) Regulations (2019 Revision)
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Customs Law
-(2017 Revision)
-CUSTOMS (BONDED WAREHOUSES)
-REGULATIONS
-(2019 Revision)
+Customs and Border Control Act
+(2022 Revision)
+CUSTOMS AND BORDER CONTROL (BONDED
+WAREHOUSES) REGULATIONS
+(2023 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
-Citation ....................................................................................................................................... 11
+Citation ......................................................................................................................................7
 2.
-Prescribed warehouses .............................................................................................................. 11
+Prescribed warehouses .............................................................................................................7
 3.
-Warehouse keepers ................................................................................................................... 11
+Warehouse keepers ...................................................................................................................7
 SCHEDULE 1
-13
-Ernie Bodden........................................................................................................................................ 13
+9
 SCHEDULE 2
-14
-Edward Seymour .................................................................................................................................. 14
+10
 SCHEDULE 3
-15
-Norman Balfour Overton ...................................................................................................................... 15
+11
 SCHEDULE 4
-16
-Alan M. Dibben ..................................................................................................................................... 16
+12
 SCHEDULE 5
-17
-Everard A. Leacock .............................................................................................................................. 17
-
-Arrangement of Regulations
-Customs (Bonded Warehouses) Regulations (2019 Revision)
-
-
+13
 SCHEDULE 6
-18
-Mark A. Schofield ................................................................................................................................. 18
+14
 SCHEDULE 7
-19
-Dana Caswell ....................................................................................................................................... 19
+15
+Dana Caswell .................................................................................................................................... 15
+
+Arrangement of Regulations
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
+
+
 SCHEDULE 8
-20
-Willard Douglas .................................................................................................................................... 20
+16
 SCHEDULE 9
-21
-Carlene Hamaty ................................................................................................................................... 21
+17
 SCHEDULE 10
-22
-Robert Brenton .................................................................................................................................... 22
+18
 SCHEDULE 11
-23
-Rickey Bodden ..................................................................................................................................... 23
+19
 SCHEDULE 12
-24
-Brian Arney Barnes .............................................................................................................................. 24
+20
 SCHEDULE 13
-25
-Peter Wight .......................................................................................................................................... 25
+21
 SCHEDULE 14
-26
-Mike Flowers ........................................................................................................................................ 26
+22
 SCHEDULE 15
-27
-Dana Caswell ....................................................................................................................................... 27
+23
 SCHEDULE 16
-28
-Carlene Hamaty ................................................................................................................................... 28
+24
 SCHEDULE 17
-29
-Mark A. Schofield ................................................................................................................................. 29
+25
 SCHEDULE 18
-30
-David C. Dibben ................................................................................................................................... 30
+26
 SCHEDULE 19
-31
-Carlene Hamaty ................................................................................................................................... 31
+27
 SCHEDULE 20
-32
-Ernie Bodden ....................................................................................................................................... 32
-
-Customs (Bonded Warehouses) Regulations (2019 Revision)
-Arrangement of Regulations
-
-
+28
 SCHEDULE 21
-33
-Renard Frank Moxam........................................................................................................................... 33
+29
 SCHEDULE 22
-34
-William H. McTaggart ........................................................................................................................... 34
+30
 SCHEDULE 23
-35
-Renard Moxam ..................................................................................................................................... 35
+31
 SCHEDULE 24
-36
-Elvis McKeever Maria McKeever ......................................................................................................... 36
+32
 SCHEDULE 25
-37
-Peter T. Dutton ..................................................................................................................................... 37
+33
 SCHEDULE 26
-38
-Robert Hurlstone .................................................................................................................................. 38
+34
 SCHEDULE 27
-39
-Damian C. Bancroft .............................................................................................................................. 39
+35
 SCHEDULE 28
-40
-James Pineda....................................................................................................................................... 40
+36
 SCHEDULE 29
-41
-Carolyn Stein ........................................................................................................................................ 41
+37
 SCHEDULE 30
-42
-Carlene Hamaty ................................................................................................................................... 42
+38
 SCHEDULE 31
-43
-Braden Lawrence Howe ....................................................................................................................... 43
+39
 SCHEDULE 32
-44
-Prentice E. Panton ............................................................................................................................... 44
+40
 SCHEDULE 33
-45
-Marcia Leon.......................................................................................................................................... 45
+41
 SCHEDULE 34
-46
-Patricia Ross ........................................................................................................................................ 46
+42
 SCHEDULE 35
-47
-Saiana Sohan-Ebanks ......................................................................................................................... 47
-
-Arrangement of Regulations
-Customs (Bonded Warehouses) Regulations (2019 Revision)
-
-
+43
 SCHEDULE 36
-48
-Trevor Wiseman .................................................................................................................................. 48
+44
+SCHEDULE 37
+45
+Part 1
+45
+Part 2
+45
+Part 3
+45
+SCHEDULE 38
+46
+Part 1
+46
+Part 2
+46
+Part 3
+46
 ENDNOTES
-51
-Table of Legislation History: ................................................................................................................ 51
+47
+Table of Legislation history: ............................................................................................................... 47
 
 
-Customs (Bonded Warehouses) Regulations (2019 Revision)
+Customs and Border Control (Bonded Warehouses) Regulations (2023
+Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
-Customs Law
-(2017 Revision)
-CUSTOMS (BONDED WAREHOUSES)
-REGULATIONS
-(2019 Revision)
+Customs and Border Control Act
+(2022 Revision)
+CUSTOMS AND BORDER CONTROL (BONDED
+WAREHOUSES) REGULATIONS
+(2023 Revision)
