@@ -1,23 +1,24 @@
 2. Service of writ on agent of overseas principal (O.10, r.2)
 
 (1) Where the Court is satisfied on an ex parte application that —
-(a) a contract has been entered into within the jurisdiction with or through an
+(a)
+a contract has been entered into within the jurisdiction with or through an
 agent who is either an individual residing in or carrying on business within
 the jurisdiction or a body corporate having a registered office or a place of
 business within the jurisdiction; and
 (b) the principal for whom the agent was acting was at the time the contract
 was entered into and is at the time of the application neither such an
 individual nor such a body corporate; and
-(c) at the time of the application either the agent's authority has not been
-determined or the agent is still in business relation with the agent's
+(c)
+at the time of the application either the agent's authority has not been
+determined or the agent is still in a business relationship with the agent's
 principal,
 the Court may authorise service of a writ beginning an action relating to the
 contract to be effected on the agent instead of the principal.
 
 ORDER 10
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (2) An order under this rule authorising service of a writ on a defendant's agent must
 limit a time within which the defendant must acknowledge service.

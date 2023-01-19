@@ -6,5 +6,5 @@ shall be assessed by a Judge, and the party entitled to the benefit of the judgm
 may, after obtaining the necessary appointment from the Judge, and at least 7
 days before the date of the appointment, serving notice of the appointment on
 the party against whom the judgment is given, proceed accordingly.
-(2) Notwithstanding anything in Order 65, rule 9, a notice under this rule must be
-served on the party against whom the judgment is given.
+(2) Notwithstanding anything in O.65, r.9, a notice under this rule must be served
+on the party against whom the judgment is given.

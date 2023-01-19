@@ -5,3 +5,6 @@ that discovery is not necessary, or not necessary at that stage of the cause or 
 may dismiss or, as the case may be, adjourn the application and shall in any case
 refuse to make such an order if and so far as it is of opinion that discovery is not
 necessary either for disposing fairly of the cause or matter or for saving costs.
+
+ORDER 24
+Grand Court Rules - Vol I - Orders (2023 Revision)

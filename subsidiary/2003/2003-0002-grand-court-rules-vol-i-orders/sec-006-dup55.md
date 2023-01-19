@@ -11,10 +11,10 @@ the Court orders the action to be discontinued, the plaintiff may after the time
 limited for acknowledging service by the defendant apply to the Court for an
 order for trial of the action.
 
-ORDER 76
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 76
+
 
 (4) Before applying for an order under paragraph (3) the plaintiff must file an
 affidavit proving due service of the writ on the defendant and, if no statement

@@ -1,4 +1,4 @@
-8. Compliance with this order (O. 112, r. 8)
+8. Compliance with this order (O.112, r.8)
 
 A parentage testing procedure is taken to be carried out in accordance with this order
 only if —
@@ -10,6 +10,6 @@ only if —
 by an authorised forensic person; and
 (4)  any other bodily sample that is taken as part of the procedure is taken by a
 medical doctor or nurse who is registered under the Health Practice Act (as
-revised and amended).
+amended and revised).
 
 PART 3 – COLLECTION, STORAGE AND TESTING OF SAMPLES

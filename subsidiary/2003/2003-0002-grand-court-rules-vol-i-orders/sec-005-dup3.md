@@ -3,13 +3,13 @@
 (1) The Court may, on such terms as it thinks just, by order extend or abridge the
 period within which a person is required or authorised by these Rules, or by any
 judgment, order or direction, to do any act in any proceedings.
- (2) The Court may extend any such period as is referred to in paragraph (1) although
+(2) The Court may extend any such period as is referred to in paragraph (1) although
 the application for extension is not made until after the expiration of that period.
 
-ORDER 3
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 3
+
 
 (3) The period within which a person is required by these Rules, or by any order or
 direction, to serve, file or amend any pleading or other document may be

@@ -2,7 +2,7 @@
 
 (1) An order giving leave to register a judgment must be drawn up by, or on behalf
 of, the judgment creditor.
- (2) No such order need be served on the judgment debtor, unless the Court
+(2) No such order need be served on the judgment debtor, unless the Court
 otherwise directs.
 (3) Every such order shall state the period within which an application may be made
 to set aside the registration and shall contain a notification that execution on the

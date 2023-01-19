@@ -6,6 +6,8 @@ the evidence of witnesses shall be proved by the examination of the witnesses or
 and in open Court.
 1A.
 Interpretation (O.38, r.1A)
-1A. In this Order "the Law" means the Evidence Act (as amended and revised), as
-amended, and any expressions used in this Order and in the Law have the same
-meanings in this Order as they have in the Law.
+1A. In this Order —
+
+"the Law" means the Evidence Act (as amended and revised), and any expressions
+used in this Order and in the Law have the same meanings in this Order as they have
+in the Law.

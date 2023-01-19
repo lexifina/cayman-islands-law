@@ -4,16 +4,16 @@
 of any party; and the Court may in any cause or matter determine the issues or
 questions in dispute so far as they affect the rights and interest of the persons
 who are parties to the cause or matter.
+
+ORDER 15
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 (2) Subject to the provisions of this rule, at any stage of the proceedings in any
 cause or matter the Court may on such terms as it thinks just and either of its
 own motion or on application —
-
-ORDER 15
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-(a) order any person who has been improperly or unnecessarily made a party
+(a)
+order any person who has been improperly or unnecessarily made a party
 or who has for any reason ceased to be a proper or necessary party, to cease
 to be a party;
 (b) order any of the following persons to be added as a party, namely —
@@ -22,7 +22,7 @@ any person who ought to have been joined as a party or whose
 presence before the Court is necessary to ensure that all matters in
 dispute in the cause or matter may be effectually and completely
 determined and adjudicated upon; or
- (ii) any person between whom and any party to the cause or matter there
+(ii) any person between whom and any party to the cause or matter there
 may exist a question or issue arising out of or relating to or connected
 with any relief or remedy claimed in the cause or matter which in the
 opinion of the Court it would be just and convenient to determine as
@@ -37,7 +37,8 @@ and any party to the cause or matter.
 writing or in such other manner as may be authorised.
 (5) No person shall be added or substituted as a party after the expiry of any relevant
 statutory period of limitation unless either —
-(a) the relevant period was current at the date when proceedings were
+(a)
+the relevant period was current at the date when proceedings were
 commenced and it is necessary for the determination of the action that the
 new party should be added, or substituted; or
 (b) the relevant period arises under the provisions of Section 13 or 16 of the
@@ -45,27 +46,30 @@ Limitation Act (as amended and revised) and the Court directs that those
 provisions should not apply to the action by or against the new party.
 
 In this paragraph "any relevant period of limitation" means a time limit under
-the Limitation Act (as amended and revised)
+the Limitation Act (as amended and revised).
 (6) The addition or substitution of a new party shall be treated as necessary for the
 purposes of paragraph (5) if, and only if, the Court is satisfied that —
-(a) the new party is a necessary party to the action in that property is vested in
+(a)
+the new party is a necessary party to the action in that property is vested in
 the new party at law or in equity and the plaintiff's claim in respect of an
 equitable interest in that property is liable to be defeated unless the new
 party is joined; or
-(b) the relevant cause of action is vested in the new party and the plaintiff
-jointly but not severally; or
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 15
 
-Consolidated as at 31st December, 2021
 
-(c) the new party is the Attorney General and the proceedings should have
+(b) the relevant cause of action is vested in the new party and the plaintiff
+jointly but not severally; or
+(c)
+the new party is the Attorney General and the proceedings should have
 been brought by relator proceedings in this name; or
 (d) the new party is a company in which the plaintiff is a shareholder and on
 whose behalf the plaintiff is suing to enforce a right vested in the company;
 or
-(e) the new party is sued jointly with the defendant and is not also liable
+(e)
+the new party is sued jointly with the defendant and is not also liable
 severally with the defendant and failure to join the new party might render
 the claim unenforceable.
 6A.
@@ -74,14 +78,15 @@ Proceedings against estates (O.15, r.6A)
 cause of action survives, the action may, if no grant of probate or administration
 has been made, be brought against the estate of the deceased.
 (2) Without prejudice to the generality of paragraph (1), an action brought against
-"the personal representatives of A.B. deceased" shall be treated, for the purpose
-of that paragraph, as having been brought against that person’s estate.
+"the personal representatives of A.B. deceased" shall be treated, for the
+purpose of that paragraph, as having been brought against that person’s estate.
 (3) An action purporting to have been commenced against a person shall be treated,
 if the person was dead at its commencement, as having been commenced against
 the person’s estate in accordance with paragraph (1) whether or not a grant of
 probate or administration was made before its commencement.
-(4) In any such action as is referred to in paragraph (1) or (3) –
-(a) the plaintiff shall, during the period of validity for service of the writ or
+(4) In any such action as is referred to in paragraph (1) or (3) —
+(a)
+the plaintiff shall, during the period of validity for service of the writ or
 originating summons, apply to the Court for an order appointing a person
 to represent the deceased's estate for the purpose of the proceedings or, if
 a grant of probate or administration has been made, for an order that the
@@ -101,9 +106,8 @@ given to any insurer of the deceased who has an interest in the proceedings and
 to such (if any) of the persons having an interest in the estate as it thinks fit.
 
 ORDER 15
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (6) Where an order is made under paragraph (4), rules 7(4) and 8(3) and (4) shall
 apply as if the order had been made under rule 7 on the application of the

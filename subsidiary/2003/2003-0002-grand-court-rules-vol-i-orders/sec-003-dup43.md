@@ -3,14 +3,15 @@
 (1) Subject to the provisions of these Rules, a judgment or order for the giving of
 possession of land may be enforced by one or more of the following means, that
 is to say —
-(a) writ of possession;
+(a)
+writ of possession;
 (b) in a case in which rule 5 applies, an order of committal;
-(c) in such a case, writ of sequestration.
+(c)
+in such a case, writ of sequestration.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 45
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (2) A writ of possession to enforce a judgment or order for the giving of possession
 of any land shall not be issued without the leave of the Court.

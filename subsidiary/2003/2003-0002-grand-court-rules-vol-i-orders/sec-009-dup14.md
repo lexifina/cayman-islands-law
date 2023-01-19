@@ -7,12 +7,6 @@ and to take copies thereof, and, accordingly, the party must when the party serv
 list on the other party also serve on that party a notice stating a time within 7 days
 after the service thereof at which the said documents may be inspected at a place in
 the notice.
-
-ORDER 24
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 10.
 Inspection of documents referred to in pleadings and affidavits (O.24, r.10)
 10. (1) Any party to a cause or matter shall be entitled at any time to serve a notice on
@@ -29,9 +23,11 @@ objects to produce and on what grounds.
 Order for production for inspection (O.24, r.11)
 11. (1) If a party who is required by rule 9 to serve such a notice as is therein mentioned
 or who is served with a notice under rule 10(1) —
-(a) fails to serve a notice under rule 9 or, as the case may be, rule 10(2); or
+(a)
+fails to serve a notice under rule 9 or, as the case may be, rule 10(2); or
 (b) objects to produce any document for inspection; or
-(c) offers inspection at a time or place such that, in the opinion of the Court,
+(c)
+offers inspection at a time or place such that, in the opinion of the Court,
 it is unreasonable to offer inspection then, or, as the case may be, there,
 
 
@@ -47,6 +43,12 @@ affidavit specifying or describing the documents of which inspection is sought
 and stating the belief of the deponent that they are in the possession, custody or
 power of the other party and that they relate to a matter in question in the cause
 or matter.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 24
+
+
 12.
 Provision of copies of documents (O.24, r.12)
 12. (1) Any party who is entitled to inspect any documents under any provision of this
@@ -55,12 +57,6 @@ takes place serve on the party who is required to produce such documents for
 inspection a notice (which shall contain an undertaking to pay the reasonable
 charges) requiring the party to supply a true copy of any such document as is
 capable of being copied by photographic or similar process.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 24
-
-Consolidated as at 31st December, 2021
-
 (2) The party on whom such a notice is served must within 7 days of receipt thereof
 supply the copy required together with an account of the reasonable charges.
 (3) When a party fails to supply to another party a copy of any document under
@@ -92,24 +88,24 @@ of the foregoing rules, the Court may, instead of ordering production of the
 original books for inspection, order a copy of any entries therein to be supplied
 and verified by an affidavit of some person who has examined the copy with the
 original books.
- (2) Any such affidavit shall state whether or not there are in the original books any
+(2) Any such affidavit shall state whether or not there are in the original books any
 and what erasures, interlineations or alterations.
+
+ORDER 24
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 (3) Notwithstanding that a copy of any entries in any book has been supplied under
 this rule, the Court may order production of the book from which the copy was
 made.
+
 II. DISCOVERY BY ORAL EXAMINATION
 16.
 Order for Discovery by Oral Examination (O.24, r.16)
 16. (1) In an action begun by Writ, the Court may make an order for discovery by oral
 examination of any party or, if the party is a body corporate, any officer thereof.
 
-ORDER 24
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-
- (2) On the hearing of an application for an order under this rule, the Court may
+(2) On the hearing of an application for an order under this rule, the Court may
 make such an order if and so far as it is of opinion that discovery by oral
 examination is necessary either for disposing fairly of the cause or matter or for
 saving costs.
@@ -118,18 +114,20 @@ discovery of documents in accordance with rules 2 or 3 or until after the Court
 has determined in accordance with rule 8 that discovery of documents is not
 necessary.
 (4) An order for examination under this rule shall specify —
-(a) the time and place of the examination;
+(a)
+the time and place of the examination;
 (b) the maximum duration of the examination; and
-(c) the party having responsibility for engaging the services of a court
+(c)
+the party having responsibility for engaging the services of a Court
 reporter.
 17.
 Conduct of examination (O.24, r.17)
-17. (1) An examination for discovery shall be taken down by a court reporter in the
+17. (1) An examination for discovery shall be taken down by a Court reporter in the
 form of questions and answers and the transcript shall be certified as an accurate
-transcription by the court reporter.
-(2) The court reporter shall record the names and addresses of all the persons
+transcription by the Court reporter.
+(2) The Court reporter shall record the names and addresses of all the persons
 present and the time(s) at which the examination commenced and finished.
-(3) The examination shall be done under oath and the court reporter shall be
+(3) The examination shall be done under oath and the Court reporter shall be
 empowered to administer the oath.
 (4) The examination of a person for discovery shall be in the nature of a cross-
 examination and the person examined may be re-examined on that person’s own
@@ -138,6 +136,12 @@ relation to any matter respecting which that person has been examined.
 (5) Documents referred to during an examination for discovery shall be retained by
 the parties and shall be exhibited to the transcript only if all parties agree that it
 is necessary to do so.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 24
+
+
 (6) Unless the Court otherwise orders, a person being examined for discovery shall
 (subject to any claim of privilege) answer any question within that person’s
 knowledge or means of knowledge regarding any matter in question in the
@@ -147,12 +151,6 @@ question in the action.
 (7) A person ordered to be examined for discovery shall take all such steps as may
 be reasonably necessary to inform themselves of the matters in question in the
 action and the examination may be adjourned for that purpose.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 24
-
-Consolidated as at 31st December, 2021
-
 (8) Where a person under examination objects to answering any questions put to
 the person, or if objection is taken to any such question, that question, the ground
 for the objection and the answer to the question to which objection is taken must
@@ -167,21 +165,27 @@ Use of transcripts (O.24, r.18)
 18. (1) Certified copies of transcripts of oral examinations for discovery (which may be
 ordered by any party) shall be served on all the parties to the action within 14
 days after completion of the transcript of the examination.
- (2) At the trial of an action any party may use in evidence as part of that party’s
+(2) At the trial of an action any party may use in evidence as part of that party’s
 case, if otherwise admissible, the whole or part of the examination for discovery
 of a party having an adverse interest (the "adverse party") in the following
 manner.
 (3) A party may read in evidence as part of that party’s case, any portion of any
-adverse party's discovery, subject to the court ordering that any further passage
+adverse party's discovery, subject to the Court ordering that any further passage
 should be read in, as a matter of fairness, to fully explain or qualify any answer
 given.
 (4) A party may put to an adverse party in cross examination any questions and
 answers contained in the transcript of the adverse party’s examination.
 (5) If the adverse party does not testify personally or call any evidence, then the
-other parties may read in evidence any portion of the transcript of adverse party's
-examination, as evidence for that party's case, subject to the court ordering that
-any further passage should be read in, as a matter of fairness, to fully explain or
-qualify any answer given.
+other parties may read in evidence any portion of the transcript of the adverse
+party's examination, as evidence for that party's case, subject to the Court
+ordering that any further passage should be read in, as a matter of fairness, to
+fully explain or qualify any answer given.
+
+
+
+ORDER 24
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
 
 III. GENERAL PROVISIONS
 19.
@@ -193,14 +197,6 @@ ground that the disclosure of it would be injurious to the public interest.
 Failure to comply with an order for discovery (O.24, r.20)
 20. (1) Where the Court has made an order for discovery (either of documents or by
 way of oral examination) against any party and such party fails to comply, the
-
-ORDER 24
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-
-
 Court may make such order as it thinks just, including, in particular, an order
 that the action be dismissed or, as the case may be order that the defence be
 struck out and final judgment entered accordingly.
@@ -231,21 +227,12 @@ ordered on the application of a party or of the person to whom the document belo
 or by whom the oral evidence was given.
 
 
-
-
-
-
-
-
-
-
-
 GCR 1995 (Revised) (amended 08.09.03)
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 25
 
-Consolidated as at 31st December, 2021
 
 ORDER 25
 SUMMONS FOR DIRECTIONS

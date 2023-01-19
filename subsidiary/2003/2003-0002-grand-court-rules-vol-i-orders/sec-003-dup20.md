@@ -9,4 +9,4 @@ against any or all of the parties against whom it is brought or made on such
 terms as to costs, the bringing of a subsequent action or otherwise as it thinks
 just.
 (2) An application for the grant of leave under this rule may be made by summons
-or motion or by notice under Order 25, rule 7.
+or motion or by notice under O.25, r.7.

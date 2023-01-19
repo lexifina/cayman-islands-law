@@ -5,9 +5,10 @@ cause or matter before or after the trial of the cause or matter, whether or not
 claim for the injunction was included in that party's writ, originating summons,
 counterclaim or third party notice, as the case may be.
 
- (2) Where the applicant is the plaintiff and the case is one of urgency such
+(2) Where the applicant is the plaintiff and the case is one of urgency such
 application may be ex parte on affidavit but, except as aforesaid, such
 application must be made by motion or summons.
+
 (3) The plaintiff may not make such an application before the issue of the writ or
 originating summons by which the cause or matter is to be begun except where
 the case is one of urgency, and in that case the injunction applied for may be

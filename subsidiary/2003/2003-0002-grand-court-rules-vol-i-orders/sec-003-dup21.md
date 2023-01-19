@@ -5,7 +5,8 @@ within 21 days after receipt of the notice of payment, or, where more than one
 payment has been made or the notice has been amended, within 21 days after
 receipt of the notice of the last payment or the amended notice but, in any case,
 before the trial or hearing of the action begins, the plaintiff may —
-(a) where the money was paid in respect of the cause of action or all the causes
+(a)
+where the money was paid in respect of the cause of action or all the causes
 of action in respect of which the plaintiff claims, accept the money in
 satisfaction of that cause of action or those causes of action, as the case
 may be; or
@@ -13,10 +14,11 @@ may be; or
 in respect of which the plaintiff claims, accept in satisfaction of any such
 cause or causes of action the sum specified in respect of that cause or those
 causes of action in the notice of payment,
-by giving notice in Form No. 15 of the Grand Court Rules – Volume II to every
-defendant to the action.
+by giving notice in Form No. 15 of the Grand Court Rules - Vol II - Forms (as
+amended and revised) to every defendant to the action.
 (2) Where after the trial or hearing of an action has begun —
-(a) money is paid into Court under rule 1; or
+(a)
+money is paid into Court under rule 1; or
 (b) money in Court is increased by a further payment into Court under that
 rule,
 the plaintiff may accept the money in accordance with paragraph (1) within 2
@@ -25,11 +27,10 @@ the case may be, but, in any case, before the Judge begins to deliver judgment
 or, if the trial is with a jury, before the Judge begins the Judge’s summing up.
 
 ORDER 22
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
- (3) Rule 1(5) shall not apply in relation to money paid into Court in an action after
+(3) Rule 1(5) shall not apply in relation to money paid into Court in an action after
 the trial or hearing of the action has begun.
 (4) On the plaintiff accepting any money paid into Court all further proceedings in
 the action or in respect of the specified cause or causes of action, as the case
@@ -44,18 +45,20 @@ plaintiff claimed, then, on the plaintiff accepting that sum all further proceed
 on the counterclaim or in respect of the specified cause or causes of action, as
 the case may be, against the plaintiff shall be stayed.
 (6) A plaintiff who has accepted any sum paid into Court shall, subject to rule 4 and
-Order 80, rule 12, be entitled to receive payment of that sum in satisfaction of
-the cause or causes of action to which the acceptance relates.
+O.80, r.12, be entitled to receive payment of that sum in satisfaction of the cause
+or causes of action to which the acceptance relates.
 4.
 Order for payment out of money accepted required in certain cases (O.22,
 r.4)
 4.
 (1) Where a plaintiff accepts any sum paid into Court and that sum was paid into
 Court —
-(a) by some but not all of the defendants sued jointly or in the alternative by
+(a)
+by some but not all of the defendants sued jointly or in the alternative by
 the plaintiff; or
 (b) with a defence of tender before action; or
-(c) in satisfaction either of causes of action arising under the Torts (Reform)
+(c)
+in satisfaction either of causes of action arising under the Torts (Reform)
 Act (as amended and revised) and the Estates Proceedings Act (as
 amended and revised) or of a cause of action arising thereunder where
 more than one person is entitled to the money,
@@ -66,14 +69,14 @@ may be.
 (2) Where an order of the Court is required under paragraph (1) by reason only of
 subparagraph (1)(a), then if, either before or after accepting the money paid into
 Court by some only of the defendants sued jointly or in the alternative by the
-plaintify, the plaintiff discontinues the action against all other defendants and
+plaintiff, the plaintiff discontinues the action against all other defendants and
 those defendants consent in writing to the payment out of that sum, it may be
 paid out without an order of the Court.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 22
 
-Consolidated as at 31st December, 2021
 
 (3) Where after the trial or hearing of an action has begun a plaintiff accepts any
 money paid into Court and all further proceedings in the action or in respect of

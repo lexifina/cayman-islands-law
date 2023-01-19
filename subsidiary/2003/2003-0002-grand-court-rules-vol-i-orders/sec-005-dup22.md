@@ -1,10 +1,11 @@
 5. Form of list and affidavit (O.24, r.5)
 
 (1) A list of documents made in compliance with rule 2 or with an order under rule
-3 must be in Form No. 16 of the Grand Court Rules – Volume II, and must
-enumerate the documents in a convenient order and as shortly as possible but
-describing each of them or, in the case of bundles of documents of the same
-nature, each bundle, sufficiently to enable it to be identified.
+3 must be in Form No. 16 of the Grand Court Rules - Vol II - Forms (as amended
+and revised), and must enumerate the documents in a convenient order and as
+shortly as possible but describing each of them or, in the case of bundles of
+documents of the same nature, each bundle, sufficiently to enable it to be
+identified.
 (2) If it is desired to claim that any documents are privileged from production, the
 claim must be made in the list of documents with a sufficient statement of the
 grounds of the privilege.

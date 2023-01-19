@@ -1,10 +1,10 @@
 1. Mode of acknowledging service (O.12, r.1)
 
-(1) Subject to paragraph (2) and to Order 80, rule 2, a defendant to an action begun
-by writ may (whether or not the defendant is sued as a trustee or personal
-representative or in any other representative capacity) acknowledge service of
-the writ and defend the action by an attorney or in person.
- (2) The defendant to such an action who is a body corporate may acknowledge
+(1) Subject to paragraph (2) and to O.80, r.2, a defendant to an action begun by writ
+may (whether or not the defendant is sued as a trustee or personal representative
+or in any other representative capacity) acknowledge service of the writ and
+defend the action by an attorney or in person.
+(2) The defendant to such an action who is a body corporate may acknowledge
 service of the writ and give notice of intention to defend the action either by an
 attorney or by a person duly authorised to act on the defendant's behalf but,
 except as aforesaid or as expressly provided by any Law, such a defendant may

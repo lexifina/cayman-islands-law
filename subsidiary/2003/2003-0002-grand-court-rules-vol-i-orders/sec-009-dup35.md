@@ -10,28 +10,27 @@ well as the costs of the appeal, may be dealt with by the Court hearing the appe
 further order being made in a cause or matter, it may forthwith order the costs
 of any interlocutory proceedings which have taken place to be taxed.
 
-
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
+
 
 10.
 Matters to be taken into account in exercising discretion (O.62, r.10)
 10. The Court in exercising its discretion to make an order for costs shall take into
 account —
- (a)  any offer of contribution brought to its attention in accordance with Order
+(a)  any offer of contribution brought to its attention in accordance with Order
 16, rule 10;
 (b)  any payment of money into Court and the amount of such payment;
-(c)  any written offer made under Order 33, rule 4A(2); and
-(d)  any written offer made under Order 22, rule 14.
+(c)  any written offer made under O.33, r.4A(2); and
+(d)  any written offer made under O.22, r.14.
 
 PART III: WASTED COSTS ORDERS
 11.
 Personal liability of attorney for costs (O.62, r.11)
 11. (1) In Part III of this Order the expression "attorney" shall include a "foreign
 lawyer".
- (2)  Where it appears to the Court in any proceedings that anything has been done
+(2)  Where it appears to the Court in any proceedings that anything has been done
 or that any omission has been made improperly, unreasonably or negligently by
 or on behalf of any party, the Court may order that the costs of that party in
 respect of the act or omission, as the case may be, shall not be allowed and that
@@ -55,10 +54,10 @@ attorney’s liability is plain and obvious and can fairly be determined without
 need for extensive evidence or any extensive investigation of the circumstances
 giving rise to that liability.
 
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 62
+
 
 (2)  Subject to paragraph (3), before an order may be made under paragraph (1) of
 this rule the Court shall give the attorney a reasonable opportunity to appear and
@@ -100,10 +99,9 @@ to the matters in issue having regard to —
 (a)  the amount of money involved;
 (b)  the importance of the case; and
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (c)  the complexity of the issues.
 (3)  On a taxation on the indemnity basis all costs shall be allowed except insofar as
@@ -133,7 +131,7 @@ person under disability (O.62, r.15)
 15. (1) This rule applies to any proceedings in which —
 (a)  money is claimed or recovered by or on behalf of, or adjudged, or ordered,
 or agreed to be paid to, or for the benefit of, a person under disability, or
-(b)  money paid into court is accepted by or on behalf of a person under
+(b)  money paid into Court is accepted by or on behalf of a person under
 disability.
 (2)  The costs of proceedings to which this rule applies which are payable by any
 plaintiff to the paintiff’s attorney shall, unless the Court otherwise orders, be
@@ -145,10 +143,10 @@ impliedly approved by the client, and
 (c)  to have been unreasonably incurred if in the circumstances of the case they
 are of an unusual nature unless the attorney satisfies the taxing officer that
 
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 62
+
 
 prior to their being incurred the attorney informed the attorney’s client that
 they might not be allowed on a taxation of costs inter partes;
@@ -167,11 +165,11 @@ or out of money belonging to, respectively any claimant who is a person
 under disability or patient and any other party.
 (4)  Nothing in the foregoing provisions of this rule shall prejudice any attorney's
 lien for costs.
-(5)  The foregoing provisions of this rule shall apply in relation to -
+(5)  The foregoing provisions of this rule shall apply in relation to —
 (a)  a counterclaim by or on behalf of a person who is a person under disability;
 and
 (b)  a claim made by or on behalf of a person who is a person under disability
-in an action by any other person for relief under section 504 of the United
+in an action by any other person for relief under Section 504 of the United
 Kingdom’s Merchant Shipping Act 1894,
 as if for references to a plaintiff there were substituted references to a defendant.
 16.
@@ -190,10 +188,9 @@ time and labour expended by, the attorney;
 properly prepared or perused;
 (d)  where money or property is involved, its amount or value;
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (3)  The Rules Committee may issue guidelines relating to —
 (a)  the procedure in respect of taxation;
@@ -207,7 +204,7 @@ r.17)
 17. (1) Where the costs of any action or matter are to be taxed the Court may, if it thinks
 fit, direct that any item of work shall be allowed, disallowed, restricted or
 qualified on taxation.
- (2)  An application for a direction under paragraph (1) may be made at the trial or
+(2)  An application for a direction under paragraph (1) may be made at the trial or
 hearing of the proceeding or on notice to be served on the party by whom the
 costs are payable within 14 days after the making of the order for their payment,
 provided that where an application which could have been made at the trial or
@@ -234,10 +231,10 @@ communication between foreign lawyers and local attorneys will be disallowed.
 (7)  The overriding principle is that a paying party should not be required to pay
 more because the successful party has engaged a foreign lawyer than the paying
 
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 62
+
 
 party would have been required to pay if the successful party had employed only
 local attorneys.
@@ -263,7 +260,7 @@ item an amount not exceeding $30 per hour.
 (4)  A litigant who is allowed costs in respect of a pre-trial examination or of
 attending Court to conduct the litigant’s case shall not be entitled to a witness
 payment or allowance in addition.
-(5)  For the purposes of this rule a litigant in person includes a litigant who is a
+(5)  For the purposes of this rule a "litigant in person" includes a litigant who is a
 practising attorney.
 (6)  For the purposes of this rule, a company acting without an attorney is to be
 treated as a litigant in person.
@@ -278,10 +275,9 @@ Law or payable pursuant to an arbitration agreement, and
 (c)  any other costs the taxation of which is ordered by the Court.
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 21.
 Extensions of time (O.62, r.21)
@@ -298,10 +294,12 @@ may specify the period within which the thing is to be done.
 Costs Certificates (O.62, r.22)
 22. (1) The taxing officer —
 (a)  shall, at the conclusion of taxation proceedings before the taxing officer,
-issue a certificate in Form 305 for the net amount of the costs allowed by
-the taxing officer (after making such set-offs as may be required);
+issue a certificate in Form No. 305 of the Grand Court Rules - Vol II -
+Forms (as amended and revised) for the net amount of the costs allowed
+by the taxing officer (after making such set-offs as may be required);
 (b) may from time to time in the course of the taxation issue an interim
-certificate in Form 308 for any part of the costs which have been taxed or
+certificate in Form No. 308 of the Grand Court Rules - Vol II - Forms (as
+amended and revised) for any part of the costs which have been taxed or
 agreed;
 (c)  may correct any clerical mistake in any certificate issued by the taxing
 officer or any error arising therein from any accidental slip or omission.
@@ -309,26 +307,28 @@ officer or any error arising therein from any accidental slip or omission.
 may apply to the taxing officer for a costs certificate (either interim or final) for
 the amount agreed.
 (3)  The successful party may apply to the taxing officer for the issue of a default
-costs certificate in Form 309 if the paying party fails to comply with any time
-limit prescribed by the rules or the Guidelines or fixed by the taxing officer.
+costs certificate in Form No. 309 of the Grand Court Rules - Vol II - Forms (as
+amended and revised) if the paying party fails to comply with any time limit
+prescribed by the rules or the Guidelines or fixed by the taxing officer.
 (4)  A default costs certificate —
 (a)  must be set aside by the taxing officer if it appears to the taxing officer that
 the successful party was not entitled to it; and
 (b)  in any other case, may be set aside by the taxing officer if it appears to the
 taxing officer that there is some good reason why the taxing officer should
 conduct a taxation.
-(5) A paying party who seeks to set aside a default costs certificate shall within 14
+(5)  A paying party who seeks to set aside a default costs certificate shall within 14
 days of service of the default costs certificate —
-(a)  lodge an application in Form 313;
+(a)  lodge an application in Form No. 313 of the Grand Court Rules - Vol II -
+Forms (as amended and revised);
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 62
+
+
 (b)  lodge the bill of costs signed and completed in accordance with rule 27(3);
 (c)  lodge an affidavit explaining the reasons for the paying party’s default;
 and
-
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (d)  pay into Court the whole amount specified in the certificate.
 (6)  A costs certificate shall be enforceable as if it were a judgment or order of the
 Court.
@@ -364,22 +364,21 @@ referred to a taxing officer for taxation;
 (b)  the time appointed by the taxing officer at which an oral hearing will take
 place or be continued; and
 (c)  such other information, if any, as the Court may direct.
+
+ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 26.
 Powers of taxing officers in relation to costs of taxation proceedings (O.62,
 r.26)
 26. (1) Subject to the provisions of this Order, the party whose bill is being taxed shall
 be entitled to that party’s costs of the taxation proceedings which shall be
 assessed by the taxing officer.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 62
-
-Consolidated as at 31st December, 2021
-
 (2)  Subject to paragraph (3) the taxing officer shall make the taxing officer’s own
-assessment of the costs which taxing officer considers that a reasonable litigant
-is likely to have incurred in preparing the litigant’s bill of costs and attending
-the taxation and award that amount.
+assessment of the costs which the taxing officer considers that a reasonable
+litigant is likely to have incurred in preparing the litigant’s bill of costs and
+attending the taxation and award that amount.
 (3)  The amount of costs payable by any party pursuant to an order made by a taxing
 officer under this rule shall not exceed —
 (a)  $5,000 in the case of taxations conducted by a Judge;
@@ -401,26 +400,27 @@ which has been brought to the taxing officer’s attention.
 PART VI: PROCEDURE ON TAXATION
 27.
 Service of a bill of costs (O.62, r.27)
-27. (1) The successful party shall prepare a bill of costs in Form 314 and serve it on the
-paying party.
+27. (1) The successful party shall prepare a bill of costs in Form No. 314 of the Grand
+Court Rules - Vol II - Forms (as amended and revised) and serve it on the paying
+party.
 (2)  Where more than one party is liable jointly or severally to pay the whole or part
 of the costs, a copy of the bill of costs shall be served on every party.
 (3)  The paying party shall state the extent to which the paying party agrees with and
 accepts liability to pay the amounts claimed in the bill of costs by completing
 column 4 and returning the completed bill of costs to the successful party within
 21 days or such longer period as may be agreed.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 62
+
+
 (4)  In addition to completing column 4, the paying party may also serve a written
 statement of objections.
 28.
 Commencement of taxation proceedings (O.62, r.28)
 28. (1) Proceedings for the taxation of costs shall be commenced by lodging the
 following documents with the taxing officer —
-
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (a)  an application for taxation in such of Forms 301 to 304 as may be
 appropriate;
 (b)  a bill of costs completed and signed by each of the paying parties in
@@ -455,17 +455,16 @@ made out of time.
 29.
 Subsequent procedure (O.62, r.29)
 29. (1) A taxation shall be inquisitorial in nature.
+
+ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 (2)  The taxing officer shall enquire into the bill of costs and determine the amount
 to be paid in accordance with this Order and the Guidelines for which purpose
 the taxing officer shall obtain such written explanations from the successful
 party and/or such written submissions on behalf of the paying party as may be
 appropriate to enable the taxing officer to make such determination fairly.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 62
-
-Consolidated as at 31st December, 2021
-
 (3)  If the taxing officer considers that the taxing officer cannot properly tax a bill
 of costs or complete the taxing officer’s taxation of a bill of costs without
 hearing an oral submission from the successful party and/or the paying party,
@@ -497,21 +496,20 @@ document in question is not privileged.
 (7)  The taxing officer shall send an office copy of the taxing officer’s costs
 certificate to each of the successful and paying parties.
 
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 62
+
+
 PART VII: REVIEW OF TAXATION AND APPEAL ON POINTS
 OF CONSTRUCTION
 30.
 Review by the Judge (O.62, r.30)
 30. (1) Any party who is dissatisfied with the amount of any costs certificate may apply
 to a Judge to review the taxing officer’s decision.
-
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (2)  In the event that the taxation was conducted by a Judge in the Judge’s capacity
-as an ex officio taxing officer, the review shall be conducted by a different
-Judge.
+as an ex officio taxing officer, the review shall be conducted by a different Judge.
 (3)  An application under this rule for review of the taxing officer’s decision must
 be made within 14 days after the decision to be reviewed or within such other
 period as may be fixed by the taxing officer.
@@ -542,6 +540,11 @@ hearing date and any party to whom a copy of the objections was delivered under
 paragraph (4) shall be entitled to be heard in respect of all or any of the
 objections notwithstanding that that party did not deliver written answers to the
 objections under paragraph (5).
+
+ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 31.
 Appeal to the Court of Appeal on points of construction (O.62, r.31)
 31. (1) A party to any taxation proceeding who is dissatisfied with any decision of a
@@ -549,21 +552,9 @@ Judge (whether or not such decision has been reviewed in accordance with rule
 30) may apply to the Judge for leave to appeal to the Court of Appeal which
 shall be granted only if the Judge is satisfied that the proposed appeal involves
 a point of construction of general importance.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 62
-
-Consolidated as at 31st December, 2021
-
 (2)  There shall be no other right of appeal to the Court of Appeal in respect of a
 decision made by a Judge, whether acting as an ex officio taxing officer or
 conducting a review under rule 30.
-
-
-
-
-
-
 
 
 
@@ -595,10 +586,10 @@ GCR 1995 (Revised) (amended 01.01.02) (amended 01.06.11) (amended 29.03.16)
 
 
 
-ORDER 63
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 63
+
 
 ORDER 63
 OFFICE OF THE GRAND COURT

@@ -4,7 +4,6 @@ The Court may, at or before the trial of any action, order that the number of me
 or other expert witnesses who may be called at the trial shall be limited as specified
 by the order.
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 38
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 38

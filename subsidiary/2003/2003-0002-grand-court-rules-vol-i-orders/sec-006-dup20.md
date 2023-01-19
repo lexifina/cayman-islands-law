@@ -5,7 +5,7 @@ rule 5(2) or a request made under rule 5(3), the Court may make such order as
 it thinks just including, in particular, an order that the action be dismissed or, as
 the case may be, an order that the defence be struck out and judgment be entered
 accordingly.
- (2) Without prejudice to paragraph (1), where a party fails to answer ordered
+(2) Without prejudice to paragraph (1), where a party fails to answer ordered
 interrogatories or to comply with an order made under rule 5(2), the party shall
 be liable to committal.
 (3) Service on a party's attorney of an order to answer interrogatories made against

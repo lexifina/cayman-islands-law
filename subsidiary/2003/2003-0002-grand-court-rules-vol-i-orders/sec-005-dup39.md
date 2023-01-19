@@ -5,8 +5,8 @@ judgment or order and present it to the Clerk of the Court together with the
 number of copies required by paragraph (8) or (9), as the case may be.
 (2) In the event that any judgment or order requires that any money be paid into or
 out of Court, the party seeking to have it filed must also draw up the necessary
-lodgment or payment schedule in accordance with Order 92, rule 10, and present
-it to the Clerk of the Court at the same time as presenting the judgment or order.
+lodgment or payment schedule in accordance with O. 92, r.10, and present it to
+the Clerk of the Court at the same time as presenting the judgment or order.
 (3) It shall be the duty of the Clerk of the Court to provide at the request of any
 party a copy of any minute of order.
 (4) A party presenting a judgment or order for filing (other than one in default or
@@ -19,27 +19,27 @@ as to form and content".
 (6) Upon being presented with a judgment or order complying with rule 5A or rule
 6 or indorsed in accordance with paragraph (5), the Clerk of the Court shall sign
 it and file it by sealing it and placing it on the Court file.
-(7) Upon being presented with an ex-parte order or an inter-partes order which has
+(7) Upon being presented with an ex parte order or an inter partes order which has
 not been indorsed in accordance with paragraph (5), the Clerk of the Court shall
 present it to the judge for signature.
 (8) The Clerk of the Court shall notify the party who drew up the judgment or order
 when it has been filed and shall provide such party with as many sealed copies
 as such party may require upon payment of the prescribed fee.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 42
+
+
 (9) A party seeking to file a final judgment or order or a default judgment shall
 provide the Clerk of the Court with at least three copies, two of which shall be
 retained for filing.
-
-ORDER 42
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (10) A party seeking to file an interlocutory judgment or order other than a final one
 shall provide the Clerk of the Court with at least two copies, one of which shall
 be retained for filing.
 (11) An office copy of every judgment or order of the kind specified in paragraph (9)
 shall be placed by the Clerk of the Court on the Register of Judgments
-maintained in accordance with Order 63, rule 7.
+maintained in accordance with O.63, r.7.
 5A.
 Consent judgments and orders (O.42, r.5A)
 5A. (1) Subject to paragraphs (2), (3) and (4), where all the parties to a cause or matter
@@ -49,7 +49,8 @@ judgment or order of the Court by the procedure provided in rule 5 without the
 need for any party to appear before a Judge.
 (2) This rule applies to any judgment or order which consists of one or more of the
 following —
-(a) any judgment or order for —
+(a)
+any judgment or order for —
 (i)
 the payment of a liquidated sum, or damages to be assessed, or the
 value of goods to be assessed;
@@ -72,14 +73,14 @@ specified in the order;
 (vii) the discharge from liability of any party; or
 (viii) the payment, taxation or waiver of costs, or such other provision for
 costs as may be agreed;
-(c) any order, to be included in a judgment or order to which the preceding
-subparagraphs apply, for —
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 42
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
+(c)
+any order, to be included in a judgment or order to which the preceding
+subparagraphs apply, for —
 (i)
 the extension of the period required for the service or filing of any
 pleading or other document;

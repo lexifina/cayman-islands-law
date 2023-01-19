@@ -5,8 +5,7 @@ party for use in the Court must be produced by one of the following means, that
 is to say, printing, writing (which must be clear and legible) and typewriting
 otherwise than by means of a carbon, and may be produced partly by one of
 those means and partly by another or others of them.
-(2) For the purpose of these Rules a document shall be deemed to be printed if it is
-produced by type lithography or stencil duplicating.
+(2) [Repealed.]
 (3) Any type used in producing a document for use as aforesaid must be such as to
 give a clear and legible impression and must be not smaller than 11 point type
 for printing or elite type for type lithography, stencil duplicating or typewriting.

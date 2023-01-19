@@ -2,10 +2,10 @@
 
 (1) Order 25 shall apply to proceedings pending in the Financial Services Division
 subject to the following modifications.
- (2)  The Registrar shall issue an initial summons for directions in Form No.71 in
-every financial services proceeding within 3 months of the date on which it was
-commenced or transferred to the Financial Services Division unless in the
-meantime —
+(2)  The Registrar shall issue an initial summons for directions in Form No.71 of the
+Grand Court Rules - Vol II - Forms (as amended and revised) in every financial
+services proceeding within 3 months of the date on which it was commenced or
+transferred to the Financial Services Division unless in the meantime —
 (a)  the cause or matter has been finally determined;
 (b)  the Registrar has received notice that the cause or matter has been
 discontinued or settled;
@@ -21,9 +21,10 @@ practical to do so having regard to the state of the pleadings; and
 (c)  a procedural history.
 (4)  The attorneys for the plaintiff shall be responsible for filing the agreed case
 memorandum.
-(5)  The Registrar may at any time issue a notice in Form No.72 requiring that the
-parties' attorneys and their foreign lawyers (if any) attend before the Judge for
-the purposes of a case management conference.
+(5)  The Registrar may at any time issue a notice in Form No.72 of the Grand Court
+Rules - Vol II - Forms (as amended and revised) requiring that the parties'
+attorneys and their foreign lawyers (if any) attend before the Judge for the
+purposes of a case management conference.
 (6)  If a party has instructed or intends to instruct a foreign lawyer to appear at the
 trial or any interlocutory hearing the Registrar shall be so informed and such
 foreign lawyer may be required to appear on any summons for directions or case
@@ -35,6 +36,4 @@ suitable conference room facilities for the use of the Judge.
 
 
 ORDER 72
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

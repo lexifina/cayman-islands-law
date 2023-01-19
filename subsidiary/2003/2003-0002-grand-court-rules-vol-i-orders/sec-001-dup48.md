@@ -16,7 +16,7 @@ order made, must be made by summons and may be so made notwithstanding
 that the party liable to execution did not acknowledge service of the writ or
 originating summons in the action or did not state in the party’s
 acknowledgment of service that the party intends to apply for a stay of execution
-under this rule pursuant to Order 13, rule 8.
+under this rule pursuant to O.13, r.8.
 (3) An application made by summons must be supported by an affidavit made by
 or on behalf of the applicant stating the grounds of the application and the
 evidence necessary to substantiate them and, in particular, where such

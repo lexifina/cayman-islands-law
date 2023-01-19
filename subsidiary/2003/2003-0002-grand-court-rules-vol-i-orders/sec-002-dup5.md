@@ -3,7 +3,7 @@
 (1) Any proceeding pending in the Civil Division or Family Division may be
 reserved to a particular Judge of that division if the Judge trying the matter is
 satisfied that the interests of justice require that it be reserved to that Judge.
- (2) Every proceeding commenced in or transferred to the Financial Services
+(2) Every proceeding commenced in or transferred to the Financial Services
 Division shall be assigned to a Commercial Judge who shall adjudicate the trial
 of the matter and every interlocutory application arising before or after the trial
 of the matter.
@@ -13,14 +13,13 @@ and every interlocutory application arising before or after the trial of the mat
 (4)  (a)    In the event that the Judge to whom a cause or matter is reserved or assigned
 (i)    dies;
 (ii)    ceases to be a Judge; or
-(iii)   is unable to adjudicate upon the matter in a timely manner by reason
+(iii)    is unable to adjudicate upon the matter in a timely manner by reason
 of that Judge’s ill health or absence from the Islands; or
  (b) In the event that the administration of justice otherwise requires, the Chief
 Justice shall nominate some other Judge to whom the application shall be
 made or by whom the jurisdiction shall be exercised.
 
 
-ORDER 4
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 4

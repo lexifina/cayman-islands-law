@@ -2,7 +2,8 @@
 
 (1) For the purpose of service, a writ (other than an office copy of a writ) is valid in
 the first instance —
- (a) where leave to serve the writ out of the jurisdiction is required under Order
+(a)
+where leave to serve the writ out of the jurisdiction is required under Order
 11, for 6 months; and
 (b) in any other case, for 4 months,
 beginning with the date of its issue and an office copy of a writ is valid in the
@@ -19,10 +20,10 @@ the making of all reasonable efforts, it may not be possible to serve the writ
 within 4 months, the Court may, if it thinks fit, extend the validity of the writ
 for such period, not exceeding 12 months, as the Court may specify.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 6
 
-Consolidated as at 31st December, 2021
 
 (4) Before a writ, the validity of which has been extended under this rule, is served,
 it must be marked with an official stamp showing the period for which the
@@ -65,9 +66,8 @@ GCR 1995 (Revised)
 
 
 ORDER 7
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 7
 ORIGINATING SUMMONSES: GENERAL PROVISIONS

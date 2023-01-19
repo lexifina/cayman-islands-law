@@ -8,7 +8,7 @@ Use of original affidavit or office copy (O.41, r.10)
 10. (1) Subject to paragraph (2), an original affidavit may be used in any proceedings
 without leave of the Court notwithstanding that it has not been filed in
 accordance with rule 9.
- (2) Where an original affidavit is used, the party using it must undertake to file it.
+(2) Where an original affidavit is used, the party using it must undertake to file it.
 (3) Where an affidavit has been filed, an office copy thereof may be used in any
 proceedings.
 (4) Where an affidavit has been sworn outside the Islands, a copy transmitted by
@@ -20,10 +20,9 @@ r.11)
 11. (1) Any document to be used in conjunction with an affidavit must be exhibited,
 and not annexed, to the affidavit.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 41
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (2) Any exhibit to an affidavit must be identified by a certificate of the person before
 whom the affidavit is sworn. The certificate must be entitled in the same manner
@@ -32,9 +31,11 @@ as the affidavit and rule 1(1), (2) and (3) shall apply accordingly.
 Form of documentary exhibits (O.41, r.12)
 12. (1) Every documentary exhibit shall have attached to it a frontsheet entitled in the
 cause or matter and specifying —
-(a) the affidavit to which it is exhibited;
+(a)
+the affidavit to which it is exhibited;
 (b) the exhibit number; and
-(c) at the top right hand corner the information specified in rule 1(9).
+(c)
+at the top right hand corner the information specified in rule 1(9).
 (2) Every exhibit shall bear a number comprising the initials of the deponent.
 (3) Where a deponent swears more than one affidavit to which there are exhibits,
 the numbering of such exhibits shall run consecutively throughout and shall not
@@ -55,24 +56,26 @@ chronological order; be paginated; and the frontsheet shall contain an index
 listing each letter and specifying whether it is an original (or copy of an original)
 or copy (or copy of a copy).
 (9) Documentary exhibits may be —
-(a) firmly stapled;
+(a)
+firmly stapled;
 (b) bound together;
-(c) placed in ring binders provided that they are clearly separated by dividers;
+(c)
+placed in ring binders provided that they are clearly separated by dividers;
 or
 (d) tied with tape,
 as may be convenient, provided that bundles are firmly held together and the
 pages easily turned.
 
-ORDER 41
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 41
+
 
 13.
 Exhibits other than documents (O.41, r.13)
 13. (1) Exhibits other than documents must be clearly marked with labels firmly
 attached to the item.
- (2) Exhibit labels must contain the information, in abbreviated form if necessary,
+(2) Exhibit labels must contain the information, in abbreviated form if necessary,
 required by rule 12(1) and shall be numbered in the manner required by rule
 12(2) and (3).
 14.
@@ -110,10 +113,9 @@ GCR 1995 (Revised) (amended 01.03.99) (amended 08.09.03)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 42
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 42
 JUDGMENTS AND ORDERS

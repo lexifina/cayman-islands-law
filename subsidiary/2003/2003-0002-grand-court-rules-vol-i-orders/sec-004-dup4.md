@@ -2,10 +2,12 @@
 
 (1) Where two or more causes or matters are pending in the same Division of the
 Court and it appears to the Court that —
-(a) some common question of law or fact arises in both or all of them; or
+(a)
+some common question of law or fact arises in both or all of them; or
 (b) the rights or relief claimed are in respect of or arise out of the same
 transaction or series of transactions; or
-(c) for some other reason it is desirable to make an order under this Rule,
+(c)
+for some other reason it is desirable to make an order under this Rule,
 
 
 the Court may order those causes or matters to be consolidated on such terms as
@@ -19,8 +21,7 @@ be treated as if that party were a party to any other of those causes or matters
 the purpose of making an order for costs against that party or in that party’s
 favour.
 (3) Nothing in this rule shall prevent two or more causes or matters being
-consolidated pursuant to Order 50, rule 1(6).
-
+consolidated pursuant to O.50, r.1(6).
 
 
 
@@ -29,10 +30,9 @@ GCR 1995 (Revised) (amended 01.11.09)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 5
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 5
 MODE OF BEGINNING PROCEEDINGS

@@ -22,7 +22,8 @@ for such an order is required to be supported by an affidavit.
 action or the party’s attorney to give any information or produce any document
 and that information or document is not given or produced, then, subject to
 paragraph (4), the Court may —
-(a) cause the facts to be recorded in the order with a view to such special order,
+(a)
+cause the facts to be recorded in the order with a view to such special order,
 if any, as to costs as may be just being made at the trial; or
 (b) if it appears to the Court to be just so to do, order the whole or any part of
 the pleadings of the party concerned to be struck out, or, if the party is
@@ -39,10 +40,10 @@ r.7)
 (1) Any party to whom the summons for directions is addressed must so far as
 practicable apply at the hearing of the summons for any order or directions
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 25
 
-Consolidated as at 31st December, 2021
 
 
 

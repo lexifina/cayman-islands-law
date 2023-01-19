@@ -3,7 +3,7 @@
 Where a party to any action dies after the verdict or finding of the issues of fact and
 before judgment is given, judgment may be given notwithstanding the death, but the
 foregoing provision shall not be taken as affecting the power of the Judge to make an
-order under Order 15, rule 7(2), before giving judgment.
+order under O.15, r.7(2), before giving judgment.
 10.
 No rule (O.35, r.10)
 10. No rule (O.35, r.10)
@@ -40,9 +40,8 @@ custody of the Court except in compliance with an order made by a Judge on an
 application made by motion:
 
 ORDER 35
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 
 
@@ -86,10 +85,10 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 36
 
-Consolidated as at 31st December, 2021
 
 ORDER 36
 NO ORDER
@@ -129,9 +128,8 @@ GCR 1995 (Revised)
 
 
 ORDER 37
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 37
 DAMAGES: ASSESSMENT AFTER JUDGMENT

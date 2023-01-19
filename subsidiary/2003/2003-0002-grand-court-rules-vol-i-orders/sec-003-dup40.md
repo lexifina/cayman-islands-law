@@ -14,9 +14,10 @@ of the Clerk of the Court to include in it the date of filing.
 3A.
 Judgment against a State (O.42, r.3A)
 3A. When a judgment on failure to acknowledge service has been entered against a State,
-as defined in Section 14 of the State Immunity Act 1978, the judgment shall not take
-effect until 2 months after service on the State of —
-(a) a copy of the judgment; and
+as defined in Section 14 of the United Kingdom’s State Immunity Act 1978, the
+judgment shall not take effect until 2 months after service on the State of —
+(a)
+a copy of the judgment; and
 (b) a copy of the affidavit in support of the application for leave to enter
 judgment, unless one has already been served pursuant to a direction under
-Order 13, rule 7A(4).
+O.13, r.7A(4).

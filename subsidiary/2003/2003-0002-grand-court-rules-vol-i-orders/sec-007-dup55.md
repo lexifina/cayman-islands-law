@@ -4,13 +4,15 @@
 paragraph (3) thereof, the company in question must, within 7 days after the
 making of the order, file in Court an affidavit made by an officer of the company
 competent to make it, verifying a list containing —
-(a) the name and address of every creditor entitled to any debt or claim to
+(a)
+the name and address of every creditor entitled to any debt or claim to
 which the inquiry extends;
 (b) the amount due to each creditor in respect of such debt or claim or, in the
 case of a debt or claim which is subject to any contingency or sounds only
 in damages or for some other reason does not bear a certain value, a just
 estimate of the value thereof; and
-(c) the total of those amounts and values.
+(c)
+the total of those amounts and values.
 (2) The deponent must state in the affidavit the deponent’s belief that at the date
 fixed by the Court as the date by reference to which the list is to be made there
 is no debt or claim which, if that date were the commencement of the winding

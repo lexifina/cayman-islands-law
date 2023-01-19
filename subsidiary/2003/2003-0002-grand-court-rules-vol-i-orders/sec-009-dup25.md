@@ -3,7 +3,8 @@
 (1) Where an account of the debts of a deceased person is directed by any judgment,
 then, unless the deceased's estate is insolvent or the Court otherwise orders,
 interest shall be allowed —
-(a) on any such debt as carries interest, at the rate it carries; and
+(a)
+on any such debt as carries interest, at the rate it carries; and
 (b) on any other debt, from the date of the judgment at the rate payable on
 judgment debts at that date.
 (2) A creditor who has established the creditor’s debt in proceedings under the
@@ -11,10 +12,9 @@ judgment and whose debt does not carry interest shall be entitled to interest on
 the creditor’s debt in accordance with subparagraph (1)(b) out of any assets
 which may remain after satisfying the costs of the cause or matter, the debts
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 44
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 which have been established and the interest on such of those debts as by law
 carry interest.
@@ -57,10 +57,10 @@ GCR 1995 (Revised)
 
 
 
-ORDER 45
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 45
+
 
 ORDER 45
 ENFORCEMENT OF JUDGMENTS AND ORDERS: GENERAL

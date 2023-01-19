@@ -5,9 +5,13 @@ by or under any enactment lies to the Court from the Cabinet, the Registrar of
 Lands, any tribunal or person.
 
  (2) This Order shall not apply —
-(a) to any appeal to which Order 73 applies;
-(b) to any appeal under the Criminal Procedure Code;
-(c) to any appeal under the Summary Jurisdiction Act;
+(a)
+to any appeal to which O.73 applies;
+(b) to any appeal under the Criminal Procedure Code (as amended and
+revised);
+(c)
+to any appeal under the Summary Jurisdiction Act (as amended and
+revised);
 (d) to an appeal by case stated.
 (3) The following rules of this Order shall, in relation to an appeal to which this
 Order applies, have effect subject to any provision made in relation to that

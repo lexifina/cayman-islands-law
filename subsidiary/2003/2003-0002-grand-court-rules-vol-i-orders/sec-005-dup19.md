@@ -1,10 +1,9 @@
 5. Amendment of writ or pleading with leave (O.20, r.5)
 
-(1) Subject to Order 15, rules 6, 6A, 7 and 8 and the following provisions of this
-rule, the Court may at any stage of the proceedings allow the plaintiff to amend
-the plaintiff’s writ, or any party to amend that party’s pleading, on such terms
-as to costs or otherwise as may be just and in such manner (if any) as it may
-direct.
+(1) Subject to O.15, rr.6, 6A, 7 and 8 and the following provisions of this rule, the
+Court may at any stage of the proceedings allow the plaintiff to amend the
+plaintiff’s writ, or any party to amend that party’s pleading, on such terms as to
+costs or otherwise as may be just and in such manner (if any) as it may direct.
 (2) Where an application to the Court for leave to make the amendment mentioned
 in paragraph (3), (4) or (5) is made after any relevant period of limitation current
 at the date of issue of the writ has expired, the Court may nevertheless grant

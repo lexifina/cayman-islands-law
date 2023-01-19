@@ -8,10 +8,10 @@ thereby for the further consideration of the matter; and
 the garnishee and at least 7 days before the day appointed for the further
 consideration of the matter.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 49
 
-Consolidated as at 31st December, 2021
 
 (2) Such an order shall bind in the hands of the garnishee as from the service of the
 order on the garnishee any debt specified in the order or so much thereof as may

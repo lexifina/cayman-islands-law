@@ -29,16 +29,15 @@ the statement of the person examined.
 answer thereto to be set out in the deposition if that question and answer appear
 to the examiner to have special importance.
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 39
-Grand Court Rules - Vol I (2022 Consolidation)
 
-Consolidated as at 31st December, 2021
 
-(3) The deposition of any person shall be read to the person, and the person shall be asked
-to sign it, in the presence of such of the parties as may attend, but the parties may
-agree in writing to dispense with the foregoing provision.
-
-If a person refuses to sign a deposition when asked under this paragraph to do
+(3) The deposition of any person shall be read to the person, and the person shall be
+asked to sign it, in the presence of such of the parties as may attend, but the
+parties may agree in writing to dispense with the foregoing provision.
+ If a person refuses to sign a deposition when asked under this paragraph to do
 so, the examiner must sign the deposition.
 (4) The original deposition of any person, authenticated by the signature of the
 examiner before whom it was taken, must be sent by the examiner to the Clerk
@@ -61,14 +60,14 @@ that fact to the Court and the Court may direct the Clerk of the Court to apply
 for an order against the party on whose application the order for examination
 was made to pay the examiner the fees and the expenses due the examiner in
 respect of the examination.
- (2) An order under this rule shall not prejudice any determination on the taxation of
+(2) An order under this rule shall not prejudice any determination on the taxation of
 costs or otherwise as to the party by whom the costs of the examination are
 ultimately to be borne.
 15.
 Perpetuation of testimony (O.39, r.15)
 15. (1) Witnesses shall not be examined to perpetuate testimony unless an action has
 been begun for the purpose.
- (2) Any person who would under the circumstances alleged by the person to exist
+(2) Any person who would under the circumstances alleged by the person to exist
 become entitled, upon the happening of any future event, to any honour, title,
 dignity or office, or to any estate or interest in any real or personal property, the
 right or claim to which cannot be brought to trial by the person before the
@@ -77,10 +76,9 @@ may be material for establishing such right or claim.
  (3) No action to perpetuate the testimony of witnesses shall be set down for trial.
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 39
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 16.
 Examiners of the Court (O.39, r.16)
@@ -97,7 +95,7 @@ No rule (O.39, r.18)
 Fees and expenses of examiners of the Court (O.39, r.19)
 19. (1) The fees of examiners of Court shall be agreed with and paid by the party
 prosecuting the order.
- (2) If such party is unable to reach agreement with the examiner of Court that party
+(2) If such party is unable to reach agreement with the examiner of Court that party
 may apply to the Court for an order fixing the amount or rate of fees to be paid.
 
 
@@ -124,10 +122,10 @@ GCR 1995 (Revised)
 
 
 
-ORDER 40
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 40
+
 
 ORDER 40
 COURT EXPERT

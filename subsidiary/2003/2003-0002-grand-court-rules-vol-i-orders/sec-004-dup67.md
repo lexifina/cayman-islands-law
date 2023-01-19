@@ -15,7 +15,8 @@ unless and until it is set aside, be treated as an acknowledgment by the defenda
 firm.
 (3) Where an acknowledgment of service has been given for a defendant in
 accordance with paragraph (2), then —
-(a) the plaintiff may either apply to the Court to set it aside on the ground that
+(a)
+the plaintiff may either apply to the Court to set it aside on the ground that
 the defendant was a partner or liable as such at a material time or may
 leave that question to be determined at a later stage of the proceedings;
 (b) the defendant may either apply to the Court to set aside the service of the
@@ -28,10 +29,10 @@ both.
 has acknowledged service in accordance with paragraph (2), on the application
 of the plaintiff or of that defendant, order that any question as to the liability of
 
-ORDER 81
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 81
+
 
 that defendant or as to the liability of the defendant firm be tried in such manner
 and at such time as the Court directs.

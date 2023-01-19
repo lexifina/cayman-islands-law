@@ -31,10 +31,12 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 67
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 67
-CHANGE OF ATTORNEY
+
+
+ORDER 67
+ATTORNEYS-AT-LAW
+
+PART 1 - CHANGE OF ATTORNEY

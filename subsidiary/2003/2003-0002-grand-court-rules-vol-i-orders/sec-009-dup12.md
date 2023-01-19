@@ -29,32 +29,29 @@ Amendment of pleadings by agreement (O.20, r.12)
 12. (1) Notwithstanding the foregoing provisions of this Order any pleading in any
 cause or matter may, by written agreement between the parties, be amended at
 any stage of the proceedings.
- (2) This rule shall not have effect in relation to an amendment to a counterclaim
+(2) This rule shall not have effect in relation to an amendment to a counterclaim
 which consists of the addition, omission or substitution of a party.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 20
+
+
 13.
 Manner in which amendments should be shown (O.20, r.13)
 13. (1) In all cases in which a writ, pleading or other document is amended, the
 amended copy which is filed should make it clear what has been deleted and
-
-ORDER 20
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-
-
 what has been added or altered so that the Court, when reading the amended
 document, shall be able to see at once the exact nature and extent of the
 amendments made.
- (2) Any amendments made should be shown in the following different coloured
+(2) Any amendments made should be shown in the following different coloured
 inks, namely —
-(a) a first amendment in red;
+(a)
+a first amendment in red;
 (b) a second or re-amendment in green;
-(c) a third or re-re-amendment in violet; and
+(c)
+a third or re-re-amendment in violet; and
 (d) a fourth or re-re-re-amendment in yellow.
-
-
-
 
 
 
@@ -83,10 +80,9 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 21
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 21
 WITHDRAWAL AND DISCONTINUANCE

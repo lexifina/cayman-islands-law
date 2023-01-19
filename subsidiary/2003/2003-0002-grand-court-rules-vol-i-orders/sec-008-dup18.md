@@ -7,17 +7,11 @@ order the proceedings to continue as if the cause or matter had been so begun
 and may, in particular, order that any affidavits shall stand as pleadings, with or
 without liberty to any of the parties to add thereto or to apply for particulars
 thereof.
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 28
-
-Consolidated as at 31st December, 2021
-
- (2) Where the Court decides to make such an order, Order 25, rules 2 to 7 shall,
-with the omission of so much of rule 7(1) as requires parties to serve a notice
-specifying the orders and directions which they require and, with any other
-necessary modifications, apply as if there had been a summons for directions in
-the proceedings and that order were one of the orders to be made thereon.
+(2) Where the Court decides to make such an order, O.25, rr.2 to 7 shall, with the
+omission of so much of rule 7(1) as requires parties to serve a notice specifying
+the orders and directions which they require and, with any other necessary
+modifications, apply as if there had been a summons for directions in the
+proceedings and that order were one of the orders to be made thereon.
 (3) This rule applies notwithstanding that the cause or matter in question could not
 have been begun by writ.
 (4) Any reference in these Rules to an action begun by writ, shall, unless the context

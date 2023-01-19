@@ -2,7 +2,8 @@
 
 (1) Unless the Court otherwise directs, the plaintiff and every defendant who has
 acknowledged service of the writ in a probate action must swear an affidavit —
-(a) describing any testamentary script of the deceased person, whose estate is
+(a)
+describing any testamentary script of the deceased person, whose estate is
 the subject of the action, of which the plaintiff and every defendant has
 any knowledge or, if such be the case, stating that that person knows of no
 such script; and

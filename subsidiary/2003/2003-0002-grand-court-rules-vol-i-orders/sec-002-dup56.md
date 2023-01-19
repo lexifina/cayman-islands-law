@@ -2,7 +2,8 @@
 
 (1) The Court or Judge to whom an application under rule 1 is made ex parte may
 make an order forthwith for the writ to issue, or may —
-(a) where the application is made to a Judge in Chambers, direct that an
+(a)
+where the application is made to a Judge in Chambers, direct that an
 originating summons for the writ be issued, or that an application therefor
 be made by originating motion to the Court;
 (b) where the application is made to the Court, adjourn the application so that

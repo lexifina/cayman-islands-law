@@ -5,6 +5,12 @@ Where —
 goods or chattels and the person is, or expects to be, sued for or in respect
 of that debt or money or those goods or chattels by two or more persons
 making adverse claims thereto; or
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 17
+
+
  (b) claim is made to any money, goods or chattels taken or intended to be taken
 by the Bailiff in execution under any process, or to the proceeds or value
 of any such goods or chattels, by a person other than the person against

@@ -5,7 +5,6 @@ application or the defendant satisfies the Court that there is an issue or quest
 dispute which ought to be tried or that there ought for some other reason to be a trial
 of the action, the Court may give judgment for the plaintiff in the action.
 
-ORDER 86
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 86

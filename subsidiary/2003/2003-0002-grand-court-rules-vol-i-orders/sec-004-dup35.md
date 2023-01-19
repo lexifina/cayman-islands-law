@@ -1,15 +1,16 @@
 4. Enforcing attendance of witness at examination (O.39, r.4)
 
 Where an order has been made under rule 1 —
-(a) for the examination of any person before the Clerk of the Court, an attorney
-or some other person (in this rule and rules 5 to 14 referred to as "the
-examiner"); or
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 39
-Grand Court Rules - Vol I (2022 Consolidation)
 
-Consolidated as at 31st December, 2021
 
+(a)
+for the examination of any person before the Clerk of the Court, an attorney
+or some other person (in this rule and rules 5 to 14 referred to as "the
+examiner"); or
 (b) for the cross-examination before the examiner of any person who has made
 an affidavit which is to be used in any cause or matter,
 the attendance of that person before the examiner and the production by the

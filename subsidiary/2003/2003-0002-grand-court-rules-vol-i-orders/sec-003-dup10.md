@@ -1,7 +1,8 @@
 3. Service of writ in pursuance of contract (O.10, r.3)
 
 (1) Where  —
- (a) a contract contains a term to the effect that the Court shall have jurisdiction
+(a)
+a contract contains a term to the effect that the Court shall have jurisdiction
 to hear and determine any action in respect of a contract or, apart from any
 such term, the Court has jurisdiction to hear and determine any such action;
 and
@@ -13,7 +14,7 @@ or out of the jurisdiction), as may be so specified,
 then, if an action in respect of the contract is begun in the Court and the writ by
 which it is begun is served in accordance with the contract, the writ shall, subject
 to paragraph (2) be deemed to have been duly served on the defendant.
- (2) A writ which is served out of the jurisdiction in accordance with a contract shall
+(2) A writ which is served out of the jurisdiction in accordance with a contract shall
 not be deemed to have been duly served on the defendant by virtue of paragraph
 (1) unless leave to serve the writ out of the jurisdiction has been granted under
-Order 11.
+O.11.

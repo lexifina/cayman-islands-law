@@ -2,7 +2,7 @@
 
 (1) Where a party to an action dies or become bankrupt but the cause of action
 survives, the action shall not abate by reason of the death or bankruptcy.
- (2) Where at any stage of the proceedings in any cause or matter the interest or
+(2) Where at any stage of the proceedings in any cause or matter the interest or
 liability of any party is assigned or transmitted to or devolves upon some other
 person, the Court may, if it thinks it necessary in order to ensure that all matters
 in dispute in the cause or matter may be effectually and completely determined
@@ -14,7 +14,8 @@ An application for an order under this paragraph may be ex parte.
 (3) An order may be made under this rule for a person to be made a party to a cause
 or matter notwithstanding that the person is already a party to it on the other side
 of the record, or on the same side but in a different capacity; but —
-(a) if the person is already a party on the other side, the order shall be treated
+(a)
+if the person is already a party on the other side, the order shall be treated
 as containing a direction that the person shall cease to be a party on that
 other side; and
 (b) if the person is already a party on the same side but in another capacity,
@@ -27,13 +28,12 @@ other person who is a party to the cause or matter or who becomes or ceases to
 be a party by virtue of the order and serve with the order on any person who
 becomes a defendant a copy of the writ or originating summons by which the
 cause or matter was begun and a form of acknowledgment of service in Form
-No. 8 or Form No. 9 of the Grand Court Rules – Volume II, whichever is
-appropriate.
-Any application to the court by a person served with an order made ex parte
+No. 8 or Form No. 9 of the Grand Court Rules - Vol II - Forms (as amended
+and revised), whichever is appropriate.
+Any application to the Court by a person served with an order made ex parte
 under this rule for the discharge or variation of the order must be made within
 14 days after the service of the order on that person.
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 15
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 15

@@ -3,15 +3,15 @@
 (1) Except as provided by paragraph (3) or (4) or by rule 6, an order appointing a
 person next friend or guardian ad litem of a person under disability is not
 necessary.
- (2) Where a person is authorised under Section 19(a)(vi) of the Law to conduct legal
-proceedings in the name of a patient or on thw patient’s behalf, that person shall
+(2) Where a person is authorised under Section 19(a)(vi) of the Law to conduct legal
+proceedings in the name of a patient or on the patient’s behalf, that person shall
 be entitled to be next friend or guardian ad litem, as the case may be, of the
 patient in any proceedings to which that person’s authority extends unless, in a
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 80
 
-Consolidated as at 31st December, 2021
 
 case to which paragraph (3) or (4) or rule 6 applies, some other person is
 appointed by the Court under that paragraph or rule to be next friend or guardian
@@ -27,24 +27,28 @@ of a person to be next friend or guardian ad litem, as the case may be, of that
 party.
 (5) Except where the next friend or guardian ad litem, as the case may be, of a
 person under disability has been appointed by the Court —
-(a) the name of any person shall not be used in a cause or matter as next friend
+(a)
+the name of any person shall not be used in a cause or matter as next friend
 or guardian ad litem of a person under disability;
 (b) service shall not be acknowledged in a cause or matter for a person under
 disability; and
-(c) a person under disability shall not be entitled to appear by that person’s
+(c)
+a person under disability shall not be entitled to appear by that person’s
 guardian ad litem on the hearing of a petition, summons or motion which,
 or notice of which, has been served on that person,
 unless and until the documents listed in paragraph (6) have been filed in the
 Court office.
 (6) The documents referred to in paragraph (5) are the following —
-(a) a written consent to be next friend or guardian ad litem, as the case may
+(a)
+a written consent to be next friend or guardian ad litem, as the case may
 be, of the person under disability in the cause or matter in question given
 by the person proposing to be such friend or guardian;
 (b) where the person proposing to be next friend or guardian ad litem of the
 person under disability, being a patient, has been appointed guardian under
 Section 14 of the Grand Court Act (as amended and revised), an office
 copy of the order appointing the person;
-(c) where the person proposing to be next friend or guardian ad litem of the
+(c)
+where the person proposing to be next friend or guardian ad litem of the
 person under disability, being a child, has been appointed guardian under
 the Children Act (as amended and revised), an office copy of the order
 appointing the person;
@@ -54,9 +58,8 @@ Matrimonial Causes Act (as amended and revised), an office copy of such
 order; and
 
 ORDER 80
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
  (e) a certificate made by the attorney for the person under disability
 certifying —

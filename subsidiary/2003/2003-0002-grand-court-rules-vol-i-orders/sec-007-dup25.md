@@ -4,14 +4,13 @@
 give directions as to the party to begin and the order of speeches at the trial, and,
 subject to any such directions, the party to begin and the order of speeches shall
 be that provided by this rule.
- (2) Subject to paragraph (6) the plaintiff shall begin by opening the plaintiff’s case.
+(2) Subject to paragraph (6) the plaintiff shall begin by opening the plaintiff’s case.
 (3) If the defendant elects not to adduce evidence, then, whether or not the
 defendant has in the course of cross-examination of a witness for the plaintiff or
 
 ORDER 35
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 otherwise put in a document, the plaintiff may, after the evidence on the
 plaintiff’s behalf has been given, make a second speech closing the plaintiff’s
@@ -23,14 +22,16 @@ speech closing the defendant’s case, and at the close of the defendant's case 
 plaintiff may make a speech in reply.
 (5) Where there are two or more defendants who appear separately or are separately
 represented, then —
-(a) if none of them elects to adduce evidence, each of them shall state their
+(a)
+if none of them elects to adduce evidence, each of them shall state their
 case in the order in which their name appears on the record;
 (b) if each of them elects to adduce evidence, each of them may open their
 case and the evidence on behalf of each of them shall be given in the order
 aforesaid and the speech of each of them closing their case shall be made
 in that order after the evidence on behalf of all the defendants has been
 given;
-(c) if some of them elect to adduce evidence and some do not, those who do
+(c)
+if some of them elect to adduce evidence and some do not, those who do
 not shall state their cases in the order aforesaid after the speech of the
 plaintiff in reply to the other defendants.
  (6) Where the burden of proof of all the issues in the action lies on the defendant

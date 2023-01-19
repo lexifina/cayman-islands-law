@@ -3,29 +3,30 @@
 Where the Court considers it necessary or expedient to make an order in any
 interpleader proceedings in several causes or matters pending before different
 
-ORDER 17
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-
  Judges—
-(a) the Court may make such an order; and
+(a)
+the Court may make such an order; and
 (b) the order shall be entitled in all those causes or matters; and
-(c) the order shall be binding on all the parties to those causes or matters.
+(c)
+the order shall be binding on all the parties to those causes or matters.
 10.
 Discovery (O.17, r.10)
 10. Orders 24 and 26 shall, with the necessary modifications, apply in relation to an
 interpleader issue as they apply in relation to any other cause or matter.
+
+ORDER 17
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 11.
 Trial of interpleader issue (O.17, r.11)
 11. (1) Order 35 shall, with the necessary modifications, apply to the trial of an
 interpleader issue as it applies to the trial of an action.
- (2) The Court by whom an interpleader issue is tried may give such judgment or
+(2) The Court by whom an interpleader issue is tried may give such judgment or
 make such order as finally to dispose of all questions arising in the interpleader
 proceedings.
 12.
-Appeal from judgment etc. of Judge in interpleader proceedings (O. 17, r.12)
+Appeal from judgment etc. of Judge in interpleader proceedings (O.17, r.12)
 12. (1) Any judgment, order or decision of a Judge given or made in summarily
 determining under rule 5(2)(b) or (c) any question at issue between claimants in
 interpleader proceedings shall be final and conclusive against the claimants and
@@ -42,18 +43,14 @@ the same as in the case of an appeal from an interlocutory order.
 
 
 
-
-
-
-
 GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 18
 
-Consolidated as at 31st December, 2021
 
 ORDER 18
 PLEADINGS

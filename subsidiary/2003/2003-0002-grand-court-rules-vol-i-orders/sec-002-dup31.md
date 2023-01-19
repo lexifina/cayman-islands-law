@@ -15,12 +15,11 @@ fund to be paid into Court or otherwise secured.
 just.
 
 ORDER 29
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (5) An application for an order under this rule must be made by summons or by
-notice under Order 25, rule 7.
+notice under O.25, r.7.
 (6) Unless the Court otherwise directs, an application by a defendant for such an
 order may not be made before the defendant acknowledges service of the writ
 or originating summons by which the cause or matter was begun.

@@ -5,11 +5,12 @@ Court a sum of money in satisfaction of the cause of action in respect of which
 the plaintiff claims or, where two or more causes of action are joined in the
 action, a sum or sums of money in satisfaction of any or all of those causes of
 action.
- (2) On making any payment into Court under this rule, and on increasing any such
+(2) On making any payment into Court under this rule, and on increasing any such
 payment already made, the defendant must give notice thereof in Form No. 14
-of the Grand Court Rules – Volume II to the plaintiff and every other defendant
-(if any); and within 3 days after receiving the notice the plaintiff must send the
-defendant a written acknowledgment of its receipt.
+of the Grand Court Rules - Vol II - Forms (as amended and revised) to the
+plaintiff and every other defendant (if any); and within 3 days after receiving
+the notice the plaintiff must send the defendant a written acknowledgment of its
+receipt.
 (3) A defendant may, without leave, give notice of an increase in a payment made
 under this rule but, subject to that and without prejudice to paragraph (5), a
 notice of payment may not be withdrawn or amended without the leave of the
@@ -28,16 +29,16 @@ or more causes of action, then, if it appears to the Court that the plaintiff is
 embarrassed by the payment, the Court may, subject to paragraph (6), order the
 defendant to amend the notice of payment so as to specify the sum paid in
 respect of each cause of action.
-(6) Where a cause of action under the Law of Torts (Reform) Act (as amended and
-revised) and a cause of action under the Estates Proceedings Act (as amended
-and revised) are joined in the action, with or without any other cause of action,
-the causes of action under the said Laws shall, for the purpose of paragraph (5)
-be treated as one cause of action.
+(6) Where a cause of action under the Torts (Reform) Act (as amended and revised)
+and a cause of action under the Estates Proceedings Act (as amended and
+revised) are joined in the action, with or without any other cause of action, the
+causes of action under the said Laws shall, for the purpose of paragraph (5) be
+treated as one cause of action.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 22
 
-Consolidated as at 31st December, 2021
 
 
 (7)  For the purposes of this rule, the plaintiff's cause of action in respect of a debt

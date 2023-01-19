@@ -5,6 +5,4 @@ having conduct of the proceedings on the receiver and all other parties to the c
 matter in which the receiver has been appointed.
 
 ORDER 30
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

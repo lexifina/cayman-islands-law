@@ -2,16 +2,16 @@
 
 (1) Each defendant named in and served with an originating summons (other than
 an ex parte originating summons) must acknowledge service as if it were a writ.
- (2) The foregoing rules of this Order shall apply in relation to an originating
+(2) The foregoing rules of this Order shall apply in relation to an originating
 summons (other than an ex parte summons) as they apply to a writ except that
 after the word "extended", wherever it occurs in rule 5(a) there shall be inserted
-the words "or abridged" and for the reference in rule 5(b) to Order 11, rules 1(3)
-and 4(3) there shall be substituted a reference to Order 11, rule 9(4).
+the words "or abridged" and for the reference in rule 5(b) to O.11, r.1(3) and
+4(3) there shall be substituted a reference to O.11, r.9(4).
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 12
 
-Consolidated as at 31st December, 2021
 
 10.
 Acknowledgment of service to be treated as entry of appearance (O.12, r.10)
@@ -55,9 +55,8 @@ GCR 1995 (Revised)
 
 
 ORDER 13
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 13
 FAILURE TO GIVE NOTICE OF INTENTION TO DEFEND

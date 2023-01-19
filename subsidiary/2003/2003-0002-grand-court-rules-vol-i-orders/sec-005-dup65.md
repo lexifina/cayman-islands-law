@@ -6,7 +6,8 @@ Appointment of guardian where person under disability does not
 acknowledge service (O.80, r.6)
 6.
 (1) Where —
-(a) in an action against a person under disability begun by writ, or by
+(a)
+in an action against a person under disability begun by writ, or by
 originating summons, no acknowledgment of service is given in the action
 for that person; or
 (b) the defendant to an action serves a defence and counterclaim on a person
@@ -17,17 +18,17 @@ person must be made by the plaintiff or defendant, as the case may be, after the
 time limited (as respects that person) for appearing and before proceeding
 further with the action or counterclaim.
 (2) Where a party to an action has served on a person under disability who is not
-already a party to the action a third party notice within the meaning of Order 16
-and no acknowledgment of service is given for that person to the notice, an
+already a party to the action a third party notice within the meaning of O.16 and
+no acknowledgment of service is given for that person to the notice, an
 application for the appointment by the Court of a guardian ad litem of that
 person must be made by that party after the time limited (as respects that person)
 for acknowledging service and before proceeding further with the third party
 proceedings.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 80
 
-Consolidated as at 31st December, 2021
 
 (3) Where in any proceedings against a person under disability begun by petition or
 motion, that person does not appear by a guardian ad litem at the hearing of the
@@ -42,11 +43,13 @@ of that person in the proceedings or direct that an application be made for the
 appointment of such a guardian.
 (5) An application under paragraph (1) or (2) must be supported by evidence
 proving —
-(a) that the person to whom the application relates is a person under disability;
+(a)
+that the person to whom the application relates is a person under disability;
 (b) that the person proposed as guardian ad litem is willing and a proper person
 to act as such and has no interest in the proceedings adverse to that of the
 person under disability;
-(c) that the writ, originating summons, defence and counterclaim or third party
+(c)
+that the writ, originating summons, defence and counterclaim or third party
 notice, as the case may be, was duly served on the person under disability;
 and
 (d) subject to paragraph (6), that notice of the application was, after the

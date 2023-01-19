@@ -1,4 +1,4 @@
-3. Proceedings under Section 23 of the Constitution (O. 77A, r. 3)
+3. Proceedings under Section 23 of the Constitution (O.77A, r.3)
 
 (1) In any proceedings to which the Attorney General is not already a party, where
 a party seeks a declaration that primary legislation, or any part thereof, is
@@ -37,9 +37,8 @@ the Attorney General seek costs against any party.
 the aforesaid declaration shall issue forthwith a summons and serve it on all the
 
 ORDER 77A
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 other parties and on the Attorney General seeking directions as to the future
 conduct of the action.

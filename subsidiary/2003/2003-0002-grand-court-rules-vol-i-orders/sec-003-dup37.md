@@ -4,14 +4,14 @@
 judicial authorities of a country to take, or cause to be taken, the evidence of any
 person in that country the following provisions of this rule shall apply.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 39
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
- (2) The party obtaining the order must draw up the letter of request in Form No. 19
-of the Grand Court Rules – Volume II with such amendments as the order may
-require and present it to the Clerk of the Court together with one copy thereof.
+(2) The party obtaining the order must draw up the letter of request in Form No. 19
+of the Grand Court Rules - Vol II - Forms (as amended and revised) with such
+amendments as the order may require and present it to the Clerk of the Court
+together with one copy thereof.
 (3) If the evidence of the person to be examined is to be obtained by means of
 written questions, the party obtaining the order must draw up the list of the
 interrogatories and cross-interrogatories and present them to the Clerk of the

@@ -16,3 +16,7 @@ made under this rule that the subject matter of the counterclaim ought for any
 reason to be disposed of by a separate action, the Court may order the
 counterclaim to be struck out or may order it to be tried separately or make such
 other order as may be expedient.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 28

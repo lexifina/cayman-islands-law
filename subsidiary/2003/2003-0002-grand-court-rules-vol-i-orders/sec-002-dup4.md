@@ -3,7 +3,7 @@
 (1) Any period of time fixed by these Rules or by any judgment, order or direction
 for doing any act shall be reckoned in accordance with the following provisions
 of this rule.
- (2) Where the act is required to be done within a specified period after or from a
+(2) Where the act is required to be done within a specified period after or from a
 specified date, the period begins immediately after that date.
 (3) Where the act is required to be done within or not less than a specified period
 before a specified date, the period ends immediately before that date.

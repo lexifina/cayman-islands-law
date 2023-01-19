@@ -2,12 +2,14 @@
 
 (1) Where, on the application of a defendant to an action or other proceedings it
 appears to the Court —
-(a) that the plaintiff is ordinarily resident out of the jurisdiction; or
+(a)
+that the plaintiff is ordinarily resident out of the jurisdiction; or
 (b) that the plaintiff (not being a plaintiff who is suing in a representative
 capacity) is a nominal plaintiff who is suing for the benefit of some other
 person and that there is reason to believe that the plaintiff will be unable
 to pay the costs of the defendant if ordered to do so; or
-(c) subject to paragraph (3), that the plaintiff's address is not stated in the writ
+(c)
+subject to paragraph (3), that the plaintiff's address is not stated in the writ
 or other originating process or is incorrectly stated therein; or
 (d) that the plaintiff has changed the plaintiff’s address during the course of
 the proceedings with a view to evading the consequences of the litigation,

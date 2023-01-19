@@ -6,17 +6,16 @@ trial of the cause or matter unless —
 
 
 ORDER 38
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
-(a) the deposition was taken in pursuance of an order under Order 39, rule 1;
-and
- (b) either the party against whom the evidence is offered consents or it is
+(a)
+the deposition was taken in pursuance of an order under O.39, r.1; and
+(b) either the party against whom the evidence is offered consents or it is
 proved to the satisfaction of the Court that the deponent is dead, or beyond
 the jurisdiction of the Court or unable from sickness or other infirmity to
 attend the trial.
- (2) A party intending to use any deposition in evidence at the trial of a cause or
+(2) A party intending to use any deposition in evidence at the trial of a cause or
 matter must, a reasonable time before the trial, give notice of the party’s
 intention to do so to the other party.
  (3) A deposition purporting to be signed by the person before whom it was taken
@@ -47,22 +46,23 @@ Order to produce document at proceeding other than trial (O.38, r.13)
 proceeding in the cause or matter and produce any document, to be specified or
 described in that order, the production of which appears to the Court to be
 necessary for the purpose of that proceeding.
- (2) No person shall be compelled by an order under paragraph (1) to produce any
+(2) No person shall be compelled by an order under paragraph (1) to produce any
 document at the proceeding in a cause or matter which the person could not be
 compelled to produce at the trial of that cause or matter.
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 38
 
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 38
 
 
 II. WRITS OF SUBPOENA
 14.
 Form and issue of writ of subpoena (O.38, r.14)
 14. (1) A writ of subpoena ad testificandum or a writ of subpoena duces tecum must be
-in Form No. 18 of the Grand Court Rules – Volume II.
+in Form No. 18 of the Grand Court Rules - Vol II - Forms (as amended and
+revised).
 (2) Issue of a writ of subpoena takes place upon its being sealed by the Clerk of the
 Court.
 (3) Before a writ of subpoena is issued a praecipe for the issue of the writ must be
@@ -96,17 +96,18 @@ to inspect and take copies of any matter in a banker's book shall be made by
 summons to a Judge in Chambers.
 (2) An application under paragraph (1) may be made ex parte.
 (3) The application shall be supported by an affidavit stating —
-(a) the nature of the proceedings and the reasons why the inspection is
+(a)
+the nature of the proceedings and the reasons why the inspection is
 necessary;
 
 ORDER 38
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (b) how the entries of which inspection is sought will be admissible in
 evidence at the trial of the action;
-(c) the period over which it is proposed that the inspection should extend; and
+(c)
+the period over which it is proposed that the inspection should extend; and
 (d) where the accountholder has consented to the inspection and, if not,
 whether any relevant directions have been made under Section 4 of the
 Confidential Information Disclosure Act (as amended and revised).
@@ -122,7 +123,8 @@ Notice of intention to give certain statements in evidence (O.38, r.21)
 21. (1) Subject to the provisions of this rule, a party to a cause or matter who desires to
 give in evidence at the trial or hearing of the cause or matter any statement which
 is admissible in evidence by virtue of Section 45, 47 or 48 of the Law must —
-(a) in the case of a cause or matter which is required to be set down for trial
+(a)
+in the case of a cause or matter which is required to be set down for trial
 or hearing or adjourned into Court, within 21 days after it is set down or
 so adjourned, or within such other period as the Court may specify; and
 (b) in the case of any other cause or matter, within 21 days after the date on
@@ -144,13 +146,13 @@ without prejudice to paragraph (2), paragraph (1) shall not apply in relation to
 any statement which any party to the proceedings desires to have included in
 any affidavit to be used on the party’s behalf in the proceedings, but nothing in
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 38
 
-Consolidated as at 31st December, 2021
 
-this paragraph shall affect the operation of Order 41, rule 5, or the powers of the
-Court under Order 38, rule 3.
+this paragraph shall affect the operation of O.41, r.5, or the powers of the Court
+under rule 3.
  (5) Order 65, rule 9, shall not apply to a notice under this rule but the Court may
 direct that the notice need not be served on any party who at the time when
 service is to be effected is in default as to entry of appearance or who has no
@@ -160,9 +162,11 @@ Statement admissible by virtue of Section 45 of the Law: contents of notice
 (O.38, r.22)
 22. (1) If the statement is admissible by virtue of Section 45 of the Law, and was made
 otherwise than in a document, the notice must contain particulars of —
-(a) the time, place and circumstances at or in which the statement was made;
+(a)
+the time, place and circumstances at or in which the statement was made;
 (b) the person by whom and the person to whom, the statement was made; and
-(c) the substance of the statement or if material, the words used.
+(c)
+the substance of the statement or if material, the words used.
 (2) If the statement is admissible by virtue of the said Section 45 and was made in
 a document, a copy or transcript of the document, or of the relevant part thereof,
 must be annexed to the notice, and the notice must contain such (if any) of the
@@ -192,14 +196,14 @@ record or supplying information from which that record was compiled, as the
 case may be;
 
 ORDER 38
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (b) if not apparent on the face of the document annexed to the notice, a
 description of the nature of the record which, or part of which, contains the
 statement; and
-(c) particulars of the time, place and circumstances at or in which that record
+(c)
+particulars of the time, place and circumstances at or in which that record
 or part was compiled.
 (2) If the party given the notice alleges that any person, particulars of whom are
 contained in the notice, cannot or should not be called as a witness at the trial or
@@ -212,7 +216,8 @@ Statement admissible by virtue of Section 48 of the Law: contents of notice
 admissible by virtue of Section 48 of the Law, the notice must have annexed to
 it a copy or transcript of the document containing the statement, or of the
 relevant part thereof, and must contain particulars of —
-(a) a person who occupied a responsible position in relation to the
+(a)
+a person who occupied a responsible position in relation to the
 management of the relevant activities for the purpose of which the
 computer was used regularly during the material period to store or process
 information;
@@ -220,7 +225,8 @@ information;
 the supply of information to the computer, being information which is
 reproduced in the statement or information from which the information
 contained in the statement is derived;
-(c) a person who occupied such a position in relation to the operation of the
+(c)
+a person who occupied such a position in relation to the operation of the
 computer during the material period,
 and where there are two or more persons who fall within any of the foregoing
 subparagraphs and some only of those persons are at the date of service of the
@@ -237,17 +243,17 @@ contained in the notice, cannot or should not be called as a witness at the tria
 hearing for any of the reasons specified in rule 25, the notice must contain a
 statement to that effect specifying the reason relied on.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 38
 
-Consolidated as at 31st December, 2021
 
 25.
 Reasons for not calling a person as a witness (O.38, r.25)
 25. The reasons referred to in rules 22(3), 23(2) and 24(3) are that the person in question
 is dead, or beyond the seas or unfit by reason of the person’s bodily or mental
-condition to attend as a witness or that despite the exercise of a reasonable diligence
-it has not been possible to identify or find the person or that the person cannot
+condition to attend as a witness or that despite the exercise of reasonable diligence it
+has not been possible to identify or find the person or that the person cannot
 reasonably be expected to have any recollection of matters relevant to the accuracy
 or otherwise of the statement to which the notice relates.
 26.
@@ -257,7 +263,7 @@ notice under rule 21 is served may within 21 days after service of the notice on
 the party serve on the party who gave the notice a counter notice requiring that
 party to call as a witness at the trial or hearing of the cause or matter any person
 (naming the person) particulars of whom are contained in the notice.
- (2) Where any notice under rule 21 contains a statement that any person, particulars
+(2) Where any notice under rule 21 contains a statement that any person, particulars
 of whom are contained in the notice, cannot or should not be called as a witness
 for the reason specified therein, a party shall not be entitled to serve a counter-
 notice under this rule requiring that person to be called as a witness at the trial
@@ -277,6 +283,11 @@ under rule 29, the statement to which the notice under rule 21 relates shall not
 be admissible at the trial or hearing of the cause or matter as evidence of any
 fact stated therein by virtue of Section 45, 47 or 48 of the Law, as the case may
 be.
+
+ORDER 38
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 27.
 Determination of question whether person can or should be called as a
 witness (O.38, r.27)
@@ -285,16 +296,8 @@ specified in rule 25 applies in relation to a person, particulars of whom are
 contained in a notice under rule 21, the Court may, on the application of any
 party to the cause or matter, determine the question before the trial or hearing
 of the cause or matter or give directions for it to be determined before the trial
-
-ORDER 38
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-
-
 or hearing and for the manner in which it is to be so determined.
- (2) Unless the Court otherwise directs, the summons by which an application under
+(2) Unless the Court otherwise directs, the summons by which an application under
 paragraph (1) is made must be served by the party making the application on
 every other party to the cause or matter.
 (3) Where any such question as is referred to in paragraph (1) has been determined
@@ -308,12 +311,13 @@ Directions with respect to statement made in previous proceedings (O.38,
 r.28)
 28. Where a party to a cause or matter has given notice in accordance with rule 21 that
 the party desires to give in evidence at the trial or hearing of the cause or matter —
-(a) a statement falling with Section 45(1) of the Law which was made by a
+(a)
+a statement falling with Section 45(1) of the Law which was made by a
 person, whether orally or in a document, in the course of giving evidence
 in some other legal proceedings (whether civil or criminal); or
 (b) a statement falling within Section 47(1) of the said Law which is contained
 in a record of direct oral evidence given in some other legal proceedings
-(whether civil or criminal).
+(whether civil or criminal),
 any party to the cause or matter may apply to the Court for directions under this
 rule, and the Court hearing such an application may give directions as to
 whether, and if so on what conditions, the party desiring to give the statement
@@ -326,7 +330,14 @@ Power of Court to allow statement to be given in evidence (O.38, r.29)
 Court may, if it thinks it just to do so, allow a statement falling within Section
 45(1), 47(1) or 48(1) to be given in evidence at the trial or hearing of a cause or
 matter notwithstanding —
-(a) that the statement is one in relation to which rule 21(1) applies and that the
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 38
+
+
+(a)
+that the statement is one in relation to which rule 21(1) applies and that the
 party desiring to give the statement in evidence has failed to comply with
 that rule; or
 (b) that that party has failed to comply with any requirement of a counter
@@ -334,12 +345,6 @@ notice relating to that statement which was served on that party in
 accordance with rule 26.
 (2) Without prejudice to the generality of paragraph (1), the Court may exercise its
 power under that paragraph to allow a statement to be given in evidence at the
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 38
-
-Consolidated as at 31st December, 2021
-
 trial or hearing of a cause or matter if a refusal to exercise that power might
 oblige the party desiring to give the statement in evidence to call as a witness at
 the trial or hearing an opposite party or person who is or was at the material time
@@ -348,13 +353,15 @@ the servant or agent of an opposite party.
 Restriction on adducing evidence as to credibility of maker, etc., of certain
 statements (O.38, r.30)
 30. Where —
-(a) a notice given under rule 21 in a cause or matter relates to a statement
+(a)
+a notice given under rule 21 in a cause or matter relates to a statement
 which is admissible by virtue of Section 45 or 47 of the Law; and
 (b) the person who made the statement, or, as the case may be, the person who
 originally supplied the information from which the record containing the
 statement was compiled, is not called as a witness at the trial or hearing of
 the cause or matter; and
-(c) none of the reasons mentioned in rule 25 applies so as to prevent the party
+(c)
+none of the reasons mentioned in rule 25 applies so as to prevent the party
 who gave the notice from calling that person as a witness,
 
 
@@ -374,19 +381,18 @@ intends to adduce in relation to that person any evidence which is admissible fo
 the purpose mentioned in Section 50(b) of the Law must, not more than 21 days
 after service of that notice on the party, serve on the party who gave that notice,
 notice of the party’s intention to do so.
- (2) Rule 22(1) and (2) shall apply to a notice under this rule as if the notice were a
+
+ORDER 38
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
+(2) Rule 22(1) and (2) shall apply to a notice under this rule as if the notice were a
 notice under rule 21 and the statement to which the notice relates were a
 statement admissible by virtue of Section 45 of the Law.
 (3) The Court may, if it thinks it just to do so, allow a party to give in evidence at
 the trial or hearing of a cause or matter any evidence which is admissible for the
 purpose mentioned in the said Section 50(b) notwithstanding that that party has
 failed to comply with the provisions of paragraph (1).
-
-ORDER 38
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 32.
 Costs (O.38, r.32)
 32. If —
@@ -416,24 +422,24 @@ IV. EXPERT EVIDENCE
 35.
 Interpretation (O.38, r.35)
 35. In this Part of this Order a reference to a summons for directions includes a reference
-to any summons or application to which, under any of these Rules, Order 25, rules 2
-to 7, apply.
+to any summons or application to which, under any of these Rules, O.25, rr.2 to 7,
+apply.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 38
+
+
 36.
 Restrictions on adducing expert evidence (O.38, r.36)
 36. (1) Except with the leave of the Court or where all parties agree, no expert evidence
 may be adduced at the trial or hearing of any cause or matter unless the party
 seeking to adduce the evidence has applied to the Court to determine whether a
 direction should be given under rule 37 or 41 (whichever is appropriate) or has
-complied with automatic directions taking effect under Order 25, rule 8(1)(b).
+complied with automatic directions taking effect under O.25, r.8(1)(b).
 (2) Nothing in paragraph (1) shall apply to evidence which is permitted to be given
 by affidavit or shall affect the enforcement under any other provision of these
-Rules (except Order 45, rule 5) of a direction given under this Part of this Order.
-
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 38
-
-Consolidated as at 31st December, 2021
+Rules (except O.45, r.5) of a direction given under this Part of this Order.
 
 37.
 Direction that expert report be disclosed (O.38, r.37)
@@ -464,6 +470,11 @@ Expert evidence contained in statement (O.38, r.41)
 in a statement and the applicant alleges that the maker of the statement cannot or
 should not be called as a witness, the Court may direct that the provisions of rules 20
 to 23 and 25 to 33 shall apply with such modifications as the Court thinks fit.
+
+ORDER 38
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
 42.
 Putting in evidence expert report disclosed by another party (O.38, r.42)
 42. A party to any cause or matter may put in evidence any expert report disclosed to the
@@ -476,14 +487,39 @@ be put in evidence at the commencement of its maker's examination in chief or at
 other time as the Court may direct.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 GCR 1995 (Revised) (amended 01.10.12)
 
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 39
-Grand Court Rules - Vol I (2022 Consolidation)
 
-Consolidated as at 31st December, 2021
 
 ORDER 39
 EVIDENCE BY DEPOSITION: EXAMINERS OF THE COURT

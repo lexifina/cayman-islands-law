@@ -14,10 +14,10 @@ not be treated as service of further interrogatories for the purposes of rule 3(
 (4) If it is desired to claim that the answer to any interrogatory constitutes
 confidential information within the meaning of Section 2 of the Confidential
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 26
 
-Consolidated as at 31st December, 2021
 
 Information Disclosure Act (as amended and revised), and that the relevant
 principal in relation to such confidential information is someone other than the

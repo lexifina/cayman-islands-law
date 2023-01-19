@@ -1,16 +1,15 @@
 5. Removal of attorney from record at instance of another party (O.67, r.5)
 
 (1) Where —
+
+ORDER 67
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
  (a) an attorney who has acted for a party in a cause or matter has died or
 becomes bankrupt or cannot be found or has been struck off the roll of
 attorneys or has been suspended from practising or has for any other reason
 ceased to practice; and
-
-ORDER 67
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (b) the party has not given notice of change of attorney or notice of intention
 to act in person in accordance with the foregoing provisions of this Order,
 any other party to the cause or matter may apply to the Court for an order

@@ -8,13 +8,12 @@ against any other defendant.
 or part of a claim made in a counterclaim against the plaintiff, the defendant
 may proceed with the counterclaim as respects any other claim or as respects
 the remainder of the claim or against any other defendant to the counterclaim.
-(3) Where on an application under 12A a defendant to counterclaim obtains
+(3) Where on an application under rule 12A a defendant to counterclaim obtains
 judgment on a counterclaim or part of a counterclaim against any defendant, the
 defendant may proceed with the counterclaim as respects any other
 counterclaim or as respects the remainder of the counterclaim or against any
 other defendant to counterclaim.
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 14
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 14

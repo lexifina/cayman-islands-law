@@ -2,7 +2,8 @@
 
 (1) Where an order is made under rule 6 the writ by which the action in question
 was begun must be amended accordingly and must be indorsed with —
-(a) a reference to the order in pursuance of which the amendment is made; and
+(a)
+a reference to the order in pursuance of which the amendment is made; and
 (b) the date on which the amendment is made,
 and the amendment must be made within such period as may be specified in that
 order or, if no period is so specified, within 14 days after the making of the
@@ -22,7 +23,8 @@ person, with the date on which the order is to be filed in the Register of Writs
 (4) Where by an order under rule 6 or 7 a person is to be added as a party or is to be
 made a party in substitution for some other party, that person shall not become
 a party until —
-(a) where the order is made under rule 6, the writ has been amended in relation
+(a)
+where the order is made under rule 6, the writ has been amended in relation
 to that person under this rule and (if that person is a defendant) has been
 served on that person; or
 (b) where the order is made under rule 7, the order has been served on that

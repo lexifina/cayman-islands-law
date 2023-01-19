@@ -12,7 +12,8 @@ security or time or mode of trial or otherwise as it thinks fit.
 cause or, where that defendant is a body corporate, any director, manager,
 secretary or other similar officer thereof, or any person purporting to act in any
 such capacity —
-(a) to produce any document;
+(a)
+to produce any document;
 (b) if it appears to the Court that there are special circumstances which make
 it desirable that the defendant should do so, to attend and be examined on
 oath.

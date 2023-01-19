@@ -1,12 +1,14 @@
 8. Claims and issues between a defendant and some other party (O.16, r.8)
 
 (1) Where in any action a defendant who has given notice of intention to defend —
-(a) claims against a person who is already a party to the action any
+(a)
+claims against a person who is already a party to the action any
 contribution or indemnity; or
 (b) claims against such a person any relief or remedy relating to or connected
 with the original subject matter of the action and substantially the same as
 some relief or remedy claimed by the plaintiff; or
-(c) requires that any question or issue relating to or connected with the original
+(c)
+requires that any question or issue relating to or connected with the original
 subject matter of the action should be determined not only as between the
 plaintiff and themselves but also as between either or both of them and
 some other person who is already a party to the action,
@@ -18,10 +20,10 @@ determined.
 claim could be made by the defendant by counterclaim in the action, paragraph
 (1) shall not apply in relation to the claim.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 16
 
-Consolidated as at 31st December, 2021
 
 (3) No acknowledgment of service of such a notice shall be necessary if the person
 on whom it is served has acknowledged service of the writ or originating

@@ -6,4 +6,4 @@ of the service of the interrogatories, apply to the Court for the interrogatorie
 be varied or withdrawn and, on any such application, the Court may make such
 order as it thinks fit (including an order that the party who served the
 interrogatories shall not serve further interrogatories without order).
-(3) Interrogatories without order shall not be served on the Crown. Ordered
+(3) Interrogatories without order shall not be served on the Crown.

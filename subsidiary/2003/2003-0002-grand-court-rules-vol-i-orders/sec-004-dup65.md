@@ -1,14 +1,16 @@
-4. Proceedings under Section 26(1) of the Constitution (O. 77A, r. 4)
+4. Proceedings under Section 26(1) of the Constitution (O.77A, r.4)
 
 (1) A petition, or a writ, or any pleading alleging that the government has breached
 or threatened the applicant's rights and freedoms under the Bill of Rights shall
 include full particulars of —
-(a) the circumstances in which the government's liability is alleged to have
+(a)
+the circumstances in which the government's liability is alleged to have
 arisen, and the circumstances of the conduct of any public official or
 officials in respect of which the applicant complains;
 (b) the decision or decisions or the act or acts that is or are alleged to breach
 the Bill of Rights, and the date or dates of each such decision or act;
-(c) to the extent that any such decision or act as referred to in rule 4(1)(b) of
+(c)
+to the extent that any such decision or act as referred to in rule 4(1)(b) of
 this Order is alleged to have taken place more than one year prior to the
 issuing of the writ, the presentation of the petition, or filing of the pleading,
 the date or dates on which such decision or act was alleged to be known or
@@ -19,31 +21,35 @@ may be, shall be the Attorney General and any relevant public official.
 counterclaim shall be the Attorney General and any relevant public official.
 5.
 Reference to the Court under Section 26(2) of the Constitution; general
-provisions (O. 77A, r. 5)
+provisions (O.77A, r.5)
 5.
 (1) Every reference from a Lower Court or tribunal to the Court shall concisely set
 out —
-(a) in the case of any criminal cause or matter, or in proceedings pursuant to
-the Extradition (Overseas Territories) Order 2002, the charge, summons,
-information or complaint in respect of which the proceedings arose;
+(a)
+in the case of any criminal cause or matter, or in proceedings pursuant to
+the Extradition Act (Overseas Territories) Order 2016 [UKSI 2016
+No.990], the charge, summons, information or complaint in respect of
+which the proceedings arose;]
 (b) in any other proceedings, cause or matter, the identity of the parties and
 the allegations contained in the pleadings or, if there are no pleadings, a
 record of the proceedings;
-(c) the facts, if any, found by the Lower Court or tribunal to have been proved
+(c)
+the facts, if any, found by the Lower Court or tribunal to have been proved
 or admitted, and/or the facts to be presumed; and
-(d) the issue as to the interpretation of the Bill of Rights on which the opinion
-of the Court is sought.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 77A
 
-Consolidated as at 31st December, 2021
 
+(d) the issue as to the interpretation of the Bill of Rights on which the opinion
+of the Court is sought.
 (2) The Lower Court or tribunal shall not in its reference provide a record of the
 evidence taken before it.
 (3) Where a Lower Court or tribunal makes a reference to the Court the applicant
 seeking the opinion of the Court must:
-(a) within 5 days after
+(a)
+within 5 days after
 (i)
 in the case of a reference made by a Lower Court, the applicant
 receiving the reference from the Clerk of the Court, or
@@ -75,19 +81,18 @@ become an intervener in the proceedings without further order.
 otherwise orders, no party may seek costs against the Attorney General nor may
 the Attorney General seek costs against any party.
 (8) Unless the Court otherwise orders, a reference in a pending criminal cause or
-matter, or in proceedings pursuant to the Extradition (Overseas Territories)
-Order 2002, shall be heard on an expedited basis; a reference in any other matter
+matter, or in proceedings pursuant to the Extradition Act (Overseas Territories)
+Order 2016, shall be heard on an expedited basis; a reference in any other matter
 shall not be heard sooner than 10 days after the petitioner has served a copy of
 the petition on the persons specified in rules 5(3), 5(4) and 8 of this Order.
 
 ORDER 77A
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 6.
 Procedure to be applied for a reference by a Lower Court to the Court under
-Section 26(2) of the Constitution (O. 77A, r. 6)
+Section 26(2) of the Constitution (O.77A, r.6)
 6.
 (1) If in proceedings before any Lower Court, any issue arises as to the
 interpretation of the Bill of Rights, and if the Lower Court is satisfied that it is
@@ -95,13 +100,15 @@ necessary for the issue to be determined then it shall refer the question to the
 Court.
 (2) In any proceedings before a Lower Court where an application is made to the
 Lower Court to refer an issue to the Court the following rules shall apply —
-(a) The applicant shall file with the Clerk of the Court and serve on all other
+(a)
+The applicant shall file with the Clerk of the Court and serve on all other
 parties a notice in writing.
 (b) The notice shall be signed by the applicant or the applicant’s attorney and
 it shall state the facts found by the Lower Court, or the presumed facts, and
 the issue as to the interpretation of the Bill of Rights on which the opinion
 of the Court is sought.
-(c) Unless the Lower Court shall refuse to make a reference, within 4 days
+(c)
+Unless the Lower Court shall refuse to make a reference, within 4 days
 after filing of the notice the Magistrate or Justices shall cause the Clerk of
 the Court to send to the parties or their attorneys a draft reference in which
 are stated the matters required by rules 5(1) and 5(2) of this Order.
@@ -109,7 +116,8 @@ are stated the matters required by rules 5(1) and 5(2) of this Order.
 Order each party may make representations on the draft reference.  Any
 such representations shall be in writing and signed by the party making
 them or the party’s attorney and shall be filed.
-(e) Within 4 days after the latest day on which representations may be made
+(e)
+Within 4 days after the latest day on which representations may be made
 under rule 6(2)(d) of this Order, the Magistrate or Justices shall make such
 adjustments, if any, to the draft reference prepared for the purpose of that
 rule as the Magistrate or they shall think fit, after considering any such
@@ -130,10 +138,10 @@ not after any such period has expired.
 (i)
 The making of a reference shall not in itself have the effect of —
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 77A
 
-Consolidated as at 31st December, 2021
 
 (i)
 if and to the extent that the proceedings before the Lower Court are
@@ -145,7 +153,8 @@ future conduct of the proceedings before it including, without limitation,
 pending the determination of the reference whether or not it should suspend
 those proceedings, or suspend the execution or enforcement of any decision,
 sentence or order of it, in the case of any criminal cause or matter, or
-proceedings pursuant to the Extradition (Overseas Territories) Order 2002.
+proceedings pursuant to the Extradition Act (Overseas Territories) Order 2016
+[UKSI 2016 No.990].
 (4) The Lower Court may refuse to make a reference if it considers the matter to be
 vexatious or unreasonable but if so it shall provide to the applicant written
 reasons for its refusal.

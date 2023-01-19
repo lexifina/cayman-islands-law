@@ -8,6 +8,4 @@ notification of the amount of those expenses, to pay that amount to the Financia
 Secretary and to produce a receipt for such payment to the Clerk of the Court.
 
 ORDER 11
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

@@ -3,10 +3,10 @@
 Without prejudice to rule 2(1) the Court or Judge hearing an application for a writ of
 habeas corpus ad subjiciendum may in its or the Judge’s discretion order that the
 
-ORDER 54
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 54
+
 
 
 person restrained be released, and such order shall be sufficient warrant to any prison

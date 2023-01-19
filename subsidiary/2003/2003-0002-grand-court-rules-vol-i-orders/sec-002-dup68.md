@@ -1,4 +1,4 @@
-2. Meaning of arbitration application (O. 73, r. 2)
+2. Meaning of arbitration application (O.73, r.2)
 
 (1) Subject to paragraph (2), “arbitration application” means the following —
 (a)  an application to the Court under the 2012 Law;

@@ -7,7 +7,7 @@ the matter of the servient land concerned.
 (a)  every person having a registered interest in the dominant lands concerned
 whether registered in the appurtenances, proprietorship or incumbrances
 sections of the Land Register;
-(b) any person, other than the petitioner, having a registered interest in the
+(b)  any person, other than the petitioner, having a registered interest in the
 servient land whether registered in the appurtenances, proprietorship or
 incumbrances section of the Land Register; and
 (c)  any person who has registered a caution or restriction over any of the
@@ -16,10 +16,10 @@ dominant lands.
 at their addresses appearing in the Land Register and shall be deemed to have
 been received —
 
-ORDER 96
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 96
+
 
 (a)  in the case of a person whose address is within the Islands, 7 days after the
 date of posting; and
@@ -61,10 +61,9 @@ GCR 1995 (Revised) (amended 16.03.15)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 97-98
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 97-98
 NO ORDERS
@@ -118,15 +117,15 @@ GCR 1995 (Revised)
 
 
 
-ORDER 99
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 99
+
 
 ORDER 99
 PRIZE
 
-Whenever the Court is constituted as a prize court by commission issued pursuant to
+Whenever the Court is constituted as a Prize Court by commission issued pursuant to
 Section 2 of the United Kingdom’s Prize Courts Act 1894 its proceedings shall be
 governed by the Prize Court Rules 1939.
 
@@ -175,10 +174,9 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 100-101
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 100-101
 NO ORDERS
@@ -206,11 +204,11 @@ GCR 1995 (Revised)
 
 
 
-ORDER 102
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 102
-APPLICATIONS PURSUANT TO THE COMPANIES ACT (as revised
-and amended)
+
+
+ORDER 102
+APPLICATIONS PURSUANT TO THE COMPANIES ACT (as
+amended and revised)

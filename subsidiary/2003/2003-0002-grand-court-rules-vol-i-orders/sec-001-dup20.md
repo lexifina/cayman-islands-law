@@ -1,4 +1,4 @@
-1. Service of statement of claim (O. 18, r.1)
+1. Service of statement of claim (O.18, r.1)
 
 Unless the Court gives leave to the contrary or a statement of claim is indorsed on the
 writ, the plaintiff must serve a statement of claim on the defendant or, if there are two

@@ -7,10 +7,10 @@ disallow the amendment.
 application for leave to make the amendment in question had been made under
 rule 5 at the date when the amendment was made under rule 1(1) or rule 3(1)
 
-ORDER 20
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 20
+
 
 leave to make the amendment or part of the amendment would have been
 refused, it shall order the amendment or that part to be struck out.

@@ -5,5 +5,5 @@ the plaintiff seeks the determination or direction of the Court or, as the case 
 be, a concise statement of the relief or remedy claimed in the proceedings begun
 by the originating summons with sufficient particulars to identify the cause or
 causes of action in respect of which the plaintiff claims that relief or remedy.
- (2)              Order 6, rules 3 and 5, shall apply in relation to an originating summons
-as they apply in relation to a writ.
+ (2)   O.6, rr.3 and 5, shall apply in relation to an originating summons as they apply
+in relation to a writ.

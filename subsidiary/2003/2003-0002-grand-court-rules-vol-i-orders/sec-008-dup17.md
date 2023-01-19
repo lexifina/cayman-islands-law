@@ -4,9 +4,8 @@ Any order made under this Order (including an order made on appeal) may, on
 sufficient cause being shown, be revoked or varied by a subsequent order or direction
 
 ORDER 26
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 
 of the Court made or given at or before the trial of the cause or matter in connection
@@ -49,10 +48,10 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 27
 
-Consolidated as at 31st December, 2021
 
 ORDER 27
 ADMISSIONS

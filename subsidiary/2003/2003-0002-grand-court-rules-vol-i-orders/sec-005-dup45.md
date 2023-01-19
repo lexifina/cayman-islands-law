@@ -12,9 +12,14 @@ be liable to pay the judgment creditor the value of the securities transferred o
 as the case may be, the amount of the payment made or, if that value or amount
 is more than sufficient to satisfy the judgment or order to which such order
 relates, so much thereof as is sufficient to satisfy it.
- (3). If the Court makes the order absolute, a copy of the order, including a stop notice
-as provided in Form No. 34 of Appendix 1, shall be served on such person or
-body specified in rule 2(1)(b) as may be appropriate and, save as provided in
-rule 7(5), rules 11 to 14 shall apply to such a notice as they apply to a stop notice
-made and served under rule 11.
+(3) If the Court makes the order absolute, a copy of the order, including a stop notice
+as provided in Form No. 34 of the Grand Court Rules - Vol II - Forms (as
+amended and revised), shall be served on such person or body specified in rule
+2(1)(b) as may be appropriate and, save as provided in rule 7(5), rules 11 to 14
+shall apply to such a notice as they apply to a stop notice made and served under
+rule 11.
 (4) This rule does not apply to orders in respect of securities in Court.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 50

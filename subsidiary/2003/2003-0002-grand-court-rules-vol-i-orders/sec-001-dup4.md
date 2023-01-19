@@ -7,7 +7,7 @@ these Rules, whether in respect of time, place, manner, form or content or in an
 other respect, the failure shall be treated as an irregularity and shall not nullify
 the proceedings, any step taken in the proceedings, or any document, judgment
 or order therein.
- (2) Subject to paragraph (3), the Court may, on the ground that there has been such
+(2) Subject to paragraph (3), the Court may, on the ground that there has been such
 a failure as is mentioned in paragraph (1) and on such terms as to costs or
 otherwise as it thinks just, set aside either wholly or in part the proceedings in
 which the failure occurred, any step taken in those proceedings or any

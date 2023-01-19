@@ -2,25 +2,29 @@
 
 (1) Where an account of debts or other liabilities of the estate of a deceased person
 has been directed, such party as the Court may direct must —
-(a) examine the claims of persons claiming to be creditors of the estate;
+(a)
+examine the claims of persons claiming to be creditors of the estate;
 (b) determine, so far as the party is able, to which of such claims the estate is
 liable; and
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 44
-Grand Court Rules - Vol I (2022 Consolidation)
 
-Consolidated as at 31st December, 2021
 
-(c) at least 7 clear days before the time appointed for adjudicating on claims,
+(c)
+at least 7 clear days before the time appointed for adjudicating on claims,
 make an affidavit stating such party’s findings and such party’s reasons for
 them and listing all the other debts of the deceased which are or may still
 be due.
 (2) Where an inquiry for next of kin or other unascertained claimants has been
 directed, such party as the Court may direct must —
-(a) examine the claims;
+(a)
+examine the claims;
 (b) determine, so far as the party is able, to which of such claims the estate is
 liable; and
-(c) at least 7 clear days before the time appointed for adjudicating on claims,
+(c)
+at least 7 clear days before the time appointed for adjudicating on claims,
 make an affidavit stating such party’s findings and such party’s reasons for
 them.
 (3) If the personal representatives or trustees concerned are not the parties directed

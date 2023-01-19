@@ -18,10 +18,9 @@ to the Bailiff.
 (5) The production of a writ of execution, or of such a notice as is mentioned in
 paragraph (3), purporting in either case to be sealed as mentioned in that
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 46
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 paragraph, shall be evidence that the validity of that writ or, as the case may be,
 of the writ referred to in that notice, has been extended under paragraph (2).

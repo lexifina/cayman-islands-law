@@ -1,27 +1,41 @@
-2. Payment into Court under the Trusts Act (O.92, r.2)
+2. Application by the Authority (O.95, r.2)
 
-(1) Any trustee wishing to pay a trust fund into Court under Section 69 of the Trusts
-Act (as revised and amended), must make an affidavit setting out —
-(a) a short description of the trust and the instrument creating it or, as the case
-may be, of the circumstances in which the trust arose;
-(b) the names of the persons interested in or entitled to the money or securities
-to be paid into Court with their addresses so far as known to the trustee;
-(c) his submission to answer all such inquires relating to the application of
-such money or securities as the Court may make or direct; and
+(1) An application by the Authority under Section 18(4) of the Law shall be made
+by ex parte originating summons in Form No. 4 of the Grand Court Rules - Vol
+II - Forms (as amended and revised) entitled in the matter of the licensee
+concerned and in the matter of the Law.
+(2) An application under this rule shall be supported by an affidavit which shall —
+(a)
+identify the offence suspected of having been committed and specify the
+Authority's grounds for suspecting that such offence has been or is being
+committed;
+(b) identify the person or persons who are suspected of committing or to have
+committed the offence;
+(c)
+specify the Authority's reasons for believing that the interests of the
+depositors of any licensee or the beneficiaries of any trust administered by
+any licensee or the other creditors of any licensee are being or are likely to
+be prejudiced; and
+(d) stating what assets are held or are believed to be held by the person against
+whom relief is sought and stating precisely what action the Authority seeks
+to take in order to preserve such assets,
+except that subparagraph (c) shall not apply if the suspected offence is that of
+carrying on banking or trust business without a licence.
+(3) Upon an application under this rule the Court may —
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 92
 
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-(d) an address where the trustee may be served with any summons or order, or
-notice of any proceedings, relating to the money or securities paid into
-Court.
-(2) In the case of a trust fund which is the subject of a proceeding pending in Court,
-the affidavit required to be made under paragraph (1) shall be filed in Court and
-a copy of it shall be served on the Accountant General.
-(3) In the case of a trust fund which is not the subject of any proceeding pending in
-the Court, the affidavit required to be made under paragraph (1) shall be filed
-with the Accountant General.
-(4) An application under this rule shall be in Form No. 105 of the Grand Court Rules
-– Volume II.
+ORDER 95
+
+
+(a)
+grant the relief sought by the Authority in whole or in part either
+permanently or for such interim period as the Court may specify;
+(b) grant such other relief as the Court thinks fit; or
+(c)
+adjourn the application and direct that it be served upon the licensee and
+the person against whom relief is sought.
+(4) An order under subparagraph 3(a) or (b) shall provide that the licensee or the
+person against whom it is directed may apply, on not less than 3 clear days' prior
+notice to the Authority, by summons to discharge or vary the order.

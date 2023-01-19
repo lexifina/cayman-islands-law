@@ -1,4 +1,4 @@
-3. Application for a parentage testing order (O. 112, r. 3)
+3. Application for a parentage testing order (O.112, r.3)
 
 (1) Except with the leave of the Court, an application in any proceedings for a
 parentage testing order shall be made on notice to every party to the proceedings

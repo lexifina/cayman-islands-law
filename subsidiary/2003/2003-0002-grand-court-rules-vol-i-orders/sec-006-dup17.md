@@ -1,4 +1,4 @@
-6. Counterclaim (O. 22, r.6)
+6. Counterclaim (O.22, r.6)
 
 A plaintiff against whom a counterclaim is made and any other defendant to the
 counterclaim may pay money into Court in accordance with rule 1, and that rule and

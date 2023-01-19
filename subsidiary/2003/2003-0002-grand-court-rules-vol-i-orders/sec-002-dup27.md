@@ -2,7 +2,8 @@
 
 (1) When the summons for directions first comes to be heard, the Court shall
 consider whether —
-(a) it is possible to deal then with all the matters which, by the subsequent
+(a)
+it is possible to deal then with all the matters which, by the subsequent
 rules of this Order, are required to be considered on the hearing of the
 summons for directions; or
 (b) it is expedient to adjourn the consideration of all or any of those matters
@@ -17,10 +18,10 @@ that it is expedient to adjourn the consideration of all or any of the matters w
 by the subsequent rules of this Order, are required to be considered on the
 hearing of the summons, the Court shall deal forthwith with such of those
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 25
 
-Consolidated as at 31st December, 2021
 
 matters as it considers can conveniently be dealt with forthwith and adjourn the
 consideration of the remaining matters and shall endeavour to secure that all

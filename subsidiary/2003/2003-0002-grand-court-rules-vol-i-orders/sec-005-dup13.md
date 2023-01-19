@@ -6,20 +6,20 @@ the plaintiff has no defence to a claim made in the counterclaim, or to a partic
 part of such a claim, apply to the Court for judgment against the plaintiff on that
 claim or part.
 
- (2) Rules 2, 3 and 4 shall apply in relation to an application under this rule as they
+(2) Rules 2, 3 and 4 shall apply in relation to an application under this rule as they
 apply in relation to an application under rule 1 but with the following
 modifications, that is to say —
-(a) references to the plaintiff and defendant shall be construed as references
+(a)
+references to the plaintiff and defendant shall be construed as references
 to the defendant and plaintiff respectively;
 (b)  the words in rule 3(2) "any counterclaim made or raised by the defendant
 in" shall be omitted; and
-(c) the reference in rule 4(3) to the action shall be construed as a reference to
+(c)
+the reference in rule 4(3) to the action shall be construed as a reference to
 the counterclaim to which the application under this rule relates.
 (3) This rule shall not apply to a counterclaim which includes any such claim as is
 referred to in rule 1(2).
 
 
 ORDER 14
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

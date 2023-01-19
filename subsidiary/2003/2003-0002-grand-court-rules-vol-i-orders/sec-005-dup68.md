@@ -10,7 +10,8 @@ intestacy of a deceased person or to be beneficially entitled under a trust, and
 the plaintiff alleges that no or insufficient accounts have been furnished by the
 executors, administrators or trustees, as the case may be, then, without prejudice
 to its other powers, the Court may –
-(a) order that proceedings in the action be stayed for a period specified in the
+(a)
+order that proceedings in the action be stayed for a period specified in the
 order and that the executors, administrators or trustees, as the case may be,
 shall within that period furnish the plaintiff with proper accounts;
 (b) if necessary to prevent proceedings by other creditors or by other persons

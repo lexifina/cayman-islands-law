@@ -2,15 +2,15 @@
 
 (1) Where by virtue of rule 1 partners are sued in the name of a firm, the writ may,
 except in the case mentioned in paragraph (2), be served —
-(a) on any one or more of the partners; or
+(a)
+on any one or more of the partners; or
 (b) at the principal place of business of the partnership within the jurisdiction,
 on any person having at the time of service the control or management of
 the partnership business there,
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 81
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 
 and where service of the writ is effected in accordance with this paragraph, the

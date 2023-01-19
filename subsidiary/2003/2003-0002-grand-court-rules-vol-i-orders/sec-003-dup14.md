@@ -7,12 +7,12 @@ question in dispute which ought to be tried, the Court may give such judgment
 for the plaintiff against that defendant on that claim or part as may be just having
 regard to the nature of the remedy or relief claimed.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 14
 
-Consolidated as at 31st December, 2021
 
 
- (2) The Court may by order, and subject to such conditions, if any, as may be just,
+(2) The Court may by order, and subject to such conditions, if any, as may be just,
 stay execution of any judgment given against a defendant under this rule until
 after the trial of any counterclaim made or raised by the defendant in the action.

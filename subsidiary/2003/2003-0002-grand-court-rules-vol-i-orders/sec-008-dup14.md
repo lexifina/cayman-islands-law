@@ -5,16 +5,16 @@ the Clerk of the Court, a party must give notice thereof to every other party to
 the proceedings.
 
 ORDER 22
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
- (2) Subject to paragraph (3), money paid into Court under an order of the Court or
+(2) Subject to paragraph (3), money paid into Court under an order of the Court or
 a certificate of the Clerk of the Court shall not be paid out except in pursuance
 of an order of the Court.
 (3) Unless the Court otherwise orders, a party who has paid money into Court in
-pursuance of an order made under Order 14 —
-(a) may by notice to the other party appropriate the whole or any part of the
+pursuance of an order made under O.14 —
+(a)
+may by notice to the other party appropriate the whole or any part of the
 money and any additional payment, if necessary, to any particular claim
 made in the writ or counterclaim, as the case may be, and specified in the
 notice; or

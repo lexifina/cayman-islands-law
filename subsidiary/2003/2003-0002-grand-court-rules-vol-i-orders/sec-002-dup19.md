@@ -16,17 +16,12 @@ admitting a claim shall only be liable for any fees and expenses incurred by the
 Bailiff before receipt of that notice.
 
 (3) Where —
-(a) the Bailiff receives a notice from an execution creditor under paragraph
+(a)
+the Bailiff receives a notice from an execution creditor under paragraph
 (2) disputing a claim, or the execution creditor fails, within the period
 mentioned in that paragraph, to give the required notice; and
 (b) the claim made under this rule is not withdrawn, the Bailiff may apply to
 the Court for relief under this Order.
-
-ORDER 17
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 (4) The Bailiff who receives a notice from an execution creditor under paragraph
 (2) admitting a claim made under this rule shall withdraw from possession of
 the money, goods or chattels claimed and may apply to the Court for relief under

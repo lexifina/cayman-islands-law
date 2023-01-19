@@ -7,20 +7,20 @@ by a subsequent order of the Court made at or before the trial.
 different modes of trial and one or more questions or issues may be ordered to
 be tried before the others.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 33
 
-Consolidated as at 31st December, 2021
 
 (3) The references in this Order to the summons for directions include references to
-any summons or application to which, under any of these Rules, Order 25, rules
-2 to 7, are to apply, with or without modifications.
+any summons or application to which, under any of these Rules, O.25, rr.2 to 7,
+are to apply, with or without modifications.
 4A.
 Split trial: offer on liability (O.33, r.4A)
 4A. (1) This rule applies where an order is made under rule 4(2) for the issue of liability
 to be tried before any issue or question concerning the amount of damages to be
 awarded if liability is established.
- (2) After the making of an order to which paragraph (1) applies, any party against
+(2) After the making of an order to which paragraph (1) applies, any party against
 whom a finding of liability is sought may (without prejudice to the party’s
 defence) make a written offer to the other party to accept liability up to a
 specified proportion.

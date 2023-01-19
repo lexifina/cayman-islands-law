@@ -1,30 +1,32 @@
-6. Applications under the Married Women's Property Act (O.94, r.6)
+6. Summons for directions (O.102, r.6)
 
-(1) An application under Section 16 of the Married Women's Property Act (as
-amended and revised) for the determination of any question between husband
-and wife as to the title to or possession of the property of either or both of them
-shall be made by originating summons in Form No. 2 of the Grand Court Rules
-– Volume II.
- (2)  The action shall be entitled in the matter of the property in question and in the
-matter of the Married Women's Property Act (as amended and revised).
-(3)  The application shall be supported by an affidavit containing full particulars of
-the property in issue and the facts and matters relied upon by the applicant in
-support of the applicant’s application.
+(1) Upon the issue of a petition by which any such application as is mentioned in
+rule 4 is made, the petitioner must at the same time take out a summons for
+directions under this rule.
+(2) A summons for directions under this rule and the petition to which it relates
+must be served on the company at the same time.
+(3) On the hearing of the summons, the Court may by order give such directions as
+to the proceedings to be taken before the hearing of the petition as it thinks fit
+including, in particular, directions for the publication of notices and the making
+of any inquiry.
+(4) Where the application made by the petition is to confirm a reduction of the share
+capital of a company, then, without prejudice to the generality of paragraph (2)
+the Court may give directions under Section 15 of the Law —
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-
-
-
-
-
-GCR 1995 (Revised) (amended 16.03.15)
+ORDER 102
 
 
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 95
-
-Consolidated as at 31st December, 2021
-
-ORDER 95
-THE BANKS AND TRUST COMPANIES ACT
+(a)
+for an inquiry to be made as to the debts of, and claims against, the
+company or as to any class or classes of such debts or claims;
+(b) as to the proceedings to be taken for settling the list of creditors entitled to
+object to the reduction and fixing the date by reference to which the list is
+to be made; and
+(c)
+the power of the Court under Section 15(3) of the Law to direct that Section
+15(2) thereof shall not apply as regards any class of creditors may be
+exercised on any hearing of the summons.
+(5) Rules 6 to 11 shall have effect subject to any directions given by the Court under
+this rule.

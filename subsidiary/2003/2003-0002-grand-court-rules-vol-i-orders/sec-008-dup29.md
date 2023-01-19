@@ -6,7 +6,5 @@ the Court may order or allow immediate payment of their shares to the persons
 ascertained without reserving any part of those shares to meet the subsequent costs of
 ascertaining those other persons.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 43
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

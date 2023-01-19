@@ -22,15 +22,14 @@ deponents, as it may direct.
 (4) Without prejudice to the generality of paragraph (2), and subject to paragraph
 (3), the Court may give directions as to the filing of evidence and as to the
 attendance of deponents for cross-examination and any directions which it could
-give under Order 25 if the cause or matter had been begun by writ and the
-summons were a summons for directions under that Order.
+give under O.25 if the cause or matter had been begun by writ and the summons
+were a summons for directions under that Order.
 (5) The Court may at any stage of the proceedings order that any affidavit, or any
 particulars of any claim, defence or other matter stated in any affidavit, shall
-stand as pleadings or that points of claim, defence or reply be delivered and
-stand as pleadings.
-
 
 ORDER 28
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
+
+stand as pleadings or that points of claim, defence or reply be delivered and
+stand as pleadings.

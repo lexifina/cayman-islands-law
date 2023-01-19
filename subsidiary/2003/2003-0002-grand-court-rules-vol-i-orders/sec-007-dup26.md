@@ -3,8 +3,9 @@
 (1) A party to any cause or matter who intends to adduce in evidence a finding or
 decision on a question of foreign law contained in a judgment of the Court or
 the Court of Appeal where such judgment is in citable form shall —
-(a) in the case of an action to which Order 25, rule 1, applies, within 14 days
-after the pleadings in the action are deemed to be closed; and
+(a)
+in the case of an action to which O.25, r.1, applies, within 14 days after the
+pleadings in the action are deemed to be closed; and
 (b) in the case of any other cause or matter, within 21 days after the date on
 which an appointment for the first hearing of the cause or matter is
 obtained,

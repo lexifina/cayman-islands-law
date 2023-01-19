@@ -8,6 +8,4 @@ such special order, if any, as to costs as may be just being made at the trial) 
 to make any admission or agreement.
 
 ORDER 25
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

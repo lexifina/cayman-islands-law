@@ -33,10 +33,9 @@ rule.
 
 GCR 1995 (Revised)
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 4
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 4
 ASSIGNMENT, TRANSFER AND CONSOLIDATION OF

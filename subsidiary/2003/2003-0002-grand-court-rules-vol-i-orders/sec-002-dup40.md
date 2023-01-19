@@ -12,7 +12,8 @@ that country.
 (2) An application may be made for the appointment as special examiner of a British
 Consul in the country in which the evidence is to be taken or that special
 examiner’s deputy —
-(a) if there subsists with respect to that country a Civil Procedure Convention
+(a)
+if there subsists with respect to that country a Civil Procedure Convention
 providing for the taking of the evidence of any person in that country for
 the assistance of proceedings in the Court; or
 (b) with the consent of the Secretary of State for Commonwealth and Foreign

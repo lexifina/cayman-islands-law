@@ -4,10 +4,12 @@
 demand only, then, if that defendant fails to give notice of intention to defend,
 the plaintiff may, after the prescribed time enter final judgment against that
 defendant for a sum not exceeding —
-(a) the principal sum claimed in the writ;
+(a)
+the principal sum claimed in the writ;
 (b) interest, provided that the writ has been indorsed with a claim pursuant to
-Order 6, rule 2(e) or (f), as the case may be; and
-(c) fixed costs,
+O.6, r.2(e) or (f), as the case may be; and
+(c)
+fixed costs,
 and proceed with the action against the other defendants, if any.
 (2) A claim shall not be prevented from being treated for the purposes of this rule
 as a claim for a liquidated demand by reason only that part of the claim is for

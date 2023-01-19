@@ -5,7 +5,7 @@ case may be, to which an administration action or such an action as is referred
 to in rule 2 relates must be parties to the action, and where the action is brought
 by executors, administrators or trustees, any of them who does not consent to
 being joined as a plaintiff must be made a defendant.
-(2) Notwithstanding anything in Order 15, rule 4(2), and without prejudice powers
+(2) Notwithstanding anything in O.15, r.4(2), and without prejudice to the powers
 of the Court under that Order, all the persons having a beneficial interest in or
 claim against the estate or having a beneficial interest under the trust and all
 enforcers of a special trust, as the case may be, to which such an action as is
@@ -20,10 +20,9 @@ the administration under the direction of the Court of the estate of a deceased
 person, a claim in respect of a debt or other liability is made against the estate
 by a person not a party to the action, no party other than the executors or
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 85
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 administrators of the estate shall be entitled to appear in any proceedings
 relating to that claim without the leave of the Court, and the Court may direct or

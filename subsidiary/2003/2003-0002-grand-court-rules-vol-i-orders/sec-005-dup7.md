@@ -39,9 +39,8 @@ GCR 1995 (Revised)
 
 
 ORDER 9
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 9
 PETITIONS: GENERAL PROVISIONS

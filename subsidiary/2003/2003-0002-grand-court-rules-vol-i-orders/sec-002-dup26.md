@@ -9,8 +9,8 @@ or have been in the party’s possession, custody or power relating to any matte
 in question between them in the action.
 
 
-Without prejudice to any directions given by the Court under Order 16, rule 4,
-this paragraph shall not apply in third party proceedings, including proceedings
+Without prejudice to any directions given by the Court under O.16, r.4, this
+paragraph shall not apply in third party proceedings, including proceedings
 under that Order involving fourth or subsequent parties.
 (2) Unless the Court otherwise orders, a defendant to an action arising out of an
 accident on land due to a collision or apprehended collision involving a vehicle
@@ -23,13 +23,14 @@ relation to an action but with the substitution, for the reference in paragraph 
 to the plaintiff, of a reference to the party making the counterclaim.
 (5) On the application of any party required by this rule to make discovery of
 documents, the Court may —
-(a) order that the parties to the action or any of them shall make discovery
+(a)
+order that the parties to the action or any of them shall make discovery
 under paragraph (1) of such documents or classes of documents only, or
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 24
 
-Consolidated as at 31st December, 2021
 
 as to such only of the matters in question, as may be specified in the order;
 or

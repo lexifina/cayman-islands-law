@@ -3,7 +3,8 @@
 (1) These Rules came into operation on the 1st day of June, 1995, referred to in this
 Order as the "commencement date".
 (2) These Rules shall apply to —
-(a) every proceeding commenced on or after the commencement date; and
+(a)
+every proceeding commenced on or after the commencement date; and
 (b) every step taken or required to be taken after the commencement date in
 any proceeding pending on that date.
 (3) No step taken or required to be taken before the commencement date shall be

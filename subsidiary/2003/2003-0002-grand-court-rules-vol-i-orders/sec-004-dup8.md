@@ -6,7 +6,6 @@ service of such writ or summons, whether or not the defendant has acknowledged
 service in the action.
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 8
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 8

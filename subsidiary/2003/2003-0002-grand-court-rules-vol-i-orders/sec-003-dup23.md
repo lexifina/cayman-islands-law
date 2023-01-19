@@ -7,7 +7,7 @@ are or have been in the party’s possession, custody or power relating to any
 matter in question in the cause or matter, and may at the same time or
 subsequently also order the party to make and file an affidavit verifying such a
 list and to serve a copy thereof on the other party.
- (2) Where a party who is required by rule 2 to make discovery of documents fails
+(2) Where a party who is required by rule 2 to make discovery of documents fails
 to comply with any provision of that rule, the Court on the application of any
 party to whom discovery was required to be made may make an order against
 the first mentioned party under paragraph (1) of this rule or, as the case may be,
@@ -19,6 +19,4 @@ documents only or to such only of the matters in question in the cause or matter
 as may be specified in the order.
 
 ORDER 24
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

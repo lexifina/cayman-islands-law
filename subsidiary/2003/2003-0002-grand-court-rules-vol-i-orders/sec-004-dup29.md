@@ -6,8 +6,5 @@ or to a particular date, as may be appropriate.
 out may restore it to the list on 4 clear days' notice to all the other parties on
 whom the summons was served.
 
-
 ORDER 32
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

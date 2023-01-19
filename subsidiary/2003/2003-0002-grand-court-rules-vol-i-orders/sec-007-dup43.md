@@ -1,10 +1,12 @@
 7. Address for service of party whose attorney is removed, etc. (O.67, r.7)
 
 Where —
-(a) an order is made under rule 5; or
+(a)
+an order is made under rule 5; or
 (b) an order is made under rule 6, and the applicant for that order has complied
 with rule 6(1); or
- (c) a certificate within the meaning of Section 2 of the Legal Aid Act (as
+(c)
+a certificate within the meaning of Section 2 of the Legal Aid Act (as
 amended and revised)  is revoked or discharged,
 then, unless and until the party to whose attorney or to whom, as the case may
 be, the order or certificate relates either appoints another attorney and complies

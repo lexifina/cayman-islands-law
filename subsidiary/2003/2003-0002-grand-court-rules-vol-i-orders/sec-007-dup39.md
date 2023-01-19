@@ -3,13 +3,7 @@
 (1) In addition to the power conferred by rule 6(2), the Court when hearing an
 appeal to which this Order applies shall have the powers conferred by the
 following provisions of this rule.
-
-ORDER 55
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
- (2) The Court shall have power to receive further evidence on questions of fact, and
+(2) The Court shall have power to receive further evidence on questions of fact, and
 the evidence may be given in such manner as the Court may direct either by oral
 examination in Court, by affidavit, by deposition taken before an examiner or
 in some other manner.

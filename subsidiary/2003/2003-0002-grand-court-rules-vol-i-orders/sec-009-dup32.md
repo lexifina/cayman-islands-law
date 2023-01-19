@@ -21,27 +21,27 @@ accordance with the findings of the Court.
  (5) Where the relief sought is a declaration, an injunction or damages and the Court
 considers that it should not be granted on an application for judicial review but
 might have been granted if it had been sought in an action begun by writ by the
-applicant at the time of making the applicant’ application, the Court may,
+applicant at the time of making the applicant’s application, the Court may,
 instead of refusing the application, order the proceedings to continue as if they
 had been begun by writ.
 10.
 Saving for person acting in obedience to mandamus (O.53, r.10)
 10. No action or proceeding shall be begun or prosecuted against any person in respect
 of anything done in obedience to an order of mandamus.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 53
+
+
 11.
 No rule (O.53, r.11)
 11. No rule (O.53, r.11)
-
-ORDER 53
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
 12.
-Consolidation of Applications (O.53, r.12)
+Consolidation of applications (O.53, r.12)
 12. Where there is more than one application pending against several persons in respect
-of the same office, and on the same grounds, the Court may order the applications to
-be consolidated.
+of the same offence, and on the same grounds, the Court may order the applications
+to be consolidated.
 13.
 Appeal from Court's order (O.53, r.13)
 13. No appeal shall lie from an order made under paragraph (3) of rule 3 on an
@@ -71,17 +71,13 @@ application for leave which may be renewed under paragraph (4) of that rule.
 
 
 
-
-
-
 GCR 1995 (Revised) (amended 01.03.99)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 54
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 54
 APPLICATIONS FOR WRIT OF HABEAS CORPUS

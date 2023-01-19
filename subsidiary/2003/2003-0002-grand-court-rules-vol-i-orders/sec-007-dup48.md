@@ -1,4 +1,4 @@
-7. Signing and service of reference by a tribunal (O. 77A, r. 7)
+7. Signing and service of reference by a tribunal (O.77A, r.7)
 
 (1) A reference by the Governor must be signed by the head of the Governor's office
 and a reference by the Cabinet must be signed by the Clerk of the Cabinet.

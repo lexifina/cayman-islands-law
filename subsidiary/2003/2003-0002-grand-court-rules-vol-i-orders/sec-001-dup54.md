@@ -1,4 +1,4 @@
-1. Committal for contempt of court (O.52, r.1)
+1. Committal for contempt of Court (O.52, r.1)
 
-The power of the Court to punish for contempt of court may be exercised by an order
+The power of the Court to punish for contempt of Court may be exercised by an order
 of committal.

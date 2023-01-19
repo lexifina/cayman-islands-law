@@ -2,7 +2,8 @@
 
 (1) An application by the Authority for an order to wind up any licensee under
 Section 18(4)(d) of the Law shall be made by petition entitled in the matter of
-the licensee concerned and in the matter of the Companies Law.
+the licensee concerned and in the matter of the Companies Act (as amended and
+revised).
 (2) A petition under this rule shall be supported by an affidavit verifying that the
 licensee's licence has been revoked, but need not give reasons for its revocation.
 (3) A petition under this rule shall be served upon the licensee and any controller

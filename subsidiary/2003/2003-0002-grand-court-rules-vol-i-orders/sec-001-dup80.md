@@ -3,9 +3,9 @@
 (1) In this Order —
 "the Law" means the Elections Act (as amended and revised), and any
 expressions used in this Order and in the Law have the same meanings in this
-Order as they have in the Law.
+Order as they have in the Law;
 "election petition" means a petition complaining of the undue election or undue
-return of a member of the Assembly, under the Law;
+return of a member of the Cayman Islands Parliament, under the Law;
 "electoral district" means the area to which the election petition relates;
 "respondent" in relation to an election petition, means the member whose
 election or return is complained of, or the returning officer, in a case in which

@@ -5,16 +5,12 @@ other decision of the Cabinet, the Registrar of Lands or other person, that pers
 be entitled to appear and be heard in the proceedings on the appeal.
 
 
-
-
-
 GCR 1995 (Revised)
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 56
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 56
 APPEALS TO COURT BY CASE STATED: GENERAL

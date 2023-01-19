@@ -18,6 +18,4 @@ judgment for the balance, so, however, that the provision shall not be taken as
 affecting the Court's discretion with respect to costs.
 
 ORDER 15
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

@@ -3,8 +3,8 @@
 The provisions of this Order apply to all originating summonses subject, in the case
 of originating summonses of any particular class, to any special provisions relating to
 originating summonses of that class made by these Rules or by or under any Law;
-and, subject as aforesaid, Order 32, rule 5, shall apply in relation to originating
-summonses as it applies in relation to other summonses.
+and, subject as aforesaid, O.32, r.5, shall apply in relation to originating summonses
+as it applies in relation to other summonses.
 1A.
 Affidavit evidence (O.28, r.1A)
 1A. (1) In any cause or matter begun by originating summons (not being an ex parte
@@ -35,6 +35,4 @@ contrary.
 exhibits to affidavits and copies of such exhibits.
 
 ORDER 28
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

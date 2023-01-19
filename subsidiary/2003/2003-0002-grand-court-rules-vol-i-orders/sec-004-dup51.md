@@ -7,14 +7,14 @@ incurred by successful party in conducting that proceeding in an economical,
 expeditious and proper manner unless otherwise ordered by the Court.
 (3)  A person who claims to be entitled pursuant to a contract to recover the legal
 fees and expenses incurred in enforcing that contract shall be entitled to
-judgment for the amount found due under the contract and such amount shall
-not be subject to taxation pursuant to this Order.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
 
-Consolidated as at 31st December, 2021
 
+judgment for the amount found due under the contract and such amount shall
+not be subject to taxation pursuant to this Order.
 (4)  Except as provided in paragraph (3), no party to any proceedings shall be
 entitled to recover any of the costs of those proceedings from any other party to
 those proceedings except under an order of the Court.
@@ -52,24 +52,23 @@ proceedings
 Costs reserved
 The issue of costs will be determined on a subsequent
 application.
+
+ORDER 62
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
+Term
+Effect
 Costs here and below
 
 The party in whose favour the costs order is made shall be
 entitled not only to the party’s costs in respect of the
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 62
-
-Consolidated as at 31st December, 2021
-
-Term
-Effect
 proceedings in which it is made but also to the party’s costs
 of the same proceedings in any lower court, save that where
 such an order is made by the Court of Appeal on an appeal
 from the Grand Court the party shall not be entitled by virtue
 of that order to any costs which the party has incurred in any
-court below the Grand Court.
+Court below the Grand Court.
 Costs in the cause or
 Costs in the application
 The party in whose favour the Court makes an order for
@@ -98,8 +97,9 @@ Each party is to bear the party’s own costs of the part of the
 proceedings to which the order relates whatever costs order
 the Court makes at the end of the proceedings.
 
-(10)  When used in an order of the Court, the expressions Costs, Order for costs and
-Costs to be taxed if not agreed shall mean costs to be taxed on the standard basis.
+(10)  When used in an order of the Court, the expressions "Costs", "Order for costs"
+and "Costs to be taxed if not agreed" shall mean costs to be taxed on the
+standard basis.
 (11)  The Court may make an inter partes order for costs to be taxed on the indemnity
 basis only if it is satisfied that the paying party has conducted the proceedings,
 or that part of the proceedings to which the order relates, improperly,

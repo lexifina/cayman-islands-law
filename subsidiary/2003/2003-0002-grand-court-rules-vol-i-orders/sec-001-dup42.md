@@ -2,7 +2,7 @@
 
 (1) Subject to paragraphs (2) and (3), every affidavit sworn in a cause or matter
 must be entitled in that cause or matter.
- (2) Where a cause or matter is entitled in more than one matter, it shall be sufficient
+(2) Where a cause or matter is entitled in more than one matter, it shall be sufficient
 to state the first matter followed by the words "and other matters", and where a
 cause or matter is entitled in a matter or matters and between parties, that part
 of the title which consists of the matter or matters may be omitted.
@@ -30,13 +30,14 @@ not in words.
 and signed by the person before whom it is sworn.
 (9) At the top right hand corner of the first page of every affidavit there shall be
 written —
-(a) the party on whose behalf it is filed;
+(a)
+the party on whose behalf it is filed;
 (b)  the initials and surname of the deponent;
-(c) the number of the affidavit in relation to the deponent; and
+(c)
+the number of the affidavit in relation to the deponent; and
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 41
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (d) the date when it was sworn.

@@ -6,7 +6,7 @@ the modification mentioned in paragraph (2) and any other necessary
 modifications, apply as if the third party were a defendant; and similarly where
 any further person to whom by virtue of this rule this Order applies as if that
 further person were a third party makes such a claim or requirement.
- (2) The modification referred to in paragraph (1) is that paragraph (3) shall have
+(2) The modification referred to in paragraph (1) is that paragraph (3) shall have
 effect in relation to the issue of a notice under rule 1 by a third party in
 substitution for rule 1(2).
 (3) A third party may not issue a notice under rule 1 without the leave of the Court
@@ -24,14 +24,13 @@ paragraph (2) and notwithstanding that the other party reserves the right to bri
 the offer to the attention of the Judge at the trial, the offer shall not be brought
 to the attention of the Judge until after all questions of liability and amount of
 debt or damages have been decided.
- (2) Where the question of the costs of the issue of liability falls to be decided, that
+(2) Where the question of the costs of the issue of liability falls to be decided, that
 issue having been tried and an issue or question concerning the amount of the
 debt or damages remaining to be tried separately, any party may bring to the
 
-ORDER 16
-Grand Court Rules - Vol I (2022 Consolidation)
+ORDER 17
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 attention of the Judge the fact that a written offer under paragraph (1) has or has
 not been made and the date (but not the amount) of such offer or of the first such
@@ -59,23 +58,6 @@ defendant.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 GCR 1995 (Revised)
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 17
-
-Consolidated as at 31st December, 2021
-
 ORDER 17
 INTERPLEADER

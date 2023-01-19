@@ -12,6 +12,6 @@ to a Judge, who shall thereupon fix such a date and time.
 shall cause notice of the date and time of the trial to be displayed in a
 conspicuous place in the foyer of the Court office and shall serve a copy of such
 notice on —
-(a) the petitioner; and
-(b) the persons on whom the petition was served in accordance with rule
-2(3).
+(a)
+the petitioner; and
+(b) the persons on whom the petition was served in accordance with rule 2(3).

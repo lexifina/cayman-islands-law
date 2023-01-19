@@ -7,19 +7,21 @@ plaintiff, the plaintiff may, after the expiration of the period fixed by or und
 these Rules for service of the defence, apply to the Court for judgment, and on
 the hearing of the application the Court shall give such judgment as the plaintiff
 appears entitled to on the plaintiff’s statement of claim.
- (2) Where the plaintiff makes such a claim as is mentioned in paragraph (1) against
+(2) Where the plaintiff makes such a claim as is mentioned in paragraph (1) against
 more than one defendant, then, if one of the defendants makes default as
 mentioned in that paragraph, the plaintiff may —
-(a) if the plaintiff’s claim against the defendant in default is severable from
+(a)
+if the plaintiff’s claim against the defendant in default is severable from
 the plaintiff’s claim against the other defendants, apply under that
 paragraph for judgment against that defendant, and proceed with the action
 against the other defendants; or
-(b) set down the action on motion for judgment against the defendant in
-default at the time when the action is set down for trial, or is set down
-onmotion for judgment, against the other defendants.
-(3) An application under paragraph (1) must be by summons or motion.
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 19
 
-Consolidated as at 31st December, 2021
+
+(b) set down the action on motion for judgment against the defendant in
+default at the time when the action is set down for trial, or is set down on
+motion for judgment, against the other defendants.
+(3) An application under paragraph (1) must be by summons or motion.

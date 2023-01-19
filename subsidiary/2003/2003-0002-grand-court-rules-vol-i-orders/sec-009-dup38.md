@@ -1,71 +1,140 @@
-9. Application to set aside registration (O.71, r.9)
+9. Commencement and service of Proceedings (O. 67, r. 9)
 
-(1) An application to set aside the registration of a judgment must be made by
-summons supported by affidavit.
-(2) The Court hearing the application may order any issue between the judgment
-creditor and the judgment debtor to be tried in any manner in which an issue in
-an action may be ordered to be tried.
+(1) No proceedings against an attorney pursuant to section 7 of the Legal
+Practitioners Act (as amended and revised) (the “Act”) shall be commenced
+without the prior authorisation of the Chief Justice.  Upon the Chief Justice
+authorising the commencement of such proceedings the Attorney General, as ex
+officio head of the legal profession and acting in the public interest, shall file
+and serve on the attorney an originating notice of motion embodying full
+particulars of charge (which shall be a pleading for the purpose of Order 18)
+together with affidavit evidence in support thereof.  The form of notice of
+originating motion shall be in Form 6A of the Grand Court Rules - Vol II -
+Forms (as amended and revised).
+(2) The Clerk of the Court shall place the notice of originating motion on a
+Restricted Register of Writs and other Originating Processes.
+
+ORDER 67
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
+(3)   From the date of service of the notice of originating motion on the attorney until
+the determination of the proceedings (including any appeals) against the
+attorney:
+(a)  any application by the attorney to the Clerk of the Court voluntarily
+seeking to be struck off the Court Roll will be stayed;
+(b)  if, at any time during that period, the attorney has for a period of twenty-
+four months not been in possession of an annual practising certificate
+pursuant to section 12 of the Act, the Clerk of the Court will stay
+consideration of striking the attorney off the Court Roll pursuant to section
+14 of the Act pending the determination of the proceedings.
+(5) At any time the Attorney General may delegate conduct of the proceedings to
+the Solicitor General.
 10.
-Issue of execution (O.71, r.10)
-10. (1) Execution shall not issue on a judgment registered under the Law until after the
-period which in accordance with rule 5(3) is specified in the order for
-registration as the period within which an application may be made to set aside
-the registration or, if that period has been extended by the Court, until after the
-expiration of that period as so extended.
-(2) If an application is made to set aside the registration of a judgment execution on
-the judgment shall not issue until after such application is finally determined.
-(3) Any party wishing to issue execution on a judgment registered under the Law
-must produce to the Clerk of the Court an affidavit of service of the notice of
-registration of the judgment and any order made by the Court in relation to the
-judgment.
+Acknowledgment of Service (O. 67, r. 10)
+10. Within 14 days of the service of the notice of originating motion, the attorney shall
+file and serve on the Attorney General an acknowledgment of service.  The provisions
+of Order 12 with respect to acknowledgment of service of an originating summons
+shall apply mutatis mutandis.
 11.
-No rule (O.71, r.11)
-11. No rule (O.71, r.11)
+Case management (O. 67, r. 11)
+11. Within 28 days of the service of the notice of originating motion and the affidavit
+evidence referred to in rule 9(1) of this Order, there shall be a case management
+conference for the future conduct of the proceedings.
 12.
-No rule (O.71, r.12)
-12. No rule (O.71, r.12)
+Trial (O. 67, r. 12)
+12. (1) The burden and standard of proof shall be the same as in criminal proceedings.
+(2)  If at the conclusion of the trial the Court determines that the attorney either be
+suspended from, or struck off, the Court Roll then, absent agreement from the
+attorney, the judgment will be effective from 14 days after delivery of the
+judgment or such longer period as the Court orders.
+(3)   Unless the Court dismisses the motion then 14 days after delivery of the
+judgment, or such longer period as the Court orders, all judgments delivered in
+the proceedings will be placed on the Register of Judgments and Orders and a
+copy of the notice of originating motion (and any amendments thereto) will be
+placed on the Register of Writs and other Originating Processes.
+(4)  If the Court dismisses the motion then the Court may order that any such judgment
+in anonymised or redacted format may be placed on the Register of Judgments
+and Orders.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 67
+
+
 13.
-Certified copy of Grand Court judgment (O.71, r.13)
-13. (1) An application under Section 11 of the Law for a certified copy of a judgment
-entered in the Court must be made by ex parte summons in the proceeding in
-which the judgment is given.
-(2) Such an application must be supported by an affidavit stating —
-(a) that the judgment creditor wishes to enforce the judgment in a foreign
-country to which Part I of the Law extends;
-(b) the name, trade or business and the usual or last known place of residence
-of the judgment debtor so far as known to the deponent;
-(c) the extent to which the judgment is outstanding;
-(d) that the judgment is not subject to any stay of execution and that the time
-for appealing has expired or, as the case may be, the date on which it will
-expire; and
+Confidentiality of proceedings (O. 67, r. 13)
+13. Unless the Court otherwise orders all hearings, including the trial, shall be conducted
+in private.
 
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 71
 
-Consolidated as at 31st December, 2021
 
-(e) that there is no other impediment to enforcement of the judgment or reason
-why it may not be enforced.
-(3) The certified copy of the judgment shall be an office copy sealed with the seal
-of the Court and indorsed with a certificate signed by the Clerk of the Court,
-certifying that the copy is a true copy of a judgment obtained in the Grand Court
-of the Islands and that it is issued in accordance with Section 11 of the Law.
-(4) There shall also be issued with such certified copy of the judgment a certificate
-of the Clerk of the Court having annexed to it a copy of the writ, originating
-summons or other process by which the proceedings were begun and stating —
-(a) the manner in which the writ or other process was served on the defendant
-or that the defendant acknowledged service thereof;
-(b) what objections, if any, were made to the jurisdiction;
-(c) what pleadings, if any, were served;
-(d) the grounds on which the judgment was based;
-(e) that the time for appealing has expired, or, as the case may be, the date on
-which it will expire;
-(f)
-whether notice of appeal against the judgment has been filed; and
-(g) such other particulars as may be necessary to give to the court in the
-foreign country in which it is sought to obtain execution of the judgment,
-and a certificate (signed and sealed as aforesaid) stating the rate at which
-the judgment carries interest.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GCR 1995 (Revised) (replaced 10.07.22)
+
+
+ORDER 68
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
+ORDER 68
+NO ORDER
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -85,11 +154,11 @@ the judgment carries interest.
 GCR 1995 (Revised)
 
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-ORDER 72
-Grand Court Rules - Vol I (2022 Consolidation)
+ORDER 69
 
-Consolidated as at 31st December, 2021
 
-ORDER 72
-FINANCIAL SERVICES PROCEEDINGS
+ORDER 69
+PROVISIONS AS TO FOREIGN PROCEEDINGS; SERVICE OF
+FOREIGN PROCESS

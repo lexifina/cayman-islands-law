@@ -1,8 +1,8 @@
-6. Stay of legal proceedings (O. 73, r. 6)
+6. Stay of legal proceedings (O.73, r.6)
 
 (1) An application under section 9 of the 2012 Law to stay legal proceedings shall
 be served —
-(a)  in accordance with Order 65, rule 5, on the party bringing the relevant legal
+(a)  in accordance with O.65, r.5, on the party bringing the relevant legal
 proceedings and on any other party to those proceedings who has given an
 address for service; and
 (b)  on any party to those legal proceedings who has not given an address for

@@ -37,10 +37,10 @@ GCR 1995 (Revised)
 
 
 
-ORDER 47
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 47
+
 
 ORDER 47
 WRITS OF FIERI FACIAS

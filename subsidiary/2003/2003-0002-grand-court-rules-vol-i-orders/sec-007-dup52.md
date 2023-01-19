@@ -12,10 +12,9 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 87-91
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 87-91
 NO ORDERS
@@ -69,10 +68,10 @@ NO ORDERS
 GCR 1995 (Revised)
 
 
-ORDER 92
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 92
-LODGMENT, INVESTMENT, ETC., OF FUNDS IN COURT ORDER
+
+
+ORDER 92
+LODGMENT, INVESTMENT, ETC., OF FUNDS IN COURT

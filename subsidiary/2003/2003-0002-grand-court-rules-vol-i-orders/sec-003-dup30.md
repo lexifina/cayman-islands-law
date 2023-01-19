@@ -4,11 +4,11 @@
 Court so directs, the result of sale by order of the Court must be certified —
 
 ORDER 31
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
-(a) in the case of a sale by public auction, by the auctioneer who conducted
+(a)
+in the case of a sale by public auction, by the auctioneer who conducted
 the sale; and
 (b) in any other case, by the attorney of the party or person having the conduct
 of the sale, and the Court may require the certificate to be verified by the

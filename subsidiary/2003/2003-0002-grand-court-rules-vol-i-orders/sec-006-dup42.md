@@ -9,8 +9,8 @@ applicant’s statement, whether by specifying different or additional grounds o
 relief or otherwise, on such terms, if any, as it thinks fit and may allow further
 affidavits to be used if they deal with new matters arising out of an affidavit of
 any other party to the application.
-(3) Where the applicant intends to ask to be allowed to amend the applicant
-‘sstatement or to use further affidavits, the applicant shall give notice of the
+(3) Where the applicant intends to ask to be allowed to amend the applicant‘s
+statement or to use further affidavits, the applicant shall give notice of the
 applicant’s intention and of any proposed amendment to every other party and
 the affidavit shall be before the Court on the hearing of the motion.
 (4) Any respondent who intends to use an affidavit at the hearing shall file it as soon

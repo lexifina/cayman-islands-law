@@ -28,6 +28,12 @@ without the leave of the Court.
 
 
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
+ORDER 21
+
+
+
 
 
 GCR 1995 (Revised)
@@ -35,9 +41,8 @@ GCR 1995 (Revised)
 
 
 ORDER 22
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 22
 PAYMENT INTO AND OUT OF COURT

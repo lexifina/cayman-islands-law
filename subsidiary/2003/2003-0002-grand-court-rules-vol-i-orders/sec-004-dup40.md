@@ -1,7 +1,8 @@
 4. Application of rr.5 to 8 (O.44, r.4)
 
 Rules 5 to 8 apply —
-(a) where in proceedings for the administration under the direction of the
+(a)
+where in proceedings for the administration under the direction of the
 Court of the estate of a deceased person the judgment directs any account
 of debts or other liabilities of the deceased's estate to be taken or any
 inquiry for next of kin or other unascertained claimants to be made; and

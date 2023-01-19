@@ -2,7 +2,8 @@
 
 The following persons shall have authority to administer oaths in proceedings in
 Chambers namely —
-(a) a Judge;
+(a)
+a Judge;
 (b) the Clerk of the Court;
 (c)  the Chief Marshall; or
-(d) a court usher.
+(d) a Court usher.

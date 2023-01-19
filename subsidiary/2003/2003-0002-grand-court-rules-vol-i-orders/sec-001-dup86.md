@@ -1,18 +1,18 @@
-1. Definitions (O. 112, r. 1)
+1. Definitions (O.112, r.1)
 
 In this Order —
-"the Law" means the Status of Children Act, 2003;
+"the Law" means the Status of Children Act, 2003 [Law 23 of 2003];
 "accredited laboratory" means the Cayman Islands Forensic Science
 Laboratory;
 "authorised forensic person" means a person who is employed at an accredited
 laboratory and whom the medical director has authorised to take bodily samples
 by way of buccal swab;
-"bodily sample" has the meaning assigned to it by section 2 of the Law
+"bodily sample" has the meaning assigned to it by Section 2 of the Law;
 "donor" means the person required to provide a bodily sample for the purposes
 of a parentage testing procedure;
 "medical director" means the medical director of the Health Services Authority
-appointed by Health Services Authority pursuant to the Health Services
-Authority Act (as revised and amended);
+appointed by the Health Services Authority pursuant to the Health Services
+Authority Act (as amended and revised);
 "nominated reporter" means the person nominated by an accredited laboratory
 to prepare a report relating to the information obtained as a result of carrying
 out a parentage testing procedure;
@@ -32,6 +32,4 @@ a donor for the purposes of a parentage testing procedure.
 
 
 ORDER 112
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

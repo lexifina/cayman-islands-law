@@ -1,33 +1,26 @@
-2. Applications under the Building Societies Act  (O.94, r.2)
+2. Applications to be made by originating summons (O.102, r.2)
 
-(1)  Every application under Section 38 of the Building Societies Act (as amended
-and revised) for the appointment of an actuary or accountant and every
-application under Section 36 or Section 40 of the Building Societies Act
-(Revised) for the appointment of an inspector shall be commenced by
-originating motion, notice of which shall be served upon the Building Society
-in question and upon the Inspector of Financial Services.
-(2)  Every originating motion under this rule shall be entitled in the matter of the
-Building Societies Act (Revised) and in the matter of the Building Society in
-question and shall specify the full name and address of each applicant.
-(3)  Every application under this rule shall be supported by the following
-affidavits —
-(a)  separate affidavits sworn by or on behalf of each individual applicant
-containing full particulars of that applicant’s interest in the Building
-Society and the period during which the applicant has had such interest;
-(b)  a composite affidavit sworn by or on behalf of all the applicants containing
-full particulars of the grounds upon which they claim that the Court should
-order the appointment of an accountant, actuary or inspector, as the case
-may be; and (c) an affidavit of fitness containing the full name, business
-address and professional qualifications of the person or persons whom the
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 94
-
-Consolidated as at 31st December, 2021
-
-applicants seek to have appointed as accountant, actuary or inspector, as
-the case may be.
-(4)  Order 30, rules 2, 3, 4 and 5 shall apply to an accountant, actuary or inspector
-as if that person were a receiver appointed under that Order.
-(5)  In addition to the requirements of Order 30, rule 4, every order made under this
-rule shall be served upon the Inspector of Financial Services.
+(1) The following applications under the Law must be made by originating
+summons, namely —
+(a)
+under Section 44 of the Law, for an order to inspect the register of
+members of a company;
+(b) under Section 46 of the Law, for an order for rectification of the register
+of members of a company;
+(c)
+under Section 54 of the Law, for an order for inspection of a company's
+register of mortgages and charges;
+(d) under Section 201 of the Law, for an order approving changes to the
+charter documents of a registrant;
+(e)
+spent following the commencement of  Section 5 of the  Companies
+(Amendment)(No.3) Act, 2020 [Act 60 of 2020]
+(f)
+any other application under the Law not specifically provided for in this
+rule or rules 3 and 4.
+(2) An originating summons under this rule shall be in Form No. 3 of Grand Court
+Rules - Vol II - Forms (as amended and revised) except for applications referred
+to in subparagraphs (1)(a), (c) and (d) which may be made ex parte in Form No.
+4 of the Grand Court Rules - Vol II - Forms (as amended and revised).
+(3) All applications of the kind referred to in subparagraph (1)(e) shall be served
+upon the Registrar of Companies.

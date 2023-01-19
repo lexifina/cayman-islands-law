@@ -19,13 +19,13 @@ Written offers "without prejudice save as to costs" (O.22, r.14)
 14. (1) A party to proceedings may at any time make a written offer to any other party
 to those proceedings which is expressed to be "without prejudice save as to
 costs" and which relates to any issue in the proceedings.
- (2) Where an offer is made under paragraph (1), the fact that such an offer has been
+(2) Where an offer is made under paragraph (1), the fact that such an offer has been
 made shall not be communicated to the Court until the question of costs falls to
 
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
+
 ORDER 22
 
-Consolidated as at 31st December, 2021
 
 be decided and the Court shall take into account any offer which has been
 brought to its attention when making an order for costs.
@@ -68,9 +68,8 @@ GCR 1995 (Revised) (amended 20.01.97)
 
 
 ORDER 23
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 23
 SECURITY FOR COSTS

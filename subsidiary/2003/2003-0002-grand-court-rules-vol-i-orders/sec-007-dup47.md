@@ -1,19 +1,19 @@
 7. Summary judgment (O.77, r.7)
 
-(1) No application against the Crown shall be made under Order 14, rule 1, or Order
-86, rule 1, in any proceedings against the Crown nor under Order 14, rule 5, in
-any proceedings by the Crown.
+(1) No application against the Crown shall be made under O.14, r.1, or O.86, r.1, in
+any proceedings against the Crown nor under O.14, r.5, in any proceedings by
+the Crown.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 77
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
-(2) Where an application is made by the Crown under Order 14, rule 1, Order 14,
+(2) Where an application is made by the Crown under O.14, r.1, O.14,
 
-rule 5, or Order 86, rule 1, the affidavit required in support of the application
-must be made by —
-(a) the Attorney General or crown counsel having conduct of the matter; or
+r.5, or O.86, r.1, the affidavit required in support of the application must be made
+by —
+(a)
+the Attorney General or crown counsel having conduct of the matter; or
 (b) an officer duly authorised by the Attorney General or by the Minister
 concerned,
 and the affidavit shall be sufficient if it states that in the deponent's belief the

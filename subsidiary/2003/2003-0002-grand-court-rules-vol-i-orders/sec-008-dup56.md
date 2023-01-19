@@ -2,28 +2,61 @@
 
 The Court may, on such terms as it thinks just, set aside or vary any order made in
 proceedings under this Order.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 GCR 1995 (Revised)
 
-Grand Court Rules - Vol I (2022 Consolidation)
+
+
 ORDER 113
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 
-Approved by the Rules Committee of the Grand Court this 15th day of December,
-2021.
-Grand Court Rules - Orders 38, 91 and 95 were approved by the Chief Justince on
-15th December, 2021.
-Publication in consolidated form authorised by the Cabinet this 11th day of
-January, 2022.
+Approved by the Rules Committee of the Grand Court this 21st day of October,
+2022.
+Grand Court Rules - Orders 38 and 95 were approved by the Chief Justice this 21st
+day of October, 2022.
+Publication in consolidated form authorised by the Cabinet this 10th day of
+January, 2023.
 Kim Bullings
 Clerk of the Cabinet
 
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ENDNOTES
 
-Consolidated as at 31st December, 2021
 
 ENDNOTES
 Table of Grand Court Rules history:
@@ -38,6 +71,32 @@ Legislation
 Commence-
 ment
 Gazette
+27/2022
+5, 63. 65 & 67
+
+Grand Court (Amendment) (No. 1) Rules, 2022
+10-Jul-2022
+LG26/2022/s1
+
+
+
+Grand Court Rules – Vol I – Orders  (2022
+Consolidation)
+20-Jan-2022
+LG4/2022/s1
+
+
+
+Grand Court Rules – Vol II – Forms (2022
+Consolidation)
+20-Jan-2022
+LG4/2022/s2
+
+80,r17, 94, r6
+
+Civil Partnership Law, 2020 (Law 35 of 2020)
+4-Sep-2020
+LG64/2020/s1
 54/2016
 62
 
@@ -46,7 +105,7 @@ Grand Court (Amendment) Rules, 2016
 GE78/2016/s2
 6/2015
 94 & 96
-
+78 & 79
 Grand Court (Amendment) Rules, 2015
 16-Mar-2015
 G6/2015/s3
@@ -58,13 +117,14 @@ Grand Court (Amendment) Rules, 2014
 GE94/2014/s2
 35/2013
 112
-
+401 to 403
 Grand Court (Amendment) (No. 2) Rules, 2013
 21-Oct-2013
 GE83/2013/s1
 32/2013
 11, 72 & 73
-
+6A, 9A, 76
+&77
 Grand Court (Amendment) Rules, 2013
 1-Jul-2013
 G13/2013/s2
@@ -169,15 +229,31 @@ G26/1997/s1
 
 64 & 65
 Grand Court (Amendment) Rules 1997
-1-Jun-97
+1-Jun-1997
 G10/1997/s3
 11/1996
 14, 15, 18, 22,
-28, 32 & 82
 
 Grand Court (Amendment) Rules 1996
 20-Jan-1997
 G2/1997/s2
+
+ENDNOTES
+Grand Court Rules - Vol I - Orders (2023 Revision)
+
+
+SL #
+Added or
+replaced
+Orders #
+Added or
+replaced
+Forms #
+Legislation
+Commence-
+ment
+Gazette
+28, 32 & 82
 23/1995
 92
 
@@ -200,10 +276,6 @@ GE9/1995/s1
 
 
 
-ENDNOTES
-Grand Court Rules (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
 
 
 
@@ -231,16 +303,4 @@ Consolidated as at 31st December, 2021
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-(Price: $98.40)
+(Price: $102.40)

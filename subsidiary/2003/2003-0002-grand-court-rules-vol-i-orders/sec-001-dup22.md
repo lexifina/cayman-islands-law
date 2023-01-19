@@ -7,10 +7,12 @@ are deemed to be closed.
 Court otherwise directs on an application made ex parte, the amended writ must
 be served on each defendant to the action.
 (3) This rule shall not apply in relation to an amendment which consists of —
-(a) the addition, omission or substitution of a party to the action or an
+(a)
+the addition, omission or substitution of a party to the action or an
 alteration of the capacity in which a party to the action sues or is sued; or
 (b) the addition or substitution of a new cause of action; or
-(c) without prejudice to rule 3(1) an amendment of the statement of claim (if
+(c)
+without prejudice to rule 3(1) an amendment of the statement of claim (if
 any) indorsed on the writ,
 unless the amendment is made before service of the writ on any party to the
 action.

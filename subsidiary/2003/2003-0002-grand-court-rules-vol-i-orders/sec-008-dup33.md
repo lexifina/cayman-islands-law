@@ -7,6 +7,4 @@ extent of the amount paid or levied notwithstanding that the garnishee proceedin
 are subsequently set aside or the judgment or order from which they arose reversed.
 
 ORDER 49
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

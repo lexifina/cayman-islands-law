@@ -7,7 +7,7 @@ thinks just, by order authorise or require any sample to be taken of any propert
 which is the subject matter of the cause or matter or as to which any question
 may arise therein, any observation to be made on such property or any
 experiment to be tried on or with such property.
- (2) For the purpose of enabling any order under paragraph (1) to be carried out the
+(2) For the purpose of enabling any order under paragraph (1) to be carried out the
 Court may by order authorise any person to enter upon any land or building in
 the possession of any party to the cause or matter.
 (3) Rule 2(5) and (6) shall apply in relation to an application for an order under this

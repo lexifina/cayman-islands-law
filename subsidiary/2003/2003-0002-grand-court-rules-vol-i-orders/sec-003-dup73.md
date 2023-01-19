@@ -11,7 +11,7 @@ comment on a matter of public interest, or pleads to the like effect, the defend
 must give particulars stating which of the words complained of the defendant
 alleges are statements of fact and of the facts and matters the defendant relies
 on in support of the allegation that the words are true.
-(2A) Without prejudice to Order 18, rule 8, but subject to paragraph (2B), where the
+(2A) Without prejudice to O.18, r.8, but subject to paragraph (2B), where the
 defendant makes an allegation as described in paragraph (2), the plaintiff shall
 serve a reply specifically admitting or denying any such allegation raised by the
 defendant and specifying any fact or matter upon which the plaintiff relies in
@@ -19,10 +19,9 @@ opposition to the defendant's allegations.
 (2B) No reply shall be required under paragraph (2A) where all the facts or matters
 on which the plaintiff intends to rely in opposition to the defendant's allegations
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 82
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 as described in paragraph (2) are already particularised elsewhere in the
 pleadings.
@@ -35,11 +34,11 @@ or were published upon a privileged occasion and the plaintiff intends to allege
 that the defendant was actuated by express malice, the plaintiff must serve a
 reply giving particulars of the facts and matters from which the malice is to be
 inferred.
-(3A)  Without prejudice to Order 18, rule 12, the plaintiff must give full particulars in
-the statement of the facts and matters on which the plaintiff relies in support of
-the plaintiff’s claim for damages, including details of any conduct by the
-defendant which it is alleged has increased the loss suffered and of any loss
-which is peculiar to the plaintiff's own circumstances.
+(3A)  Without prejudice to O.18, r.12, the plaintiff must give full particulars in the
+statement of the facts and matters on which the plaintiff relies in support of the
+plaintiff’s claim for damages, including details of any conduct by the defendant
+which it is alleged has increased the loss suffered and of any loss which is
+peculiar to the plaintiff's own circumstances.
 (4) This rule shall apply in relation to a counterclaim for libel or slander as if the
 party making the counterclaim were the plaintiff and the party against whom it
 is made the defendant.
@@ -64,7 +63,6 @@ under paragraph (1) in relation to that new meaning.
 party making the counterclaim were the plaintiff and the party against whom it
 is made the defendant, and as if the counterclaim were the statement of claim.
 
-ORDER 82
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 82

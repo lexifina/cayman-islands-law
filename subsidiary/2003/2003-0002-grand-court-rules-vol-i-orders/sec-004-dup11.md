@@ -2,14 +2,17 @@
 
 (1) An application for the grant of leave under rule 1(1) must be supported by an
 affidavit stating —
-(a) the grounds on which the application is made;
+(a)
+the grounds on which the application is made;
 (b) that in the deponent's belief the plaintiff has a good cause of action;
-(c) in what place or country the defendant is, or probably may be found;
+(c)
+in what place or country the defendant is, or probably may be found;
 (d) where the application is made under rule 1(1)(c), the grounds for the
 deponent's belief that there is between the plaintiff and the person on
 whom a writ has been served a real issue which the plaintiff may
 reasonably ask the Court to try; and
-(e) if service is not to be effected personally the method or methods of service
+(e)
+if service is not to be effected personally the method or methods of service
 which are in accordance with the law of the country in which service is to
 be effected.
 (2) No such leave shall be granted unless it shall be made sufficiently to appear to

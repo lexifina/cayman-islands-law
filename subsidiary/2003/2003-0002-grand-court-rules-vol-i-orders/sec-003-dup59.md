@@ -9,6 +9,4 @@ undertaking to pay the proper charges, is received and must be supplied thereaft
 payment of those charges.
 
 ORDER 66
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

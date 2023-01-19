@@ -1,7 +1,8 @@
 4. Restriction on removal of documents (O.63, r.4)
 
 (1) No document shall be removed from a Court file except —
-(a) by order of the Court; or
+(a)
+by order of the Court; or
 (b) by the Clerk of the Court in the event that it has been mistakenly placed
 on the wrong Court file.
 (2) A document may be temporarily removed from the Court file by or with the

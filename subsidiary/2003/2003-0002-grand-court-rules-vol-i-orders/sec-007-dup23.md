@@ -21,9 +21,8 @@ GCR 1995 (Revised)
 
 
 ORDER 34
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 34
 FIXING A TRIAL DATE FOR ACTIONS BEGUN BY WRIT

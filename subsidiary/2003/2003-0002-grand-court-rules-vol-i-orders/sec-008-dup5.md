@@ -1,16 +1,19 @@
-8. Dispute as to jurisdiction (O. 12, r.8)
+8. Dispute as to jurisdiction (O.12, r.8)
 
 (1) A defendant who wishes to dispute the jurisdiction of the Court in the
 proceedings by reason of any such irregularity as is mentioned in rule 7 or on
 any other ground shall give notice of intention to defend the proceedings and
 shall within the time limited for service of a defence, apply to the Court for —
-(a) an order setting aside the writ or service of the writ on the defendant;
+(a)
+an order setting aside the writ or service of the writ on the defendant;
 (b) an order declaring that the writ has not been duly served on the defendant;
-(c) the discharge of any order giving leave to serve the writ on the defendant
+(c)
+the discharge of any order giving leave to serve the writ on the defendant
 out of the jurisdiction;
 (d) the discharge of any order extending the validity of the writ for the purpose
 of service;
-(e) the protection or release of any property of the defendant seized or
+(e)
+the protection or release of any property of the defendant seized or
 threatened with seizure, in the proceedings;
 (f)
 the discharge of any order made to prevent any dealing with any property
@@ -19,7 +22,7 @@ of the defendant;
 jurisdiction over the defendant in respect of the subject matter of the claim
 or the relief or remedy sought in the action; or
 (h) such other relief as may be appropriate.
-(2) An application under paragraph (1) must be made –
+(2) An application under paragraph (1) must be made —
 (a) in an admiralty action in rem, by motion; or
 (b) in any other action, by summons or motion,
 and the summons or notice of motion must state the grounds of the application.
@@ -28,9 +31,8 @@ the facts on which the application is based and a copy of the affidavit must be
 served with the notice of motion or summons by which the application is made.
 
 ORDER 12
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (4) Upon hearing an application under paragraph (1) the Court, if it does not dispose
 of the matter in dispute, may give such directions for its disposal as may be
@@ -44,8 +46,8 @@ within 14 days or such other period as the Court may direct and in that case
 paragraph (6) shall apply as if the defendant had not made any such application.
 (6) Except where the defendant makes an application in accordance with paragraph
 (1) the acknowledgment by a defendant of service of a writ shall, unless the
-acknowledgment is withdrawn by leave of the Court under Order 21, rule 1, be
-treated as a submission by the defendant to the jurisdiction of the Court in the
+acknowledgment is withdrawn by leave of the Court under O.21, r.1, be treated
+as a submission by the defendant to the jurisdiction of the Court in the
 proceedings.
 8A.
 Application by defendant where writ not served (O.12, r.8A)

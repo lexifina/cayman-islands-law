@@ -18,9 +18,8 @@ Court may, on the application by summons of that defendant or the third party,
 as the case may be, order such judgment to be entered for the applicant as the
 
 ORDER 16
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 applicant is entitled to on the pleadings or may make such other orders as may
 appear to the Court necessary to do justice between the parties.

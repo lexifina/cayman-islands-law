@@ -7,7 +7,5 @@ Court may appoint.
 notice of the motion stating the grounds thereof, on the petitioner, any other
 respondent, the returning officer and the Attorney General.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 93
-
-Consolidated as at 31st December, 2021
+Grand Court Rules - Vol I - Orders (2023 Revision)

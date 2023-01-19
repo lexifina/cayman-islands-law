@@ -1,16 +1,11 @@
-6. Service of copy report (O. 112, r. 6)
+6. Order for possession (O.113, r.6)
 
-On receipt by the court of a report pursuant to rule 16, the Clerk of the Court shall
-send forthwith a copy to every party to the proceedings and to the donor. If the donor
-
-Grand Court Rules - Vol I (2022 Consolidation)
-ORDER 112
-
-Consolidated as at 31st December, 2021
-
-
-is a person to whom rule 4(a) or (b) of this Order applies, then the Clerk of the Court
-shall not send a copy of the report to the donor but shall send a copy of the report to
-the person having charge of the donor.
-
-PART 2 - PARENTAGE TESTING PROCEDURES AND REPORTS
+(1) A final order for possession in proceedings under this Order shall, except in case
+of emergency and by leave of the Court, not be made —
+(a)
+in the case of residential premises, less than 5 clear days after the date of
+the service; and
+(b) in the case of other land, less than 2 clear days after the date of service.
+(2) Nothing in this Order shall prevent the Court from ordering possession to be
+given on a specified date, in the exercise of any power which could have been
+exercised if possession had been claimed in an action begun by writ.

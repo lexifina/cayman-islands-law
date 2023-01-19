@@ -25,20 +25,21 @@ case is stated without a request being made, by the Cabinet, the Registrar of
 Lands, secretary of the tribunal, arbitrator or other person by whom the case is
 stated.
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 56
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 (2) The applicant shall serve notice of a motion under paragraph (1) together with
 a copy of the case on —
-(a) the Cabinet Secretary, the Registrar of Lands, secretary of the tribunal,
+(a)
+the Cabinet Secretary, the Registrar of Lands, secretary of the tribunal,
 arbitrator or other person by whom the case was stated, unless the Cabinet,
 the Registrar of Lands, tribunal, arbitrator or other person is the applicant;
 and
 (b) every party (other than the applicant) to the proceedings in which the
 question of law to which the case relates arose; and
-(c) any other person (other than the applicant) served with the case under rule
+(c)
+any other person (other than the applicant) served with the case under rule
 9(3).
 (3) The notice of such motion must set out the applicant's contentions on the
 question of law to which the case stated relates.
@@ -70,10 +71,10 @@ appear and be heard.
 12A. No Rule (O.56, r.12A)
 12A. No Rule (O.56, r.12A)
 
-ORDER 56
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 56
+
 
 13.
 No Rule (O.56, r.13)
@@ -115,10 +116,9 @@ GCR 1995 (Revised)
 
 
 
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 57-61
+Grand Court Rules - Vol I - Orders (2023 Revision)
 
-Consolidated as at 31st December, 2021
 
 ORDER 57-61
 NO ORDERS
@@ -158,10 +158,10 @@ GCR 1995 (Revised)
 
 
 
-ORDER 62
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 62
+
 
 ORDER 62
 COSTS

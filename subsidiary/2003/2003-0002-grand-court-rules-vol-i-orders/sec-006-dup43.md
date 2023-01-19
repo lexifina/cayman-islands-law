@@ -2,7 +2,7 @@
 
 (1) Subject to paragraphs (2) and (3), a writ of habeas corpus ad subjiciendum must
 be served personally on the person to whom it is directed.
- (2) If it is not possible to serve such a writ personally, or if it is directed to a prison
+(2) If it is not possible to serve such a writ personally, or if it is directed to a prison
 officer or constable, it must be served by leaving it with a servant or agent of
 the person to whom the writ is directed at the place where the person restrained
 is confined or restrained.

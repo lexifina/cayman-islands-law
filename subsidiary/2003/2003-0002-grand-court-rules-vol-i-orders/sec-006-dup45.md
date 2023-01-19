@@ -21,7 +21,6 @@ any of the ordinary Courts of law.
 (4) In the following rules and in this rule "case" includes a special case.
 
 
-ORDER 56
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 56

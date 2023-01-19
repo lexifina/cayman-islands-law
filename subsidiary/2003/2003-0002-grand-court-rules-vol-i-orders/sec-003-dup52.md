@@ -2,18 +2,19 @@
 
 (1) No application for judicial review shall be made unless the leave of the Court
 has been obtained in accordance with this rule.
- (2) An application for leave must be made ex parte to a Judge by filing —
-(a) a notice in Form No. 53 of the Grand Court Rules – Volume II containing
-a statement of —
+(2) An application for leave must be made ex parte to a Judge by filing —
+(a)
+a notice in Form No. 53 of the Grand Court Rules - Vol II - Forms (as
+amended and revised) containing a statement of —
 (i)
 the name and description of the applicant;
 (ii) the relief sought and the grounds upon which it is sought;
 (iii) the name and address of the applicant's attorney (if any); and
 
-ORDER 53
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 53
+
 
 (iv) the applicant's address for service; and
 (b) an affidavit which verifies the facts relied on.
@@ -29,11 +30,12 @@ cause or matter in which the Judge has refused leave under paragraph (3) after
 a hearing.
 (5) In order to renew the applicant’s application for leave the applicant must within
 10 days of being served with notice of the Judge's refusal, file notice of the
-applicant’s intention in Form No. 54 of the Grand Court Rules – Volume II.
-(6) Without prejudice to its powers under Order 20, rule 8, the Court hearing an
-application for leave may allow the applicant's statement to be amended,
-whether by specifying different or additional grounds or relief or otherwise, on
-such terms, if any, as it thinks fit.
+applicant’s intention in Form No. 54 of the Grand Court Rules - Vol II - Forms
+(as amended and revised).
+(6) Without prejudice to its powers under O.20, r.8, the Court hearing an application
+for leave may allow the applicant's statement to be amended, whether by
+specifying different or additional grounds of relief or otherwise, on such terms,
+if any, as it thinks fit.
 (7) The Court shall not grant leave unless it considers that the applicant has a
 sufficient interest in the matter to which the application relates.
 (8) Where leave is sought to apply for an order of certiorari to remove for the
@@ -44,10 +46,14 @@ determined or the time for appealing has expired.
 (9) If the Court grants leave, it may impose such terms as to costs and as to giving
 security as it thinks fit.
 (10) Where leave to apply for judicial review is granted, then —
-(a) if the relief sought is an order of prohibition or certiorari and the Court so
+(a)
+if the relief sought is an order of prohibition or certiorari and the Court so
 directs, the grant shall operate as a stay of the proceedings to which the
 application relates until the determination of the application or until the
 Court otherwise orders;
 (b) if any other relief is sought, the Court may at any time grant in the
 proceedings such interim relief as could be granted in an action begun by
 writ.
+
+ORDER 53
+Grand Court Rules - Vol I - Orders (2023 Revision)

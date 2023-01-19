@@ -1,4 +1,4 @@
-1. Certifying result of sale (O.31, r.3)
+1. Certifying result of sale (O.31, r.1)
 
 Where, in any cause or matter relating to any land, it appears necessary or expedient
 for the purposes of the cause or matter that the land or any part thereof should be sold,

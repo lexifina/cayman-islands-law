@@ -1,101 +1,16 @@
-6. Hearing of Section 4 applications (O.103, r.6)
+6. Service of copy report (O.112, r.6)
 
-Every application to which this Order applies shall be heard in Chambers.
+On receipt by the Court of a report pursuant to rule 16, the Clerk of the Court shall
+send forthwith a copy to every party to the proceedings and to the donor. If the donor
 
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-GCR 1995 (Revised)
-
-
-
-ORDER 104-111
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
-
-ORDER 104-111
-NO ORDERS
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-GCR 1995 (Revised)
-
-
-Grand Court Rules - Vol I (2022 Consolidation)
 ORDER 112
 
-Consolidated as at 31st December, 2021
 
-ORDER 112
-APPLICATIONS PURSUANT TO THE STATUS OF CHILDREN
-ACT, 2003
 
-PART 1 - GENERAL
+is a person to whom rule 4(a) or (b) of this Order applies, then the Clerk of the Court
+shall not send a copy of the report to the donor but shall send a copy of the report to
+the person having charge of the donor.
+
+PART 2 - PARENTAGE TESTING PROCEDURES AND REPORTS

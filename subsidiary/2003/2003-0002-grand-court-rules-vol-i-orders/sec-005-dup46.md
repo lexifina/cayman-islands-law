@@ -1,16 +1,16 @@
 5. Service and reply (O.50A, r.5)
 
 (1) The application, together with a form of reply as to the debtor's means in Form
-No. 36 of the Grand Court Rules – Volume II, shall be served on the debtor in
-the manner prescribed by Order 65.
+No. 36 of the Grand Court Rules - Vol II - Forms (as amended and revised),
+shall be served on the debtor in the manner prescribed by O.65.
+
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
 ORDER 50A
-Grand Court Rules - Vol I (2022 Consolidation)
-
-Consolidated as at 31st December, 2021
 
 
- (2) The debtor shall within 8 days after service on the debtor of the documents
+
+(2) The debtor shall within 8 days after service on the debtor of the documents
 mentioned in paragraph (1), file a statement of means in the form provided, and
 the instruction to that effect in the notice to the debtor shall constitute a
 requirement imposed by virtue of paragraph 10(3) of the Law:

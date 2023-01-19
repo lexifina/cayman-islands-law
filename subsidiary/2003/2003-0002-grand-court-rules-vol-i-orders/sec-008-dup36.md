@@ -2,16 +2,16 @@
 
 (1) The Court may, on the application of any person committed to prison for any
 contempt of court, discharge that person.
- (2) Where a person has been committed for failing to comply with a judgment or
+(2) Where a person has been committed for failing to comply with a judgment or
 order requiring the person to deliver anything to some other person or to deposit
 it in Court or elsewhere, and a writ of sequestration has also been issued to
 enforce that judgment or order, then, if the thing is in the custody or power of
 the person committed, the commissioners appointed by the writ of sequestration
 
-ORDER 52
-Grand Court Rules - Vol I (2022 Consolidation)
+Grand Court Rules - Vol I - Orders I (2023 Revision)
 
-Consolidated as at 31st December, 2021
+ORDER 52
+
 
 may take possession of it as if it were the property of that person and, without
 prejudice to the generality of paragraph (1), the Court may discharge the person
