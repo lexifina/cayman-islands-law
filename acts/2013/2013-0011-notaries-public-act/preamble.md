@@ -1,34 +1,40 @@
 CAYMAN ISLANDS
 
 
-NOTARIES PUBLIC LAW
+NOTARIES PUBLIC ACT
+(2023 Revision)
 
-(2014 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Law 11 of 2013 consolidated with Law 26 of 2013.
+Law 11 of 2013 consolidated with Law 26 of 2013 and amended by the Citation of Acts
+of Parliament Act, 2020 [Act 56 of 2020].
 
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Originally enacted  —
+Originally enacted —
 Law 11 of 2013-25th March, 2013
 Law 26 of 2013-13th December, 2013
+Act 56 of 2020-7th December, 2020.
 
-Consolidated and revised this 31st day of July, 2014.
+Consolidated and revised this 31st day of December, 2022.
 
-Notaries Public Law
+
+Note (not forming part of the Regulations): This revision replaces the 2014 Revision
+which should now be discarded.
+
+Notaries Public Act (2023 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-NOTARIES PUBLIC LAW
-(2014 Revision)
+NOTARIES PUBLIC ACT
+(2023 Revision)
 Arrangement of Sections
 Section
 Page
@@ -39,7 +45,7 @@ Definitions ....................................................................
 3.
 Eligibility for appointment as notary public .................................................................................5
 4.
-Authorization and application for appointment ............................................................................6
+Authorisation and application for appointment ............................................................................6
 5.
 Appointment of notaries public ...................................................................................................7
 6.
@@ -78,7 +84,7 @@ Form of Oath
 15
 
 Arrangement of Sections
-Notaries Public Law
+Notaries Public Act (2023 Revision)
 
 
 SCHEDULE 3
@@ -95,15 +101,17 @@ Notarial Acts and Fee Schedule
 18
 SCHEDULE 6
 20
-Notarial Acts Book
+ENDNOTES
+21
+Table of Legislation history: ............................................................................................................... 21
 
 
-Notaries Public Law
+Notaries Public Act (2023 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-NOTARIES PUBLIC LAW
-(2014 Revision)
+NOTARIES PUBLIC ACT
+(2023 Revision)
