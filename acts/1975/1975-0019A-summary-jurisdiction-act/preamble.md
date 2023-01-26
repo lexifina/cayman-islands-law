@@ -1,8 +1,9 @@
 CAYMAN ISLANDS
 
 
-SUMMARY JURISDICTION LAW
-(2019 Revision)
+SUMMARY JURISDICTION ACT
+(2023 Revision)
+
 
 
 
@@ -10,9 +11,9 @@ SUMMARY JURISDICTION LAW
 
 PUBLISHING DETAILS
 Law 10 of 1975 consolidated with Laws 6 of 1979, 3 of 1981, 3 of 1983, 11 of 1985, 26
-of 2003, 32 of 2005 and 22 of 2014.
+of 2003, 32 of 2005, 22 of 2014 and Acts 56 of 2020 and 3 of 2022.
 
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
 Originally enacted —
 Law 10 of 1975-3rd September, 1975
@@ -22,22 +23,24 @@ Law 3 of 1983-22nd February
 Law 11 of 1985-22nd May, 1985
 Law 26 of 2003-3rd December, 2003
 Law 32 of 2005-9th November, 2005
-Law 22 of 2014-27th November, 2014.
+Law 22 of 2014-27th November, 2014
+Act 56 of 2020-7th December, 2020
+Act 3 of 2022-8th June, 2022.
 
-Consolidated and revised this 1st day of January, 2019.
+Consolidated and revised this 31st day of December, 2022.
 
-Note (not forming part of the Law): This revision replaces the 2015 Revision which
+Note (not forming part of the Law): This revision replaces the 2019 Revision which
 should now be discarded.
 
-Summary Jurisdiction Law (2019 Revision)
+Summary Jurisdiction Act (2023 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-SUMMARY JURISDICTION LAW
-(2019 Revision)
+SUMMARY JURISDICTION ACT
+(2023 Revision)
 
 Arrangement of Sections
 Section
@@ -56,30 +59,32 @@ Seal of the courts .............................................................
 PART II - Judicial and Other Officers
 6.
 Appointment of magistrates .......................................................................................................8
+6A.
+Designation of Chief Magistrate .................................................................................................9
 7.
 Appointment of Justices of the Peace ........................................................................................9
 8.
-Removal of Justices of the Peace ..............................................................................................9
+Removal of Justices of the Peace ............................................................................................ 10
 9.
 Re-appointment of Justices of the Peace ................................................................................. 10
 10.
 Chief Clerk and other officers of the court ................................................................................ 10
 11.
-Duties of the Chief Clerk .......................................................................................................... 10
+Duties of the Chief Clerk .......................................................................................................... 11
 PART III - Composition and Jurisdiction of the Court
 12.
 Composition of the court and exercise of jurisdiction ................................................................ 11
 13.
 Criminal jurisdiction .................................................................................................................. 12
-14.
-Civil jurisdiction ........................................................................................................................ 12
 
 Arrangement of Sections
-Summary Jurisdiction Law (2019 Revision)
+Summary Jurisdiction Act (2023 Revision)
 
 
+14.
+Civil jurisdiction ........................................................................................................................ 12
 15.
-Law and equity ........................................................................................................................ 12
+Law and equity ........................................................................................................................ 13
 16.
 Power to administer oaths ....................................................................................................... 13
 17.
@@ -88,7 +93,7 @@ General powers of process ......................................................
 Procedure when court ceases to be duly constituted during hearing ........................................ 13
 PART IV - Sittings of Courts
 19.
-Places and times of sittings of courts ....................................................................................... 13
+Places and times of sittings of courts ....................................................................................... 14
 20.
 Nature of business at any sitting .............................................................................................. 14
 21.
@@ -99,7 +104,7 @@ General provisions as to practice and procedure ................................
 23.
 Issue of process ...................................................................................................................... 14
 24.
-Duties of constables ................................................................................................................ 14
+Duties of constables ................................................................................................................ 15
 25.
 Interpretation of evidence, etc. ................................................................................................. 15
 26.
@@ -122,7 +127,7 @@ Costs ..........................................................................
 34.
 Enforcement ............................................................................................................................ 18
 35.
-Proceedings in which magistrate has interest .......................................................................... 18
+Proceedings in which magistrate has interest .......................................................................... 19
 36.
 Sale of forfeitures .................................................................................................................... 19
 PART VII - Appeals from Decisions of the Courts
@@ -130,33 +135,32 @@ Criminal Appeals
 19
 37.
 Criminal appeals ...................................................................................................................... 19
-
 Civil Appeals
 19
 38.
 Civil appeals ............................................................................................................................ 19
 PART VIII - Miscellaneous
 39.
-Power to deal with misbehaviour in court, etc. ......................................................................... 19
+Power to deal with misbehaviour in court, etc. ......................................................................... 20
 40.
 Protection of judicial and other officers .................................................................................... 20
 41.
 Protection of magistrate acting bona fide pursuant to defective order of the court or other
 magistrate ................................................................................................................................ 20
 42.
-Formal defect not to invalidate court order ............................................................................... 20
+Formal defect not to invalidate court order ............................................................................... 21
 43.
 Representation of parties in proceedings before the court ....................................................... 21
 43A. Training ................................................................................................................................... 21
 43B. Suspension of appointment ..................................................................................................... 21
 
-Summary Jurisdiction Law (2019 Revision)
+Summary Jurisdiction Act (2023 Revision)
 Arrangement of Sections
 
 
 43C. Honorary title ........................................................................................................................... 21
 43D. Retention of appointment ......................................................................................................... 21
-43E. Regulations ............................................................................................................................. 21
+43E. Regulations ............................................................................................................................. 22
 44.
 Rules ....................................................................................................................................... 22
 45.
@@ -169,18 +173,18 @@ Civil Jurisdiction of the Court
 25
 ENDNOTES
 27
-Table of Legislation History: .............................................................................................................. 27
+Table of Legislation history: ............................................................................................................... 27
 
 
 
-Summary Jurisdiction Law (2019 Revision)
+Summary Jurisdiction Act (2023 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-SUMMARY JURISDICTION LAW
-(2019 Revision)
+SUMMARY JURISDICTION ACT
+(2023 Revision)
 
 PART I - Introductory
