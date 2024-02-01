@@ -1,10 +1,11 @@
 CAYMAN ISLANDS
 
-Accountants Law, 2016 (Law 6 of 2016)
+Accountants Act
+(2024 Revision)
 ACCOUNTANTS (DISCIPLINARY)
-REGULATIONS, 2016
+REGULATIONS
+(2024 Revision)
 
-(SL 63 of 2016)
 
 
 
@@ -12,17 +13,29 @@ REGULATIONS, 2016
 
 PUBLISHING DETAILS
 
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Accountants (Disciplinary) Regulations, 2016
+The Accountants (Disciplinary) Regulations, 2016 made 23rd November, 2016 as amended
+by the Citation of Acts of Parliament Act, 2020 [Act 56 of 2020].
+
+Consolidated with —
+Accountants (Disciplinary) (Amendment) Regulations, 2023 made 31st January,
+2023.
+
+Consolidated and revised this 31st day of December, 2023.
+
+Accountants (Disciplinary) Regulations (2024 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Accountants Law, 2016 (Law 6 of 2016)
+Accountants Act
+(2024 Revision)
+
 ACCOUNTANTS (DISCIPLINARY)
-REGULATIONS, 2016
-(SL 63 of 2016)
+REGULATIONS
+(2024 Revision)
 Arrangement of Regulations
 Regulation
 Page
@@ -66,23 +79,29 @@ Defendant to be heard on proposed disciplinary action ..........................
 Order to pay Defendant’s costs ................................................................................................ 12
 17.
 Publication of findings and other orders ................................................................................... 12
+
+Arrangement of Regulations
+Accountants (Disciplinary) Regulations (2024 Revision)
+
+
 18.
 Publicity for the disciplinary process ........................................................................................ 13
 19.
 Transitional provision ............................................................................................................... 13
+ENDNOTES
+15
+Table of Legislation history ................................................................................................................ 15
 
 
-
-Accountants (Disciplinary) Regulations, 2016
+Accountants (Disciplinary) Regulations (2024 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
-Accountants Law, 2016 (Law 6 of 2016)
+Accountants Act
+(2024 Revision)
+
 ACCOUNTANTS (DISCIPLINARY)
-REGULATIONS, 2016
-(SL 63 of 2016)
-The Cabinet, in exercise of the powers conferred by sections 21( 6) and 30 of the
-Accountants Law, 2016 [Law 6 of2016], in consultation with the Council, makes the
-following Regulations —
+REGULATIONS
+(2024 Revision)
