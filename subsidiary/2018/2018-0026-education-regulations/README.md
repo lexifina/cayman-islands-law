@@ -1,5 +1,5 @@
 # Education Regulations
 
-Item number 2018-0026. Version: SL 26 of 2018. In force from 2017-06-26.
+Item number 2018-0026. Version: 2024 Revision. In force from 2024-02-06.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2018/2018-0026/2018-0026_SL%2026%20of%202018.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2018/2018-0026/2018-0026_2024%20Revision.pdf
