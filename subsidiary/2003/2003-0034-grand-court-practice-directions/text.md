@@ -3,17 +3,19 @@ CAYMAN ISLANDS
 Grand Court Act
 (2015 Revision)
 GRAND COURT PRACTICE DIRECTIONS
- (2021 Consolidation)
+ (2024 Consolidation)
+
+(Published in electronic format only)
 
 
 
 
 
-Consolidated as at 31st December, 2020
+
+Consolidated as at 31st December, 2023
 
 PUBLISHING DETAILS
-
-The Practice Directions and Circulars made by the Chief Justice, the Grand Court Rules
+  The Practice Directions and Circulars made by the Chief Justice, the Grand Court Rules
 Committee, the Court of Appeals Rules Committee and the Insolvency Rules Committee
 and as amended by Law 56 of 2020.
 
@@ -55,15 +57,16 @@ PD 2 of 2014-6th January, 2014
 PD 3 of 2014-6th January, 2014
 PD 4 of 2014-6th January, 2014
 PD 5 of 2014-17th January, 2014
+PD 5 of 2014 (Amended)-21st January, 2021
 PD 6 of 2014-30th April, 2014
 PD 7 of 2014-30th April, 2014
 PD 9 of 2014-2nd May, 2014
 PD 10 of 2014-2nd May, 2014
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Publication Details Continued
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 PD 11 of 2014-2nd May, 2014
 PD 12 of 2014-2nd May, 2014
@@ -101,7 +104,23 @@ PD 6A of 2020-5th May, 2020
 PD 7 of 2020-13th April, 2020
 PD 8 of 2020-5th May, 2020
 PD 9 of 2020-5th May, 2020
-PD 10 of 2020-29th September, 2020.
+PD 10 of 2020-29th September, 2020
+PD 11 of 2020-14th December, 2020
+PD 2 of 2021-2nd May 2021
+PD 3 of 2021-29th November, 2021
+PD 1 of 2022-7th April, 2022
+PD 2 of 2022-12th April, 2022
+PD 3 of 2022-15th August, 2022
+PD 4 of 2022-15th August, 2022
+PD 5 of 2022-15th August, 2022
+PD 6 of 2022-10th October, 2022
+PD 7 of 2022-10th October, 2022.
+
+
+
+
+
+Consolidated as at 31st December, 2023
 
 Originally enacted —
 
@@ -110,466 +129,510 @@ Law 56 of 2020-7th December, 2020.
 
 
 
-Consolidated this 31st day of December, 2020.
+Consolidated this 31st day of December, 2023.
 
-
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Arrangement of Practice
 Directions
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 CAYMAN ISLANDS
 
 Grand Court Act
 (2015 Revision)
 GRAND COURT PRACTICE DIRECTIONS
-(2021 Consolidation)
+(2024 Consolidation)
 Arrangement of Practice Directions
 Section
 Page
 1.
-Citation ....................................................................................................................................... 13
-GRAND COURT PRACTICE DIRECTION NO. 2/95
+Citation .................................................................................................................................... 13
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1995
 15
 Attachment of Earnings Orders – Calculation of Post-Judgment Interest
 15
-GRAND COURT PRACTICE DIRECTION NO. 3/95
+GRAND COURT PRACTICE DIRECTION NO. 3 OF 1995
 17
 Attachment of Earnings Orders – Method of Payment
 17
-GRAND COURT PRACTICE DIRECTION NO. 5/95
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 1995
 18
 Trial Bundles
 18
-GRAND COURT PRACTICE DIRECTION NO. 1/96
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1996
 20
-Land Acquisition Law (Revised) – Payment of Compensation into Court
+Land Acquisition Act (as amended and revised) – Payment of Compensation into Court
 20
-GRAND COURT PRACTICE DIRECTION NO. 2/96
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1996
 22
 Trial Bundles
 22
-GRAND COURT PRACTICE DIRECTION NO. 1/97
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1997
 24
 Legal Aid Rules 1997
 24
-GRAND COURT PRACTICE DIRECTION NO. 2/97
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1997
 35
 Register of Judgments and Register of Writs, etc.
 35
 
 Arrangement of Practice
 Directions
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
-GRAND COURT PRACTICE DIRECTION NO. 3/97
+GRAND COURT PRACTICE DIRECTION NO. 3 OF 1997
 36
 Confidentiality and Publication of Chamber's Proceedings
 36
-GRAND COURT PRACTICE DIRECTION NO. 1/99
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1999
 39
 Filing Documents in Court
 39
-GRAND COURT PRACTICE DIRECTION NO. 2/99
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1999
 45
 Drawing Up and Filing of Judgments and Orders
 45
-GRAND COURT PRACTICE DIRECTION NO. 4/99
+GRAND COURT PRACTICE DIRECTION NO. 4 OF 1999
 46
 INDICTMENTS
 46
-GRAND COURT PRACTICE DIRECTION NO. 5/99
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 1999
 47
 LEGAL AID FORMS - AFFIDAVIT OF MEANS
 47
-GRAND COURT PRACTICE DIRECTION NO. 1/00
-49
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 2000
+51
 LISTING FORMS
-49
-GRAND COURT PRACTICE DIRECTION No. 1/2001
 51
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2001
+53
 GUIDELINES RELATING TO THE TAXATION OF COSTS
-51
-GRAND COURT PRACTICE DIRECTION No. 1/2004
-60
+53
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2004
+63
 CORRECTIONS TO JUDGMENTS
-60
-GRAND COURT PRACTICE DIRECTION NO. 2/2004
-62
+63
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 2004
+65
 PROCEEDINGS BY WAY OF VIDEO CONFERENCING CIVIL OR CRIMINAL
-62
-GRAND COURT PRACTICE DIRECTION No. 2/2006
-70
+65
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2006
+73
 ORDERS
-70
-GRAND COURT PRACTICE DIRECTION NO. 1/2008
-71
+73
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 2008
+74
 REGISTER OF JUDGEMENTS - REGISTER OF WRITS
-71
-GRAND COURT PRACTICE DIRECTION No. 2 of 2010
-72
+74
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2010
+75
 SCHEMES OF ARRANGEMENT AND COMPROMISE UNDER SECTION 86 OF THE
-COMPANIES LAW
-72
-GRAND COURT PRACTICE DIRECTION No 1/2011
-78
+COMPANIES ACT
+75
+GRAND COURT PRACTICE DIRECTION No 1 OF 2011
+81
 GUIDELINES RELATING TO THE TAXATION OF COSTS
-78
+81
 GRAND COURT PRACTICE DIRECTION NO. 1 OF 2012
-80
+83
 DELIVERY OF RESERVED JUDGMENTS
-80
+83
 GRAND COURT PRACTICE DIRECTION NO. 2 OF 2012
-82
+85
 PROCEEDINGS IN THE GRAND COURT IN WHICH THE JUDGE PRESIDES FROM
 OVERSEAS
-82
+85
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Arrangement of Practice
 Directions
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 GRAND COURT PRACTICE DIRECTION NO. 3 OF 2012
-84
+87
 ATTIRE FOR PROCEEDINGS IN THE GRAND COURT
-84
+87
 GRAND COURT PRACTICE DIRECTION NO. 4 OF 2012
-85
+88
 LIMITED ADMISSION AS AN ATTORNEY-AT-LAW
-85
+88
 GRAND COURT PRACTICE DIRECTION NO. 5 OF 2012
-89
+92
 PRACTICE DIRECTION ON APPLICATIONS UNDER SECTIONS
-89
-72, 75 AND 77 OF THE REGISTERED LAND LAW (“THE RLL”).
-89
-GRAND COURT PRACTICE DIRECTION No. 6/2012
-93
+92
+72, 75 AND 77 OF THE REGISTERED LAND ACT (“THE RLL”).
+92
+GRAND COURT PRACTICE DIRECTION No. 6 OF 2012
+96
 LISTING OF FAMILY LAW PROCEEDINGS
-93
+96
 GRAND COURT PRACTICE DIRECTIONS NO. 7 OF 2012
-97
+100
 PAYMENT SCHEDULES - AUTHORISED SIGNATORIES
-97
-GRAND COURT PRACTICE DIRECTION No. 1 /2013
-99
+100
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2013
+102
 CONSENT ORDERS IN ANCILLARY RELIEF PROCEEDINGS
-99
-GRAND COURT PRACTICE DIRECTION No. 2/2013
-103
+102
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2013
+106
 FINANCIAL SERVICES DIVISION PROCEDURE RELATING TO THE COMMENCEMENT
 AND MANAGEMENT OF FINANCIAL SERVICES PROCEEDINGS
-103
-GRAND COURT PRACTICE DIRECTION No. 3/2013
-112
+106
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2013
+115
 PROCEDURE FOR HEARING OF WINDING UP PETITIONS
-112
+115
 GRAND COURT PRACTICE DIRECTION No 4 OF 2013
-114
+117
 JUDICIAL REVIEW — PRE-ACTION PROTOCOL FOR JUDICIAL REVIEW
-114
+117
 GRAND COURT PRACTICE DIRECTION NO. 1 OF 2014
-125
+128
 PRACTICE GUIDANCE
-125
+128
 GRAND COURT PRACTICE CIRCULAR NO. 1 OF 2014
-133
+136
 REQUIREMENT FOR STRICT COMPLIANCE WITH COURT ORDERS MADE IN THE
 FAMILY DIVISION OF THE GRAND COURT
-133
+136
 GRAND COURT PRACTICE DIRECTION NO. 2 OF 2014
-136
+139
 COMMUNICATIONS BETWEEN COUNSEL AND THE COURT ETC.
-136
+139
 GRAND COURT PRACTICE DIRECTION NO. 3 OF 2014
-138
+141
 JURY TRIALS
-138
+141
 GRAND COURT PRACTICE DIRECTION NO. 4 OF 2014
-140
+143
 ORDERS FOR SALES BY PRIVATE TREATY PURSUANT TO
-140
-SECTIONS 75 AND 77 OF THE REGISTERED LAND LAW (2004 REVISION). (“THE RLL”).
-140
+143
+SECTIONS 75 AND 77 OF THE REGISTERED LAND ACT (“THE RLL”).
+143
 GRAND COURT PRACTICE DIRECTION NO. 5 OF 2014
-142
+145
 (Court Fees (Amendment) (No. 3) Rules 2013)
-142
+145
 
 Arrangement of Practice
 Directions
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 2014 (Amended)
+148
 GRAND COURT PRACTICE DIRECTION NO. 6 OF 2014
-145
-Procedure for making Summary Court Applications pursuant to the Police (Amendment)
-Law, 2014 on Weekends and Public Holidays
-145
-GRAND COURT PRACTICE DIRECTION NO. 7 OF 2014
-147
-(Remand Proceedings by way of teleconference) - Criminal Procedure Code
-(Amendment) Law, 2014
-147
-GRAND COURT PRACTICE CIRCULAR No. 9/2014
 151
+Procedure for making Summary Court Applications pursuant to the Police Act (as
+amended and revised) on Weekends and Public Holidays
+151
+GRAND COURT PRACTICE DIRECTION NO. 7 OF 2014
+153
+(Remand Proceedings by way of teleconference) - Criminal Procedure Code (as
+amended and revised)
+153
+GRAND COURT PRACTICE CIRCULAR No. 9 OF 2014
+157
 COMMITTAL FOR CONTEMPT OF COURT – FAMILY DIVISION and IN “COURT OF
 PROTECTION MATTERS”
-151
-GRAND COURT PRACTICE DIRECTION No. 10/2014
-154
+157
+GRAND COURT PRACTICE DIRECTION No. 10 OF 2014
+160
 COURT WELFARE OFFICER’S REPORTS
-154
-GRAND COURT PRACTICE DIRECTION No. 11/2014
-161
+160
+GRAND COURT PRACTICE DIRECTION No. 11 OF 2014
+167
 COURT BUNDLES IN FAMILY PROCEEDINGS IN THE FAMILY DIVISION OF THE GRAND
 COURT
-161
-GRAND COURT PRACTICE DIRECTION No. 12/2014
-169
+167
+GRAND COURT PRACTICE DIRECTION No. 12 OF 2014
+175
 ARRIVAL OF CHILDREN IN THE CAYMAN ISLANDS BY AIR
-169
-GRAND COURT PRACTICE DIRECTION No. 13/2014
-170
+175
+GRAND COURT PRACTICE DIRECTION No. 13 OF 2014
+176
 CONTRIBUTION ORDERS
-170
-GRAND COURT PRACTICE DIRECTION No. 14/2014
-171
+176
+GRAND COURT PRACTICE DIRECTION No. 14 OF 2014
+177
 RECOMMENDED PRACTICES IN THE FAMILY DIVISION OF THE GRAND COURT WHEN
 INITIATING DIRECT JUDICIAL COMMUNICATION WITH A JUDGE IN A FOREIGN COURT
-171
-GRAND COURT PRACTICE DIRECTION No. 15/2014
-176
+177
+GRAND COURT PRACTICE DIRECTION No. 15 OF 2014
+182
 INHERENT JURISDICTION (INCLUDING WARDSHIP) PROCEEDINGS
-176
-GRAND COURT PRACTICE DIRECTION No. 16/2014
 182
+GRAND COURT PRACTICE DIRECTION No. 16 OF 2014
+188
 INTERNATIONAL CHILD ABDUCTION (INCLUDING 1980 HAGUE CONVENTION)
-182
-GRAND COURT PRACTICE DIRECTION NO 1 OF 2015 (as amended on 13 July
-2015)
-191
+188
+GRAND COURT PRACTICE DIRECTION NO 1 OF 2015 (as amended and revised) 197
 Applications for Sealing Orders and for inspection of Court Files in Civil Proceedings
 Grand Court Rules Order 63 r 3
-191
+197
 GRAND COURT PRACTICE DIRECTION NO 2 OF 2015
-195
+201
 Applications for inspection of Criminal Court Files Section 193 of the Criminal Procedure
-Code (2013 Revision)
-195
-GRAND COURT PRACTICE DIRECTION No 3 of 2015
-197
+Code
+201
+GRAND COURT PRACTICE DIRECTION No 3 OF 2015
+203
 LIST OF APPROVED REAL ESTATE APPRAISERS
-197
+203
 GRAND COURT PRACTICE DIRECTION No 4 OF 2015
-198
+204
 WITNESS STATEMENTS AND AFFIDAVITS (GCR O. 38 AND O. 41) TAKING EVIDENCE
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Arrangement of Practice
 Directions
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 FROM WITNESSES, AFFIANTS AND DEPONENTS WHO DO NOT SPEAK ENGLISH
-198
-GRAND COURT PRACTICE DIRECTION No. 5/2015
-203
+204
+GRAND COURT PRACTICE DIRECTION No. 5 OF 2015
+209
 CAYMAN ISLANDS SUMMARY COURT - CRIMINAL CASE MANAGEMENT
-203
-GRAND COURT PRACTICE DIRECTION No. 1/2016
-216
+209
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2016
+223
 FINANCIAL SERVICES DIVISION - PROCEDURE RELATING TO THE COMMENCEMENT
 AND MANAGEMENT OF FINANCIAL SERVICES PROCEEDINGS
-216
+223
 GRAND COURT PRACTICE DIRECTION NO: 1 OF 2017
-224
-Payments into Court of trust funds under section 69 of the Trusts Law and Grand Court
+231
+Payments into Court of trust funds under section 69 of the Trusts Act and Grand Court
 Rules Order 92 (GCR O. 92).
-224
+231
 GRAND COURT PRACTICE DIRECTION NO. 2 OF 2017
-226
+233
 Registration of Foreign Maintenance Orders or Judgments Sections 14, 22 and 23 of the
-Maintenance Law (1996 Revision) ("the Law")
-226
+Maintenance Act (as amended and revised) ("the Law")
+233
 GRAND COURT PRACTICE DIRECTION NO 3 OF 2017
-230
+237
 Court Stenographer Services
-230
+237
 GRAND COURT PRACTICE DIRECTION NO: 4 OF 2017
-236
+243
 Filing of Winding Up Petitions
-236
+243
 GRAND COURT PRACTICE DIRECTION No: 1 of 2018
-238
-Court-to-court Communications and cooperation in cross-border insolvency and
+245
+Court-to-court communications and cooperation in cross-border insolvency and
 restructuring cases
-238
+245
 GRAND COURT PRACTICE DIRECTION NO. 1 OF 2019
-242
+249
 DIRECTIONS FOR PROCEEDINGS BROUGHT UNDER SECTION 238 OF THE
-COMPANIES LAW (AS REVISED)
-242
-GRAND COURT PRACTICE DIRECTION No. 2/2019
-244
+COMPANIES ACT
+249
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2019
+251
 Adoption of Judicial Insolvency Network Modalities
-244
+251
 For Court-To-Court Communications
-244
-GRAND COURT PRACTICE DIRECTION No. 3/2019
-250
+251
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2019
+257
 PROCEEDINGS IN THE FAMILY DIVISION OF THE GRAND COURT: COSTS ESTIMATES
-250
-GRAND COURT PRACTICE DIRECTION No. 4/2019
-254
+257
+GRAND COURT PRACTICE DIRECTION No. 4 OF 2019
+261
 Criminal Procedure - Remand Warrants where defendant found unfit to plead - Committal
 Warrants where defendant found to be not guilty by reason of insanity
-254
+261
 GRAND COURT PRACTICE DIRECTION No. 1 OF 2020
-256
-MEDIATION INFORMATION & ASSESSMENT RULES 2020
-256
+263
+MEDIATION INFORMATION AND ASSESSMENT RULES 2020
+263
 GRAND COURT PRACTICE DIRECTION No. 2 OF 2020
-262
-COVID 19: GUIDANCE FOR THE FAMILY DIVISION
-262
-25 MARCH 2020
-262
+269
+COVID 19: GUIDANCE FOR THE FAMILY DIVISION - 25 MARCH 2020
+269
 
 Arrangement of Practice
 Directions
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 GRAND COURT PRACTICE DIRECTION No. 3 OF 2020
-270
+277
 FAMILY DIVISION - REMOTE HEARINGS
-270
+277
 GRAND COURT PRACTICE DIRECTION No. 4 OF 2020
-273
+280
 FAMILY DIVISION - REMOTE HEARINGS - FAMILY MENTION DAYS
-273
+280
 GRAND COURT PRACTICE DIRECTION No. 5 OF 2020
-276
+283
 THE USE OF E-MAILS FOR FILING AND ELECTRONIC SIGNATURES, COURT SEALS
 AND STAMPS
-276
+283
 GRAND COURT PRACTICE DIRECTION No. 5A OF 2020
-281
+288
 CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) - FAMILY
 REGISTRY
-281
+288
 GRAND COURT PRACTICE DIRECTION No. 5B OF 2020
-287
+294
 CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) -
 CRIMINAL REGISTRY
-287
+294
 GRAND COURT PRACTICE DIRECTION No. 5C OF 2020
-292
+299
 CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) -
 CRIMINAL REGISTRY
-292
+299
 GRAND COURT PRACTICE DIRECTION No. 5D OF 2020
-298
-SCAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) -
-CRIMINAL REGISTRY
-298
-GRAND COURT PRACTICE DIRECTION No. 5E OF 2020
-302
+305
 CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) -
 CRIMINAL REGISTRY
-302
-GRAND COURT PRACTICE DIRECTION No. 6 OF 2020
+305
+GRAND COURT PRACTICE DIRECTION No. 5E OF 2020
 309
+CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT SYSTEM (JEMS) -
+CRIMINAL REGISTRY
+309
+GRAND COURT PRACTICE DIRECTION No. 6 OF 2020
+316
 FINANCIAL SERVICES DIVISION: PRACTICE DIRECTION MODIFYING STANDARD
 REMOTE HEARING PRACTICE DURING CORONAVIRUS PANDEMIC AND UNTIL
 FURTHER NOTICE
-309
+316
 GRAND COURT PRACTICE DIRECTION No. 6A OF 2020
-326
+334
 FINANCIAL SERVICES DIVISION: PRACTICE DIRECTION MODIFYING STANDARD
 HEARING PRACTICE DURING CORONAVIRUS PANDEMIC UNTIL FURTHER NOTICE
-326
+334
 GRAND COURT PRACTICE DIRECTION NO 7 OF 2020
-328
+336
 Sittings of the Court of Appeal proceeding by way of video-conference
-328
+336
 GRAND COURT PRACTICE DIRECTION 8 OF 2020
-331
+339
 PUBLIC ACCESS TO COURT PROCEEDINGS BY AUDIO OR VIDEO LINKS DURING THE
 COVID-19 PANDEMIC
-331
+339
 GRAND COURT PRACTICE DIRECTION No. 9 OF 2020
-333
+341
 GUIDANCE FOR THE REMOTE NOTARISATION AND ATTESTATION OF DOCUMENTS BY
 ELECTRONIC MEANS
-333
+341
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Arrangement of Practice
 Directions
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 GRAND COURT PRACTICE DIRECTION No. 10 OF 2020
-336
+344
 1.
 DRAWING UP AND FILING OF JUDGMENTS AND ORDERS
-336
+344
 2.
-FORM OF ORDERS MADE BY THE COURT APPROVED AS TO    FORM AND
+FORM OF ORDERS MADE BY THE COURT APPROVED AS TO FORM AND
 CONTENT OR WITH THE CONSENT OF THE PARTIES
-336
+344
 3.
 PROVISION OF ORDERS OF THE COURT BY THE CLERK OF COURT
-336
+344
+GRAND COURT PRACTICE DIRECTION No. 11 OF 2020
+347
+ELECTRONIC FILING (E-FILING) AND E-SERVICE IN THE GRAND COURT OF
+DOCUMENTS VIA THE JUDICIAL ADMINISTRATION E-FILING PLATFORM
+347
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2021
+353
+COURT FEES RULES (as amended and revised) (“the Rules”) - GRAND COURT RULES
+ORDER 62 RULE 3(1)
+353
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2021
+356
+EXHIBITS IN CRIMINAL CASES
+356
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2022
+358
+LISTING AND CUSTODY TIME LIMITS IN CRIMINAL MATTERS
+358
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2022
+367
+PROCEDURE RELATING TO THE COMMENCEMENT AND MANAGEMENT OF FINANCIAL
+SERVICES PROCEEDINGS
+367
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2022
+374
+JUDICIAL MEDIATION GUIDELINES
+374
+GRAND COURT PRACTICE DIRECTION No. 4 OF 2022
+378
+LISTING OF CIVIL PROCEEDINGS IN THE CIVIL DIVISION, SHORT SUMMONSES AND
+ASSIGNED JUDGES
+378
+GRAND COURT PRACTICE DIRECTION No. 5 OF 2022
+380
+PROCEDURE RELATING TO THE COMMENCEMENT AND MANAGEMENT OF
+PROCEEDINGS UNDER SECTION 7 OF THE LEGAL PRACTITIONERS ACT (as amended
+and revised)
+380
+GRAND COURT PRACTICE DIRECTION No. 6 OF 2022
+382
+PUBLIC ACCESS TO CRIMINAL COURTS
+382
+GRAND COURT PRACTICE DIRECTION No. 7 OF 2022
+402
+McKENZIE FRIENDS (CIVIL AND FAMILY COURTS)
+402
 ENDNOTES
-341
-Table of Practice Directions (includes revoked): ................................................................................ 341
+407
+Table of Practice Directions (includes superseded/revoked): ........................................................... 407
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 Section 1
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 CAYMAN ISLANDS
 
 Grand Court Act
 (2015 Revision)
 GRAND COURT PRACTICE DIRECTIONS
- (2021 Consolidation)
+ (2024 Consolidation)
 
 1.
 Citation
 1.
-These Practice Directions may be cited as the Grand Court Practice Directions (2021
+These Practice Directions may be cited as the Grand Court Practice Directions (2024
 Consolidation).
 
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/95
+DIRECTION NO. 2 OF 1995
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
- GRAND COURT PRACTICE DIRECTION NO. 2/95
+ GRAND COURT PRACTICE DIRECTION NO. 2 OF 1995
 (GCR O.1, r.12)
 Attachment of Earnings Orders – Calculation of Post-Judgment
 Interest
- (GCR 0.50A, r.7)
+ (GCR O.50A, r.7)
 
 1. Wherever a judgment debt is ordered to be paid by instalments pursuant
 to an attachment of earnings order made under GCR Order 50A, rule 7,
@@ -600,10 +663,10 @@ dollar debts is currently 8% per annum. The monthly instalment is therefore
 CI$388.89 calculated as follows:
 
 GRAND COURT PRACTICE
-DIRECTION NO. 2/95
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 2 OF 1995
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -631,18 +694,19 @@ Hon. George Harre, Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 3/95
+DIRECTION NO. 3 OF 1995
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 3/95
+GRAND COURT PRACTICE DIRECTION NO. 3 OF 1995
 (GCR O.1, r.12)
 Attachment of Earnings Orders – Method of Payment
- (GCR 0.50A, r.8)
+ (GCR O.50A, r.8)
 
 1. Payment of sums due under attachment of earnings orders must be made
 by cheque made payable to "The Accountant General of the Grand Court".
@@ -659,13 +723,14 @@ send both the white original and the blue copy to the Court Funds Office
 with each payment.
 
 5. The blue copy receipt form will then be signed by an authorised officer
-of the Court Funds Office and returned to the employer as his receipt.
+of the Court Funds Office and returned to the employer as that employer’s
+receipt.
 
 6. Deductions made from an employee's remuneration must be recorded in
 the employer's work account maintained in accordance with Section 30(1)
-of the Labour Law 1987, as amended, and the receipts issued by the Court
-Funds Office should be treated as part of the work account to be preserved
-for at least two years.
+of the Labour Act (as amended and revised), and the receipts issued by the
+Court Funds Office should be treated as part of the work account to be
+preserved for at least two years.
 
 MADE this 1st day of May, 1995 with the prior approval of the Chief Justice
 of the Grand Court
@@ -674,167 +739,14 @@ _______________________________
 Alan Mason, Accountant General
 
 GRAND COURT PRACTICE
-DIRECTION NO. 5/95
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 5 OF 1995
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 5/95
-(GCR O.1, r.12)
-Trial Bundles
- (GCR 0.34, r.10)
-1. Order 34, rule 10 is intended to ensure that:
-(a) The trial judge is able to read the core documents prior to the
-commencement of the trial; and
-(b) The Court has available all necessary documents, properly
-organised into bundles, at the commencement of every trial.
-The rule requires the plaintiff to deliver bundles of documents to the
-Clerk of the Court for these purposes.
-2. Order 34, rule 10 does not specify how, when or by whom the bundles of
-documents shall be prepared. This is a matter left to the parties to determine
-by agreement having regard to the circumstances of each individual case.
-3. In cases involving a small number of documents (such as personal injury
-claims) it will normally be appropriate for all the documents to be included
-in the core bundles; for those bundles to be created by the plaintiff; and for
-them to be delivered to the defendant at the same time as they are delivered
-to the Clerk of the Court in accordance with rule 10(1).
-4. In cases involving large numbers of documents, it would normally be
-appropriate for the parties' attorneys to make arrangements for those
-documents to be indexed, paginated and put into bundles long before the
-plaintiff is required to deliver them to the Clerk of the Court.
-5. It is the duty of the parties and their attorneys to make all such
-arrangements for the preparation and exchange of bundles of documents as
-may be appropriate, having regard to the circumstances of the case. The
-objective is to ensure that both parties have available to them bundles of all
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 5/95
-
-Consolidated as at 31st December, 2020
-
-
-
-the documents (indexed, paginated and organised in the way in which they
-will be used at the triall) at such time as may be necessary to enable them
-to properly prepare their respective cases in time for the commencement of
-the trial.
-
-DATED this 7th day of March, 1996
-
-HON. GEORGE HARRE
-Chief Justice
-
-
-
-GRAND COURT PRACTICE
-DIRECTION NO. 1/96
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
-GRAND COURT PRACTICE DIRECTION NO. 1/96
-(GCR O.1, r.12)
-Land Acquisition Law (Revised) – Payment of Compensation into
-Court
-
-1.  Where a lodgment of funds in Court is made by the Governor-in-
-Council pursuant to Section 27(2) of the Land Acquisition Law
-(Revised), such payment shall be accompanied by a request for
-lodgment in practice form no. 1.
-
-2.  The request for lodgment shall specify particulars of the title of the land
-to which the compensation relates and the names and addresses of all
-the persons who are believed to be entitled or claim to be entitled to all
-or part of such compensation.
-
-3.  The officer who signs the request for lodgment on behalf of the
-Governor-in-Council should send notice of lodgment to all the persons
-who are believed to be entitled or claim to be entitled to all or part of
-such compensation.
-
-MADE this 5th day of January, 1996 with the prior approval of the Chief
-Justice of the Grand Court.
-
-
-_______________________________
-Alan Mason, Accountant General
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 1/96
-
-Consolidated as at 31st December, 2020
-
-
-
-REQUEST FOR LODGMENT
-Pursuant to Section 27 of the Land Acquisition Law (Revised)
-GCR Form 1
-
-Description of Land
-
-I, __________________________________, request that the Accountant
-General of the Grand Court do receive into Court for lodgment to a
-Nominated Account the sum of CI$_______, being the compensation
-awarded by the Governor in respect of the compulsory acquisition of the
-above-mentioned land.
-
-DATED this ____ day of _____________________, 20____
-
-
-Signed ___________________________________________
-[
-
-
-
-
-
-]
-
-The following persons are believed to be entitled or claim to be entitled to all
-or part of this compensation:
-
-
-
-
-----------------------------------------------------------------------------------------------
-
-COURT FUNDS OFFICE USE
-
-Date received
-Nominated Account number
-Date funds transferred to a Nominated Account
-Lodgment approved by:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-GRAND COURT PRACTICE
-DIRECTION NO. 2/96
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
-GRAND COURT PRACTICE DIRECTION NO. 2/96
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 1995
 (GCR O.1, r.12)
 Trial Bundles
  (GCR O.34, r.10)
@@ -862,14 +774,170 @@ arrangements for the preparation and exchange of bundles of documents as
 may be appropriate, having regard to the circumstances of the case. The
 objective is to ensure that both parties have available to them bundles of all
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/96
+DIRECTION NO. 5 OF 1995
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+the documents (indexed, paginated and organised in the way in which they
+will be used at the trial) at such time as may be necessary to enable them to
+properly prepare their respective cases in time for the commencement of the
+trial.
+
+DATED this 7th day of March, 1996
+
+HON. GEORGE HARRE
+Chief Justice
+
+
+
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1996
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1996
+(GCR O.1, r.12)
+Land Acquisition Act (as amended and revised) – Payment of
+Compensation into Court
+
+1.  Where a lodgment of funds in Court is made by the Cabinet pursuant
+to Section 27(2) of the Land Acquisition Act (as amended and revised),
+such payment shall be accompanied by a request for lodgment in
+practice form no. 1.
+
+2.  The request for lodgment shall specify particulars of the title of the land
+to which the compensation relates and the names and addresses of all
+the persons who are believed to be entitled or claim to be entitled to all
+or part of such compensation.
+
+3.  The officer who signs the request for lodgment on behalf of the Cabinet
+should send notice of lodgment to all the persons who are believed to
+be entitled or claim to be entitled to all or part of such compensation.
+
+MADE this 5th day of January, 1996 with the prior approval of the Chief
+Justice of the Grand Court.
+
+
+_______________________________
+Alan Mason, Accountant General
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1996
+
+Consolidated as at 31st December, 2023
+
+
+
+REQUEST FOR LODGMENT
+Pursuant to Section 27 of the Land Acquisition Act (as amended and
+revised)
+GCR Form 1
+
+Description of Land
+
+I, __________________________________, request that the Accountant
+General of the Grand Court do receive into Court for lodgment to a
+Nominated Account the sum of CI$_______, being the compensation
+awarded by the Cabinet in respect of the compulsory acquisition of the
+above-mentioned land.
+
+DATED this ____ day of _____________________, 20____
+
+
+Signed ___________________________________________
+[
+
+
+
+
+
+]
+
+The following persons are believed to be entitled or claim to be entitled to all
+or part of this compensation:
+
+
+
+
+----------------------------------------------------------------------------------------------
+
+COURT FUNDS OFFICE USE
+
+
+GRAND COURT PRACTICE
+DIRECTION NO. 2 OF 1996
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+Date received
+Nominated Account number
+Date funds transferred to a Nominated Account
+Lodgment approved by:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1996
+(GCR O.1, r.12)
+Trial Bundles
+ (GCR O.34, r.10)
+1. Order 34, rule 10 is intended to ensure that:
+(a) The trial judge is able to read the core documents prior to the
+commencement of the trial; and
+(b) The Court has available all necessary documents, properly
+organised into bundles, at the commencement of every trial.
+The rule requires the plaintiff to deliver bundles of documents to the
+Clerk of the Court for these purposes.
+2. Order 34, rule 10 does not specify how, when or by whom the bundles of
+documents shall be prepared. This is a matter left to the parties to determine
+by agreement having regard to the circumstances of each individual case.
+3. In cases involving a small number of documents (such as personal injury
+claims) it will normally be appropriate for all the documents to be included
+in the core bundles; for those bundles to be created by the plaintiff; and for
+them to be delivered to the defendant at the same time as they are delivered
+to the Clerk of the Court in accordance with rule 10(1).
+4. In cases involving large numbers of documents, it would normally be
+appropriate for the parties' attorneys to make arrangements for those
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION NO. 2 OF 1996
+
+Consolidated as at 31st December, 2023
+
+
+
+documents to be indexed, paginated and put into bundles long before the
+plaintiff is required to deliver them to the Clerk of the Court.
+5. It is the duty of the parties and their attorneys to make all such
+arrangements for the preparation and exchange of bundles of documents as
+may be appropriate, having regard to the circumstances of the case. The
+objective is to ensure that both parties have available to them bundles of all
 the documents (indexed, paginated and organised in the way in which they
 will be used at the trail) at such time as may be necessary to enable them to
 properly prepare their respective cases in time for the commencement of the
@@ -885,14 +953,14 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 1/97
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1997
 Legal Aid Rules 1997
 
 In accordance with Rule 5 of the Legal Aid Rules 1997, I have established
@@ -900,7 +968,7 @@ the following Forms to be used for the purpose of the rules –
 
 1. Application for Criminal Legal Aid.
 
-2. Statement Means.
+2. Statement of Means.
 
 3. Application for Civil Legal Aid.
 
@@ -925,11 +993,12 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 1/97
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1997
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -948,7 +1017,7 @@ Attorney's name
 (b)
 Attorney's address
 (c)
-Date upon which you instructed him
+Date upon which you instructed the attorney
 (d)
 Have you agreed to pay the attorney any fee?
 4.
@@ -982,10 +1051,10 @@ Date
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1051,11 +1120,12 @@ Specification:
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 1/97
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1997
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -1119,10 +1189,10 @@ Balance:
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1143,7 +1213,7 @@ Attorney's name
 (b)
 Attorney's address
 (c)
-Date upon which you instructed him
+Date upon which you instructed the attorney
 (d)
 Have you agreed to pay the attorney
 any fee?
@@ -1190,11 +1260,12 @@ Date
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 1/97
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1997
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -1206,7 +1277,7 @@ Name
 2.
 Address
 3.
-Offenses (Specify below the Scheduled Offenses to which the certificate relates
+Offences (Specify below the Scheduled Offences to which the certificate relates
 by reference to the charge numbers and/or the indictment number and the
 relevant counts in the indictment)
 ___________________________________________________
@@ -1221,7 +1292,7 @@ ___________________________________________________
 
  4. Attorneys
 I hereby certify that the above mentioned person is entitled to obtain legal advice and
-representation in respect of the scheduled offenses specified above with effect from
+representation in respect of the scheduled offences specified above with effect from
 (specify the effective date which may not be earlier than the date upon which the applicant
 first instructed the attorney).
 ___________________________________
@@ -1237,10 +1308,10 @@ Judge/Magistrate
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1259,8 +1330,8 @@ not seek advice about other charges without first obtaining the Court's consent.
 3.
 Contributions
 If convicted of any of the charges specified in the certificate, the assisted person
-may be ordered to pay a contribution towards the cost of his legal
-representation.
+may be ordered to pay a contribution towards the cost of that assisted person’s
+legal representation.
 4.
 Bail Applications
 This certificate enables the assisted person to be represented on one bail
@@ -1268,21 +1339,23 @@ application only unless with prior leave of the Court.
 5.
 "Mentions"
 This certificate does not authorise the assisted person to instruct an attorney to
-appear when his case is merely "mentioned" in Court.
+appear when that assisted person’s case is merely "mentioned" in Court.
 
 6.
 Effective Date
 
 
 This is the date from which the certificate is effective and may be backdated to
-the date upon which the assisted persons first instructed his attorney.
+the date upon which the assisted person first instructed that assisted person’s
+attorney.
 
+Grand Court Practice Directions (2024 Consolidation)
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
+DIRECTION NO. 1 OF 1997
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -1331,10 +1404,10 @@ Date
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1350,8 +1423,9 @@ Court's consent.
 Proceedings
 The Certificate specifies the proceedings or intended proceedings in respect of
 which the assisted person is authorised to obtain legal advice and representation.
-The assisted person may not seek advice about, commence or defence any other
-causes of action or proceedings without first obtaining the Court's consent.
+The assisted person may not seek advice about the commencement or the defence
+of any other causes of action or proceedings, without first obtaining the Court's
+consent.
 
 3.
 Conditions
@@ -1359,15 +1433,16 @@ Conditions
 
 The Certificate specifies the limitations upon the assisted person's authority to
 seek legal advice and representation and the conditions, as to contributions and
-other matters, with which he must comply.  Contributions may be expressed as a
-fixed sum or a percentage of the total cost or a combination of both and may be
-payable by means of a lump sum or by instalments.
+other matters, with which that assisted person must comply.  Contributions may
+be expressed as a fixed sum or a percentage of the total cost or a combination of
+both and may be payable by means of a lump sum or by instalments.
 
 4.
 Effective Date
 
 This is the date from which the certificate is effective and may be backdated to
-the date upon which the assisted persons first instructed his attorney
+the date upon which the assisted person first instructed that assisted person’s
+attorney.
 
 
 
@@ -1375,12 +1450,13 @@ the date upon which the assisted persons first instructed his attorney
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
+DIRECTION NO. 1 OF 1997
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -1395,7 +1471,7 @@ IN THE GRAND COURT OF THE CAYMAN ISLANDS
 
 
 
-CAUSE NO: ____ OF 19
+CAUSE NO: ____ OF 20
 [TITLE OF PROCEEDING]
 Bill of Costs
 to be Taxed Pursuant to The Legal Aid Rules 1997
@@ -1406,10 +1482,6 @@ Date
 Item
 Amount Claimed
 Amount Allowed
-
-
-
-
 
 Instructions on behalf of [state name]
 pursuant to a legal aid certificate dated
@@ -1438,12 +1510,12 @@ Signature of Taxing Officer:
 
 DATED this ______ day of _________________, 19____
 
+
 GRAND COURT PRACTICE
-DIRECTION NO. 1/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
 
@@ -1486,15 +1558,16 @@ files, timesheets and accounting records.  All claims for disbursements, except
 telephone calls and photocopying charges, must be supported by receipts.  Attorneys
 must be prepared to produce telephone bills if required to do so by the taxing officer.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/97
+DIRECTION NO. 2 OF 1997
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 2/97
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1997
 Register of Judgments and Register of Writs, etc.
 (GCR O.63, rr.7 and 8)
 
@@ -1527,14 +1600,14 @@ Hon. George Harre, Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 3/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 3 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 3/97
+GRAND COURT PRACTICE DIRECTION NO. 3 OF 1997
 Confidentiality and Publication of Chamber's Proceedings
 
 In the absence of local rules, the Cayman Islands practice for the reporting
@@ -1546,32 +1619,35 @@ of this direction. Section 12 reads:
 sitting in private shall not itself be contempt of court except in the following
 cases, that is to say –
 
-(a) where the proceedings relate to the wardship or adoption of an infant
-or wholly or mainly to the guardianship, custody, maintenance or
-upbringing of an infant, or rights of access to an infant;
+(a)  where the proceedings relate to the wardship or adoption of an
+infant or wholly or mainly to the guardianship, custody,
+maintenance or upbringing of an infant, or rights of access to an
+infant;
 
-(b) where the proceedings are brought under Part VIII of the Mental
+(b)  where the proceedings are brought under Part VIII of the Mental
 Health Act, 1959, or under any provision of that Act authorising
 an application or reference to be made to a Mental Health Review
 Tribunal or to a county court;
 
-(c) where the court sits in private for reasons of national security during
-that part of the proceedings about which the information in
-question is published;
+(c)  where the court sits in private for reasons of national security
 
-(d) where the information relates to a secret process, discovery or
+ during that part of the proceedings about which the information in
+ question is published;
+
+(d)  where the information relates to a secret process, discovery or
 invention which is in issue in the proceedings;
 
-(e) where the court (having power to do so) expressly prohibits the
+(e)  where the court (having power to do so) expressly prohibits the
 publication of all information relating to the proceedings or of
 information of the description which is published.
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 3/97
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 3 OF 1997
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -1611,10 +1687,10 @@ The use of the form will avoid the need for any separate application by way
 of summons in the cause. Notice of the submission of the form is to be given
 
 GRAND COURT PRACTICE
-DIRECTION NO. 3/97
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 3 OF 1997
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1631,15 +1707,16 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 1/99
+DIRECTION NO. 1 OF 1999
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 1/99
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 1999
 (GCR O.1, r.12)
 Filing Documents in Court
 
@@ -1648,33 +1725,33 @@ Filing Documents in Court
 Grand Court Rules have general application by virtue of O.1, r.2
 and to all winding up proceedings.
 1.2  It does not apply to-
-1.2.1 proceedings governed by the Matrimonial Causes Rules 1986
-as amended;
+1.2.1 proceedings governed by the Matrimonial Causes Rules (as
+amended and revised);
 1.2.2 proceedings governed by the Grand Court (Bankruptcy)
-Rules 1977 as amended; and
+Rules (as amended and revised); and
 1.2.3 appeals from civil proceedings in the Summary Court.
 1.3 This practice direction shall come into force on 1st March, 1999
 (“the Commencement Date”).
 
 2 Introduction
-2.1 The Grand Court (Civil Procedure) Rules 1976 specifically
-required that all pleadings be filed. Although there was no similar
-requirement for affidavits and other documents to be filed, it
-became the established practice for all pleadings, affidavits,
-notices, lists and other documents to be filed whether or not they
-were actually used by the Court.
+2.1 The Grand Court (Civil Procedure) Rules (as amended and
+revised) specifically required that all pleadings be filed. Although
+there was no similar requirement for affidavits and other
+documents to be filed, it became the established practice for all
+pleadings, affidavits, notices, lists and other documents to be filed
+whether or not they were actually used by the Court.
 2.2 The rules relating to filing were materially changed with effect from
 1st June, 1995, but the pre-existing practice has continued with the
 result that the Court office is accumulating a large volume of
-documents unnecessarily. The Grand Court Rules 1995 required
-that the following documents shall be issued by or filed with the
-Court-
+documents unnecessarily. The Grand Court Rules (as amended
+and revised) required that the following documents shall be issued
+by or filed with the Court —
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/99
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1710,11 +1787,12 @@ filing will be brought into line with the Rules as follows.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 1/99
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1999
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -1753,10 +1831,10 @@ the purpose for which they are served. GCR O.41, r.9 provides that
 every affidavit used in a cause or matter must be filed. An affidavit
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/99
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1785,19 +1863,24 @@ not be filed. Copy exhibits need to be served and made available
 to the Judge in advance of the hearing but the original exhibits
 should be kept by the party’s attorney and are not required to be
 filed.
-
-3.6 Originating Summons Procedure. Affidavits sworn in
+3.6  Originating
+Summons
+Procedure.
+Affidavits
+sworn
+in
 compliance with GCR O.28 are required to be filed.
+3.7  Petition and Originating Notice of Motion Procedure.
+Affidavits sworn in connection with petitions and originating (but
+not interlocutory) notices of motion require to be filed.
 
-3.7 Petition and Originating Notice of Motion Procedure. Affidavits
-sworn in connection with petitions and originating (but not
-interlocutory) notices of motion require to be filed.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 1/99
+DIRECTION NO. 1 OF 1999
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1822,45 +1905,51 @@ vacated for whatever reason, the judge’s bundle will be returned to
 the applicant’s attorney and there will be no requirement for any
 part of it to be filed. In the event that the hearing takes place, the
 judge’s bundle will be returned to the applicant’s attorney after the
-judge has made his order, but it shall be the duty of the parties’
-attorneys to file the originals of those affidavits read by the judge.
+judge has made that judge’s order, but it shall be the duty of the
+parties’ attorneys to file the originals of those affidavits read by the
+judge.
 5 Correspondence Between Attorneys
 5.1 Correspondence between the parties’ attorneys should never be
 copied to the Court and will not be placed on court files.
 5.2 Any such correspondence received by the Clerk of the Court will
 be destroyed.
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION NO. 1 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 6 Authorities
 6.1 Lists of authorities and/or bundles of copy authorities should be
 agreed between the parties’ attorneys and sent to the Judge’s
 secretary in advance of the hearing.
-
-GRAND COURT PRACTICE
-DIRECTION NO. 1/99
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
-6.2 Neither lists of authorities nor bundles of copy authorities should
+6.2 Neither lists of authorities, nor bundles of copy authorities, should
 be filed.
 
 DATED this 28th day of January, 1999.
+
 
 __________________________________
 Honourable Anthony Smellie, QC
 Chief Justice
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/99
+DIRECTION NO. 2 OF 1999
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 2/99
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 1999
 (GCR O.1, r.12)
 Drawing Up and Filing of Judgments and Orders
 (GCR O.42, r.5(4) and (5))
@@ -1875,7 +1964,7 @@ for signature. Unsigned draft orders must be not be sealed.
 3.  The date upon which a judgment or order is filed is the date upon which
 it is signed. After having been signed the judgment or order will be
 sealed with the Court seal and the date of filing will be inserted either
-by the judge himself or a court official.
+by the judge themselves or a court official.
 
 MADE this 28th day of January, 1999.
 
@@ -1884,25 +1973,25 @@ Hon. Anthony Smellie, QC, Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 4/99
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 4 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 4/99
+GRAND COURT PRACTICE DIRECTION NO. 4 OF 1999
 INDICTMENTS
 1. Application and Commencement
 1.1 This practice direction applies to all committals for trial to the Grand
-Court in accordance with Part V of the Criminal Procedure Code (Law
-13 of 1975) (the "Code").
+Court in accordance with Part V of the Criminal Procedure Code (as
+amended and revised) (the "Code").
 1.2 This practice direction shall come into force on 1st June 1999 (the
 "commencement date")
 2. Introduction
 2.1 Section 106 of the Code requires that a signed indictment be filed in the
 office of the Grand Court.
-2.2 The code specifies that a copy of the indictment shall be served on the
+2.2 The Code specifies that a copy of the indictment shall be served on the
 accused at least three days before the day of the trial. There are no
 directions in the Code to specify when the indictment shall be filed.
 3. New Practice
@@ -1923,16 +2012,17 @@ Anthony Smellie, QC
 Chief Justice
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 5/99
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 1999
+
+Consolidated as at 31st December, 2023
 
 
 
 IN THE GRAND COURT OF THE CAYMAN ISLANDS
-GRAND COURT PRACTICE DIRECTION NO. 5/99
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 1999
 LEGAL AID FORMS - AFFIDAVIT OF MEANS
 
 In accordance with Rule 5 of the Legal Aid Rules 1997 an Affidavit of
@@ -1952,10 +2042,10 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION NO. 5/99
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 5 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -1967,11 +2057,10 @@ I________________________ of ___________________________
 Make oath and say as follows:
 
 The following details are a true statement of my financial means and I understand that it is an offence
-under the Poor Persons (Legal Aid) Law punishable by imprisonment or a fine to make false
-statement.
+under the Poor Persons (Legal Aid) Act (as amended and revised) punishable by imprisonment or a
+fine to make a false statement.
 
-1.
-Personal Details:
+1. Personal Details:
 Name:______________________________
 Age:________________
 
@@ -1979,8 +2068,7 @@ Address:____________________________________________________
 
 Marital status: Married / Single / Divorce / Separated
 
-2.
-Details of Children:
+2. Details of Children:
 Name
 Age
 
@@ -1994,8 +2082,7 @@ Age
 
 
 
-3.
-Details of dependents:
+3. Details of dependents:
 Name
 Relationship
 
@@ -2003,8 +2090,7 @@ Relationship
 
 
 
-4.
-Details of employment:
+4. Details of employment:
 
 Employer’s name:      __________________________________
 
@@ -2012,20 +2098,166 @@ Employer’s address: ___________________________________
 
 Nature of employment: ________________________________
 
-4.
-(continued)
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 1999
+
+Consolidated as at 31st December, 2023
+
+
+
+4. (continued)
+
+Amount of wages CI$ _____________________ Per week/month/year
+
+Overtime/bonus/gratuities CI$ ______________ Per week/month/year
+
+Work Permit Number _____________________
+
+5. Details of other employment:
+
+Employer's name: _________________________________
+
+Employer's address: _________________________________
+
+Nature of employment: _______________________________
+
+Amount of wages CI$ ____________________________ Per week/month/year
+
+Overtime/bonus/gratuities CI$ _____________________ Per week/month/year
+
+Work Permit Number _____________________
+
+6. I enclose proof of my earnings and saving accounts.
+
+7. I am unemployed for the following reasons
+______________________________________________________________________________
+______________________________________________________________________________
+______________________________________________________________________________
+
+My prospect of obtaining employment is as follows:
+______________________________________________________________________________
+______________________________________________________________________________
+______________________________________________________________________________
+
+8. Details of other income (examples are affiliation/maintenance/property rental/self
+employment/pension)
+______________________________________________________________________________
+______________________________________________________________________________
+______________________________________________________________________________
+
+
+
+9. Details of savings/checking accounts:
+Name of bank or other account
+Account number
+Balance
+
+
+
+
+
+
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 1999
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+10. Details of land owned:
+
+Registration
+Section
+Block
+Parcel
+Estimated
+Balance
+Mortgage
+Balance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+11. I have no other form of income or property.
+
+12. Details of monthly expenses:
+Mortgage/rent
+CI$
+Utilities
+CI$
+Maintenance Payments
+CI$
+Loan Payments
+CI$
+
+CI$
+
+CI$
+
+CI$
+
+
+13. Any other relevant information (A separate sheet may be used if necessary):
+
+Sworn to at George Town, Grand Cayman)
+this       day of                                             )
+20     before me                                           )
+                                                                    ) _________________________________
+
+__________________________________
+Justice of the Peace
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 GCR 1995 (revised)
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 1/00
+DIRECTION NO. 1 OF 2000
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 1/00
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 2000
 (GCR O.1, r.12)
 LISTING FORMS
 
@@ -2045,21 +2277,21 @@ by GCR O.55 and 56; and
 f.  any other application (not being one specified in paragraph 1.2) in
 respect of which the Listing Officer requires a Listing Form to be
 completed.
-1.2 This practice direction shall not apply to-
+1.2 This practice direction shall not apply to —
 a.  the trial of actions begun by writ in respect of which GCR O.34
 continues to apply;
 b.  undefended divorce petitions;
-c.  creditor’s winding up petitions;
+c.  creditors’ winding up petitions;
 d.  applications for leave to appeal to the Court of Appeal;
 e.  appeals from the Summary Court; and
-f.  applications under Section 4 of the Confidential Relationships
-(Preservation) Law (1995 Revision).
+f.  applications under Section 4 of the Confidential Information
+Disclosure Act (as amended and revised).
 
 GRAND COURT PRACTICE
-DIRECTION NO. 1/00
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 1 OF 2000
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2077,7 +2309,7 @@ accompanied by a completed Listing Form.
 
 4 Listing Form
 4.1 The Listing Form shall be in Practice Form 1/00.
-4.2 In the case of any ex-parte application or any proceeding begun by
+4.2 In the case of any ex parte application or any proceeding begun by
 petition, the Listing Form shall be completed by the attorneys acting for the
 applicant or petitioner as the case may be.
 4.3 In the case of any inter partes application or the trial of any originating
@@ -2091,15 +2323,16 @@ Dated this _____ day of December, 1999.
 ___________________________________
 The Hon. Chief Justice Anthony Smellie
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
+DIRECTION No. 1 OF 2001
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
- GRAND COURT PRACTICE DIRECTION No. 1/2001
+ GRAND COURT PRACTICE DIRECTION No. 1 OF 2001
 (GCR O.1, r.l2)
 GUIDELINES RELATING TO THE TAXATION OF COSTS
 (GCR O.62, r. 17)
@@ -2123,24 +2356,24 @@ be.
 1.5 These Guidelines apply both to taxations on the standard basis and
 taxations on the indemnity basis. The only distinction between a
 taxation on this basis is (a) the difference in the burden of proof and (b)
-the application of maximum hourly rates for attorneys fees in the case
+the application of maximum hourly rates for attorneys’ fees in the case
 of taxations on the standard basis.
 
 2. Structure of a bill of costs
 2.1 A bill of costs should distinguish between legal fees and disbursements.
 
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2001
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 2.2. A bill of costs may be drawn up in CI$ or US$ (referred to as "the
 currency of the bill"). Costs incurred in any other currency must be
 translated into the currency of the bill at the exchange rate ruling on the
-date of the bill. The CI$/US$ exchange ratio is fixed at 0.82.
+date of the bill. The CI$/US$ exchange rate is fixed at 0.82.
 2.3 The bill should contain an introduction which describes the nature of
 the litigation sufficient to enable the taxing officer to gain a proper
 understanding
@@ -2165,11 +2398,12 @@ item.
 2.8 When the item comprises a disbursement it should be described in
 Column 2 and the amount claimed should be stated in Column 3.
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1/2001
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2001
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -2183,11 +2417,11 @@ excessive and/or the hourly rate(s) is excessive.
 2.10 A brief explanation of the paying party's objection should be included
 in Column 4.
 2.11 Where appropriate, the paying party should explain or elaborate upon
-his objection by a separate statement in writing.
+that party’s objection by a separate statement in writing.
 2.12 The taxing officer will insert in Column 5 the amount allowed in
 respect of each item.
 2.13 The successful party's bill of costs must contain a declaration signed
-by his attorney to the effect that
+by that party’s attorney to the effect that
 (a) the bill is accurate and complete; and
 (b) the amount sought in the bill does not exceed the successful party’s
 incurred costs.
@@ -2197,17 +2431,17 @@ the bill of costs.
 of a computer disk or by e-mail.
 
 3. Procedure for serving and lodging bills of costs
-3.1 The successful party must serve his bill of costs on the paying party
-personally or upon his attorney.
+3.1 The successful party must serve that party’s bill of costs on the paying
+party personally or upon the paying party’s attorney.
 3.2 Where more than one party is liable jointly or severally to pay the whole
 or part of the costs, a copy of the bill of costs shall be served on every
 paying party.
 
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2001
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2220,8 +2454,8 @@ from the paying party.
 3.5 If the paying party fails to respond within 21 days or such longer period
 as may be agreed between the parties or allowed by the taxing officer,
 the successful party may apply for a default costs certificate.
-3.6 The paying party may not participate in a taxation unless and until he
-has completed Column 4 of the bill of costs.
+3.6 The paying party may not participate in a taxation unless and until the
+paying party has completed Column 4 of the bill of costs.
 
 4. Procedure on taxation
 4.1 A taxation shall be inquisitorial in nature.
@@ -2235,16 +2469,17 @@ or failed to respond to any particular item within the prescribed time
 limit, the taxing officer will proceed to taxation on the assumption that
 the bill or particular item, as the case may be, is "Agreed".
 4.5 The taxing officer will require the successful party to justify each item
-in whatever way appears to him to be appropriate. The successful party
-may be required to give an oral explanation and/or make written
-submissions and/or produce supporting documents of the kind referred
-to in rule 30(3).
+in whatever way appears to the taxing officer to be appropriate. The
+successful party may be required to give an oral explanation and/or
+make written submissions and/or produce supporting documents of the
+kind referred to in rule 30(3).
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
+DIRECTION No. 1 OF 2001
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2254,18 +2489,20 @@ Original files belonging to foreign lawyers must be produced if
 required by the taxing officer, failing which the amount claimed will
 be disallowed.
 4.7 The taxing officer may require the production of files or individual
-documents which are privileged, but he should not disclose them to the
-paying party.
-4.8 The taxing officer will require the paying party to justify his objections
-to the bill of costs in whatever way appears to him to be appropriate.
-The paying party may be required to explain his objections in writing
-and/or make oral submissions to the taxing officer.
+documents which are privileged, but the taxing officer should not
+disclose them to the paying party.
+4.8 The taxing officer will require the paying party to justify the paying
+party’s objections to the bill of costs in whatever way appears to the
+taxing officer to be appropriate. The paying party may be required to
+explain the paying party's objections in writing and/or make oral
+submissions to the taxing officer.
 4.9 The successful party will be required to produce to the taxing officer
 and disclose to the paying party all necessary invoices and receipts in
 respect of the disbursements claimed in the bill of costs. The successful
 party may also be required to produce the actual invoices rendered by
-his attorney and foreign lawyers and to reconcile the amount claimed
-in the bill of costs with the amount specified in the invoices.
+the successful party’s attorney and foreign lawyers and to reconcile the
+amount claimed in the bill of costs with the amount specified in the
+invoices.
 
 5. Procedure for Taxation of Costs Payable out of a Fund
 5.1 When the costs of a trustee, personal representative or official liquidator
@@ -2276,57 +2513,59 @@ these Guidelines.
 this purpose, such as a representative beneficiary in the case of costs
 payable out of a trust fund or the creditors' committee in the case of
 costs payable out of the assets of an insolvent company.
-5.3 In cases where the trustee, personal representative or official liquidator
-is required to serve his Bill of Costs, he may apply for a default costs
-certificate or a certificate for costs in an agreed amount as may be
-appropriate.
 
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2001
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+5.3 In cases where the trustee, personal representative or official liquidator
+is required to serve their Bill of Costs, that person may apply for a
+default costs certificate or a certificate for costs in an agreed amount as
+may be appropriate.
 5.4 In any other case, the trustee personal representative or official
 liquidator must make an application for taxation, in which case the
-procedure contained in Section 4 of these Guidelines will apply.
+procedure contained in Section 4 of these Practice Directions will
+apply.
 
 6. Disbursements
 6.1 An expense may be claimed as a disbursement on taxation if:
-(a) it was reasonably and properly incurred by the successful party's
+(a)  it was reasonably and properly incurred by the successful party's
 attorney in the course of conducting the proceedings; and
-(b) it is not an expense of a kind which is customarily included in the
-overheads reflected in attorney's hourly rates and is therefore deemed
-to be reflected in the hourly rates charged by the successful party's
-attorney.
+(b)  it is not an expense of a kind which is customarily included in the
+overheads reflected in attorneys’ hourly rates and is therefore
+deemed to be reflected in the hourly rates charged by the successful
+party's attorney.
 6.2 The amount claimed in respect of any disbursement shall not exceed the
 actual amount paid by the successful party who may be required to
 produce a receipt or other documents evidencing the amount paid.
 6.3 Notwithstanding paragraphs 6.1 and 6.2 above, the following sums may
 be claimed as disbursements:
-(a) photocopying charges - up to 50¢ per page;
-(b) printing charges - up to 50¢ per page;
-(c) telephone and fax charges - the amount of the call charge plus a
+(a)  photocopying charges - up to 50¢ per page;
+(b)  printing charges - up to 50¢ per page;
+(c)  telephone and fax charges - the amount of the call charge plus a
 mark up not exceeding 20%;
-(d) transcripts produced by court reporters - up to CI$3.50 per page.
+(d)  transcripts produced by court reporters - up to CI$3.50 per page.
 6.4 Legal fees paid to foreign lawyers cannot be claimed as disbursements
 unless the foreign lawyer is engaged to give an opinion on a point of
 foreign law which is in issue in the proceedings.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2001
+
+Consolidated as at 31st December, 2023
+
+
+
 6.5 Admission fees and work permit fees paid in respect of foreign lawyers
 are not recoverable on taxation on the basis that such expenses are part
 of the overheads reflected in the foreign lawyer's hourly rates.
 6.6 Work permit fees paid in respect of expert witnesses are recoverable.
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-
-Consolidated as at 31st December, 2020
-
-
 
 7. Attorney's fees
 7.1 The amount of attorney's fees allowable on taxation on the standard
@@ -2372,27 +2611,29 @@ Articled Clerks and Paralegals
 UP to CI$ 90 or US$110
 
 These are maximum rates. The taxing officer may, in the exercise of
-his discretion, determine that lower rates are appropriate in any
-particular case. The number of years post-qualification experience shall
-be reckoned from the date upon which the attorney was first admitted
-to practice as a professional lawyer either in the Cayman Islands or
-elsewhere. Queen’s Counsel shall be treated as attorneys having more
-than 15 years post qualification experience.
-7.4 In the case of taxations on the indemnity basis, the hourly rate or scale
-of rates will be that agreed between the attorney and his client provided
-that such rate or scale is not unreasonable. The mere fact that the agreed
-rate is higher than the maximum rate(s) allowable on a taxation on the
-standard basis shall not be regarded as evidence that it is unreasonable.
+the taxing officer’s discretion, determine that lower rates are
+appropriate in any particular case. The number of years post-
+qualification experience shall be reckoned from the date upon which
+the attorney was first admitted to practice as a professional lawyer
+either in the Cayman Islands or elsewhere. King’s Counsel shall be
+treated as attorneys having more than 15 years post qualification
+experience.
 
 GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2001
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-7.5 In determining the amount allowable in respect of each item in a bill of
+7.4  In the case of taxations on the indemnity basis, the hourly rate or scale
+of rates will be that agreed between the attorney and that attorney’s
+client provided that such rate or scale is not unreasonable. The mere
+fact that the agreed rate is higher than the maximum rate(s) allowable
+on a taxation on the standard basis shall not be regarded as evidence
+that it is unreasonable.
+7.5  In determining the amount allowable in respect of each item in a bill of
 costs the taxing officer shall have regard to both the experience of the
 person undertaking the work and the nature of the work undertaken.
 For example, work done by an attorney of more than 15 years
@@ -2415,6 +2656,17 @@ taxation.
 the successful party is not normally recoverable on taxation. It will only
 be recoverable if the successful party can satisfy the taxing officer that
 it is work of a kind which would otherwise be done by outside lawyers.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2001
+
+Consolidated as at 31st December, 2023
+
+
+
+
 For example, the work involved in instructing outside lawyers is not
 recoverable; time spent receiving and considering advice from outside
 lawyers is not recoverable; but time spent preparing a draft list of
@@ -2423,15 +2675,6 @@ recoverable.
 8.2 Investigative and other work done by non-lawyers will be recoverable
 on taxation only to the extent that the Court has given a direction
 pursuant to rule 18 that it should be allowed.
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1/2001
-
-Consolidated as at 31st December, 2020
-
-
 
 9. Travelling and hotel expenses
 9.1 Reasonable travelling expenses incurred in bringing witnesses to the
@@ -2450,8 +2693,17 @@ recoverable on taxation.
 disbursement.
 10.2 The cost of effecting personal service on an individual within the
 jurisdiction is recoverable at the rate specified in Schedule 3 of the
-Court Fees Rules 2000 whether the successful party employs the bailiff
-or a private process server.
+Court Fees Rules (as amended and revised) whether the successful
+party employs the bailiff or a private process server.
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2001
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 10.3 The cost of serving process on the registered office of a company or
 upon a party's attorney and the cost of filing documents at court is not
 recoverable on the basis that the cost of employing messengers is part
@@ -2466,15 +2718,16 @@ Alden M. McLaughlin, Esq., Legal Practitioner
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 1/2004
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2004
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 1/2004
+
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2004
 (GCR O.1, r. 12)
 CORRECTIONS TO JUDGMENTS
 
@@ -2504,11 +2757,11 @@ will on every page be stamped: “Unapproved version: No permission
 is granted to publicise, copy, or use in Court”.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 1/2004
+DIRECTION No. 1 OF 2004
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2530,15 +2783,16 @@ The Hon. Anthony Smellie, QC, Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION NO. 2 OF 20041
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION NO. 2/20041
+
+GRAND COURT PRACTICE DIRECTION NO. 2 OF 20041
 PROCEEDINGS BY WAY OF VIDEO CONFERENCING CIVIL OR
 CRIMINAL
 
@@ -2553,13 +2807,13 @@ management conferences and pre-trial reviews. Further guidance
 is given in the Video Conferencing Guide appended to this practice
 direction. 1.3 VCF equipment may be used both (a) in a courtroom,
 whether via equipment which is permanently placed there or via a
-mobile unit, and (U) in a separate studio or conference room. In
+mobile unit, and (b) in a separate studio or conference room. In
 either case, the location at which the judge sits is referred to as the
 “local site”. The other site or sites to and from which transmission
 is made are referred to as “the remote site” and in any particular
 case any such site may be another courtroom.
 2. Preliminary Arrangements
-2.1. The Court‟s permission is required for any part of any proceedings
+2.1. The Court’s permission is required for any part of any proceedings
 to be dealt with by means of VCF. Before seeking a direction, the
 applicant should notify the listing officer or other appropriate court
 officer of the intention to seek it, and should enquire as to the
@@ -2568,13 +2822,13 @@ proposed VCF.
 2.2  The application should be made to any of the Judges of the Grand
 Court. If all parties consent to a direction, permission can be sought
 
-11 See later amendments to the Evidence Law in 2004.
+1 See later amendments to the Evidence Law in 2004.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
+DIRECTION NO. 2 OF 20041
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2587,7 +2841,7 @@ be at the local site or the remote site.
 2.3  If a VCF direction is given, arrangements for the transmission will
 then need to be made. The Court will ordinarily direct that the party
 seeking permission to use VCF is to be responsible for this. That
-party is hereafter – in civil cases - -referred to as “the VCF
+party is hereafter – in civil cases – referred to as “the VCF
 arranging party”.
 2.4  The VCF arranging party must contact the listing officer or other
 appropriate officer of the court and make arrangements for the
@@ -2612,11 +2866,12 @@ proceedings and the Court will determine at such subsequent time
 as is convenient or appropriate who, as between the parties, should
 be responsible for them and (if appropriate) in what proportions.
 
-GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 2 OF 20041
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -2638,11 +2893,11 @@ The Hon. Anthony Smellie, Q.C., Chief Justice.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
+DIRECTION NO. 2 OF 20041
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2650,7 +2905,7 @@ Consolidated as at 31st December, 2020
 VIDEO CONFERENCING GUIDE
 
 This guidance is for the use of video conferencing (VCF) in civil
-proceedings. It is in part based upon the protocol of the Federal court of
+proceedings. It is in part based upon the protocol of the Federal Court of
 Australia and CPR 32 Practice Direction of the Courts of England and
 Wales. It is intended to provide a guide to all persons involved in the use of
 VCF, although it does not attempt to cover all the practical questions that
@@ -2668,7 +2923,7 @@ judgment must be made in every case in which the use of VCF is being
 considered not only as to whether it will achieve an overall cost saving,
 but as to whether its use will be likely to be beneficial to the efficient,
 fair and economic disposal of the litigation. In particular, it needs to be
-recognized that the degree of control a court can exercise over a witness
+recognised that the degree of control a court can exercise over a witness
 at the remote site is or may be more limited than it can exercise over a
 witness physically before it.
 2.  When used for the taking of evidence, the objective should be to make
@@ -2681,11 +2936,12 @@ the administration of the oath, ensuring that the witness understands
 who is at the local site and what their various roles are, the raising of
 any objections to the evidence and the use of the documents.
 
-GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 2 OF 20041
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -2693,12 +2949,12 @@ Consolidated as at 31st December, 2020
 their nationals or others within their jurisdiction to be examined before
 a court on the Cayman Islands by means of VCF. If there is any doubt
 about this, enquiries should be directed to the Foreign and
-Commonwealth (International Legal matters Unit, Consular Division)
-with a view to ensuring that the country from which the evidence is to
-be taken raises no objection to it at diplomatic level. The VCF
-arranging party will be required to make all necessary inquiries about
-this well in advance of the VCF and must be able to inform the court
-what those inquiries were and of their outcome.
+Commonwealth Office (International Legal Matters Unit, Consular
+Division) with a view to ensuring that the country from which the
+evidence is to be taken raises no objection to it at diplomatic level. The
+VCF arranging party will be required to make all necessary inquiries
+about this well in advance of the VCF and must be able to inform the
+court what those inquiries were and of their outcome.
 4.  Time zone differences need to be considered when a witness abroad is
 to be examined in Cayman via VCF. The convenience of the witness,
 the parties, their representatives and the court must all be taken into
@@ -2707,10 +2963,10 @@ outside normal working hours.
 5.  Those involved with VCF need to be aware that, even with the most
 advanced systems currently available, there are the briefest of delays
 between the receipt of the picture and that of the accompanying sound.
-If due allowance is not made for this, there will be a tendency to „speak
-over‟ the witness, whose voice will continue to be heard for a
-millisecond or so after he or she appears on the screen to have finished
-speaking.
+If due allowance is not made for this, there will be a tendency to “speak
+over” the witness, whose voice will continue to be heard for a
+millisecond or so after that witness appears on the screen to have
+finished speaking.
 6.  With current technology, picture quality is good, but not as good as
 television picture. The quality of the picture is enhanced if those
 appearing on VCF monitors keep their movements to a minimum.
@@ -2721,11 +2977,11 @@ be present at the local site to supervise the operation of the VCF
 throughout the transmission in order to deal with any technical
 problems.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
+DIRECTION NO. 2 OF 20041
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -2746,7 +3002,7 @@ that it provides sufficient accommodation to enable a reasonable
 number of members of the public to attend.
 11. In cases where the local site is a studio or conference room, the VCF
 arranging party should make arrangements, if practicable, for the Royal
-Court of Arms to be placed above the judge’s seat.
+Coat of Arms to be placed above the judge’s seat.
 12. In cases where the VCF is to be used for the taking of evidence, the VCF
 arranging party must arrange for recording equipment to be provided
 by the court so that the evidence can be recorded. An associate will
@@ -2763,11 +3019,12 @@ be obtained first. This is because the proceedings are court proceedings
 and, save as directed by the court no other recording of them must be
 made. The court will direct what is to happen to the back-up recording.
 
-GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION NO. 2 OF 20041
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -2788,7 +3045,7 @@ to agree on this. It will usually be most convenient for a bundle of the
 copy documents to be prepared in advance, which the VCF arranging
 party should then send to the remote site.
 15. Additional documents are sometimes quite properly introduced during
-the course of a witness‟s evidence. To cater for this, the VCF arranging
+the course of a witness’s evidence. To cater for this, the VCF arranging
 party should ensure that equipment is available to enable the documents
 to be transmitted between sites during the course of the VCF
 transmission. Consideration should be given to whether to use a
@@ -2801,40 +3058,41 @@ reception facilities at the participating sites.
 
 THE HEARING
 16. The procedure for conducting the transmission will be determined by
-the judge. He will determine who is to control the cameras. In cases
-where the VCF is being used for an application in the course of the
-proceedings, the judge will ordinarily not enter the local site until both
+the Judge. The Judge will determine who is to control the cameras. In
+cases where the VCF is being used for an application in the course of
 
-Grand Court Practice Directions (2021 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION NO. 2/20041
+DIRECTION NO. 2 OF 20041
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
-sites are on line. Similarly, at the conclusion of the hearing, he will
-ordinarily leave the local site while both sites are still on line. The
-following paragraphs apply primarily to cases where the VCF is being
-used for the taking of the evidence of a witness at a remote site. In all
-cases, the judge will need to decide whether court dress is appropriate
-when using VCF facilities.
+the proceedings, the Judge will ordinarily not enter the local site until
+both sites are online. Similarly, at the conclusion of the hearing, the
+Judge will ordinarily leave the local site while both sites are still on
+line. The following paragraphs apply primarily to cases where the VCF
+is being used for the taking of the evidence of a witness at a remote site.
+In all cases, the judge will need to decide whether court dress is
+appropriate when using VCF facilities.
 
 It might be appropriate when transmitting from courtroom to
 courtroom. It might not be when a commercial facility is being used.
-17. At the beginning of the transmission, the judge will probably wish to
-introduce himself and the advocates to the witness. He will probably
-want to know who is at the remote site and will invite the witness to
-introduce himself and anyone else who is with him. He may wish to
-give directions as to the seating arrangements at the remote site so that
-those present are visible at the local site during the taking of the
-evidence. He will probably wish to explain to the witness the method
-of taking the oath or of affirming, the manner in which the evidence is
-taken, and who will be conducting the examination and cross-
-examination. He will probably also wish to inform the witness of the
-matters referred to in paragraph 5 and 6 above (co-ordination of picture
-with sound, and picture quality.
+17. At the beginning of the transmission, the Judge will probably wish to
+introduce themselves and the advocates to the witness. The Judge will
+probably want to know who is at the remote site and will invite the
+witness to introduce themselves and anyone else who is with them. The
+Judge may wish to give directions as to the seating arrangements at the
+remote site so that those present are visible at the local site during the
+taking of the evidence. The Judge will probably wish to explain to the
+witness the method of taking the oath or of affirming, the manner in
+which the evidence is taken, and who will be conducting the
+examination and cross-examination. The Judge will probably also wish
+to inform the witness of the matters referred to in paragraph 5 and 6
+above (co-ordination of picture with sound, and picture quality).
 18. The examination of the witness at the remote site should follow as
 closely as possible the practice adopted when a witness is in the
 courtroom.
@@ -2847,20 +3105,21 @@ examination, the witness must be able to see the legal representative
 asking the question and also any other person (whether another legal
 representative or the judge) making any statements in regard to the
 witness’ evidence. It will in practice be most convenient if everyone
-remains seated throughout the transmission
+remains seated throughout the transmission.
 
 
 
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
-DIRECTION No. 2/2006
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 2 OF 2006
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 2/2006
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2006
 (GCR O. 42)
 ORDERS
 
@@ -2896,15 +3155,15 @@ Dated this 24th day of October 2006
 Hon. Anthony Smellie, Chief Justice
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION NO. 1/2008
+DIRECTION NO. 1 OF 2008
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION NO. 1/2008
+GRAND COURT PRACTICE DIRECTION NO. 1 OF 2008
 (GCR O.1,r.12)
 REGISTER OF JUDGEMENTS - REGISTER OF WRITS
 (GCR O.63, rr. 7 & 8)
@@ -2937,18 +3196,19 @@ The Hon. Anthony Smellie, QC,
 Chief Justice
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 2 OF 2010
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 2 of 2010
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2010
 (GCR O.1, r.12)
 SCHEMES OF ARRANGEMENT AND COMPROMISE UNDER
-SECTION 86 OF THE COMPANIES LAW
+SECTION 86 OF THE COMPANIES ACT
 (GCR O.102, r.20)
 1 Introduction
 1.1 This practice direction supersedes Practice Direction No.1 of 2002
@@ -2975,16 +3235,16 @@ directions given on this application, the Court will fix a date for the
 substantive hearing of the petition, notice of which will be given to the
 shareholders/creditors as part of the scheme documentation.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
+DIRECTION No. 2 OF 2010
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 2.3  Within seven days after the Court meeting(s) has or have been held, the
-applicant must file an affidavit sworn by the Chairman of the
+applicant must file an affidavit sworn by the Chairperson of the
 meeting(s) verifying that notice was duly sent in accordance with the
 order for directions; that the meeting(s) was or were duly held; and
 giving particulars of the result. In the event that the scheme was not
@@ -3013,11 +3273,12 @@ enable the Court to make this determination. The applicant should also
 raise at the first hearing any other matter which may affect the conduct
 of the meeting(s).
 
-GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2010
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -3048,15 +3309,15 @@ scheme documentation and make an informed decision. Where
 necessary, the Court should be provided with evidence of the
 “shareholder/creditor profile”. In cases where the relevant shares or
 debt instruments are listed on a stock exchange, the Court must be
-provided with all necessary evidence upon which to satisfy itself
-thatthe proposed notice period and method of giving notice will comply
+provided with all necessary evidence upon which to satisfy itself that
+the proposed notice period and method of giving notice will comply
 with applicable rules.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
+DIRECTION No. 2 OF 2010
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3088,11 +3349,12 @@ is to “look through the Register” in appropriate cases for the purpose
 of determining whether or not the statutory majorities have been
 achieved.
 
-GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2010
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -3129,11 +3391,11 @@ directions.
 before the hearing of the interlocutory summons for a direction
 convening the Court meeting(s).
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2 of 2010
+DIRECTION No. 2 OF 2010
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3165,15 +3427,16 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No 1/2011
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No 1 OF 2011
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No 1/2011
+
+GRAND COURT PRACTICE DIRECTION No 1 OF 2011
 (GCR O. 1, r. 12)
 GUIDELINES RELATING TO THE TAXATION OF COSTS
 (GCR O.62, r.16)
@@ -3245,11 +3508,11 @@ Between 15 and 20 years
 
 Up to CI$705 or US$860
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No 1/2011
+DIRECTION No 1 OF 2011
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3282,20 +3545,20 @@ In each case these are maximum rates.
 
 
 If in any proceedings, or part of proceedings, in the Civil Division or in the
-Family Division the judge is satisfied that the proceedings, or that part of
-the proceedings, were unusually important or unusually complex, he may
-certify that with respect to any one or more of the persons engaged the
+Family Division the Judge is satisfied that the proceedings, or that part of
+the proceedings, were unusually important or unusually complex, the Judge
+may certify that with respect to any one or more of the persons engaged the
 maximum allowable rates shall be those applicable in the Financial Services
 Division.
 
 In any proceedings in any Division the taxing officer may, in the exercise
-of his discretion, determine that rates lower than the maximum rates are
-appropriate in any particular case.
+of the taxing officer’s discretion, determine that rates lower than the
+maximum rates are appropriate in any particular case.
 
 The number of years post-qualification experience for attorneys shall be
 reckoned from the date upon which the attorney was first admitted to
 practice as an attorney in the Cayman Islands or as a professional legal
-adviser elsewhere, whichever is the earlier. Queen's Counsel shall be treated
+adviser elsewhere, whichever is the earlier. King's Counsel shall be treated
 as attorneys having more than 20 years post-qualification experience.
 Issued by the Rules Committee on the 14 of April 2011
 
@@ -3306,11 +3569,12 @@ Colin D. McKie, Legal Practitioner
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3330,7 +3594,7 @@ In the Court of Appeal, the established practice is that judgments not
 delivered by the end of the session in which they are reserved, will usually
 be delivered by the end of the next session.
 While it is the policy of the judiciary that these established practices shall
-be maintained, it must also be recognised that counter vailing circumstances
+be maintained, it must also be recognised that countervailing circumstances
 will sometimes arise.
 With the foregoing considerations in mind, the following practice directions
 are issued:
@@ -3344,11 +3608,11 @@ judgments within that time, the Chief Justice (or the President) should
 be alerted to that possibility. Arrangements will then be put in place to
 secure that the objectives of this Practice Direction are met.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3368,11 +3632,12 @@ The Cayman Islands
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3408,11 +3673,11 @@ hearing, the applicant's attorney may rely on that recording but will
 nonetheless be responsible for having the recording transcribed and
 submitted to the Registrar.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3422,7 +3687,7 @@ assist, if needs be, with the engagement of the link, with the recording
 of the proceedings and, as may be required, to assist the Judge.
 (vi) That officer will keep the log of the time of beginning and end of the
 link for the purposes of record keeping and invoicing.
-(vii)  All orders declared by the Judge shall be formally extracted by the
+(vii) All orders declared by the Judge shall be formally extracted by the
 applicant's attorney and presented to the Registry (where appropriate,
 with the agreement of any other party) for acceptance and execution by
 the Judge.
@@ -3439,11 +3704,12 @@ March 9 2012
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 3 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3466,27 +3732,27 @@ March 9 2012
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 4 OF 2012
 LIMITED ADMISSION AS AN ATTORNEY-AT-LAW
 
-Section 4(1) of the Legal Practitioners Law (2010 Revision) ("the Law")
-gives power to a Judge to admit a person as an Attorney-at-Law on a limited
-basis for the purpose of a specified suit or matter in regard to which that
-person has been instructed by a local Attorney-at-Law or when, in a Legal
-Aid case, the Clerk of Court has certified that there is no local representation
-available. The person proposed to be admitted must possess a qualification
-prescribed by Section 3(1) of the Law and to have come or intends to come
-to the Islands for the purpose of appearing, acting or advising in the
-specified suit or matter. The application is to be made in such manner as the
-Judge may think fit.
+Section 4(1) of the Legal Practitioners Act (as amended and revised) ("the
+Law") gives power to a Judge to admit a person as an Attorney-at-Law on
+a limited basis for the purpose of a specified suit or matter in regard to which
+that person has been instructed by a local Attorney-at-Law or when, in a
+Legal Aid case, the Clerk of Court has certified that there is no local
+representation available. The person proposed to be admitted must possess
+a qualification prescribed by Section 3(1) of the Law and to have come or
+intends to come to the Islands for the purpose of appearing, acting or
+advising in the specified suit or matter. The application is to be made in
+such manner as the Judge may think fit.
 
 There are concerns that such limited admission has become simply a
 formality and that the Judge concerned is not usually being provided with
@@ -3502,16 +3768,18 @@ form if the Applicant is not present in the Islands at the time, provided
 that an undertaking is given to the Court at the hearing of the
 application that the affidavit will be sworn as soon as possible after the
 Applicant's arrival in the Islands.
-2. The application will not be listed to be heard less than one business day
+2.
+The application will not be listed to be heard less than one business day
 prior to the hearing of the specified suit or matter in which it is proposed
 that the Applicant should appear if that is the purpose for which the
 Applicant's admission is sought.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3545,35 +3813,35 @@ Certificate of Good Standing or equivalent referred to in paragraph 4(c)
 above shall be made available to the Judge at the hearing of the
 application.
 6. The Attorney's Affidavit shall contain and exhibit the following:
-(a)  confirmation that it is the wish of the relevant client of the deponent
-or his firm that the Applicant should be instructed on the client's
+(a)   confirmation that it is the wish of the relevant client of the deponent
+or that client’s firm that the Applicant should be instructed on the
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-behalf to come to the Islands for the purpose of appearing, acting
-or advising in the specified suit or matter;
+client's behalf to come to the Islands for the purpose of appearing,
+acting or advising in the specified suit or matter;
 (b)  confirmation that the Applicant has been instructed by the
-deponent, or by some other named Attorney-at-Law in his firm, to
-come to the Islands for the purpose of appearing, acting or advising
-in the specified suit or matter;
+deponent, or by some other named Attorney-at-Law in the
+Applicant’s firm, to come to the Islands for the purpose of
+appearing, acting or advising in the specified suit or matter;
 (c)  confirmation that the Applicant has been granted the necessary
-work permit or other immigration authorization for the necessary
+work permit or other immigration authorisation for the necessary
 duration to enable the Applicant to be in or come to the Islands for
 the purpose of appearing, acting or advising in the specified suit or
 matter and a copy of the relevant work permit or other such
-authorization shall be exhibited;
+authorisation shall be exhibited;
 (d)  unless the Judge hearing the Application is already very familiar
 with the specified suit or matter concerned, a sufficiently detailed
-summary thereof to enable the Judge to exercise his discretion in
-all the circumstances as to whether or not to admit the Applicant
-for the purpose of appearing, acting or advising in that specified
-suit or matter;
+summary thereof to enable the Judge to exercise that Judge’s
+discretion in all the circumstances as to whether or not to admit the
+Applicant for the purpose of appearing, acting or advising in that
+specified suit or matter;
 (e)  if the Applicant is not Leading Counsel or the equivalent but is
 junior counsel or a solicitor or the equivalent, sufficient
 explanation as to why it is necessary and appropriate for the
@@ -3584,28 +3852,29 @@ solicitors or the equivalent will not normally be granted except in
 unusual and special circumstances which must be fully set out in the
 Attorney's Affidavit.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-8.  The Judge may, in his discretion in the particular circumstances,
-himself direct that a person qualified pursuant to Section 3(1) of the
-Law shall apply for limited admission for the purpose of appearing,
-acting or advising in a specified suit or matter. In that case, with the
-exception of paragraphs 3, 4(a) — (c), 5, 6(c), 9 and 10, which shall
-remain applicable, the Judge may dispense with compliance with such
-other of the provisions, if any, of this Practice Direction as he may think
-fit.
+
+8.  The Judge may, in that Judge’s discretion in the particular
+circumstances, themselves direct that a person qualified pursuant to
+Section 3(1) of the Law shall apply for limited admission for the
+purpose of appearing, acting or advising in a specified suit or matter.
+In that case, with the exception of paragraphs 3, 4(a) — (c), 5, 6(c), 9
+and 10, which shall remain applicable, the Judge may dispense with
+compliance with such other of the provisions, if any, of this Practice
+Direction as the Judge may think fit.
 9. If granted limited admission the Applicant is required to sign the
 Register of Admitted Attorneys either at the time of the application or,
 if the application has been heard prior to the Applicant having come to
-the Islands, as soon as practicable after his arrival in the Islands and in
-any event before any appearance in the specified suit or matter in which
-it is proposed the Applicant should appear.
+the Islands, as soon as practicable after the Applicant’s arrival in the
+Islands and in any event before any appearance in the specified suit or
+matter in which it is proposed the Applicant should appear.
 10.  By signing the Register of Admitted Attorneys the Applicant is deemed
 to have accepted and agreed to act in accordance and to comply with
 all of the professional duties and obligations and to be subject to the
@@ -3623,17 +3892,17 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 5 OF 2012
 PRACTICE DIRECTION ON APPLICATIONS UNDER SECTIONS
-72, 75 AND 77 OF THE REGISTERED LAND LAW (“THE RLL”).
+72, 75 AND 77 OF THE REGISTERED LAND ACT (“THE RLL”).
 In the recent past a number of decisions of this Court have dealt, in different
 ways, with the subject of applications under the RLL, for leave of the Court
 to enforce charges under the RLL by way of sale by private treaty.
@@ -3658,11 +3927,12 @@ connection with the chargee’s efforts to sell the charged property
 8.  Costs.
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3694,15 +3964,15 @@ Nova Scotia (above) and Bank of Butterfield v. Jervis and Jackson
 c.  The best evidence of market value is the reaction of the market
 (Scotiabank (Cayman Islands) Ltd. v. Rankine 2004-05 CILR Note
 26 and Bank of Butterfield v. Thornton & Thornton (above));
-d.  The standard of care required of the chargee: that of a reasonable man
-in respect of the conduct of his own private affairs (Paradise Manor
-Ltd v. Bank of Nova Scotia  (above));
+d.  The standard of care required of the chargee: that of a reasonable person
+in respect of the conduct of that person’s own private affairs (Paradise
+Manor Ltd v. Bank of Nova Scotia  (above));
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3714,8 +3984,8 @@ f.  Before leave to sell by private treaty at a reserve price set by the Court
 will be given, there will usually be to the satisfaction of the Court,
 evidence at least of attempts to sell by way of public auction (now
 defined to include sale by listing on the MLS at a reserve price set by
-the chargee aimed at realizing the true market value: see Scotiabank
-Trust v Ebanks and Gordon  below.
+the chargee aimed at realising the true market value: see Scotiabank
+Trust v Ebanks and Gordon below.
 g.  However, leave to sell by private treaty may be granted where there has
 been no prior attempt to sell on the open market where the Court is
 satisfied that it is in the interest of justice so to order, especially bearing
@@ -3740,11 +4010,12 @@ chargee by reference to an independent valuation. In this way the Court
 will be able more likely to conclude that the chargee has acted in good
 faith in exercise of its rights under the charge.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3781,33 +4052,35 @@ Chief Justice
 22nd May 2012
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 6/2012
+DIRECTION No. 6 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 6/2012
+GRAND COURT PRACTICE DIRECTION No. 6 OF 2012
 (GCR O.1, r.12)
 LISTING OF FAMILY LAW PROCEEDINGS
 
 1. Application and Commencement
 1.1 This practice direction applies to “family law proceedings” defined as
 including any of the following –
-a.  applications under Section 20, Section 21 Matrimonial Causes
-Law;
-b.  application is governed by rule 16 Matrimonial Causes Rules;
-c.  applications under Section 7 Guardianship and Custody of
-Children Law;
+a.  applications under Section 20, Section 21 Matrimonial Causes Act
+(as amended and revised);
+b.  application is governed by rule 16 Matrimonial Causes Rules(as
+amended and revised);
+c.  applications under Section 6 of the Children Act (as amended and
+revised);
 d.  applications concerning affiliation orders;
 e.
- applications under the Protection from Domestic Violence Law
+ applications under the Protection from Domestic Violence Act (as
+amended and revised)
 f.
- applications under the Children Law 2012 (when promulgated)
+ applications under the Children Act  (as amended and revised)
 
-1.2 This Practice Direction shall come into force on,                2012
+1.2 This Practice Direction shall come into force on, 8th October, 2012.
 
 2. Introduction
 2.1 Applications brought for orders within family law proceedings
@@ -3817,24 +4090,25 @@ family law proceedings will be allocated a first mention date
 within 28 days of filing. Emergency applications may nonetheless
 be brought before a judge on a more urgent basis.
 
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2012
+
+Consolidated as at 31st December, 2023
+
+
+
 2.2 The Listing Office will allocate at least two days each month as
 family law proceedings mention days. The maximum hearing time
 that may be given for any case listed on a mention day will be 30
-
-GRAND COURT PRACTICE
-DIRECTION No. 6/2012
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
 minutes. New applications will be allocated a first appointment
 hearing for a specific time. The applicant must ensure that the
 application and affidavit are in the appropriate form and that there
 is prompt service of the same. The parties must be punctual in their
 attendance for all appointments and a party shall attend all
-appointments of which he or she has been given notice, unless the
+appointments of which that party has been given notice, unless the
 Court otherwise directs.
 
 3. New Practice
@@ -3848,8 +4122,7 @@ on each respondent, such minimum number of days prior to the
 date fixed as may be specified in Rules of Court.
 
 3.3  On receipt of the documents filed the Listing Office in conjunction
-with the Court
-Registry shall;
+with the Court Registry shall:
 (i)
 fix the date, time and place for a first appointment,
 allowing sufficient time for the applicant to comply with
@@ -3860,18 +4133,18 @@ endorse the date, time and place so fixed upon the copies
 of the application filed by the applicant; and
 (iii)      return the copies to the applicant forthwith
 
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 3.4  An application for an urgent or ex parte hearing may, with leave
 of the Court, be made in which case the applicant shall, upon
 making the application, file with the Court Registry the application
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 6/2012
-
-Consolidated as at 31st December, 2020
-
-
-
 in the appropriate form along with supporting affidavit (which
 should set out the reasons why an urgent or ex parte hearing is
 necessary).
@@ -3886,21 +4159,22 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 6/2012
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 6 OF 2012
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTIONS NO. 7 OF 2012
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3914,7 +4188,7 @@ is hereby revoked.
 2. The following officers are authorised to sign Payment Schedules:
 'A' Signatories -
 The Chief Justice
-Puisne Judges (including acting judges)
+Puisne Judges (including acting Judges)
 Magistrates (including acting Magistrates)
 Court Administrator
 'B' Signatories
@@ -3927,11 +4201,12 @@ currency shall be signed by any 'A' or 'B' signatory;
 (b)  more than CI$ 10,000, US$ 12,000 or the equivalent in any other
 currency but less than CI$ 100,000, US$120,000 or the equivalent
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTIONS NO. 7 OF 2012
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -3947,21 +4222,22 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 1 /2013
+DIRECTION No. 1 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 1 /2013
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2013
 (GCR O.1, r.12)
 CONSENT ORDERS IN ANCILLARY RELIEF PROCEEDINGS
 Practitioners are reminded that when the Court is asked to make an order by
 consent, embodying the terms of an agreed settlement of ancillary relief
 proceedings, the Court is still obliged to comply with the statutory duty
-imposed by Section 19 of the Matrimonial Causes Law (2005 Revision).
+imposed by Section 19 of the Matrimonial Causes Act (as amended and
+revised).
 1. In this regard, the Court will now require the following before exercising
 its powers under section 19:
 (i) Confirmation signed by both parties that they have made and
@@ -3987,27 +4263,12 @@ The Hon. Anthony Smellie
 Chief Justice
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 1 /2013
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2013
 
-Consolidated as at 31st December, 2020
-
-
-
-
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1 /2013
-
-Consolidated as at 31st December, 2020
-
-
-
-
-
+Consolidated as at 31st December, 2023
 
 
 
@@ -4015,26 +4276,43 @@ Consolidated as at 31st December, 2020
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 1 /2013
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
-
-
+Consolidated as at 31st December, 2023
 
 
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
+DIRECTION No. 1 OF 2013
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 2/2013
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2013
 (GCRO.1, R.12)
 FINANCIAL SERVICES DIVISION PROCEDURE RELATING TO THE
 COMMENCEMENT AND MANAGEMENT OF FINANCIAL SERVICES
@@ -4044,12 +4322,12 @@ PROCEEDINGS
 1. Appointment of Registrar of the FSD
 1.1 Ms. Tomica Daley has been appointed Registrar of the FSD, pursuant
 to Rule 2(1) of the Grand Court (Amendment) Rules 2009 with effect
-from 6th May 2013).
+from 6th May 2013.
 
 1.2 All communications with the Registrar should be —
 (a) by hand delivery at the FSD Registry, 3rd Floor (Room#l0l), Kirk
 House; or
-(b) by e-mail addressed to Tomica.Daley@judicial.ky: or
+(b) by e-mail addressed to Tomica.Daley@judicial.ky; or
 (c) by telephone 244 3808
 
 2. Assignment of proceedings to a Judge of the FSD
@@ -4059,17 +4337,18 @@ in OCR 0.72, r.1(2) to a named judge of the FSD at the time the
 proceeding is commenced.
 
 2.2 It is the responsibility of the petitioner/plaintiff’s attorney to provide the
-Registrar with any and all information which appears to him to be
-relevant in determining which judge should be assigned to the matter.
-For example —
+Registrar with any and all information which appears to that attorney
+to be relevant in determining which judge should be assigned to the
+matter. For example —
 (a) If the plaintiff’s attorney considers that it would be appropriate for
 two or more related matters to be assigned to the same judge, this
 
-GRAND COURT PRACTICE
-DIRECTION No. 2/2013
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2013
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -4092,7 +4371,7 @@ process is filed at the FSD Registry.
 of the FSD will be updated by the judge's secretary and circulated
 weekly to the Chief Justice, the Registrar and the Listing Officer.
 
-2.6 Attorneys are reminded that GCR 0.5, r. 1(7) requires that the initials
+2.6 Attorneys are reminded that GCR O.5, r. 1(7) requires that the initials
 of the assigned judge be included in the title of the proceeding as part
 of the cause number. It follows that the assigned judge's initials must
 be included as part of the cause number as it appears in all pleadings,
@@ -4104,11 +4383,11 @@ but effective immediately she will make Listings in consultation with
 the Registrar of theFSD.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
+DIRECTION No. 2 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4141,19 +4420,20 @@ review the Court file.
 
 3.6 Notwithstanding that a primary objective of the FSD is to ensure the
 availability of judges, the Registrar of the FSD and Listing Officer are
-not authorized to fix any hearing date without the prior approval of the
+not authorised to fix any hearing date without the prior approval of the
 assigned judge. If the assigned judge is not already familiar with the
 issues or cannot readily ascertain the issues relevant to the proposed
 hearing by reviewing the Court file, the parties may be required to
-produce an agreed case memorandum in accordance with GCR 0.72,
+produce an agreed case memorandum in accordance with GCR O.72,
 r.4(3).
 
 
-GRAND COURT PRACTICE
-DIRECTION No. 2/2013
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2013
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -4169,7 +4449,7 @@ hearings scheduled in the FSD for the ensuing month.
 4. Listing procedure in respect of Capital Reductions
 4.1 When presenting a petition for an order confirming a resolution for
 reducing the share capital of a company (under s.15 of the Companies
-Law) the petitioner's attorney is required (pursuant to GCR 0.102, r.6)
+Act) the petitioner's attorney is required (pursuant to GCR O.102, r.6)
 to issue a summons for directions at the same time as presenting the
 petition.
 
@@ -4180,21 +4460,22 @@ explains whether and, if so, why the matter is particularly time
 sensitive.
 
 4.3 If upon reading the petition, affidavit and written submissions, the
-assigned judge is satisfied that settling a list of creditors should be
+assigned Judge is satisfied that settling a list of creditors should be
 dispensed with under s.15(3) or that the reduction is not an exceptional
 case where settlement of a list of creditors is required under s.15(2),
 and the materials filed do not disclose any other reason for the assigned
-judge to require additional evidence or submissions, then he may make
-an order for directions without the need for a hearing. In all other cases
-he will direct the Registrar to fix a hearing in chambers.
+judge to require additional evidence or submissions, then the Judge
+may make an order for directions without the need for a hearing. In all
+other cases the Judge will direct the Registrar to fix a hearing in
+chambers.
 
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
+DIRECTION No. 2 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -4202,8 +4483,8 @@ Consolidated as at 31st December, 2020
 5. Listing procedure in respect of petitions for supervision orders
 under s.124
 5.1  Attorneys should anticipate that supervision orders pursuant to s.124 of
-the Companies Law will normally be made without the need for  any
-hearing  (pursuant to CWR 0.15, r.5(1).)
+the Companies Act (as amended and revised) will normally be made
+without the need for  any  hearing  (pursuant to CWR O.15, r.5(1).)
 
 5.2 In the event that the petition gives rise to any issue in respect of which
 further evidence or submissions are required, the assigned judge may
@@ -4213,27 +4494,28 @@ the petition in open court.
 6. Applications for an order that a company be restored to the
 Register
 6.1 With effect from Monday 27th September 2010 applications made  by
-a company  or one of its members, which are governed by GCR 0.102,
+a company  or one of its members, which are governed by GCR O.102,
 r.17, will be determined by the Registrar of the FSD rather than the
 Clerk of the Court  and Form Nos. 66 and 67 should  be amended
 accordingly.
 
-6.2 If the Registrar decides, pursuant to GCR 0.102, r.17 (6) (c), that an
+6.2 If the Registrar decides, pursuant to GCR O.102, r.17 (6) (c), that an
 application ought to be referred to a judge for an oral hearing, the
 Registrar will —
 (a) assign the application to a judge of the FSD;
 (b) fix a hearing date; and
 (c) give notice of the hearing to the applicant by e-mail.
 
-6.3 Applications made by creditors, which are governed by GCR 0.102,
+6.3 Applications made by creditors, which are governed by GCR O.102,
 r.18, will continue to be heard in open court by a judge of the FSD.
 
 
-GRAND COURT PRACTICE
-DIRECTION No. 2/2013
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2013
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -4245,60 +4527,63 @@ than 28 days after the date on which the petition is presented.
 
 7. Applications for a direction that payment of court fees be deferred
 7.1 An application by an official liquidator or officeholder for a direction,
-pursuant to Rule 6(4) of the Court Fees Rules 2009 (as amended), that
-payment of court fees be deferred must be made to the assigned judge.
+pursuant to Rule 6(4) of the Court Fees Rules (as amended and
+revised), that payment of court fees be deferred must be made to the
+assigned judge.
 
 7.2 Such applications should be made by letter addressed to the assigned
 judge (with a copy to the Registrar) and signed by the officeholder
 personally.
 
-7.3 The application will be determined by the assigned judge and his
-decision will be communicated to the applicant and the Registrar by the
-judge's secretary.
+7.3 The application will be determined by the assigned Judge and that
+Judge’s decision will be communicated to the applicant and the
+Registrar by the judge's secretary.
 
 7.4 In the event that the application is refused, the officeholder shall have
-the right to ask the judge to reconsider his decision, for which purpose
-the applicant may ask the judge's secretary to fix an appointment for
-him to appear before the judge in person.
+the right to ask the Judge to reconsider that Judge’s decision, for which
+purpose the applicant may ask the judge's secretary to fix an
+appointment for the applicant to appear before the Judge in person.
 
 7.5 The purpose of Rule 6(4) is to ensure that an officeholder who is
 required or entitled to make an application to the Court in the
 performance of a legal duty in circumstances where the court fees will
-be payable out of a fund under his control, should not be deterred from
-performing his duty by being put in the position of having to pay the
-court fees out of his own pocket.
+be payable out of a fund under that officeholder’s control, should not
+be deterred from performing that officeholder’s duty by being put in
+the position of having to pay the court fees out of that officeholder’s
+own pocket.
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
+DIRECTION No. 2 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
 7.6 For the purposes of determining whether an official liquidator has
-under his control "sufficient money with which to pay the fees
-immediately" within the meaning of Rule 6(4), the judge will have
-regard to the general rules as to priority contained in CWR Order 20,
-the effect of which is that court fees rank ahead of an official
+under that official liquidator’s control "sufficient money with which to
+pay the fees immediately" within the meaning of Rule 6(4), the judge
+will have regard to the general rules as to priority contained in CWR
+Order 20, the effect of which is that court fees rank ahead of an official
 liquidator's remuneration.
 
 7.7 If the officeholder does have some cash or cash equivalent assets under
-his control, his application letter must state (a) the amount which is
-immediately available; (b) the amount which is likely to become
-available to him within the next 90 days; (c) the purposes for which he
-intends to spend such cash over the next 90 days; and (d) whether he
-has received any remuneration or holds funds in trust for that purpose.
+that officeholder’s control, that officeholder’s application letter must
+state (a) the amount which is immediately available; (b) the amount
+which is likely to become available to that officeholder within the next
+90 days; (c) the purposes for which the officeholder intends to spend
+such cash over the next 90 days; and (d) whether the officeholder has
+received any remuneration or holds funds in trust for that purpose.
 
 8. Applications for a direction that multiple proceedings be treated as
 "consolidated" for the purposes of assessing court fees
 8.1 An application by a petitioner/plaintiff for a direction that two or more
 separate proceedings governed by the Companies Winding Up Rules
-or GCR 0.102 be treated as consolidated into one for the purposes of
+or GCR O.102 be treated as consolidated into one for the purposes of
 calculating the amount of fixed fees and/or court hearing fees payable
-pursuant to Rules 3 and/or 5 of the Court Fees Rules 2009 (as amended)
-must be made to the Registrar.
+pursuant to Rules 3 and/or 5 of the Court Fees Rules (as amended and
+revised) must be made to the Registrar.
 
 8.2  Such applications should be made by letter addressed to the Registrar
 at the time of filing the originating process.
@@ -4308,19 +4593,18 @@ provisions of paragraphs 7.3 and 7.4 above shall apply.
 
 
 
-
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 2 OF 2013
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 9. Case Management Conferences
 9.1 Without prejudice to the requirements of 0.72, r.4 (2), the assigned
-judge may convene a CMC whenever he thinks fit.
+Judge may convene a CMC whenever that Judge thinks fit.
 
 9.2 A CMC may take the form of a telephone conference call, especially if
 foreign lawyers and leading counsel have been retained by any of the
@@ -4331,16 +4615,16 @@ Registrar will direct one of the parties to set up the call and circulate
 the dial-in instructions and codes to the judge and all the parties.
 
 9.4 The etiquette for telephonic CMCs requires that all participating
-attorneys must be on line before the appointed time, so that the judge
-will be the last person to join the conference, whereupon he will ask all
-the participants to identify themselves.
+attorneys must be on line before the appointed time, so that the Judge
+will be the last person to join the conference, whereupon the Judge will
+ask all the participants to identify themselves.
 
 9.5 Telephonic CMC's may not be tape recorded without the consent of the
 Judge. If the Judge permits or directs that the CMC be tape recorded,
-he will direct that a written transcript be prepared, sent to the judge and
-circulated amongst the parties. Whenever a CMC is not tape recorded,
-the note taken or approved by the judge will constitute the official
-record.
+the Judge will direct that a written transcript be prepared, sent to the
+judge and circulated amongst the parties. Whenever a CMC is not tape
+recorded, the note taken or approved by the judge will constitute the
+official record.
 
 9.6 Hearing dates may be fixed by the assigned judge during the course of
 a CMC and, in appropriate cases, CMCs may be convened for the
@@ -4349,12 +4633,12 @@ principal purpose of fixing the date for the trial or further hearings.
 
 
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2013
+DIRECTION No. 2 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -4374,27 +4658,28 @@ September 26, 2013
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 3/2013
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 3 OF 2013
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 3/2013
-(Orders 3, 8, 9, 11, 15, 19 and 25 Companies Winding Up (Amendment)
-Rules 2013)
+
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2013
+(Orders 3, 8, 9, 11, 15, 19 and 25 Companies Winding Up Rules (as
+amended and revised)
 PROCEDURE FOR HEARING OF WINDING UP PETITIONS
 
 With effect from Friday 1st March 2013, the Companies Winding Up
 (Amendment) Rules 2013 amended Orders 3, 8, 9, 11, 15, 19 and 25 of the
 Companies Winding Up Rules 2008 and varied the procedure for filing of
-Creditor's Petitions, Contributory Petitions and Authority's Petitions.
+Creditors’ Petitions, Contributory Petitions and Authority's Petitions.
 In order to ensure that winding up petitions and summonses for directions
 relating to winding up petitions are served with hearing dates on the same
 day that they are filed, the following procedure now governs the
-administrative process:-
+administrative process —
 1. Winding up petitions must not be filed until after the case has been
 assigned to a Judge and a hearing date has been fixed.
 
@@ -4402,8 +4687,9 @@ assigned to a Judge and a hearing date has been fixed.
 supporting affidavits) to the Registrar of the Financial Services
 Division together with a covering letter asking for the case to be
 assigned to a Judge and for a hearing date to be fixed. Any winding up
-petitions presented to the Civil Registry must be delivered to Registrar
-of the Financial Services Division without being stamped and filed.
+petitions presented to the Civil Registry must be delivered to the
+Registrar of the Financial Services Division without being stamped and
+filed.
 
 3. The Chief Justice will assign the matter to a Judge and return the file to
 the Registrar of the Financial Services Division.
@@ -4411,16 +4697,16 @@ the Registrar of the Financial Services Division.
 4. A hearing date would normally be assigned within 24 hours after the
 Chief Justice assigns the matter to a Judge.
 
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 3/2013
-
-Consolidated as at 31st December, 2020
-
-
-
 5. As soon as the hearing date has been fixed:-
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 (a) the assigned Judge's secretary should notify the Petitioner's
 attorneys of the hearing date, and request payment of fees;
 (b) The assigned Judge's secretary should stamp and file the petition
@@ -4437,9 +4723,9 @@ payment of the filing fee, it follows that cheques should not be accepted
 in respect of winding up petitions until after all the steps outlined above
 have been completed.
 
-6. This Practice Direction shall come into force on the 27th September
+6.
+This Practice Direction shall come into force on the 27th September
 2013.
-
 
 September 26, 2013
 
@@ -4448,11 +4734,12 @@ September 26, 2013
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4486,17 +4773,17 @@ all avenues of appeal have been exhausted.
 3
 Alternative Dispute Resolution ("ADR")
 
+2 Save where any statutory provision has the effect of limiting the time within which an application for judicial
+review may be made; see GC R 0. 53, r. 4(3). Although the Court does have the discretion under GCR O.  53, r.
+4 to allow  a  late application, the Court will only permit this in exceptional circumstances.  Compliance  with
+this  Protocol  alone  is  unlikely  to  be  sufficient  to persuade the Court to allow a late application.
 
-11 Save where any statutory provision has the effect of limiting the time within which an application for judicial
-review may be made; see GC R 0. 53, r. 4(3). Although the Court does have the discretion under GCR 0.  53, r. 4
-to  allow  a  late application, the Court will only permit this in exceptional circumstances.  Compliance  with  this
-Protocol  alone  is  unlikely  to  be  sufficient  to persuade the Court to allow a late application.
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -4518,7 +4805,7 @@ application first arose".
  3.2 It is not practicable in this protocol to address in detail how the
 parties might decide which method to adopt to resolve their
 particular dispute. However, summarised below are some of the
-options fo r resolving disputes without recourse to litigation:
+options for resolving disputes without recourse to litigation:
 (a) discussion and negotiation;
 (b) early neutral evaluation by an independent third party (for
 example, an attorney experienced in the field of administrative
@@ -4531,11 +4818,12 @@ independent neutral party.
 to mediate or enter into any form of ADR.
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4568,25 +4856,26 @@ An applicant's letter before action will not stop the implementation of
 a disputed decision in all instances.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
- 7 All applicants will need to satisfy themselves whether they should
-follow this Protocol, depending upon the circumstances of his or her
-case. Where the use of this Protocol is appropriate, the Court will
-normally expect all parties to have complied with it and will take into
-account compliance or non-compliance with the Protocol when giving
-direct ions for case management of proceedings or when making orders
-for costs. However, even in emergency cases, it is good practice to send
-a fax to the defendant a draft of the application for judicial review
-which the applicant intends to issue. An applicant is also normally
-required to notify a defendant when an interim mandatory order is
-being sought.
+ 7
+All applicants will need to satisfy themselves whether they should
+follow this Protocol, depending upon the circumstances of that
+applicant’s case. Where the use of this Protocol is appropriate, the
+Court will normally expect all parties to have complied with it and will
+take into account compliance or non-compliance with the Protocol
+when giving direct ions for case management of proceedings or when
+making orders for costs. However, even in emergency cases, it is good
+practice to send a fax to the defendant a draft of the application for
+judicial review which the applicant intends to issue. An applicant is
+also normally required to notify a defendant when an interim
+mandatory order is being sought.
 
 The applicant's letter before action
 8
@@ -4611,11 +4900,12 @@ advised to seek appropriate legal advice when considering such
 proceedings and, in particular, before sending the letter before action
 to other interested parties or issuing an application.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4651,11 +4941,11 @@ and:
 16.1 where appropriate, contain a new decision, clearly identifying
 what aspects of the claim are being conceded and what are not, or,
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4676,11 +4966,12 @@ considers also have an interest.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4719,11 +5010,11 @@ been more than one decision.)
 
 5. The issue
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4732,23 +5023,27 @@ Consolidated as at 31st December, 2020
 challenged, a brief summary of the facts and why it is contended to be
 wrong. Consider attaching a draft of the Originating Summons.)
 
-6. The details of the action that the defendant is expected to take
+6.
+The details of the action that the defendant is expected to take
 
 (Set out the details of the remedy you seek, including whether you are
 requesting a review or any interim remedy.)
 
-7. The details of your attorneys, if any, dealing with this application
+7.
+The details of your attorneys, if any, dealing with this application
 
 (Set out the name, address (including post-office box number), fax
 number and, if known, email address, and reference details of any
 attorneys dealing with the application on your behalf.)
 
-8. The details of any interested parties
+8.
+The details of any interested parties
 
 (Set out the details of any interested parties and confirm that they have
 been sent a copy of this letter.)
 
-9. The details of any information sought
+9.
+The details of any information sought
 
 (Set out the details of any information that you seek. This may include
 a request for a fuller explanation of the reasons for the decision that is
@@ -4762,11 +5057,12 @@ a statutory duty to disclose, you should specify that duty.)
 
 11. The address for reply and service of court documents
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4787,7 +5083,7 @@ ACTION
 Letters before action sent to statutory authorities should be addressed to the
 relevant Chief Executive Officer, Managing Director, or Director as the
 case may be. Letters before action to statutory tribunals should be addressed
-to the Chairman of the Tribunal.
+to the Chairperson of the Tribunal.
 
 All letters before action should be copied to the Hon. Attorney General,
 Government Administration Building, 133 Elgin Avenue, George Town,
@@ -4795,11 +5091,11 @@ P.O. Box 907, Grand Cayman KYl-1103, Cayman Islands.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4813,35 +5109,41 @@ INFORMATION REQUIRED IN A RESPONSE TO A LETTER
 BEFORE ACTION
 
 Proposed claim for Judicial Review
-1. Applicant
+1.
+Applicant
 
 (Insert the title, first and last names and the address (including post-
 office box number) to which any reply should be sent. If responding to
 an attorney, the letter should also be sent by fax and/or email if the
 attorney's details are available.)
 
-2. From
+2.
+From
 
 (Insert the name and address of the defendant.)
 
-3. Reference details
+3.
+Reference details
 
 (Set out the relevant reference numbers for the matter in dispute and
 the identity of those within the public body who have been handling the
 issue.)
 
-4. The details of the matter being challenged
+4.
+The details of the matter being challenged
 
 (Set out details of the matter being challenged, providing a fuller
 explanation of the decision, where this is considered appropriate.)
 
-5. Response to the proposed application
+5.
+Response to the proposed application
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2013
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4872,11 +5174,11 @@ court documents.)
    December 12, 2013
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4889,11 +5191,12 @@ courtrooms and judges’ chambers
 
 The prevalent use of recorders, cellular phones, laptops and other devices,
 whether electronic or otherwise, and live text-based forms of
-communication (including texts and “twitter”) in court buildings and in
+communication (including texts and “Twitter”) in court buildings and in
 particular in and from courtrooms and chambers has made it necessary to
 provide directions on their usage by attorneys and counsel and their
 assistants and employees attending court or chambers. Separate guidance is
-issued for the press and the general public (see pages 4-6 below).
+issued for the press and the general public (see paras 1 to 16 in Practice
+Guidance below).
 
 1. The following definitions shall apply:
 (a)  “court” means any courtroom or equivalent, including judge’s
@@ -4912,11 +5215,12 @@ other means;
 within some other device and regardless of whether it operates
 electronically, mechanically or otherwise and whether it
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -4933,7 +5237,7 @@ the restrictions in this Practice Direction, an electronic device,
 other than a separate camera, may be brought into a court building
 and used other than in a court in session for the purpose of making
 and receiving phone calls and electronic messages by e-mail, text,
-twitter or otherwise for any lawful purpose not otherwise
+Twitter or otherwise for any lawful purpose not otherwise
 prohibited provided that no electronic device may be used to take
 photographs or in any manner whatsoever that interferes with
 proceedings in any court or with the work of any court or Judicial
@@ -4947,24 +5251,25 @@ in session.
 court in session and, subject to (ii) below, shall remain turned
 off while inside the court and no electronic device shall be
 used while in the court.
-(ii)  A presiding Judge will, in his or her discretion in the particular
-circumstances, usually allow the attorneys and counsel
-appearing in the hearing in the court (and their assistants and
-employees) to make reasonable and lawful use of electronic
-devices in the court in connection with the hearing concerned,
-provided that such use is not verbal, that the electronic device
+(ii)  A presiding Judge will, in that Judge’s discretion in the
+particular circumstances, usually allow the attorneys and
+counsel appearing in the hearing in the court (and their
+assistants and employees) to make reasonable and lawful use
+of electronic devices in the court in connection with the
+hearing concerned, provided that such use is not verbal, that
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-is in “silent” mode or similar mode and that such use does not
-interfere in any way with the proceedings or inconvenience
-the judge or anyone else present.
+the electronic device is in “silent” mode or similar mode and
+that such use does not interfere in any way with the
+proceedings or inconvenience the Judge or anyone else
+present.
 (iii) Under the direction of the Judge, electronic communication
 linking an on-site electronic device to an off-premises
 receiving device or network may be specifically permitted for
@@ -4992,18 +5297,19 @@ the court.
 (ii)  A Judge may direct the person in possession of any electronic
 device to delete any images or recordings made which are
 prohibited under this Practice Direction.
-(iii)  A marshal or court security official, on the order or direction
-of a Judge, may delete any images or recordings made which
-are prohibited under this Practice Direction
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
+
+(iii)  A marshal or court security official, on the order or direction
+of a Judge, may delete any images or recordings made which
+are prohibited under this Practice Direction
 (iv)  A person who willfully or persistently breaches this Practice
 Direction or any direction or order by a Judge in relation to
 any electronic device may be found in contempt of Court.
@@ -5016,11 +5322,11 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5055,11 +5361,12 @@ proceedings are conducted consistently with the proper administration
 of justice, and to avoid any improper interference with its processes.
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5092,11 +5399,11 @@ Use of live, text-based communications: general considerations
 must be turned off in court. There is however no statutory prohibition
 on the use of live, text-based communications in open court.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5118,7 +5425,8 @@ a representative of the media or a legal commentator who wishes to use
 live, text-based communications from court may do so without making
 an application to the court. To ensure the proper application of this
 direction, it will be necessary to maintain a register of accredited media
-representatives similar to that maintained by the Legislative Assembly.
+representatives similar to that maintained by the Cayman Islands
+Parliament.
 
 11.  When considering, either generally or on its own motion, or following
 an application by a member of the public, whether to permit live, text-
@@ -5131,11 +5439,12 @@ relation to sound recordings above are likely to be relevant (paragraph
 7 above).
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5173,11 +5482,11 @@ Dated the 6th day of January 2014
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 CIRCULAR NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5185,13 +5494,15 @@ Consolidated as at 31st December, 2020
 REQUIREMENT FOR STRICT COMPLIANCE WITH COURT ORDERS
 MADE IN THE FAMILY DIVISION OF THE GRAND COURT
 
-1. Orders made by the Family Division of the Grand Court are not
+1.
+Orders made by the Family Division of the Grand Court are not
 preferences, requests or mere indications; they are orders. Practitioners
 and those who appear before the Grand Court are reminded that orders,
 including interlocutory orders, must be complied with to the letter and
 on time.
 
-2. In Re W (A Child); Re H (Children) [2013] EWCA Civ 1177 at paras.
+2.
+In Re W (A Child); Re H (Children) [2013] EWCA Civ 1177 at paras.
 52 & 53, Sir James Munby, President of the Family Division in England
 and Wales, stated:
 'The court is entitled to expect - and from now on family courts will
@@ -5212,26 +5523,27 @@ pass the task to someone else who has available the time in which to
 do it."3
 
 
-11 Underlining made for the purposes of the Practice Circular
+3 Underlining made for the purposes of the Practice Circular
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 CIRCULAR NO. 1 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-3. Sir James Munby reiterated his views at page 6 of his 7th View from
+
+3. Sir James Munby reiterated these views at page 6 of the 7th View from
 the President's Chambers, January 2014:
 "What .... is for me a real concern is something symptomatic of a
 deeply rooted culture in the family courts which, however long
-established, will no longer be tolerated. l refer to the slapdash,
+established, will no longer be tolerated. I refer to the slapdash,
 lackadaisical and on occasions almost contumelious attitude
 which still far too frequently characterises the response to orders
 made by family courts. There is simply no excuse for this. Orders,
 including interlocutory orders, must be obeyed and complied with
-to the letter and on time. Too often they are not. They ore not
+to the letter and on time. Too often they are not. They are not
 preferences, requests or mere indications; they are orders. This
 principle applies as much to orders by way of interlocutory case
 management directions as to any other species of order. The court
@@ -5253,21 +5565,23 @@ proceedings before the Family Division of the Grand Court.
 paid to the guidance given in the case law as summarised above by Sir
 James Munby.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 CIRCULAR NO. 1 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-6. Accordingly, persons who appear before the Grand Court are expected
+6.
+Accordingly, persons who appear before the Grand Court are expected
 to comply with their plain and unqualified obligation to comply with
 the terms of a Court order made against or in respect of them, unless or
 until it is discharged. This obligation applies to all forms of orders
 including interlocutory case management directions.
 
-7. If parties a re unable to comply with the terms of an order, they are not
+7.
+If parties are unable to comply with the terms of an order, they are not
 entitled to agree a variation of the order without obtaining the Court's
 approval, and therefore must make the appropriate application to the
 Grand Court before the time for compliance has expired.
@@ -5280,11 +5594,12 @@ Family Division.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5321,11 +5636,11 @@ with the Court without notice to all parties affected. In particular, save
 in such circumstances, all correspondence with the Court should be
 copied to the other parties.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5363,11 +5678,12 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 3 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5404,11 +5720,11 @@ member of the jury in this case, you have sworn to try it in a fair and
 impartial manner.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 3 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5437,18 +5753,19 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 4 OF 2014
 ORDERS FOR SALES BY PRIVATE TREATY PURSUANT TO
-SECTIONS 75 AND 77 OF THE REGISTERED LAND LAW (2004
-REVISION). (“THE RLL”).
+SECTIONS 75 AND 77 OF THE REGISTERED LAND ACT (“THE
+RLL”).
 
 This Practice Direction supplements Practice Direction No. 5 of 2012.
 
@@ -5467,7 +5784,7 @@ the fair market value of the property. This will usually be achieved by using
 two independent valuations (taking the median of the values where the
 valuers disagree). Where the reserve price is not met within a reasonable
 time, the discretion in the chargee to instruct its agent gradually to lower the
-reserve until the true market price is realized, must also be recognised.
+reserve until the true market price is realised, must also be recognised.
 
 1. This practice direction confirms that an application for leave to sell by
 private treaty will not be entertained unless there has been a fair attempt to
@@ -5478,11 +5795,11 @@ to accept but is concerned (for reason that the offer price is significantly
 below the reserve price or for some other good reason) to seek the sanction
 of the court pursuant to Section 77, such an application may be granted at
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 4 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5504,22 +5821,24 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 5 OF 2014
 (Court Fees (Amendment) (No. 3) Rules 2013)
 
-1.  Where, in accordance with the Court Fees Rules 2009, Rule 3(10) (as
-amended), the Grand Court or the Court of Appeal authorises a bill to
-be taxed by a person other than the Clerk of the Court, the taxing officer
-shall be a person appointed as such and listed within Schedule 1 to this
-Practice Direction (as amended from time to time).
+1.  Where, in accordance with the Court Fees Rules (as amended and
+revised), Rule 3(10) (as amended), the Grand Court or the Court of
+Appeal authorises a bill to be taxed by a person other than the Clerk of
+the Court, the taxing officer shall be a person appointed as such and
+listed within Schedule 1 to this Practice Direction (as amended from
+time to time).
 
 2.  In determining whether to make that authorisation, the Court may
 consider whether the taxation can thereby be dealt with more
@@ -5538,20 +5857,20 @@ of the Court regarding any potential conflict of interests with any of the
 taxing officers listed in Schedule 1 at any time up to 7 days after the
 lodging of the bill for taxation.
 
+
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 5.  The Clerk of Court will allocate a taxation to a taxing officer within 10
 days of the lodging of the bill for taxation and will notify the parties of
 the identity of the taxing officer and the fees that are payable under
 paragraph 5(2)(a) of Part C of the First Schedule to the Rules. No
 taxation will commence until the fees payable have been received.
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO. 5 OF 2014
-
-Consolidated as at 31st December, 2020
-
-
-
 
 6.  Where fees are payable in accordance with paragraph 5(2)(b), the
 parties will be notified by the Clerk of Court of the amount payable
@@ -5571,11 +5890,12 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 5 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5599,17 +5919,135 @@ Derek Jones
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 2014
+(Amended)
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+GRAND COURT PRACTICE DIRECTION NO. 5 OF 2014
+(Amended)
+
+1. Authority
+1.1. This Practice Direction is made by the Chief Justice in accordance with Court
+Fees Rules (as amended and revised), Rule 3(10), the Grand Court or the Court
+of Appeal authorizes a bill to be taxed by a person other than the Clerk of the
+Court, the taxing officer shall be a person appointed as such as listed within
+Schedule 1 to this Practice Direction (as amended from time to time) pursuant
+to Order 62, Rule 3 of the Grand Court Rules (as amended and revised) ("the
+GCR").
+2. Commencement
+2.1. This Practice Direction No. 5 of 2014 Amendment will come into effect on the
+21st January 2021.
+3. Introduction
+3.1. In furtherance of the objectives of GCR Order 62 Rule 3, Legal Aid Act, 2015
+Section 28(7) and Court Fees Rules (as amended and revised), Rule 3(10), this
+Practice Direction provides for the filing and an assigned attorney-at-law shall
+in due course submit their bill of costs to the Clerk of the Court for taxation. The
+filing and processing of these documents will improve access to justice by
+increasing efficiencies, timeliness and reducing costs.
+3.2. This Practice Direction applies to all existing cases as well as new cases
+commenced on or after 21st January 2021 and can be used to file documents to
+commence or continue cases that are already before the Court.
+3.3. The filing of documents for taxation means must be done in accordance with this
+Practice Direction.
+3.4. Where, in accordance with the Court Fees Rules (as amended and revised), Rule
+3(10), the Grand Court or the Court of Appeal authorises a bill to be taxed by a
+person other than the Clerk of the Court, the taxing officer shall be a person
+appointed as such and listed within Schedule 1 to this Practice Direction (as
+amended from time to time).
+3.5. In determining whether to make that authorisation, the Court may consider
+whether the taxation can thereby be dealt with more expeditiously taking
+account of the amount of the bill and the complexity of the taxation.
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 2014
+
+Consolidated as at 31st December, 2023
+
+
+
+3.6. The Court having made a direction in accordance with Rule 3(10), the allocation
+to a particular taxing officer will be made by the Clerk of Court also taking into
+account the likely nature and complexity of the taxation and any potential for a
+conflict of interest between any of the taxing officers and any of the parties
+involved in the taxation.
+3.7. Where the Court has made a direction in accordance with Rule 3(10) any of the
+parties to the taxation may make representations to the Clerk of the Court
+regarding any potential conflict of interests with any of the taxing officers listed
+in Schedule 1 at any time up to 7 days after the lodging of the bill for taxation.
+3.8. The Clerk of Court will allocate a taxation to a taxing officer within 10 days of
+the lodging of the bill for taxation and will notify the parties of the identity of
+the taxing officer and the fees that are payable under paragraph 5(2)(a) of Part
+C of the First Schedule to the Rules. No taxation will commence until the fees
+payable have been received.
+3.9. Where fees are payable in accordance with paragraph 5(2)(b), the parties will be
+notified by the Clerk of Court of the amount payable within 7 days of the receipt
+by the Clerk of Court of the taxed bill. The certificate will not be issued until
+these fees are paid.
+3.10. Where appropriate in a particular case, the Clerk of Court may delegate the
+functions described under paragraphs 3- 6 to a Deputy Clerk of Court or to the
+Registrar of the Court of Appeal.
+
+Dated this 21st day of January 2021
+
+
+The Hon. Anthony Smellie Q.C.
+Chief Justice
+
+
+
+GRAND COURT PRACTICE
+DIRECTION NO. 5 OF 2014
+(Amended)
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+Schedule 1
+TAXING OFFICERS APPOINTED BY THE CHIEF JUSTICE
+(Grand Court Rules, Order 62 r. 3(1))
+
+
+December 2013
+Mrs. Delene Cacho (Legal Aid and general civil cases) – retired effective
+January 2021
+
+January 2014
+Mrs. Eileen Nervik Q.C. – retired effective January 2021
+Huw Moses O.B.E.
+William Helfrecht – retired effective 2019
+Derek Jones
+
+January 2021
+Derek Jones (Legal Aid and general civil cases)
+Robert Jones (Legal Aid and general civil cases)
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 6 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 6 OF 2014
 Procedure for making Summary Court Applications pursuant to the
-Police (Amendment) Law, 2014 on Weekends and Public Holidays
+Police Act (as amended and revised) on Weekends and Public
+Holidays
 Where an application for an order to extend the period of time a person may
 be kept in detention by the police requires to be made to a Summary Court
 on a weekend or a public holiday, the following protocol will be observed:-
@@ -5624,8 +6062,8 @@ interested parties. An appointed time for appearance for a hearing
 before a Summary Court will then be provided.
 
 2.  The responsible officer of the RCIPS must notify the Defence Counsel
-identified by the detainee to represent him of the appointed time for
-attendance before the court.
+identified by the detainee to represent that detainee of the appointed
+time for attendance before the court.
 
 3.  When contacting the designated court officer, Crown Counsel will
 a.  confirm that notice of the intended application was served on the
@@ -5636,16 +6074,16 @@ c.  advise whether an Interpreter is required for the hearing.
 4. The designated court officer will ensure that
 a.  the designated Magistrate is contacted as soon as possible after
 being advised of the time for the hearing
-b.  all necessary arrangements for the conduct of the hearing are made
 
 GRAND COURT PRACTICE
 DIRECTION NO. 6 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+b.  all necessary arrangements for the conduct of the hearing are made
 c.  Crown Counsel (and when known Defence Counsel) are advised
 of the courtroom and time fixed for the hearing
 d.  the attendance of a court Interpreter, should one be required, is
@@ -5666,23 +6104,24 @@ The Hon. Anthony Smellie, Q.C.
 Chief Justice
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 7 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 7 OF 2014
 (Remand Proceedings by way of teleconference) - Criminal
-Procedure Code (Amendment) Law, 2014
+Procedure Code (as amended and revised)
 
 1.  Where the Court directs that remand proceedings be conducted by
-teleconference in accordance with section 60 of the Criminal Procedure
-Code (2013 Revision) as amended (“CPC”), an accused person
+teleconference in accordance with section 60 of the Criminal
+Procedure Code (as amended and revised) (“CPC”), an accused person
 confined in prison will appear before the court by live television link
-from Her Majesty’s Prisons (“HMP”) whether or not also represented
+from His Majesty’s Prisons (“HMP”) whether or not also represented
 by counsel present in court.
 
 Scheduled Hearings
@@ -5697,20 +6136,20 @@ hearing will be no more than 15 minutes unless the Court otherwise
 directs.
 
 Unscheduled Hearings
-5.  Where it becomes apparent that an Unscheduled hearing by
+5.  Where it becomes apparent that an unscheduled hearing by
 teleconference would be the most appropriate way to proceed, the
 Director of Prisons or Defence Counsel may request that the Court so
 directs.
 
 GRAND COURT PRACTICE
 DIRECTION NO. 7 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-6.  A request for an Unscheduled hearing must be made to the “designated
+6.  A request for an unscheduled hearing must be made to the “designated
 court officer” (that is, the person identified for that purpose by the
 Court Administrator or Clerk of Court. The designated officer (to be
 identified in Court Lists published weekly and available at
@@ -5741,11 +6180,12 @@ Conference by television link between Defence Counsel and the
 respective defendants detained at HMP.
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 7 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5781,9 +6221,9 @@ Prosecutions.
 
 GRAND COURT PRACTICE
 DIRECTION NO. 7 OF 2014
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -5791,7 +6231,7 @@ Consolidated as at 31st December, 2020
 of a Pre-Court Conference, at least half hour before the appointed time)
 the Director of Prisons will be responsible for notifying the designated
 officer of any anticipated difficulty with ensuring the appearance of a
-defendant for the time appointed for his or her appearance.
+defendant for the time appointed for that defendant’s appearance.
 
 16.  By no later than 9:45 am, the court will be notified of any such
 difficulty to allow for the making of any alternative directions as may
@@ -5808,15 +6248,16 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-CIRCULAR No. 9/2014
+CIRCULAR No. 9 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE CIRCULAR No. 9/2014
+GRAND COURT PRACTICE CIRCULAR No. 9 OF 2014
 (GCR O.1, r.12)
 (GCR O. 52)
 (GCR O.6(11)
@@ -5830,33 +6271,34 @@ heard and decided in public, that is, in open court.
 2.  The Grand Court when dealing with matters concerning the property of
 a person under disability or when dealing with the applications arising
 out of proceedings relating to a child,4 is vested with a discretionary
-power to hear a committal application in private protection matters”.
+power to hear a committal application in private protection matters.
 This discretion should be exercised only in exceptional cases where it
-is necessary in the interests of justice. The fact that the committal
-application is being made in “respect of a protection matter does not of
+is necessary in the interest of justice. The fact that the committal
+application is being made in respect of a protection matter does not of
 itself justify the application being heard in private. Moreover the fact
 that the hearing of the committal application may involve the disclosure
 of material which ought not to be published does not of itself justify
 hearing the application in private if such publication can be restrained
 by an appropriate order.
+
 3.  If, in an exceptional case, a committal application is heard in private
 and the court finds that a person has committed a contempt of court it
 must state in public as required by Order 52 rule 6(2) of the Grand
 Court Rules:
-(a)  the name of that person;
 
-11 That is: in terms of GCR O.52(5)(i)(a) in relation to children: “where the application arises out of
-proceedings relating to the wardship or adoption of an infant or wholly or mainly to the guardianship, custody,
-maintenance or upbringing of a child, or rights of access to a child”.
+4 That is: in terms of GCR O.52(5)(i)(a) in relation to children: “where the application arises out of proceedings
+relating to the wardship or adoption of an infant or wholly or mainly to the guardianship, custody, maintenance
+or upbringing of a child, or rights of access to a child”.
 
 GRAND COURT PRACTICE
-CIRCULAR No. 9/2014
-Grand Court Practice Directions (2021 Consolidation)
+CIRCULAR No. 9 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+(a)  the name of that person;
 (b)  in general terms the nature of the contempt of court in respect of
 which the committal order [“committal order” for this purpose
 includes a suspended committal order] is being made; and
@@ -5886,16 +6328,17 @@ Application by [full names of applicant] for
 The Committal to prison of
 [full names of the person alleged to be in contempt]
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-CIRCULAR No. 9/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+CIRCULAR No. 9 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
 6.  A person who is not a party to the proceedings is not entitled as of right
-to a copy of the application notice. The court may, however, authorize
+to a copy of the application notice. The court may, however, authorise
 such a person to obtain a copy. If in an exceptional case the court
 decides that a copy of the application notice is not to be made available
 to a person who requests it, the judge must set out in writing the reasons
@@ -5913,63 +6356,65 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 10/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 10 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 10/2014
+GRAND COURT PRACTICE DIRECTION No. 10 OF 2014
 (GCR O.1, r.12)
-(Section 9(4) of the Children Law (2012 Revision)
+(Section 9(4) of the Children Act (as amended and revised)
 COURT WELFARE OFFICER’S REPORTS
 
 1. Duties of reporter
 1.1  Where the court directs an enquiry and report by a court welfare
 
-officer,5 the Children Law provides6 that it is the function of that officer
-to assist the court by investigating the circumstances of the child, or
-children, concerned and the important persons in their lives, to report
-what he sees and hears, to offer the court his assessment of the situation
-and, where appropriate to make a recommendation. In such
-circumstances, it is not the role of the welfare officer to attempt
-conciliation, although he may encourage the parties to settle their
-differences if the likelihood of a settlement arises during the course of
-his enquiries.
+officer,5 the Children Act (as amended and revised) provides6 that it is
+the function of that officer to assist the court by investigating the
+circumstances of the child, or children, concerned and the important
+persons in their lives, to report what that officer sees and hears, to offer
+the court that officer’s assessment of the situation and, where
+appropriate to make a recommendation. In such circumstances, it is not
+the role of the welfare officer to attempt conciliation, although that
+officer may encourage the parties to settle their differences if the
+likelihood of a settlement arises during the course of that officer’s
+enquiries.
+
+5 A social worker, employed by the Department of Children and Family Services or such other person as the
+Department considers appropriate.
+6 Section 9 of the 2012 Revision which also (in subsection (4) provides that it shall be the duty of Department
+of Children and Family Services to comply with the direction of the Court.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 10 OF 2014
+
+Consolidated as at 31st December, 2023
+
+
+
 1.2  The report must be filed by the court welfare officer at the court by or
 on the ordered date. If exceptional circumstances necessitate an
 extension of time to enable completion of the report, the welfare officer
 must make a timely written request to the court. The court welfare
-officer, in his written request for an extension of time to file the report,
-shall set out detailed reasons why this is required, the date that the case
-was allocated to the court welfare officer and the requested new date
-for submission. It is not to be assumed that an extension will be granted
-and the welfare officer must proceed to meet the deadline unless and
-until the judge grants the extension.
-
-11 A social worker, employed by the Department of Children and Family Services or such other person as the
-Department considers appropriate.
-22 Section 9 of the 2012 Revision which also (in subsection (4) provides that it shall be the duty of Department
-of Children and Family Services to comply with the direction of the Court.
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 10/2014
-
-Consolidated as at 31st December, 2020
-
-
-
+officer, in that officer’s written request for an extension of time to file
+the report, shall set out detailed reasons why this is required, the date
+that the case was allocated to the court welfare officer and the requested
+new date for submission. It is not to be assumed that an extension will
+be granted and the welfare officer must proceed to meet the deadline
+unless and until the judge grants the extension.
 
 1.3 Where in the course of preparing a report in private law proceedings,
 the court welfare officer becomes aware that a child may have been
-abused, the reporter is not fettered from exercising his independent
-discretion in reporting his findings to the Department of Children and
-Family Services or to the police. However, he must inform the judge of
-the steps he has taken at the earliest opportunity so that the judge can
-consider the impact of the development and the need for consequential
-directions.
+abused, the reporter is not fettered from exercising that officer’s
+independent discretion in reporting that officer’s findings to the
+Department of Children and Family Services or to the police. However,
+that officer must inform the Judge of the steps that officer has taken at
+the earliest opportunity so that the Judge can consider the impact of the
+development and the need for consequential directions.
 
 2. Confidential nature of the report
 2.1 The following wording must be boldly endorsed on all court welfare
@@ -5982,33 +6427,36 @@ person other than a party or a legal adviserto such a party. Such legal
 adviser may make use of the report in connection with an application
 for legal aid.”
 
-3. General considerations when requesting a court welfare officer’s
-report
+
+
 
 GRAND COURT PRACTICE
-DIRECTION No. 10/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 10 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+3. General considerations when requesting a court welfare officer’s
+report
 3.1  When a report is ordered, the court shall promptly complete a written
-Referral Form 7   which shall be promptly submitted to the Department
+Referral Form 7 which shall be promptly submitted to the Department
 of Children and Family Services. The Referral Form shall contain a
 very brief note of the background to the case, details of the
 order/directions made at the time of the referral, the required
 submission date for the report and an indication whether the court
+
 welfare officer is required to attend the hearing. Subject to any order
 that the court may make, if a party no longer requires the attendance of
-the court welfare officer at the hearing he must notify the court at least
-five clear working days prior to the hearing.
+the court welfare officer at the hearing that party must notify the court
+at least five clear working days prior to the hearing.
 3.2 The court shall specify in the Referral Form those matters on which the
 report is to be made.
 
 3.3 Such specifications will not prevent the reporting officer from bringing
-to the notice of the court any other matters which he considers that the
-court should have in mind.
+to the notice of the court any other matters which the reporting officer
+considers that the court should have in mind.
 
 3.4 The court when submitting the Referral Form to the Department of
 Children and Family Services shall attach a copy of the Background
@@ -6018,20 +6466,21 @@ initial contact with the parties.
 3.5 Before ordering a report, the court should balance the need for a report
 against the effect of delay caused by the preparation of the report.
 
-3.6 In deciding whether a report should be ordered, consideration should be
-given to:
 
 3 Appendix 1.
 4 Appendix 2.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 10/2014
+DIRECTION No. 10 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+3.6 In deciding whether a report should be ordered, consideration should be
+given to:
 (a)  determining what issues require a report and how important they
 are;
 (b)  whether these issues are likely to be resolved by mediation. If they
@@ -6045,10 +6494,10 @@ needs professional advice;
 detrimental would that be; and
 (f)  whether it is appropriate to delay a decision on whether to order a
 report.
-3.7  Bearing in mind that contested Children Law cases often take several
-days to be heard, in cases where the attendance of the reporting officer
-is required, the parties shall agree a convenient date and time for the
-reporting officer’s attendance before the court.
+3.7  Bearing in mind that contested Children Act (as amended and revised)
+cases often take several days to be heard, in cases where the attendance
+of the reporting officer is required, the parties shall agree a convenient
+date and time for the reporting officer’s attendance before the court.
 
 Dated this 2nd day of May 2014
 
@@ -6060,10 +6509,10 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 10/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 10 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6075,10 +6524,10 @@ REPORT
 
 For the Attention of: The Cayman Islands Department of Children and
 Family Services
-Please note: Section 9 (4) of the Children Law (2012 Revision) provides
-that “it shall be the duty of the Department to comply with any request for
-a report under this section.”
-Cause No /201
+Please note: Section 9 (4) of the Children Act (as amended and revised)
+provides that “it shall be the duty of the Department to comply with any
+request for a report under this section.”
+Cause No /20
 Judge:
 Applicant:
 Respondent:
@@ -6114,11 +6563,12 @@ Comprehensive
 Order:
 (1) (directions and orders made) .
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 10/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 10 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6126,7 +6576,7 @@ Consolidated as at 31st December, 2020
 (3)
 (4)
 (5)  The reporting officer(, who will be notified of the date,) is to attend the
-final hearing(at    am/pm on       day of         201 ) of this matter unless
+final hearing(at    am/pm on       day of         20  ) of this matter unless
 notified otherwise by the Court.
 (6)  The parties are to notify the Court by no later than 5 working days prior
 to the final hearing if they do not require the Reporting Officer to attend
@@ -6148,15 +6598,15 @@ The Welfare officer is requested to
 
 
 Report ordered by:
-Date:             day of                                  201
+Date:             day of                                  20
 
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 10/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 10 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6193,17 +6643,18 @@ Firm: ______________________  Firm: __________________________
 Phone: _____________________  Phone: _________________________
 Email: _____________________  Email: _________________________
 
-Dated this day of 20  .
+Dated this        day of                               20      .
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
+DIRECTION No. 11 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 11/2014
+GRAND COURT PRACTICE DIRECTION No. 11 OF 2014
 (GCR O.1, r.12)
 COURT BUNDLES IN FAMILY PROCEEDINGS IN THE FAMILY
 DIVISION OF THE GRAND COURT
@@ -6234,10 +6685,10 @@ This will enable the judge to embark upon the necessary pre-reading in
 a structured and focused way and thereby, at the outset of the hearing,
 
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 11 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6245,7 +6696,7 @@ Consolidated as at 31st December, 2020
 allowing the parties to proceed immediately to the heart of the matter,
 without the need for any substantial opening andwith the parties
 focusing upon previously identified issues. The practice direction will
-also ensure that the bundles are paginated, in an organized form and
+also ensure that the bundles are paginated, in an organised form and
 encourage careful consideration to what documents should actually be
 included in the bundle. The objective is to shorten the length of hearings
 and to ensure that litigants who comply with practice directions do not
@@ -6254,7 +6705,7 @@ of others.
 
 2. Application of the practice direction
 2.1  The following practice applies to all hearings in the Family Division of
-the Grand Court except for;
+the Grand Court except for:
 (a)  cases listed for one hour or less; and
 (b)  the hearing of any urgent application where and to the extent that
 it is impracticable to comply with the practice.
@@ -6269,16 +6720,21 @@ litigant in person.
 3.2 The party preparing the bundle shall paginate it. If possible the contents
 of the bundle shall be agreed by all parties.
 
-4. Contents of the bundle
 
-Grand Court Practice Directions (2021 Consolidation)
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
+DIRECTION No. 11 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+4. Contents of the bundle
 4.1  The bundle shall contain copies of all documents relevant to the
 hearing, in chronological order from the front of the bundle, paginated
 and indexed, and divided into separate sections (each section being
@@ -6311,10 +6767,10 @@ under 4.2(a) is insufficient;
 the Court must be on letter sized paper and suggests that A4 paper should only be used where unavoidable.
 
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 11 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6349,11 +6805,12 @@ all parties.
 it is re-lodged:
 (a)  the bundle shall be updated as appropriate; and
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 11/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6389,10 +6846,10 @@ may be specified by the judge.
 2 See GCR Order 66 r.5
 
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 11 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6429,11 +6886,12 @@ dispatch or delivery) cannot be produced to the court the judge may:
 (i)  treat the bundle as having not been lodged; and
 (ii)  take the steps referred to in paragraph 11.
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 11/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6470,10 +6928,10 @@ notified immediately by telephone (and then immediately confirmed in
 writing) to the Listing Office.
 
 GRAND COURT PRACTICE
-DIRECTION No. 11/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 11 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6486,7 +6944,7 @@ the court by telephone and by letter. The letter, which shall wherever
 
 possible be a joint letter sent on behalf of all parties with their
 signatures applied or appended, shall include:
-(a)  short background summary of the case;
+(a)  a short background summary of the case;
 (b)  the written consent of each party who consents and, where a party
 does not consent, details of the steps which have been taken to
 obtain that party’s consent and, where known, an explanation of
@@ -6511,28 +6969,31 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 12/2014
+DIRECTION No. 12 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 12/2014
+GRAND COURT PRACTICE DIRECTION No. 12 OF 2014
 (GCR O.1, r.12)
 ARRIVAL OF CHILDREN IN THE CAYMAN ISLANDS BY AIR
 
-1.  Where a person seeks an order for the return to him of children about
-to arrive in the Cayman Islands by air and desires to have information
-to enable him to meet the aircraft, the judge should be asked to include
-in his order a direction that the airline or person operating the flight,
-and, if he has the information, the immigration officer at the appropriate
-airport, should supply such information to that person.
+1.  Where a person seeks an order for the return to that person of children
+about to arrive in the Cayman Islands by air and desires to have
+information to enable that person to meet the aircraft, the Judge should
+be asked to include in that Judge’s order a direction that the airline or
+person operating the flight, and, if that person has the information, the
+immigration officer at the appropriate airport, should supply such
+information to that person.
 
 2.  To obtain such information in such circumstances in a case where a
-person already has an order for the return to him of children, that person
-should apply to a judge ex parte for directions for those purposes.
+person already has an order for the return to that person of children,
+that person should apply to a judge ex parte for directions for those
+purposes.
 
 DATED this 2nd day of May 2014
 
@@ -6545,19 +7006,19 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 13/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 13 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 13/2014
+GRAND COURT PRACTICE DIRECTION No. 13 OF 2014
 (GCR O.1, r.12)
 CONTRIBUTION ORDERS
 
-1.  Paragraph 19(6) of Schedule 2 to the Children Law (2012 Revision)
-provides that where –
+1.  Paragraph 19(6) of Schedule 2 to the Children Act (as amended and
+revised) provides that where –
 (a)  a contribution order is in force;
 (b)  the Department of Children and Family Services serve another
 contribution notice; and
@@ -6567,8 +7028,8 @@ effect of the agreement shall be to discharge the order from the
 date on which it is agreed that the agreement shall take effect.
 2.  Where the Department of Children and Family Services notifies the
 court of an agreement reached under paragraph 19(6) of Schedule 2 to
-the Children Law (2012) Revision, the notification must be sent in
-writing to the designated officer of the court.
+the Children Act (as amended and revised), the notification must be
+sent in writing to the designated officer of the court.
 
 DATED this 2nd day of May 2014
 
@@ -6580,15 +7041,16 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 14/2014
+DIRECTION No. 14 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 14/2014
+GRAND COURT PRACTICE DIRECTION No. 14 OF 2014
 (GCR O.1, r.12)
 RECOMMENDED PRACTICES IN THE FAMILY DIVISION OF THE
 GRAND COURT WHEN INITIATING DIRECT JUDICIAL
@@ -6611,8 +7073,8 @@ a consistent and fair procedure which does not interfere with the judicial
 independence of either court.
 
 1. Due process and transparency
-1.1 Every judge engaging in direct judicial communication must respect the
-law in his or her jurisdiction.
+1.1 Every Judge engaging in direct judicial communication must respect the
+law in that Judge’s jurisdiction.
 
 1.2 Notification of the parties about communication: - The parties and/or
 attorneys at law involved should be notified in advance if possible of
@@ -6621,14 +7083,14 @@ does not unduly delay the process.
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 14/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 14 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-1.3 Record of the communication:-
+1.3 Record of the communication —
 (a)  Judges involved in a particular communication should keep a
 record of what was discussed preferably using a recording device
 or court reporter.
@@ -6637,7 +7099,7 @@ other jurisdiction if requested.
 (c) Any correspondence, emails or other written communication
 between judges should be preserved for the record.
 
-1.4 Participation of the parties: -
+1.4 Participation of the parties —
 (a)  If both judges involved in the communication agree, the parties or
 their attorney at law may be permitted to be present during the
 communication.
@@ -6651,20 +7113,21 @@ conference call facility.
 their attorney at law may be permitted to speak during the
 communication.
 (e)  If the judges involved in the communication agree to permit one
-party or attorney a law to speak, then the other party or attorney at
-law should be permitted a chance to answer.
+party or attorney-at-law to speak, then the other party or attorney
+at law should be permitted a chance to answer.
 (f)  Consideration may be given to allow the attorneys at law to submit
 a question or provide information relating to the proposed
 communication.
-1.5 Language:- Because of the necessity for clarity and precision, where
+1.5 Language — Because of the necessity for clarity and precision, where
 there are language differences, and where interpretation is needed,
 professional interpreters are preferred.
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 14/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 14 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6694,20 +7157,20 @@ Authority in the foreign jurisdiction? If it can, consider having the
 Central Authority address the issue or obtain the information.
 
 2.4 Specific examples of questions of foreign law or procedure that may
-arise in Hague Convention cases include:
+arise in Hague Convention cases include —
 (a)  scheduling of the case in the foreign jurisdiction
 (i)  making of interim orders, e.g. support, protection orders;
 (ii)  availability of expedited hearings;
-(b)  availability of protective orders for the child or either parent;
 
 GRAND COURT PRACTICE
-DIRECTION No. 14/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 14 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+(b)  availability of protective orders for the child or either parent;
 (c)  can the foreign court accept and enforce undertakings offered by
 the parties in your jurisdiction?
 (d)  is the foreign court willing to entertain a mirror order (same order
@@ -6726,23 +7189,24 @@ attorneys at law to make submissions as to whether there should be
 direct judicial communication and the nature of the communication;
 
 3.2 If the initiating judge decides such communication should be made
-he/she may do so by:
+he/she may do so by —
 (a)  contacting the judge directly; or
 (b)  contacting the Hague Network judge for the Cayman Islands who
 will assist in facilitating communication between the initiating
 judge and the appropriate judge in the other jurisdiction.
 3.3  The initial communication should be in writing (fax or e-mail) and
-should identify:
+should identify —
 (a)  the initiating judge;
 (b)  the nature of the case (with due regard to confidentiality concerns);
 (c)  the issue on which communication is sought;
 (d)  whether further documents should be exchanged;
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 14/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 14 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6769,14 +7233,14 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 15/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 15 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 15/2014
+GRAND COURT PRACTICE DIRECTION No. 15 OF 2014
 (GCR O.1, r.12)
 INHERENT JURISDICTION (INCLUDING WARDSHIP) PROCEEDINGS
 
@@ -6787,7 +7251,7 @@ care of. The court may in exercising its inherent jurisdiction make any
 order or determine any issue in respect of a child unless limited by case
 law or statute. Such proceedings should not be commenced unless it is
 clear that the issues concerning the child cannot be resolved under the
-Children Law (2012 Revision).
+Children Act (as amended and revised).
 
 1.2 The court may under its inherent jurisdiction, in addition to all of the
 orders which can be made in family proceedings, make a wide range of
@@ -6807,11 +7271,12 @@ wardship are that –
 (b)  although day to day care and control of the ward is given to an
 individual or to the Department of Children and Family Services,
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 15/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 15 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6824,8 +7289,8 @@ should not be made a party to the application. Such a person may be
 made a respondent only to an application within the proceedings for an
 injunction or committal. Such a person should not be added to the title
 of the proceedings nor allowed to see any documents other than those
-relating directly to the proceedings for the injunction or committal. He
-or she should be allowed time to obtain representation and any
+relating directly to the proceedings for the injunction or committal.
+That person should be allowed time to obtain representation and any
 injunction should in the first instance extend over a few days only.
 
 3. Removal from jurisdiction
@@ -6849,15 +7314,15 @@ the ward shall leave the Cayman Islands, the period of absence and
 the whereabouts of the ward during such absence; and, unless
 
 GRAND COURT PRACTICE
-DIRECTION No. 15/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 15 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 otherwise directed, a written undertaking by the applicant to return
-the ward to the Cayman islands at the end of the proposed period
+the ward to the Cayman Islands at the end of the proposed period
 of absence.
 
 On compliance with these requirements a certificate, for production to
@@ -6866,12 +7331,12 @@ have been complied with, may be obtained from the Registry.
 
 4. Interviewing the Ward for the Proceedings
 4.1  A ward may be seen by a welfare officer appointed by the court for the
-purposes of preparation of a welfare report, or by his Guardian Ad
-Litem for instructions to an attorney for the purposes of presenting his
-case. In those circumstances leave is not required. For an independent
-reporter (being a person appointed by a party to report to the court)
-seeking to interview a ward of court, leave of the court must be
-obtained.
+purposes of preparation of a welfare report, or by that ward’s Guardian
+Ad Litem for instructions to an attorney for the purposes of presenting
+that ward’s case. In those circumstances leave is not required. For an
+independent reporter (being a person appointed by a party to report to
+the court) seeking to interview a ward of court, leave of the court must
+be obtained.
 
 5. Criminal Proceedings
 5.1  Where a child has been interviewed by the police in connection with
@@ -6891,11 +7356,12 @@ police. If a need arises to conduct any interview beyond the permission
 contained in the order, a further application must be made.
 
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 15/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 15 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -6936,10 +7402,10 @@ A person, including a parent or guardian, should not be an appropriate adult if 
 involvement in the offence; (ii) the victim; (ii) a witness; or (iv) involved in the investigation
 
 GRAND COURT PRACTICE
-DIRECTION No. 15/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 15 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -6971,21 +7437,23 @@ not be subjected to psychiatric or psychological examination without
 leave of the court.
 
 7.2 An order for leave should normally be made only if the minor is
-separately represented and his representative supports the application
-or if the application is supported by the Department of Children and
-Family Services if they have the care or supervision of the ward.
+separately represented and that minor’s representative supports the
+application or if the application is supported by the Department of
+Children and Family Services if they have the care or supervision of
+the ward.
 
 7.3 An order for leave should not normally be made unless there is or is
 suspected to be a specific and identifiable problem or potential problem
 on which the court needs assistance, which can only, or most
 conveniently be provided by a qualified psychiatrist or psychologist.
 
+Grand Court Practice Directions (2024 Consolidation)
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 15/2014
+DIRECTION No. 15 OF 2014
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -7002,9 +7470,9 @@ examination and report should be disallowed.
 leave to subject a ward to an examination which is purely physical (i.e.
 when neither psychiatric nor psychological examination is involved).
 The termination of a pregnancy (for the protection of the life of the
-ward in keeping with section 141 of the Penal Code (2013 Revision),
-and other form of surgery or invasive procedure or the taking of a blood
-or other bodily sample from the ward will require leave.
+ward in keeping with section 141 of the Penal Code (as amended and
+revised), and other form of surgery or invasive procedure or the taking
+of a blood or other bodily sample from the ward will require leave.
 
 DATED this 30th day of May 2014
 
@@ -7017,14 +7485,14 @@ Chief Justice
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 16 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 16/2014
+GRAND COURT PRACTICE DIRECTION No. 16 OF 2014
 (GCR O.1, r.12)
 INTERNATIONAL CHILD ABDUCTION (INCLUDING 1980 HAGUE
 CONVENTION)
@@ -7056,18 +7524,19 @@ all explained in this Practice Direction.
 Cayman Islands from a country which is a party (a “State party”) to the
 1980 Hague Convention on the Civil Aspects of International Child
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 16/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 16 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
 
 Abduction (“the 1980 Hague Convention”) then you can make an
 application to the Grand Court for an order under that Convention for
-the return of your child to the State in which he or she was habitually
+the return of your child to the State in which that child was habitually
 resident immediately before being removed or being kept away. This is
 explained in Part 2 below.
 
@@ -7102,10 +7571,10 @@ resident immediately before the wrongful removal or retention. There
 are very limited exceptions to this obligation.
 
 GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 16 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7143,11 +7612,12 @@ Genesis Close, George Town
 PO Box 907
 Grand Cayman KY1-1103
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 16/2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 16 OF 2014
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -7187,10 +7657,10 @@ Form C53 (attached).
 (c)  the whereabouts or suspected whereabouts of the children;
 
 GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 16 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7222,21 +7692,27 @@ be verified by a statement of truth in the following terms:
 court, and I confirm that to the best of my knowledge and belief its
 contents are true.”
 
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 16 OF 2014
+
+Consolidated as at 31st December, 2023
+
+
+
 2.12 Rights of Custody
 
 “Rights of custody” includes rights relating to the care of the child and,
 in particular, the right to determine the child’s place of residence.
 Rights of custody may arise by operation of law (that is, they are
 conferred on someone automatically by the legal system in which they
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-
-Consolidated as at 31st December, 2020
-
-
-
 
 are living) or by a judicial or administrative decision or as a result of
 an agreement having legal effect. The rights of a person, an institution
@@ -7253,31 +7729,32 @@ the child. An unmarried father in the Cayman Islands who has parental
 responsibility for a child has rights of custody in respect of that child.
 In the case of an unmarried father without parental responsibility, the
 concept of rights of custody may include more than strictly legal rights
-and where immediately before the removal or retention of the child he
-was exercising parental functions over a substantial period of time as
-the only or main carer for the child he may have rights of custody. An
-unmarried father can ask the Central Authority or his legal
-representative for advice on this. It is important to remember that it will
-be for the State which is being asked to return the child to decide if the
-father’s circumstances meet that State’s requirements for the
-establishment of rights of custody.
-
-2.14 Sometimes, court orders impose restrictions on the removal of children
-from the country in which they are living. These can be orders under
-the Children Law (2012 Revision) (“section 10” orders) or orders under
-the inherent jurisdiction of the Grand Court (sometimes called
-“injunctions”). Any removal of a child in breach of an order imposing
-such a restriction would be wrongful under the 1980 Hague
-Convention.
+and where immediately before the removal or retention of the child that
+unmarried father was exercising parental functions over a substantial
+period of time as the only or main carer for the child that unmarried
+father may have rights of custody. An unmarried father can ask the
+Central Authority or that unmarried father’s legal representative for
+advice on this. It is important to remember that it will be for the State
+which is being asked to return the child to decide if the father’s
+circumstances meet that State’s requirements for the establishment of
+rights of custody.
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 16 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
+
+2.14 Sometimes, court orders impose restrictions on the removal of children
+from the country in which they are living. These can be orders under
+the Children Act (as amended and revised) (“section 10” orders) or
+orders under the inherent jurisdiction of the Grand Court (sometimes
+called “injunctions”). Any removal of a child in breach of an order
+imposing such a restriction would be wrongful under the 1980 Hague
+Convention.
 
 2.15 The fact that court proceedings are in progress about a child, does not
 of itself give rise to a prohibition on the removal of the child by a parent
@@ -7303,20 +7780,21 @@ because the child will not be permitted to live anywhere else without
 the permission of the court, or to leave the Cayman Islands, until the
 proceedings are finished.
 
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 16 OF 2014
+
+Consolidated as at 31st December, 2023
+
+
+
 2.18 It is also particularly important that you present to the court any
 defence to the application which you or the child might want to make
 at the earliest possible opportunity, although the orders with which you
 will have been served are likely to tell you the time by which you will
 have to do this.
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-
-Consolidated as at 31st December, 2020
-
-
 
 2.19 If the child concerned objects to any order sought in relation to them,
 and if the child is of an age and understanding at which the court will
@@ -7326,7 +7804,8 @@ seen by an officer of the Department of Children and Family Services.
 You should cooperate in this process. Children are not usually made
 parties to abduction cases, but in certain exceptional circumstances the
 court can make them parties so that they have their own separate legal
-representation. These are all matters about which you should seek legal advice.
+representation. These are all matters about which you should seek legal
+advice.
 
 PART 3
 
@@ -7342,24 +7821,22 @@ consideration. The extent of the court’s enquiry into the child’s welfare
 will depend on the circumstances of the case; in some cases the child’s
 welfare will be best served by a summary hearing and, if necessary, a
 prompt return to the State from which the child has been removed or
-retained. In other cases a more detailed enquiry may be necessary (see
+retained. In other cases a more detailed enquiry may be necessary (see:
 Re J (Child Returned Abroad: Convention Rights) [2005] UKHL 40;
 [2005] 2 FLR 802).
+
+GRAND COURT PRACTICE
+DIRECTION No. 16 OF 2014
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 
 3.2  Every application for the return of a child under the inherent
 jurisdiction must be made in the Registry of the Family Division and
 heard in the Grand Court.
-
-
-
-
-GRAND COURT PRACTICE
-DIRECTION No. 16/2014
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
 
 3.3 The Form and Content of the Application
 
@@ -7392,16 +7869,17 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO 1 OF 201512
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO 1 OF 201512 (as
-amended on 13 July 2015)
+amended and revised)
 Applications for Sealing Orders and for inspection of Court Files in
 Civil Proceedings Grand Court Rules Order 63 r 3
 
@@ -7428,14 +7906,14 @@ Clerk of Court. The application should contain:
 1.  the identity of the applicant;
 2.  a concise statement of the reason for the request;
 
-77 To be read with Practice Direction on Publication of Chambers Proceedings; 1997 CILR Note I.
+7 To be read with Practice Direction on Publication of Chambers Proceedings; 1997 CILR Note I.
 
 GRAND COURT PRACTICE
 DIRECTION NO 1 OF 201512
-(as amended on 13 July
-Grand Court Practice Directions (2021 Consolidation)
+(as amended and revised)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7447,9 +7925,9 @@ question; and
 should be no longer than is necessary to protect the privacy interest in
 question.
 
-A sealing order under O. 63 r. 3(4) may be made by a judge of the Court on
-his own motion if he or she is satisfied that such an order is necessary in the
-interests of justice.
+A sealing order under O. 63 r. 3(4) may be made by a Judge of the Court on
+that Judge’s own motion if that Judge is satisfied that such an order is
+necessary in the interests of justice.
 
 Where a file has been ordered to be closed, the Clerk of Court shall ensure
 that the file, both in its documented version and electronic version, is
@@ -7468,11 +7946,12 @@ order has been made;
 2.  Sufficient copies of the documents to be sealed; and
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO 1 OF 201512
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7482,7 +7961,7 @@ date and duration of the sealing order, and listing the contents of the
 envelope.
 
 The Civil Registry will contact counsel to fix a date and time for the file (or
-documents) to be sealed in the presence of counsel or his or her
+documents) to be sealed in the presence of counsel or that counsel’s
 representative. The envelope will be date stamped and endorsed with the
 names of the persons present.
 
@@ -7494,30 +7973,29 @@ the matter should be referred to a Judge for determination. The application
 should contain:
 
 1)  The identity of the person seeking leave to inspect and, where that
-person is an attorney or agent, the identity of his principal. Where the
-person applying is an agent, written authority of the principal must be
-furnished.
+person is an attorney or agent, the identity of that person’s principal.
+Where the person applying is an agent, written authority of the principal
+must be furnished.
 
 2)  A concise statement of the reason for the request; and
 
 3)  A description of the portion of the Court file that the applicant wishes
 to inspect.
 
-Application for inspection of a sealed file13
 
-1 This direction was added upon the advice of the Court of Appeal given in Civil Appeal No. 23 of 2014, Cause
-FSD 96 of 2014 (AJJ), Sasken Communications Technologies Limited and Spreadrum Communications Inc.,
-transcript of written judgment delivered 10th May 2015.
+
+
 
 GRAND COURT PRACTICE
 DIRECTION NO 1 OF 201512
-(as amended on 13 July
-Grand Court Practice Directions (2021 Consolidation)
+(as amended and revised)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+Application for inspection of a sealed file13
 1.  An application under O. 63 r. 3(5) for leave to inspect a file which has
 been sealed by order of the court must be made in writing to the Clerk
 of Court and notified to the party or parties who obtained closure of the
@@ -7525,10 +8003,10 @@ file.
 
 2.  Any objection to inspection and reasons therefor shall be submitted in
 writing to the Clerk of the Court by no later than 3:00 pm on the fifth
-
 day following receipt of notice of the application, for consideration by
-the judge who made the sealing order (or, in his absence, another
-judge).
+the Judge who made the sealing order (or, in that Judge’s absence,
+another Judge).
+
 3.  The application and any objection shall immediately be submitted by
 the Clerk of Court for consideration by the judge.
 
@@ -7545,23 +8023,28 @@ February 20 2015
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+1 This direction was added upon the advice of the Court of Appeal given in Civil Appeal No. 23 of 2014, Cause
+FSD 96 of 2014 (AJJ), Sasken Communications Technologies Limited and Spreadrum Communications Inc.,
+transcript of written judgment delivered 10th May 2015.
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO 2 OF 2015
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO 2 OF 2015
 Applications for inspection of Criminal Court Files Section 193 of the
-Criminal Procedure Code (2013 Revision)
+Criminal Procedure Code
 
 Section 193 of the Criminal Procedure Code
 Where a person applies for inspection of a Criminal Court File pursuant to
-section 193 of the Criminal Procedure Code (2013 Revision) as a ‘person
-affected’, that person shall explain and provide proof of the basis upon
-which he or she applies as a person affected.
+section 193 of the Criminal Procedure Code (as amended and revised) as a
+‘person affected’, that person shall explain and provide proof of the basis
+upon which that person applies as a person affected.
 
 The Clerk of Court, if satisfied that the person is applying as a person
 affected, may provide the document or record requested in keeping with
@@ -7577,10 +8060,10 @@ the Clerk of Court unless the Clerk is of the view that the matter should be
 referred to a Judge for determination. The application should contain:
 
 1.  The identity of the person seeking leave to inspect and, where that
-person is an attorney or agent, the identity of his principal. Where the
-person applying is an agent, written authority of the principal must be
-furnished. Where the person applying is a guardian, parent or person in
-loco parentis, proof of the relationship must be furnished.
+person is an attorney or agent, the identity of that person’s principal.
+Where the person applying is an agent, written authority of the principal
+must be furnished. Where the person applying is a guardian, parent or
+person in loco parentis, proof of the relationship must be furnished.
 
 2.  A concise statement of the reason for the request; and
 
@@ -7589,9 +8072,9 @@ to inspect.
 
 GRAND COURT PRACTICE
 DIRECTION NO 2 OF 2015
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7623,15 +8106,16 @@ February 20 2015
 sexual offences, or cases involving witnesses in protection or in respect of whom anonymity orders have been
 made.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No 3 of 2015
+DIRECTION No 3 OF 2015
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No 3 of 2015
+GRAND COURT PRACTICE DIRECTION No 3 OF 2015
 (GCR O. 96, r. 3(5))
 LIST OF APPROVED REAL ESTATE APPRAISERS
 This is the list of independent real estate appraisers currently approved by the
@@ -7646,19 +8130,19 @@ the minimum professional qualification and experience criteria for
 appointment to the Cayman Islands Government Valuation Panel and are
 hereby approved by the Rules Committee pursuant to GCR Order 96, rule 3(5):
 
-x
+
 BCQS International
-x
+
 Blue Point Consultants Ltd.
-x
+
 Bould Consulting Ltd.
-x
+
 Charterland Ltd.
-x
+
 DDL Studio
-x
+
 Integra Realty Resources – Caribbean
-x
+
 JEC Property Consultants Ltd.
 
 In each case the appraisal is to be completed or countersigned by an appraiser
@@ -7674,9 +8158,9 @@ Hector Robinson, Legal Practitioner
 
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2015
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7688,9 +8172,9 @@ DEPONENTS WHO DO NOT SPEAK ENGLISH
 
 1.  If a witness or affiant or deponent (a "Witness") is not capable of
 reading or speaking English then a witness statement or affidavit or
-deposition (a "Statement") from him must be prepared in his native
-language before being translated into English. Where the Statement is
-in a foreign language –
+deposition (a "Statement") from that person must be prepared in that
+person’s native language before being translated into English. Where
+the Statement is in a foreign language –
 (1)  the party wishing to rely on it must –
 (a) have it translated into English; and
 (b) file the foreign language Statement at the Court and serve it on
@@ -7703,19 +8187,20 @@ contain an explanation of the process by which it has been taken: for
 example, face-to-face, over the telephone, by Skype/video-link, or
 based on a document written in the Witness' native language.
 
-If an attorney has been instructed by the party, he should be fully
-involved in the process described above and should not defer or
-delegate it to his client.
+If an attorney has been instructed by the party, that attorney should be
+fully involved in the process described above and should not defer or
+delegate it to that attorney’s client.
 3.  If an attorney is presented with a Statement in English from a witness
 whom the attorney is not reasonably satisfied is able to read, speak and
 testify in English, the attorney should question its provenance and not
 simply seek to adduce the document as a proof of evidence.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2015
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7723,24 +8208,25 @@ Consolidated as at 31st December, 2020
 interpreter, and a draft Statement should be prepared in the native
 language for the Witness to read and sign and for the interpreter to read.
 If the attorney is fluent in the foreign language then it is permissible for
-him to act in the role of the interpreter. However, this must be made
-clear either within the body of the Statement or in a separate affidavit
-from the attorney (in his role as interpreter).
+that attorney to act in the role of the interpreter. However, this must be
+made clear either within the body of the Statement or in a separate
+affidavit from the attorney (in that attorney’s role as interpreter).
 5.  A litigant in person should where possible use an interpreter when
 preparing a Statement.
 6.  If the Witness is not able to read or write in their own native language,
-the interpreter must carefully read the Statement to the Witness in his
-own native language and set out the fact that he has done so in the
-translator's jurat or affidavit, using the words provided in Annex 1 or
-2.
-7.  Once the witness has completed his Statement in his native language
-and signed it, the Statement should be translated by a translator who
-must then either: sign a jurat confirming that the translation is a faithful
-and accurate translation of the Statement; or provide a short affidavit
-to the same effect.
+the interpreter must carefully read the Statement to the Witness in that
+Witness’s own native language and set out the fact that the interpreter
+has done so in the translator's jurat or affidavit, using the words
+provided in Annex 1 or 2.
+7.  Once the witness has completed that witness’s Statement in that
+witness’s native language and signed it, the Statement should be
+translated by a translator who must then either: sign a jurat confirming
+that the translation is a faithful and accurate translation of the
+Statement; or provide a short affidavit to the same effect.
 8.  If a Witness is to testify either in person or by video-link, a copy of the
-original Statement in his native language and the English translation
-thereof must be provided to him well in advance of the hearing.
+original Statement in that Witness’s native language and the English
+translation thereof must be provided to the Witness well in advance of
+the hearing.
 9.  If a deposition or other Statement has been obtained and prepared
 abroad in compliance with the relevant country's laws, a translation of
 that deposition or other Statement must be filed at Court and served on
@@ -7749,20 +8235,20 @@ the other parties together with the original document.
 
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2015
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 10.  If a party files and serves a Statement in English (not being a translation
 into English) then the Court will be entitled to presume that this is a
-representation from that party and his attorney to the Court and to the
-other parties that the Witness is fluent in English and that he is willing
-and able to testify in English. In the event that the Court is subsequently
-satisfied that the Witness is not willing or able to testify in English, the
-Court will make such case-management orders as it sees fit, including,
-without limitation:
+representation from that party and that party’s attorney to the Court and
+to the other parties that the Witness is fluent in English and that the
+Witness is willing and able to testify in English. In the event that the
+Court is subsequently satisfied that the Witness is not willing or able to
+testify in English, the Court will make such case-management orders
+as it sees fit, including, without limitation:
 (1)  Whether or not the party is to be permitted to rely on the Statement;
 (2)  Whether or not the party is to be permitted to adduce a new
 Statement from the Witness in a foreign language in compliance
@@ -7787,11 +8273,12 @@ Chief Justice
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2015
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7799,7 +8286,7 @@ Consolidated as at 31st December, 2020
 Annex 1
 
 Certificate to be used where an affiant is unable to read or sign an affidavit
-written in his native language.
+written in that affiant’s native language.
 Sworn at … [place]
 this … day of … 20..
 Before me,
@@ -7833,16 +8320,16 @@ administer oath where affidavit sworn]
 
 GRAND COURT PRACTICE
 DIRECTION No 4 OF 2015
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 Annex 2
 
 Certificate to be used where a witness is unable to read or sign a witness
-statement written in his native language.
+statement written in that witness’s native language.
 
 I certify that I [name and address of authorised person] have read over the
 contents of this witness statement and the statement of truth to the witness
@@ -7858,15 +8345,16 @@ false witness statement, and signed/made* his/her mark* in my presence.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
+DIRECTION No. 5 OF 2015
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 5/2015
+GRAND COURT PRACTICE DIRECTION No. 5 OF 2015
 CAYMAN ISLANDS SUMMARY COURT - CRIMINAL CASE
 MANAGEMENT
 1. Purpose
@@ -7897,10 +8385,10 @@ affected; and
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -7934,11 +8422,12 @@ the case;
 (iv) Monitoring the progress of the case and compliance with
 directions;
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -7974,10 +8463,10 @@ by such means;
 (i)  At a hearing, in public or in private, or
 
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -8009,11 +8498,12 @@ may include a timetable for any hearing including the trial;
 (iii)  Where a direction has not been complied with, find out why,
 identify who was responsible, and take appropriate action.
 
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -8048,20 +8538,20 @@ affect the conduct of the trial or ancillary application; and
 10.1.4 May limit:
 
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 (i)  The examination, cross-examination or re-examination of a
 witness; and
 (ii) The duration of any stage of the hearing.
-10.1.5. The Case Management Form issued with this Practice
-Directions shall be completed (in the case of a represented
-defendant) by the Defence and Prosecution counsel and in the case
-of an unrepresented defendant by the presiding Magistrate with the
+10.1.5. The Case Management Form issued with this Practice Direction
+shall be completed (in the case of a represented defendant) by the
+Defence and Prosecution counsel and in the case of an
+unrepresented defendant by the presiding Magistrate with the
 assistance of the Prosecution Counsel.
 11. TIME LIMITS
 Note: The directions in this Part set down the maximum time-limits within
@@ -8075,26 +8565,29 @@ Timeframe for the completion of proceedings: summary matters
 be concluded within a period not exceeding 12 months from the
 date of the First Hearing.
 (ii)  In the event of conviction, the defendant should be sentenced by
-the Court before which he was convicted within a period not
-exceeding 56 days from the date of conviction, save only in the
-case of exceptional circumstances.
+the Court before which the defendant was convicted within a
+period not exceeding 56 days from the date of conviction, save
+only in the case of exceptional circumstances.
 Custody Cases
-11.2 In the event that a defendant is remanded to custody, his trial shall be
-concluded:
+11.2 In the event that a defendant is remanded to custody, that defendant’s
+trial shall be concluded:
 (i)  In the case of a matter triable in the Summary Court, within a
 period not exceeding 9 months, unless there are exceptional
 circumstances, from the date of the first hearing.
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
+
+
+
 12. ADJOURNMENTS
 Criteria for Grant of Adjournment
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-
-Consolidated as at 31st December, 2020
-
-
-
 12.1 Adjournments shall be granted only if the Court is satisfied that:
 (i)  There is good cause for an adjournment; and
 (ii)  An adjournment is necessary in meeting the interests of justice.
@@ -8109,33 +8602,40 @@ Court.
 granted where the grounds for the application could not reasonably
 have been known at the time the trial started or where there are
 exceptional reasons for justifying the delay.
-12.3 Applications for an adjournment should be rigorously scrutinized, in
+12.3 Applications for an adjournment should be rigorously scrutinised, in
 particular, the following factors to be taken into consideration:
 (i)  Summary justice should be speedy justice;
 (ii)  The more serious the charge, the more the public interest demands
 that a trial take place;
 (iv)  The age of the complainant and any other significant witnesses;
 (v)  Whether or not the refusal of an adjournment would compromise
-the defendant’s ability to fully present his defence; and
+the defendant’s ability to fully present that defendant’s defence;
+and
 (vi) The history of adjournments, at whose request any previous
 adjournments have been made and the reasons provided.
-Notes:
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+Note:
 1.  The overriding objective of this Practice Direction is the just and
 expeditious disposal of cases. This cannot be achieved by the Court
 readily granting adjournments without good cause being shown.
 Particular care is required in respect of applications that are made once
 a trial has been commenced and the general presumption in such cases
 should always be against an adjournment being granted.
-
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
-2. This Part applies equally to cases in which a defendant’s attorney has
+2.
+This Part applies equally to cases in which a defendant’s attorney has
 failed to attend. An attorney is obliged to notify the Court immediately
 should they become aware of a conflicting fixture. A defendant is not
 entitled to repeated adjournments to secure the right to legal
@@ -8153,27 +8653,29 @@ contact details;
 (b)  if the defendant is, or intends to be represented, details of
 representation shall be provided;
 (c)  if the defendant is not represented any intention or request on
-the part of the defendant that he will be legally represented
-shall be recorded;
+the part of the defendant that that defendant will be legally
+represented shall be recorded;
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
+
+
+
 (d)  an unrepresented defendant should be given an explanation of
-his or her rights, including, where appropriate, the right to:
+that defendant’s rights, including, where appropriate, the right
+to:
 (i)  bail;
-(ii)  silence, save in respect of confirmation of his or her name
-and contact details;
+(ii)  silence, save in respect of confirmation of that
+defendant’s name and contact details;
 (iii) a trial;
 (iv) an interpreter; and
 (e)  consideration of bail for unrepresented defendants in custody
 and any application for represented defendants, shall be taken
 (or adjourned to next earliest date);
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-
-Consolidated as at 31st December, 2020
-
-
-
 (iii) oral notification shall be given to the defendant of the date for the
 next hearing.
 Second Hearings
@@ -8184,14 +8686,24 @@ not guilty plea is entered.
 plea at the second hearing if the court determines that it is to be
 tried summarily.
 (iii) For indictable matters not yet committed for trial in the Grand
-Court, the defendant shall be asked whether or not he wishes to
-indicate a plea at the start of every hearing in the Summary Court.
+Court, the defendant shall be asked whether or not the defendant
+wishes to indicate a plea at the start of every hearing in the
+Summary Court.
 Venue Hearing
 13.3 (i)  A Venue Hearing shall only take place in either way cases.
 (ii)  Venue Hearings are to be conducted by a Magistrate and, wherever
 possible, this should be done at the same time as the First Hearing.
 (iii) The purpose of the Venue Hearing is to determine whether the
 matter should be tried or sentenced, as appropriate taking into
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 account any plea indication, in the Summary Court or the Grand
 Court.
 Accepting Guilty pleas
@@ -8204,34 +8716,36 @@ and that it is made with an appropriate understanding of the
 consequences.
 (ii) Where a defendant is unrepresented, before accepting a plea of
 guilty to any or all of the charges, the Magistrates must satisfy
-themselves by enquiring of the defendant that he acknowledges
-
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
-
-guilt and enters the plea voluntarily with an appropriate
-understanding of the consequences.
-(iii)  A Magistrate may refuse to accept any plea of guilty if he or she is
-not satisfied that any of the conditions set out in sub-Rule (i) above
-are not met and/or that it is not in the interests of justice to do so.
+themselves by enquiring of the defendant that the defendant
+acknowledges guilt and enters the plea voluntarily with an
+appropriate understanding of the consequences.
+(iii)  A Magistrate may refuse to accept any plea of guilty if the
+Magistrate is not satisfied that any of the conditions set out in sub-
+Rule (i) above are not met and/or that it is not in the interests of
+justice to do so.
 (iv)  If a plea of guilty is not accepted, the fact of the guilty plea having
 been given shall not be admissible as evidence of that person’s
 guilt in any subsequent trial in respect of that alleged offence.
 13.5 If the defendant is prepared to plead guilty to alternative offences from
-the one(s) with which he has been charged, he shall inform the
-Prosecution and the court upon arraignment.
+the one(s) with which the defendant has been charged, the defendant
+shall inform the Prosecution and the court upon arraignment.
 13.6Where the prosecutor requires an adjournment to consult with the
 Office of the Director of Public Prosecutions before accepting a plea to
 an alternative offence, the Court shall list the case for a hearing to take
 place in no later than 28 days.
 Notes:
-when accepting a guilty plea, the court must enquire whether that plea
+When accepting a guilty plea, the court must enquire whether that plea
 was offered by the defendant at an earlier stage in the proceedings. If
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
+
+
+
 so, the Prosecution must explain why it was not reasonable for that offer
 to have been accepted before.
 Preliminary Inquiries
@@ -8246,42 +8760,37 @@ Dated this 29th day of July 2015
 The Hon. Anthony Smellie
 Chief Justice
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2015
+
+Consolidated as at 31st December, 2023
+
 
 
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 5 OF 2015
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
-
-
-
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 5/2015
-
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
 
 6. Signatures
-
-
-
-
-
-
 
 
 
@@ -8295,15 +8804,16 @@ Case Management Hearing:
    Date:
 Magistrate
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2016
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 1/2016
+
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2016
 (GCR O.1, R.12)
 FINANCIAL SERVICES DIVISION - PROCEDURE RELATING TO THE
 COMMENCEMENT AND MANAGEMENT OF FINANCIAL SERVICES
@@ -8323,9 +8833,9 @@ Chief Justice, to assign every financial services proceeding, as defined
 in GCR O.72, r.1(2) to a named judge of the FSD at the time the
 proceeding is commenced.
 2.2 It is the responsibility of the petitioner/plaintiff's attorney to provide
-the Registrar with any and all information which appears to him to be
-relevant in determining which judge should be assigned to the matter.
-For example —
+the Registrar with any and all information which appears to that
+attorney to be relevant in determining which judge should be assigned
+to the matter. For example —
 (a) If the plaintiff's attorney considers that it would be appropriate for
 two or more related matters to be assigned to the same judge, this
 fact should be drawn to the attention of the Registrar in a letter
@@ -8333,11 +8843,11 @@ delivered with the originating process; or
 (b) If the plaintiff's attorney considers that it would be inappropriate
 for a matter to be assigned to a particular judge, for whatever
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 1/2016
+DIRECTION No. 1 OF 2016
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -8357,8 +8867,9 @@ of the assigned judge be included in the title of the proceeding as part
 of the cause number. It follows that the assigned judge's initials must
 be included as part of the cause number as it appears in all pleadings,
 affidavits and orders.
-3. Procedure for listing hearings
-3.1 The Registrar is responsible, pursuant to GCR 0.  72, r.5, for listing the
+3.
+Procedure for listing hearings
+3.1 The Registrar is responsible, pursuant to GCR O.  72, r.5, for listing the
 hearing of all matters pending in the FSD.
 3.2 With effect from 15th February 2016, all communications relating to
 the listing of the hearing of any FSD matter shall be addressed to the
@@ -8368,11 +8879,12 @@ include summonses for directions, case management conferences
 ("CMCs") (which may take the form of video or telephone conference
 calls), interlocutory applications and trials.
 
-GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2016
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -8382,7 +8894,7 @@ review the Court file.
 3.5 Practice Direction #1/2000 (Listing Forms) does not apply to the FSD.
 3.6 Notwithstanding that a primary objective of the FSD is to ensure the
 availability of judges, the Registrar of the FSD and Listing Officer are
-not authorized to fix any hearing date without the prior approval of the
+not authorised to fix any hearing date without the prior approval of the
 assigned judge.  If  the assigned judge is not already familiar with the
 issues or cannot readily ascertain the issues relevant to the proposed
 hearing by reviewing the Court  file,  the parties may be required to
@@ -8398,41 +8910,44 @@ hearings scheduled in the FSD for the ensuing month.
 4. Listing procedure in respect of Capital Reductions
 4.1 When presenting a petition for an order confirming a resolution for
 reducing the share capital of a company (under s.15 of the Companies
-Law) the petitioner's attorney is required (pursuant to GCR O.102, r.6)
-to issue a summons for directions at the same time as presenting the
-petition.
+Act (as amended and revised)) the petitioner's attorney is required
+(pursuant to GCR O.102, r.6) to issue a summons for directions at the
+same time as presenting the petition.
 4.2 The petitioner's attorney must provide the Registrar with a draft of the
 proposed order for directions including the timetable for the company
 meeting(s) and court hearing(s), together with a covering letter which
 explains whether and, if so, why the matter is particularly time
 sensitive.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 1/2016
+DIRECTION No. 1 OF 2016
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 4.3 If upon reading the petition, affidavit and written submissions, the
-assigned judge is satisfied that settling a list of creditors should be
-dispensed with under s.15 (3) or that the reduction is not an exceptional
-case where settlement of a list of creditors is required under s.15 (2),
+assigned Judge is satisfied that settling a list of creditors should be
+dispensed with under s.15(3) or that the reduction is not an exceptional
+case where settlement of a list of creditors is required under s.15(2),
 and the materials filed do not disclose any other reason for the assigned
-judge to require additional evidence or submissions, then he may make
-an order for directions without the need for a hearing. In all other cases
-he will direct the Registrar to fix a hearing in chambers.
-5. Listing procedure in respect of petitions for supervision orders
+judge to require additional evidence or submissions, then that Judge
+may make an order for directions without the need for a hearing. In all
+other cases that Judge will direct the Registrar to fix a hearing in
+chambers.
+5.
+Listing procedure in respect of petitions for supervision orders
 under s.124.
 5.1 Attorneys should anticipate that supervision orders pursuant to s.124 of
-the Companies Law will normally be made without the need for any
-hearing  (pursuant to CWR O.15 , r.5(1).)
+the Companies Act (as amended and revised) will normally be made
+without the need for any  hearing  (pursuant to CWR O.15 , r.5(1).)
 5.2 In the event that the petition gives rise to any issue in respect of which
 further evidence or submissions are required, the assigned judge may
 convene a CMC or (in consultation with the Registrar) direct the
 Listing Officer to fix a date for hearing the petition in open court.
-6. Applications for an order that a company be restored to the
+6.
+Applications for an order that a company be restored to the
 Register
 6.1 With effect from Monday 27th September 2010 applications made by
 a company or one of its members, which are governed by GCR  O.102,
@@ -8445,12 +8960,13 @@ Registrar will -
 (b) fix a hearing date; and
 (c) give notice of the hearing to the applicant by e-mail.
 
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 1 OF 2016
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
+
 
 
 
@@ -8463,70 +8979,75 @@ heard, the hearing will be fixed on a date not less than 21 days or more
 that 28 days after the date on which the petition is presented.
 7. Applications for a direction that payment of court fees be deferred
 7.1 An application by an official liquidator or officeholder for a direction,
-pursuant to Rule 6(4) of the Court Fees Rules 2009 (as amended), that
-payment of court fees be deferred must be made to the assigned judge.
+pursuant to Rule 6(4) of the Court Fees Rules (as amended and
+revised), that payment of court fees be deferred must be made to the
+assigned judge.
 7.2 Such applications should be made by letter signed by the official
 liquidator or officeholder personally, addressed to the assigned judge
 and sent to the Registrar.
-7.3 The application will be determined by the assigned judge and his
-decision will be communicated to the applicant and the Registrar by the
-judge's personal assistant.
+7.3 The application will be determined by the assigned Judge and that
+Judge’s decision will be communicated to the applicant and the
+Registrar by the judge's personal assistant.
 7.4 In the event that the application is refused, the official liquidator or
-officeholder shall have the right to ask the judge to reconsider his
-decision, for which purpose the applicant may ask the judge's personal
-assistant to fix an appointment for him to appear before the judge in
-person.
+officeholder shall have the right to ask the Judge to reconsider that
+Judge’s decision, for which purpose the applicant may ask the Judge's
+personal assistant to fix an appointment for that applicant to appear
+before the Judge in person.
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2016
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 7.5 The purpose of Rule 6(4) is to ensure that an officeholder who is
 required or entitled to make an application to the Court in the
 performance of a legal duty in circumstances where the court fees will
-be payable out of a fund under his control, should not be deterred from
-performing his duty by being put in the position of having to pay the
-court fees out of his own pocket.
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-
-Consolidated as at 31st December, 2020
-
-
-
+be payable out of a fund under that officeholder’s control, should not
+be deterred from performing that officeholder’s duty by being put in
+the position of having to pay the court fees out of that officeholder’s
+own pocket.
 7.6 For the purposes of determining whether an official liquidator has
-under his control "sufficient money with which to pay the fees
-immediately" within the meaning of Rule 6(4), the judge will have
+under that liquidator’s control "sufficient money with which to pay the
+fees immediately" within the meaning of Rule 6(4), the judge will have
 regard to the general rules as to priority contained in CWR Order 20,
 the effect of which is that court fees rank ahead of an official
 liquidator's remuneration.
 7.7 If the officeholder does have some cash or cash equivalent assets under
-his control, his application letter must state (a) the amount which is
-immediately available; (b) the amount which is likely to become
-available to him within the next 90 days; (c) the purposes for which he
-intends to spend such cash over the next 90 days; and (d) whether he
-has received any remuneration or holds funds in tru st for that purpose.
-8. Applications for a direction that multiple proceedings be treated as
+that officeholder’s control, that officeholder’s application letter must
+state (a) the amount which is immediately available; (b) the amount
+which is likely to become available to that officeholder within the next
+90 days; (c) the purposes for which the officeholder intends to spend
+such cash over the next 90 days; and (d) whether the officeholder has
+received any remuneration or holds funds in trust for that purpose.
+8.
+Applications for a direction that multiple proceedings be treated as
 "consolidated" for the purposes of assessing court fees
 8.1 An application by a petitioner/plaintiff for a direction that two or more
-separate proceedings governed by the Companies Winding Up Rules
-or GCR O.102 be treated as consolidated into one for the purposes of
+separate proceedings governed by the Companies Winding Up Rules or
+GCR O.102 be treated as consolidated into one for the purposes of
 calculating the amount of fixed fees and/or court hearing fees payable
-pursuant to Rules 3 and/or 5 of the Court Fees Rules 2009 (as amended)
-must be made to the Registrar.
+pursuant to Rules 3 and/or 5 of the Court Fees Rules (as amended and
+revised) must be made to the Registrar.
 8.2 Such applications should be made by letter addressed to the Registrar
 at the time of filing the originating process.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2016
+
+Consolidated as at 31st December, 2023
+
+
+
 8.3 The application will be determined by the assigned judge and the
 provisions of paragraphs 7.3 and 7.4 above shall apply.
 9. Case Management Conferences
 9.1 Without prejudice to the requirements of O.72, r.4(2), the assigned
-judge may convene a CMC whenever he thinks fit.
-
-
-GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-
+Judge may convene a CMC whenever that Judge thinks fit.
 
 9.2 A CMC may take the form of a telephone conference call, especially if
 foreign lawyers and leading counsel have been retained by any of the
@@ -8536,21 +9057,30 @@ Registrar will direct one of the parties to set up the call and circulate
 the dial-in instructions and codes to the judge and all the parties.
 9.4 The etiquette for telephonic CMCs requires that all participating
 attorneys (apart from leading counsel or foreign lawyers who may
-participate remotely) must be present in the court room or judge's
-chambers and be on line before the appointed time, so that the judge
-will be the last person to join the conference, whereupon he will ask all
-the participants to identify themselves.
+participate remotely) must be present in the court room or Judge's
+chambers and be on line before the appointed time, so that the Judge
+will be the last person to join the conference, whereupon the Judge will
+ask all the participants to identify themselves.
 
 Where the CMC will not be determinative of substantive issues, the
 judge may, in advance to the hearing dispense with the need for the
-attorney(s) to be present at Court and, in which event; the other
+attorney(s) to be present at Court and, in which event, the other
 provisions of this practice direction will apply accordingly.
 9.5 Telephonic CMC's may not be tape recorded without the consent of the
 Judge. If the Judge permits or directs that the CMC be tape recorded,
-he will direct that a written transcript be prepared, sent to the judge and
-circulated amongst the parties. Whenever a CMC is not tape recorded,
-the note taken or approved by the judge will constitute the official
-record.
+the Judge will direct that a written transcript be prepared, sent to the
+judge and circulated amongst the parties. Whenever a CMC is not tape
+recorded, the note taken or approved by the judge will constitute the
+official record.
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2016
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 9.6 Hearing dates may be fixed by the assigned judge during the course of
 a CMC and, in appropriate cases, CMCs may be convened for the
 principal purpose of fixing the date for the trial or further hearings.
@@ -8558,15 +9088,6 @@ principal purpose of fixing the date for the trial or further hearings.
 10 .1Judges of the FSD may conduct CMCs and, in appropriate cases, hear
 summonses for directions and interlocutory applications by means of
 telephone or video conferences when they are off the Island.
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 1/2016
-
-Consolidated as at 31st December, 2020
-
-
 
 10.2 Paragraphs 9.4 and 9.5 above shall apply to any hearing which takes
 place by telephone or video conference.
@@ -8582,33 +9103,36 @@ Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO: 1 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO: 1 OF 2017
 Payments into Court of trust funds under section 69 of the Trusts
-Law and Grand Court Rules Order 92 (GCR O. 92).
+Act and Grand Court Rules Order 92 (GCR O. 92).
 
-Payments into Court of trust funds under section 69 of the Trusts Law and
-Grand Court Rules Order 92 (GCR O. 92).
+Payments into Court of trust funds under section 69 of the Trusts Act (as
+amended and revised) and Grand Court Rules (as amended and revised)
+Order 92 (GCR O. 92).
 
-1. Section 69 of the Trusts Law prescribes a special jurisdiction and
-procedure for payments into court by trustees. It is a form of relief
-afforded to trustees who may, for a variety of recognized reasons, wish
-to relieve themselves of the responsibility for holding trust funds.
-Examples are where a trustee is unable to obtain a discharge for the
-funds (such as where the beneficiary of the trust is a minor or a patient)
-or where a beneficiary refused to consent to the sale of trust property
-against the wishes of the majority of beneficiaries. If a trustee is in
-doubt as to who is entitled to a fund in his hands, GCR O.85 is generally
-available for the purpose of getting the point decided and if so, this
-course should be followed instead of the funds being lodged in Court
-under section 69 of the Trusts Law.
+1. Section 69 of the Trusts Act (as amended and revised) prescribes a
+special jurisdiction and procedure for payments into court by trustees.
+It is a form of relief afforded to trustees who may, for a variety of
+recognised reasons, wish to relieve themselves of the responsibility for
+holding trust funds. Examples are where a trustee is unable to obtain a
+discharge for the funds (such as where the beneficiary of the trust is a
+minor or a patient) or where a beneficiary refused to consent to the sale
+of trust property against the wishes of the majority of beneficiaries. If
+a trustee is in doubt as to who is entitled to a fund in that trustee’s hands,
+GCR O.85 is generally available for the purpose of getting the point
+decided and if so, this course should be followed instead of the funds
+being lodged in Court under section 69 of the Trusts Act (as amended
+and revised).
 
 2. For the purposes of section 69, the applicable rule is GCR Order 92 rule
 2. Where there are as yet no proceedings before the Court, the
@@ -8616,33 +9140,38 @@ applicable rule is sub-rule 2(3), in which case the required affidavit
 prescribed by sub-rule 2(1) must be filed with the Accountant General
 of the Court, instead of directly with the Court.
 
-3. In the case of a trust fund which is already the subject of proceedings
-before  the Court, the applicable procedure is prescribed by sub-rule
-2(2) which requires the affidavit prescribed by sub-rule (1) to be filed
-directly with the Comt and a copy served upon the Accountant General
-of the Court.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO: 1 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-4. Monies paid in under sub-rule 2(2) or 2(3) will be held in escrow in a
+3.
+In the case of a trust fund which is already the subject of proceedings
+before  the Court, the applicable procedure is prescribed by sub-rule
+2(2) which requires the affidavit prescribed by sub-rule (1) to be filed
+directly with the Court and a copy served upon the Accountant General
+of the Court.
+4.
+Monies paid in under sub-rule 2(2) or 2(3) will be held in escrow in a
 bank account by the Accountant General.
 
-5. Notice of the payment in must be served upon every interested party by
+5.
+Notice of the payment in must be served upon every interested party by
 the trustee in keeping with rule 3.
 
-6. Any interested party will then be able to apply to the Court for payment
+6.
+Any interested party will then be able to apply to the Court for payment
 out under rule 4.
 
-7. This practice is to be distinguished from that for dealing with payments
-into Court in relation to actions for debt or damages (see OCR Order
-22); or in relation to orders for security for costs (as permitted by OCR
-Order 23 rule 2); or in relation to interpleader proceedings (OCR Order
+7.
+This practice is to be distinguished from that for dealing with payments
+into Court in relation to actions for debt or damages (see GCR Order
+22); or in relation to orders for security for costs (as permitted by GCR
+Order 23 rule 2); or in relation to interpleader proceedings (GCR Order
 17 rule 4(c)).
 
 
@@ -8651,29 +9180,31 @@ l August 2017
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 2 OF 2017
 Registration of Foreign Maintenance Orders or Judgments Sections
-14, 22 and 23 of the Maintenance Law (1996 Revision) ("the Law")
+14, 22 and 23 of the Maintenance Act (as amended and revised) ("the
+Law")
 
 
 INTRODUCTION
-The Maintenance Law (1996 Revision) ("the Law") in sections 14, 22 and
-23, provides for the enforcement in the Island s of certain foreign orders and
-judgments by way of registration. In broad terms, these are the orders or
-judgments of the courts of England, Ireland and Jamaica and of courts of
-countries (or of jurisdictions within countries) which are designated by
-Order made by the Governor-in-Cabinet and referenced within schedules to
-the Law. To date only the courts of Belize and two Canadian Provinces (the
-Yukon and Ontario) have been referenced within schedules by Orders made
-under the Law.
+The Maintenance Act (as amended and revised) ("the Law") in sections 14,
+22 and 23, provides for the enforcement in the Island s of certain foreign
+orders and judgments by way of registration. In broad terms, these are the
+orders or judgments of the courts of England, Ireland and Jamaica and of
+courts of countries (or of jurisdictions within countries) which are
+designated by Order made by the Cabinet and referenced within schedules
+to the Law. To date only the courts of Belize and two Canadian Provinces
+(the Yukon and Ontario) have been referenced within schedules by Orders
+made under the Law.
 
 The process of registration is meant to be simple and direct, avoiding the
 need to prove the foreign order or judgment by way of suit. It is nonetheless
@@ -8687,43 +9218,47 @@ Summary Court.
 This practice direction explains the procedure - adopted from Grand Court
 Rules Order 71 which prescribes the procedure for the enforcement of
 foreign judgments under the Foreign Judgments Reciprocal Enforcement
-Law (1996 Revision) (the "F.J.R.E.L."). Like under the Law, under the
-F.J.R.E.L., only the judgments of those foreign countries or territories
-scheduled by Order of the Governor-in-Cabinet (and in the case of the
-F.J.R.E.L regarded as providing reciprocity) can be enforced by way of
-registration. Here too under F.J.R.E.L, at present, only the judgments of a
+Act (as amended and revised) (the "F.J.R.E.L."). Like under the Law, under
+the F.J.R.E.L., only the judgments of those foreign countries or territories
+scheduled by Order of the Cabinet (and in the case of the F.J.R.E.L regarded
+as providing reciprocity) can be enforced by way of registration. Here too
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-limited number of courts are enforceable by registration - those of the
-Superior Courts of Australia and its External Territories.
+under F.J.R.E.L, at present, only the judgments of a limited number of
+courts are enforceable by registration - those of the Superior Courts of
+Australia and its External Territories.
 
 Other than under the Law and under the F.J.R.E.L, it remains the position
 that foreign judgments can be enforced within the Islands only by way of
 being sued upon at common law.
 
 DIRECTIONS:
-1. The Clerk of the Court shall be the "Prescribed Officer" for the
+1.
+The Clerk of the Court shall be the "Prescribed Officer" for the
 purposes of section 14, 22 and 23 of the Law.
 
-2. The Prescribed Officer shall maintain a Register of Foreign
+2.
+The Prescribed Officer shall maintain a Register of Foreign
 Maintenance Orders and Judgments ("the Register"). The Register will
 be a public record.
 
-3. Upon receipt of an order or judgment of a foreign court capable of
+3.
+Upon receipt of an order or judgment of a foreign court capable of
 registration under the Law, the Prescribed Officer shall apply to the
 Grand Court by ex parte originating summons for the registration of the
 foreign order or judgment.  Where the foreign order or judgment was
 made by a court which is not a court of superior jurisdiction, the
 Prescribed Officer shall apply to the Summary Court.
 
-4. An application for registration must be supported by an affidavit by the
+4.
+An application for registration must be supported by an affidavit by the
 Prescribed Officer:
 (a) exhibiting the order or judgment or certified (or otherwise duly
 authenticated) copy thereof and where the judgment is not in the
@@ -8731,17 +9266,18 @@ English language, a translation thereof in the English language
 certified by a notary public or authenticated by affidavit;
 (b) stating the name and the usual or last known place of abode or
 business of the judgment creditor and judgment debtor
-respectively, so far as known to the prescribed officer or as
-disclosed in the foreign order or judgment;
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
+
+respectively, so far as known to the prescribed officer or as
+disclosed in the foreign order or judgment;
 (c) stating to the best of the information or belief of the Prescribed
 Officer:
 
@@ -8771,24 +9307,27 @@ be entered in the Register and served upon the judgment debtor by
 notice of its registration;
 (d) Notice of registration of a foreign order or judgment (with the
 order or judgment of the foreign court attached) must be served
-upon the judgment debtor by delivering it to him personally at his
-usual or last known place of abode  or business as identified in
-keeping with paragraph 4(b) above.
+upon the judgment debtor by delivering it to the judgement debtor
+personally at that judgment debtor’s usual or last known place of
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 2 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-6. Execution shall not issue for a foreign order or judgment registered
+abode  or business as identified in keeping with paragraph 4(b)
+above.
+
+6.
+Execution shall not issue for a foreign order or judgment registered
 under the Law until after the period of time for compliance with the
 terms of the foreign order or judgment has expired.
 
-7. An application for execution shall be supported by an affidavit of
+7.
+An application for execution shall be supported by an affidavit of
 service of the notice of registration of the foreign order or judgment
 and the order granting leave for its registration.
 
@@ -8799,11 +9338,12 @@ l August 2017
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO 3 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -8820,9 +9360,9 @@ make for the purpose of assisting them in producing the transcripts of
 proceedings in criminal cases.
 The stenographers are engaged to provide verbatim records of proceedings
 in Grand Court criminal cases. While section 53(3) of the Criminal
-Procedure Code (2014 Revision) ("the CPC") contemplates that this would
-include criminal proceedings before the Summary Courts, resources have
-only ever allowed for this to be done in the Grand Court.
+Procedure Code (as amended and revised) ("the CPC") contemplates that
+this would include criminal proceedings before the Summary Courts,
+resources have only ever allowed for this to be done in the Grand Court.
 The notes kept by the Chief Magistrate and Magistrates will continue to
 comprise the official record of proceedings in the Summary Courts.
 Consideration is being given to the introduction of a digital audio recording
@@ -8835,17 +9375,21 @@ in which evidence is recorded in any proceedings before any criminal court.
 These directions proceed on the basis of that provision (and of course on
 the basis of the authority vested by section 95(7) of the Constitution) and
 are intended to explain and clarify the established practice.
-1. Criminal Cases:
-Official Transcripts
 
-Grand Court Practice Directions (2021 Consolidation)
+
+
+
 GRAND COURT PRACTICE
 DIRECTION NO 3 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
+1.
+Criminal Cases:
+Official Transcripts
 The transcript of criminal proceedings recorded by the stenographers
 and certified as correct by certificates given by the stenographers in
 keeping with the terms of section 53 (4) of the CPC, will be the official
@@ -8873,20 +9417,21 @@ of directing the trials. As these will be in draft, the obvious reason why
 the same service may not be extended to the attorneys (or defendants
 in person), is the likelihood that they would seek to rely upon the draft
 transcripts as a conclusive record of whatever aspect of the proceedings
-they seek to emphasize, even while they have not yet been certified.
+they seek to emphasise, even while they have not yet been certified.
 More specifically, attorneys would seek to rely upon the draft transcript
 for the purposes of examining or cross-examining the present or
-upcoming witnesses, an exercise that would be permissible only if the
-transcript is certified.
 
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION NO 3 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
+
+upcoming witnesses, an exercise that would be permissible only if the
+transcript is certified.
 
 Attorneys will nonetheless still be able to call upon the stenographers,
 as the need may arise from time to time during a trial, to confirm any
@@ -8915,20 +9460,20 @@ reasonably suffice for the filing and presentation of appeals.
 of Appeal and the Grand Court
 The stenographers have been extremely helpful in the Court of Appeal
 and the Grand Court by recording and transcribing ex tempore
+
+8 See Court of Appeal Rule 33A, as introduced by the Court of Appeal (Amendment) Rules 2009.
+
+GRAND COURT PRACTICE
+DIRECTION NO 3 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
 judgments in both criminal and civil appeals and cases. In Grand Court
 criminal cases the stenographers will provide directly to the judge the
 transcript they have prepared of any ex tempore judgment or ruling.
-
-88 See Court of Appeal Rule 33A, as introduced by the Court of Appeal (Amendment) Rules 2009.
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION NO 3 OF 2017
-
-Consolidated as at 31st December, 2020
-
-
-
 The judge will then make any amendments, if necessary, and return the
 transcript directly back to the stenographer. If it is required for purposes
 of an appeal, that transcript will be included in the appeal bundle. (In
@@ -8943,7 +9488,8 @@ transcription of ex tempore judgments will for civil cases, be provided
 if exceptionally required by a judge.
 This practice will continue subject to the directions below which will
 apply more generally to the practice in civil cases.
-4. Stenographers notes and transcripts for civil cases.
+4.
+Stenographers notes and transcripts for civil cases.
 The Judicial Administration remains unable to provide stenographer
 services for civil cases generally although this may change with
 changes to Government personnel policy to allow for the engagement
@@ -8957,13 +9503,12 @@ official record of the proceedings. Failing such agreement and
 approval, the judge's notes of the proceedings will be the official
 record.
 
-
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION NO 3 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -8973,46 +9518,46 @@ recording equipment for the recording of chambers proceedings in all
 divisions of the Grand Court.
 Such recordings will be made (with the prior approval of the judge) and
 the disc provided to the parties for transcription at their expense.
-The transcription will not be regarded as an authorized transcript of the
+The transcription will not be regarded as an authorised transcript of the
 proceedings unless and until so approved by the judge; failing which,
 the judge's notes of the proceedings will be the official record.
 6. Back Up Audio Recordings (BUARs)
-x Such recordings will be made (with the prior approval of the
+ Such recordings will be made (with the prior approval of the
 judge) and the disc provided to the parties for transcription at
 their expense.
-x BUARs, where they are made, will be the work product of the
+ BUARs, where they are made, will be the work product of the
 stenographers, kept for their assistance in providing the official
 transcripts of the court.
-x The BUARs are not expected to be provided to anyone unless
+ The BUARs are not expected to be provided to anyone unless
 so ordered by the court under the following circumstances.
-x Upon a written application explaining why it is thought that any
+ Upon a written application explaining why it is thought that any
 part of an official transcript is erroneous, a judge may direct that
 the BUARs are played back by the stenographer for comparison
 with the official transcript. This will be allowed in criminal
 cases only and when Defence and Crown Counsel are both
 present or where the applicant is a defendant in person, only
-when the defendant (or an authorized representative) and
+when the defendant (or an authorised representative) and
 Crown Counsel are both present.
-x A written record will be made of the exercise and of the
+ A written record will be made of the exercise and of the
 outcome by the stenographer and must be signed by the
 stenographer and both parties.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO 3 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-x Where a discrepancy is found as between the BUARs and the
+ Where a discrepancy is found as between the BUARs and the
 official transcript, this will immediately be brought to the
 attention of a judge (preferably the trial judge if available) who
 will decide (if appropriate after consultation with the parties)
 what steps if any should be taken.
-x In no circumstances will BUARs simply be handed over to any
-party.111111111
-x BUARs (when kept and relied upon by the stenographer for
+ In no circumstances will BUARs simply be handed over to any
+party.2
+ BUARs (when kept and relied upon by the stenographer for
 provision of transcripts) will be kept for a period of 5 years to
 allow for the expiry of any time for appeal.
 
@@ -9023,15 +9568,17 @@ allow for the expiry of any time for appeal.
 
 
 
-1 This direction, while recognising the right of an accused person under section 7 of the Constitution to any record
-of the proceedings (cf State of Mauritius [2017] UK PC 16), also recognizes the need for the proper management
-of the Court Records of and of the demands upon the time of Court officials, in particular the court stenographers.
+2 This direction, while recognising the right of an accused person under section 7 of the Constitution to any
+record of the proceedings (cf State of Mauritius [2017] UK PC 16), also recognises the need for the proper
+management of the Court Records of and of the demands upon the time of Court officials, in particular the court
+stenographers.
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION NO: 4 OF 2017
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9039,7 +9586,7 @@ Consolidated as at 31st December, 2020
 GRAND COURT PRACTICE DIRECTION NO: 4 OF 2017
 Filing of Winding Up Petitions
 
-The filing of a petition to wind up a company if publicized can cause
+The filing of a petition to wind up a company if publicised can cause
 irreparable harm to its reputation, even if the petition is ultimately dismissed
 for lack of merit.
 To address this mischief, the Companies Winding Up Rules (CWRs)
@@ -9062,16 +9609,16 @@ entered on the Register other than in keeping with the terms of the
 order or subsequent order.
 2. Contributory's Petition
 (a) Upon presentation of a contributory's petition, the petitioner must
-at the same time issue a summons for direction in respect of the
+at the same time issue a summons for directions in respect of the
 matters contained in CWR Rule 12, which will include directions
 as to whether or not the petition is to be advertised.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO: 4 OF 2017
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9083,7 +9630,8 @@ hearing the summons for directions.
 (c) Unless and until the Judge has fixed a date for hearing the
 summons for directions or otherwise directs, the petition shall not
 be entered upon the Register.
-3. Authority's Petition
+3.
+Authority's Petition
 (a) Prior to presenting a petition, the Authority's attorney must apply
 in writing (by letter or email) to the FSD Registrar to have the
 proceeding assigned to a Judge and to fix a date for hearing the
@@ -9099,16 +9647,17 @@ Chief Justice
 4 August 2017
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No: 1 of 2018
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION No: 1 of 2018
-Court-to-court Communications and cooperation in cross-border
+Court-to-court communications and cooperation in cross-border
 insolvency and restructuring cases
 
 The Guidelines – what they cover and when they should be used.
@@ -9139,11 +9688,11 @@ respective officeholders which protocol is then approved by the Court
 (and other courts involved as required) or by a separate order of the
 Court without a protocol (and orders of the other courts involved as
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No: 1 of 2018
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9181,35 +9730,36 @@ the Guidelines.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No: 1 of 2018
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 Official liquidators of Cayman Islands companies
 6.  Official liquidators of Cayman Islands incorporated companies subject
-to an official liquidation under Part V of the Companies Law (2016
-Revision) are already under a duty, pursuant to Order 21, r.2(1) of the
-Companies Winding Up Rules (CWRs), to consider whether or not it
-is appropriate to enter into an international protocol with any foreign
-officeholder (in a case in which the company in liquidation is subject
-to a concurrent bankruptcy proceeding under the law of a foreign
-country or has assets located in a foreign country which are the subject
-of a bankruptcy proceeding or receivership under the law of that
-country).
+to an official liquidation under Part V of the Companies Act (as
+amended and revised) are already under a duty, pursuant to Order 21,
+r.2(1) of the Companies Winding Up Rules (CWRs), to consider
+whether or not it is appropriate to enter into an international protocol
+with any foreign officeholder (in a case in which the company in
+liquidation is subject to a concurrent bankruptcy proceeding under the
+law of a foreign country or has assets located in a foreign country which
+are the subject of a bankruptcy proceeding or receivership under the
+law of that country).
 
 
 The purpose of such a protocol is to promote the orderly administration
 of the estate of the company to avoid duplication of work and conflict
-between the official liquidator and the foreign officeholder (CWR 0.21,
-r.2(2)) and the protocol only takes effect when approved both by the
-Court and the foreign court (CWR 0.21, r.2(3)). The CWRs provide
+between the official liquidator and the foreign officeholder (CWR
+O.21, r.2(2)) and the protocol only takes effect when approved both by
+the Court and the foreign court (CWR O.21, r.2(3)). The CWRs provide
 that the protocol may define and allocate responsibilities between the
 official liquidator and the foreign officeholder in respect of the various
-matters set out in CWR 0.21, r.3. These include procedures for the
+matters set out in CWR O.21, r.3. These include procedures for the
 exchange of information between the officeholders; procedures for
 reporting to creditors and/or contributories and procedures for
 coordinating sanction applications made to the Grand Court and the
@@ -9219,17 +9769,17 @@ foreign court.
 Consideration should be given by official liquidators to the
 incorporation of the Guidelines into the international protocol.
 
-7.  While Official liquidators of Cayman Islands incorporated companies
+7.  While official liquidators of Cayman Islands incorporated companies
 are required to consider whether to enter into an international protocol
-which deals with the matters set out in CWR 0.21, r.3 they are not
+which deals with the matters set out in CWR O.21, r.3 they are not
 required to limit any protocol they enter into to such matters. The
 protocol may, subject to the approval of the Court, cover other matters
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No: 1 of 2018
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9262,22 +9812,23 @@ May 31, 2018
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2019
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION NO. 1 OF 2019
 DIRECTIONS FOR PROCEEDINGS BROUGHT UNDER SECTION 238
-OF THE COMPANIES LAW (AS REVISED)
+OF THE COMPANIES ACT
 
 Upon the presentation of a petition pursuant to section 238 of the
-Companies Law (as Revised), the party presenting the petition must at the
-same time issue a summons seeking directions in respect of the following
-matters:
+Companies Act (as amended and revised), the party presenting the petition
+must at the same time issue a summons seeking directions in respect of the
+following matters:
 
 1. The opening and population of, and access to, an indexed electronic
 data room (or other proposal) for maintaining documents relevant to
@@ -9302,25 +9853,30 @@ and information relevant to the fair value of the subject company;
 memorandum; and
 (f) the exchange of supplemental expert witness reports.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION NO. 1 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
-5. The manner in which evidence is to be given.
+5.
+The manner in which evidence is to be given.
 
-6. If evidence is directed to be given by affidavit, directions relating to
+6.
+If evidence is directed to be given by affidavit, directions relating to
 cross-examination of the deponent/s.
 
-7. The listing of any case management conference.
+7.
+The listing of any case management conference.
 
-8. The listing of the trial of the petition.
+8.
+The listing of the trial of the petition.
 
-9. Such other procedural matters as the party thinks fit.
+9.
+Such other procedural matters as the party thinks fit.
 
 
 
@@ -9334,15 +9890,16 @@ February 26, 2019
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 2/2019
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 2 OF 2019
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 2/2019
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2019
 Adoption of Judicial Insolvency Network Modalities
 For Court-To-Court Communications
 
@@ -9376,14 +9933,14 @@ made.
 Dated this 31st day of July 2019
 
 Hon. Anthony Smellie
+Chief Justice
 
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2019
+DIRECTION No. 2 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9410,20 +9967,21 @@ in Cross-Border Insolvency Matters (the “Guidelines”) issued by the
 Judicial Insolvency Network in October 2016.
 
 3.  These Modalities contemplate contact being initiated by an “Initiating
-Judge” (defined below). The parties before such judge may request him
-or her to initiate such contact, or the Initiating Judge may seek it on his
-or her own initiative.
+Judge” (defined below). The parties before such judge may request that
+Judge to initiate such contact, or the Initiating Judge may seek it on that
+Intitating Judge’s own initiative.
 
 4.  In this document:
 (a)  “Initiating Judge” refers to the judge initiating communication in
 the first instance;
 
 
-GRAND COURT PRACTICE
-DIRECTION No. 2/2019
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2019
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -9452,17 +10010,17 @@ conference capabilities, any secure channel email capacity, etc.).
 
 Initiating communication
 8.  To initiate communication in the first instance, the Initiating Judge may
-require the parties over whom he or she exercises jurisdiction to obtain
-the identity and contact details of the Facilitator of the other court in
-the Parallel Proceedings, unless the information is already known to the
-Initiating Judge.
+require the parties over whom that Judge exercises jurisdiction to
+obtain the identity and contact details of the Facilitator of the other
+court in the Parallel Proceedings, unless the information is already
+known to the Initiating Judge.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2019
+DIRECTION No. 2 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9500,11 +10058,12 @@ differences); and
 (g)  the specific issue(s) on which communication is sought by the
 Initiating Judge.
 
-GRAND COURT PRACTICE
-DIRECTION No. 2/2019
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2019
+
+Consolidated as at 31st December, 2023
 
 
 
@@ -9539,19 +10098,19 @@ and the Receiving Judge in accordance with any protocol or order for
 communication and cooperation in the Parallel Proceedings.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 2/2019
+DIRECTION No. 2 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 15.  If the Receiving Judge wishes to by-pass the use of a Facilitator, and
-the Initiating Judge has indicated that he or she is amenable, the judges
-may communicate with each other about the arrangements for the
-communication without the necessity for the participation of counsel or
-the parties.
+the Initiating Judge has indicated that that Initiating Judge is amenable,
+the judges may communicate with each other about the arrangements
+for the communication without the necessity for the participation of
+counsel or the parties.
 
 16.  Nothing in this document should limit the discretion of the Initiating
 Judge to contact the Receiving Judge directly in exceptional
@@ -9562,15 +10121,16 @@ circumstances.1
 
 1 http://jin-global.org/content/jin/pdf/Modalities_for_court-to-court_communication.pdf
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 3/2019
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 3 OF 2019
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-GRAND COURT PRACTICE DIRECTION No. 3/2019
+
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2019
 PROCEEDINGS IN THE FAMILY DIVISION OF THE GRAND COURT:
 COSTS ESTIMATES
 
@@ -9588,13 +10148,13 @@ Therefore:
 (I)  Subject  to paragraph (2), no later than 3 p.m. on the last working day
 prior to each court hearing each party shall exchange with each other
 and deliver to the court a written estimate in Form A of the costs
-incurred by him or her up to the date of that hearing.
+incurred by each party up to the date of that hearing.
 
 (2)  Not less than 14 days before the date fixed for the final hearing of an
 application for ancillary relief, each party must (unless the Court directs
 otherwise) file with the Court and serve on the other party a statement
 in Form B giving full particulars of all costs in respect of the
-proceedings which he or she has incurred or expects to incur, to enable
+proceedings which each party has incurred or expects to incur, to enable
 the court to take account of the parties' liabilities for costs when
 deciding what order (if any) to make for ancillary relief.
 
@@ -9603,11 +10163,11 @@ the extent necessary for the proper management or disposal of the case that
 compliance be insisted upon, orders for costs can be made against either
 party in default or against defaulting lawyers. Those who default may find
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 3/2019
+DIRECTION No. 3 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9623,35 +10183,37 @@ Attachments:     Form A
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 3/2019
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 3 OF 2019
 
-Consolidated as at 31st December, 2020
-
-
-
-
-
-Grand Court Practice Directions (2021 Consolidation)
-GRAND COURT PRACTICE
-DIRECTION No. 3/2019
-
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
 
 GRAND COURT PRACTICE
-DIRECTION No. 4/2019
-Grand Court Practice Directions (2021 Consolidation)
+DIRECTION No. 3 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-GRAND COURT PRACTICE DIRECTION No. 4/2019
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 4 OF 2019
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 4 OF 2019
 Criminal Procedure - Remand Warrants where defendant found unfit
 to plead - Committal Warrants where defendant found to be not
 guilty by reason of insanity
@@ -9659,13 +10221,13 @@ guilty by reason of insanity
 
 l.  By sections 48 and 122 (2) of the Criminal Procedure Code ("the
 Code"), persons who are found to be unfit to plead are described as " of
-unsound mind and incapable of making (his or her) defence"or as
+unsound mind and incapable of making (his or her) defence" or as
 "insane and unfit to stand triaI". Such persons are awaiting trial as
 defendants and, where not released on bail into the custody of a
 guardian in keeping with section 48(2), are remanded by the Court on
 report to the Governor, pending fitness to stand trial. The Governor
 may then order the defendant to be detained in any hospital or other
-place appointed which will usually be Her Majesty's Prison
+place appointed which will usually be His Majesty's Prison
 [(Northward or Fairbanks) as the case may be] because there is, for the
 time being, no other facility available.
 
@@ -9677,7 +10239,7 @@ they are remanded.
 
 Accordingly, a warrant for remand of such a defendant shall specify, in
 keeping with section 48(3) of the Code, that "the defendant has been
-found by the Court to be un fit to stand trial and is remanded to Her
+found by the Court to be un fit to stand trial and is remanded to His
 Majesty's Prison [(Northward or Fairbanks) as the case may be] until
 further order of the Court or until discharged by order of the
 Governor".
@@ -9687,15 +10249,16 @@ In keeping with section 50 of the Code, the proceedings may be later
 resumed by the direction of the Court.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
-DIRECTION No. 4/2019
+DIRECTION No. 4 OF 2019
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-2. Similar concerns attend the committal of persons who have been found
+2.
+Similar concerns attend the committal of persons who have been found
 not guilty by reason of insanity pursuant to section 158 and are to be
 remanded pursuant to section 159 of the Code.
 
@@ -9704,18 +10267,19 @@ Section 159(1) provides that the Court shall order such persons to be
 conveyed to any hospital or other place for the time being appointed
 under any law to be a mental hospital and for the reception of criminally
 insane persons, there to be kept until discharged by the Governor. For
-the time being, the place appointed is Her Majesty's Prison Northward
+the time being, the place appointed is His Majesty's Prison Northward
 [(or Fairbanks as the case might be)].
 
 
 Accordingly, a warrant for committal of such a person shall specify that
 "he/she has been found to be not guilty by reason  of  insanity  and
-shall  be  conveyed  to  Her Majesty 's Prison Northward [(or
+shall  be  conveyed  to  His Majesty 's Prison Northward [(or
 Fairbanks)]  as  the  place  for  the  time  being appointed for the
 reception of criminally insane persons there to be kept  until discharged
 by order of the Governor".
 
-3. This Practice Direction will be revised and reissued once another place
+3.
+This Practice Direction will be revised and reissued once another place
 is appointed for the reception of persons who are found to be unfit to
 plead or not guilty by reason of insanity.
 
@@ -9724,16 +10288,17 @@ October 21, 2019
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION No. 1 OF 2020
-MEDIATION INFORMATION & ASSESSMENT RULES 2020
+MEDIATION INFORMATION AND ASSESSMENT RULES 2020
 
 Introduction
 Mediation of family disputes offers many advantages over resolution of
@@ -9743,7 +10308,8 @@ a meeting with a family mediator to learn about the mediation process and
 the merits of mediation over litigation in court.
 
 Although mediation is suitable for many family disputes, it is not suitable
-in all cases and the MIAM Rules provide for exemptions. It is also
+in all cases and the Mediation Information and Assessment Rules (as
+emended and revised) (“MIAM Rules”) provide for exemptions. It is also
 recognised that drug and/or alcohol abuse, and/or mental illness, are likely
 to prevent couples from participating effectively in mediation.
 
@@ -9761,38 +10327,44 @@ attempted, including attendance at a MIAM to consider family
 mediation and other options.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-3. A MIAM is a short meeting that provides information about mediation
+3.
+A MIAM is a short meeting that provides information about mediation
 as a way of resolving disputes. A MIAM is conducted by a trained
 mediator who will assess whether mediation is appropriate in the
 circumstances. A MIAM should be held within 28 days after an order
 for referral from the court.
 
-4. There are exemptions to the MIAM presumption. They are set out in
+4.
+There are exemptions to the MIAM presumption. They are set out in
 the MIAM Rules.
 
-5. The effect of the MIAM presumption and the MIAM Rules is that a
+5.
+The effect of the MIAM presumption and the MIAM Rules is that a
 person who makes certain kinds of applications to the court must first
 attend a MIAM unless a ' MIAM exemption' applies. These exemptions
 are set out in Rule 8.
 
-6. When making certain kinds of applications (see paragraphs 12 and 13
+6.
+When making certain kinds of applications (see paragraphs 12 and 13
 below), an applicant must therefore provide on the relevant form one
 of the following —
 (i) confirmation from a mediator that (s)he has attended a MIAM; or
 (ii) a claim that a MIAM exemption applies. An applicant who claims
 an exemption from the MIAM requirement is not required to attach
-any supporting evidence with his or her application, but should
-bring any supporting evidence to the first appointment hearing.
+any supporting evidence with that applicant’s application, but
+should bring any supporting evidence to the first appointment
+hearing.
 
-7. If an applicant claims a MIAM exemption, at the first appointment
+7.
+If an applicant claims a MIAM exemption, at the first appointment
 hearing before the Grand Court or at the initial hearing before the
 Summary Court, the court will inquire into the exemption claimed. At
 the first appointment hearing before the Grand Court or at the initial
@@ -9805,11 +10377,12 @@ a MIAM, and may adjourn proceedings for that purpose.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9843,17 +10416,17 @@ either: (a) a confirmation from a mediator that the applicant has
 attended a MIAM; or (b) a claim by the applicant that a MIAM
 exemption applies (the list of MIAM exemptions is set out in Rule 8(l)).
 
-13. The relevant form can be completed either by the applicant or his or
-her attorney. Any reference in this Practice Direction or in the Rules to
-completion of the form by an applicant includes a reference to
+13. The relevant form can be completed either by the applicant or that
+applicant’s attorney. Any reference in this Practice Direction or in the
+Rules to completion of the form by an applicant includes a reference to
 completion by an attorney.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9868,7 +10441,7 @@ need to complete the relevant form.
 certain evidence is available. This evidence does not need to be
 provided with the application but applicants should bring such evidence
 to the first appointment hearing because the court will inquire into such
-evidence in order to detennine whether the MIAM exemption has been
+evidence in order to determine whether the MIAM exemption has been
 validly claimed.
 
 Finding a family mediator
@@ -9883,21 +10456,22 @@ mediators and their contact details can be found at www.judicial.ky.
 
 MIAM exemption: Inquiries by the court
 19. Where a MIAM exemption requires that an applicant supply certain
-evidence to support his or her claim to the exemption, (s)he should
-bring that evidence to the first appointment hearing.  At that hearing
-the court will inquire into that evidence to determine whether (s)he has
-a valid claim to that MIAM exem ption.
+evidence to support that applicant’s claim to the exemption, (s)he
+should bring that evidence to the first appointment hearing.  At that
+hearing the court will inquire into that evidence to determine whether
+(s)he has a valid claim to that MIAM exem ption.
 
 20. The court may, if appropriate, adjourn proceedings where the applicant
 is unable to supply that evidence or it may give directions about how
 and when the applicant is to file such evidence with the court.
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9918,11 +10492,11 @@ Revocation of Practice Direction No 2 of 2016
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 1 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -9945,17 +10519,17 @@ Mrs. Leslie Talbot
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION No. 2 OF 2020
-COVID 19: GUIDANCE FOR THE FAMILY DIVISION
-25 MARCH 2020
+COVID 19: GUIDANCE FOR THE FAMILY DIVISION - 25 MARCH 2020
 
 1.  This Guidance, which is issued by the Chief Justice, is intended to be
 followed with immediate effect in the Grand Court Family Division.
@@ -9986,11 +10560,11 @@ Practice Directions and Guidance
 Video Conferencing Civil or Criminal” and the accompanying ‘Video
 Conferencing Guide” were issued by the Chief Justice on 16th May
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10002,7 +10576,7 @@ conferencing has been used in the Grand Court for a number of years.
 The Family Division has in appropriate cases held hearings and
 received evidence by telephone or by using any other method of direct
 oral communication. In the current circumstance where facilities are
-available to the court and the parties, the court should consider making
+available to the court and the parties, the Court should consider making
 full use of technology, including electronic information exchange and
 video or telephone conferencing.
 
@@ -10027,11 +10601,12 @@ d. Injunction applications where there is no evidence that is to be heard
 e. Financial Cases
 f. Appeals
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10039,9 +10614,9 @@ g. Other hearings as directed by the judge concerned
 8.  Where a case in one category listed in paragraph 7 above has already
 been listed for a hearing at which the parties are due to attend court
 then, if it is possible to make arrangements for a fixed hearing to be
-conducted remotely, then the hearing should go ahead remotely without
-any personal attendance at court. A draft directions order is at
-Appendix A below.
+conducted remotely, the hearing should go ahead remotely without any
+personal attendance at court. A draft directions order is at Appendix
+A below.
 
 9.  It is possible that other cases may also be suitable to be dealt with
 remotely. As the current situation is changing rapidly, the question of
@@ -10066,13 +10641,13 @@ some or all of the hearing, by some or all of the participants.
 11. At any directions hearing to discuss the future hearing arrangements,
 judges should also require the parties to focus on the realistic options
 that are currently available to meet the child’s welfare needs during the
-present straightened circumstances.
+present straitened circumstances.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10098,12 +10673,12 @@ e.  Any other appropriate means of remote communication, for
 example Skype or Face Time.
 
 
-The Court IT Department will assist make the arrangements for Zoom
-and will provide advice to participant about to use Zoom.
+The Court IT Department will assist to make the arrangements for
+Zoom and will provide advice to participants about to use Zoom.
 
 
 If you are unfamiliar with Zoom here is the help page from Zoom
-https://support.zoom.us/he/en-us/articles/206618765-Zoom-Video-
+https://support.zoom.us/hc/en-us/articles/206618765-Zoom-Video-
 TutoriaIs
 and
 further
@@ -10118,11 +10693,12 @@ hearing to be recorded (this is not the same as a typed transcript but
 may suffice for most purposes).
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10161,11 +10737,11 @@ changing daily. This Guidance is intended to deliver a very significant
 change of direction in the method of working within the Family
 Division, whilst at the same time enabling the Court to continue to
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10175,11 +10751,17 @@ protection and justice.
 
 
 
+
+25 March 2020
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10190,7 +10772,8 @@ Consolidated as at 31st December, 2020
 
 APPENDIX A
 
-In the Grand Court  No: ______
+In the Grand Court
+No: ______
 Family Division/
 The Family Court
 
@@ -10205,7 +10788,7 @@ SITTING AT _________ ON  _______
 
 UPON the Court determining that in the exceptional circumstances of the current public
 health emergency this case is suitable for hearing remotely ('remote hearing') by means of
-[video Iink]/ [Skype]/ [telephone]/ [other].
+[video link]/ [Skype]/ [telephone]/ [other].
 
 BY ITS OWN MOTION/ BY CONSENT IT IS ORDERED THAT:
 
@@ -10239,11 +10822,11 @@ place.
 The applicant shall by 1600 hrs on the day before the hearing electronically file a PDF
 bundle, which must include:
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 2 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10268,11 +10851,12 @@ A draft order;
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 3 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10307,38 +10891,42 @@ promptly notify Ms. Suzanne Miller (Suzanne.Miller@Judicial.ky tel:
 
 4. The primary aim of the directions hearing will be to identify whether
 the substantive hearing can be heard remotely. If it is unclear whether
-it can then, at the direction hearing, the Court will consider the optimal
+it can then, at the directions hearing, the Court will consider the optimal
 method of conducting the Court process in order to achieve a fair and
 just hearing of the issues but, at the same time, minimising as much as
 possible the degree of inter-personal contact between each participant.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 3 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-5. If it decided at  the  direction  hearing  that  it  is  possible  to  make
+5.
+If it decided at  the  directions  hearing  that  it  is  possible  to  make
 arrangements  for the already fixed hearing to be  conducted  remote
 ly,  then  the  hearing  should  go ahead remotely  without any  personal
 attendance  at  Court.  A draft directions   order is at Appendix A below.
 
-6. The direction hearings and any hearings to be heard remotely will now
+6.
+The directions hearings and any hearings to be heard remotely will now
 be dealt with remotely by Zoom. If you are unfamiliar with Zoom here
 is the help page from Zoom https://support.zoom.us/he/en-us/a rticles/
-206618765 -Zoom-Video-TutoriaIs and further guidance and video
+206618765 -Zoom-Video-Tutorials and further guidance and video
 https://learninginbloom.com/use-zoom/.
 
-7. The attorneys and any litigants in person will, well in advance of the
+7.
+The attorneys and any litigants in person will, well in advance of the
 hearing, be provided with details of the hearing and a link that they will
 need to use to enable them to access the Zoom hearing. If they have not
 received these details then they should contact Ms. Suzanne Miller
 (Suzanne.Miller@Judicial.ky tel: (345) 244 3883).
 
-8. It is important that the parties are available to enter the Zoom hearing
+8.
+It is important that the parties are available to enter the Zoom hearing
 at the set time and that they be prepared to wait as there may be a delay
 caused by a previous matter in the list overrunning. A Zoom connection
 test
@@ -10363,11 +10951,12 @@ The Judge will then invite the other attendees to speak in turn and
 when that person is speaking he/she will appear as the main image
 on the screen.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 3 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10402,11 +10991,11 @@ of any changes made to them.
     29 March 2020
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 4 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10414,21 +11003,24 @@ GRAND COURT PRACTICE DIRECTION No. 4 OF 2020
 FAMILY DIVISION - REMOTE HEARINGS - FAMILY MENTION DAYS
 
 
-1. This Guidance, which is approved by the Chief Justice, is intended to
+1.
+This Guidance, which is approved by the Chief Justice, is intended to
 be followed with immediate effect in the Grand Court Family Division.
 It should be read in conjunction with (i) the Protocol "COVID19:
 Guidance for the Family Division"  issued by the  Chief Justice on 29
 March 2020 and (ii) Practice Direction No. 6/2012 "Listing of Family
 Law Proceedings."
 
-2. The days already allocated for Family Mention Days will remain.
+2.
+The days already allocated for Family Mention Days will remain.
 These dates are 16 April, 17 April, 14 May, 15 May, 28 May, 29 May,
 1 June, 12 June, 25 June, 26 June 2020. All cases already listed on a
 Family Mention Day will still be heard at the same time on the same
 date. Additional cases will be added to the existing Family Mention
 Days and new Family Mention Days will be created.
 
-3. All presently listed Family Mention Day cases and any cases added to
+3.
+All presently listed Family Mention Day cases and any cases added to
 the Family Mention Day list will now be dealt with remotely by Zoom.
 If you are unfamiliar with Zoom here is the help page from Zoom
 https://support.zoom.us/ hc/ en-us/ articles/206618765-Zoom-Video-
@@ -10441,18 +11033,20 @@ video
 https://learning
 inbloom.com/use-zoom/.
 
-4. The attorneys and any litigants in person will, well in advance of the
+4.
+The attorneys and any litigants in person will, well in advance of the
 hearing, be provided with details of the hearing and a link that they will
 need to use to enable them to access the Zoom hearing. If they have not
 received these details then they should contact Ms. Suzanne Miller
 (Suzanne.Miller@Judicial.ky tel: (345) 244 3883).
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 4 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10492,11 +11086,11 @@ the hearing by telephone. That attendee will be able to hear the other
 attendees speak and be able to speak during the hearing. At the time set
 for the hearing, the party will need to dial 1-30171-58592 followed by
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 4 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10509,7 +11103,8 @@ Zoom/telephone connection test should be arranged with Mrs. Suzanne
 Miller (Suzanne.Miller@Judicial.ky tel: (345) 244 3883) well in
 advance of the hearing.
 
-8. It is important that all litigants and attorneys ensure that Ms. Suzanne
+8.
+It is important that all litigants and attorneys ensure that Ms. Suzanne
 Miller (Suzanne.Miller@Judicial.ky tel: (345) 244 3883) is provided
 with their up-to-date email and details and promptly notified of any
 changes made to them.
@@ -10522,11 +11117,12 @@ changes made to them.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10562,11 +11158,11 @@ stored  for  security  purposes, with Digicert-Quovadis for such time as
 deemed necessary, anticipated now to be six months.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10587,17 +11183,21 @@ for  the  purpose  of  signing,  sealing  or stamping.
 Following are the Practice Directions for the Application of Authorised
 Signatures, Seals and Stamps.
 
-1. Upon receipt of a document as an attachment to an email, the document
+1.
+Upon receipt of a document as an attachment to an email, the document
 will be downloaded to the dedicated server by the staff of the Registry
 to which it is directed.
 
-2. The payment of fees contingent upon the filing of the document must
+2.
+The payment of fees contingent upon the filing of the document must
 be verified.
 
-3. The document will then be forwarded to the authorised officer or
+3.
+The document will then be forwarded to the authorised officer or
 signatory for processing.
 
-4. For instance, if the document is a writ, plaint or other originating
+4.
+For instance, if the document is a writ, plaint or other originating
 process, it will be initially reviewed and processed by Registry staff
 should the signature of the Clerk of Courts be required, then the
 document would be referred to the Clerk or  Deputy Clerk of  Court
@@ -10605,11 +11205,12 @@ who will apply the e-signature as necessary. The Registry staff will
 affix the appropriate Court seal and date stamp, evidencing the official
 receipt of the document as a record of the Court.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10643,11 +11244,11 @@ writs and other originating process (unless otherwise ordered by the
 Court).
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10684,11 +11285,12 @@ required to be filed with the Registry as soon as business returns to
 normal on a date to be announced.
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10699,12 +11301,13 @@ Department of Commerce and Investment. These are also attached. A
 new protocol for e-filing of reports by the Department of Children and
 Family Services will now be issued in the form also attached.
 
-16. In relation to admissions pursuant to Legal Practitioners Law, sect ion
-3(1) and s.4 (1) and Practice Direction 4 of 2012, affidavits that are to
-be sworn before the Clerk of Court will be taken by Zoom appearance
-and thereafter the Court seal and e-signature of the Clerk of Court can
-be affixed to the affidavit and provided to the filer electronically, and
-uploading to the Courts' JEMS or Civil Registry platform.
+16. In relation to admissions pursuant to Legal Practitioners Act (as
+amended and revised), sections 3(1) and s.4 (1) and Practice Direction
+4 of 2012, affidavits that are to be sworn before the Clerk of Court will
+be taken by Zoom appearance and thereafter the Court seal and e-
+signature of the Clerk of Court can be affixed to the affidavit and
+provided to the filer electronically, and uploading to the Courts' JEMS
+or Civil Registry platform.
 
 17.  Formatting: docments must be formatted as they would for
 conventional filing.
@@ -10718,11 +11321,11 @@ conventional filing.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10742,7 +11345,7 @@ judiciary, attorneys, parties and relevant agencies.
 
 JEMS is the Judicial Administration's Electronic Management System; it
 allows for electronic filing and viewing of documents stored in the system
-to authorized users.
+to authorised users.
 
 BENEFITS:
 
@@ -10751,7 +11354,7 @@ To provide reports to the judiciary in advance of hearing.
 
 ►
 To allow image to be viewed conveniently on JEMS by those
-with authorized access only.
+with authorised access only.
 
 ►
 To ensure faster response time in processing reports.
@@ -10771,11 +11374,12 @@ INDEX
 4. Definitions
 5. Method of Filing
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10798,16 +11402,19 @@ April 2020 until further notice.
 3.
 ELECTRONIC FILING REPORT TYPES
 A. The Clerk of Court with the approval of the Chief Justice hereby
-authorizes the filing electronically of the reports described in B
+authorises the filing electronically of the reports described in B
 below. From time-to-time, additional documents may be
-authorized to be processed in this way. Documents filed previously
+authorised to be processed in this way. Documents filed previously
 in the conventional manner will be scanned and included in the
 electronic case file.
 
 B. The following documents may be filed electronically:
-1. Case Status Reports
-2. Other reports from DCFS in r elation to Care Matters;
-3. Domestic Violence cases, Family Cases, Divorce Matters,
+1.
+Case Status Reports
+2.
+Other reports from DCFS in r elation to Care Matters;
+3.
+Domestic Violence cases, Family Cases, Divorce Matters,
 Adoption matters and Welfare Reports that relate to Summary
 Court, Civil Maintenance and Grand Court Civil matters.
 
@@ -10816,11 +11423,11 @@ that relate to:
 (b) Grand Court (civil - indictment)
 (c) Youth Court (civil)
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10853,18 +11460,19 @@ protection of confidential information.
 
 5.
 METHOD OF FILING
-¾ DCFS to e-file report to Judicial Administration through FTP Server
+ DCFS to e-file report to Judicial Administration through FTP Server
 by scanning the report to a folder identified on the judicial
 administration system (this should be at least 36 working hours
 before the court hearing date).
-¾ In sending the scan, DCFS must include the proper case number
+ In sending the scan, DCFS must include the proper case number
 (e.g. FAM 0001/2014 or (for Summary Court) SMA0198/2014
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10875,19 +11483,19 @@ o Reports transmitted without a case number as the reference will
 be rejected.
 o Reports that do not contain on the first page clear reference to
 the case number and the hearing date will be rejected.
-¾ Civil Registry or Family Proceedings Unit staff will check the folder
+ Civil Registry or Family Proceedings Unit staff will check the folder
 each working day before 9:00 am. and upload any report to JEMS
 with the e-sealing certification and date stamp (there is an
 accompanying “how to” document for Registry staff).
-¾ Civil Registry/Family Proceedings Unit staff will forward the report
+ Civil Registry/Family Proceedings Unit staff will forward the report
 to the Judge/Magistrate, any attorney identified in the JEMs records
 and/or the parties themselves.
-¾ Civil Registry and Family Proceedings staff will create an e-record
+ Civil Registry and Family Proceedings staff will create an e-record
 of the report, date stamp and e-seal and upload in JEMs, and place
 it in the court file.
-¾ Once in JEMS, reports can be viewed and printed (if needed) by PA
+ Once in JEMS, reports can be viewed and printed (if needed) by PA
 to the Judge or Magistrate (or the Judge or Magistrate themselves).
-¾ The PAs to Judges and Magistrates will also be able to access the
+ The PAs to Judges and Magistrates will also be able to access the
 folder into which the report will be scanned in order to view reports
 not yet uploaded into JEMS (i.e. on the day sent to the court where
 it is sent after 9:00am) and to print them but must not delete the
@@ -10895,18 +11503,18 @@ report from the folder.
 6.
 PRIVACY ISSUES
 Since these reports contain personal information, they will be set up within
-JEMS so that they can be viewed only by subscribers (i.e. authorized
+JEMS so that they can be viewed only by subscribers (i.e. authorised
 personnel) (see 4F above).
 
 
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10945,13 +11553,14 @@ may need to be used.
 8.
 SYSTEM OR USER ERRORS
 Inevitably problems will arise in using this system. Judicial Administration
-is committed to working with other subscribers to maximize the benefits of
+is committed to working with other subscribers to maximise the benefits of
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 5A OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -10980,11 +11589,11 @@ Issued by approval of the Chief Justice on 6 April 2020.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5B OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11001,15 +11610,15 @@ electronically in a way that makes them quickly accessible to judiciary.
 
 JEMS is the Judicial Administration’s Electronic Management System; it
 allows for electronic filing and viewing of documents stored in the system
-to authorized users.
+to authorised users.
 
 BENEFITS:
-¾ To provide electronic documents to the judiciary in advance of
+ To provide electronic documents to the judiciary in advance of
 hearing.
-¾ To allow image to be viewed conveniently on JEMS by those with
+ To allow image to be viewed conveniently on JEMS by those with
 authorised access only.
-¾ To ensure bundles are not misplaced and are always available.
-¾ Allow PA to print documents for judges in advance of hearing.
+ To ensure bundles are not misplaced and are always available.
+ Allow PA to print documents for judges in advance of hearing.
 
 INDEX
 1. Authority
@@ -11021,11 +11630,12 @@ INDEX
 7. Format of Documents
 8. System or User Errors
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5B OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11042,7 +11652,7 @@ the 1st May 2018 until further notice.
 3 ELECTRONIC FILING DOCUMENT TYPES
 A.  The Court Administrator hereby authorises the filing electronically of
 the documents described in B below. From time-to-time, additional
-documents may be authorized to be processed in this way.
+documents may be authorised to be processed in this way.
 B.  The following documents may be filed electronically:
 1. Indictments
 2. Charges
@@ -11062,11 +11672,11 @@ informational text.
 C.  Electronic Filing ("e-file") - An electronic transmission of information
 between the Department and Judicial Administration
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5B OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11083,45 +11693,46 @@ Administrator (after consultation with the ODPP) having regard for the
 protection of confidential information.
 
 5 METHOD OF FILING
-¾ ODPP to e-file report to Judicial Administration through SFTP or
+ ODPP to e-file report to Judicial Administration through SFTP or
 DropBox by scanning the report to a folder identified on the judicial
 administration system.
-¾ In sending the scan, ODPP must include the proper case number
+ In sending the scan, ODPP must include the proper case number
 (e.g. IND 0013/2014) as part of the scanning reference entered into
 the machine from which the document is scanned;
 o Documents transmitted without a case number as the reference
 will be rejected.
-¾ Criminal Registry staff will check the folder each working day
+ Criminal Registry staff will check the folder each working day
 before 9am and upload any documents to JEMS (there is an
 accompanying “how to” document for Registry staff.
-¾ If a document is urgent the document should be scanned in the
+ If a document is urgent the document should be scanned in the
 normal manner and an email should be sent to the Deputy Clerk of
 Court and the Supervisor of the Criminal Registry as well as the PA
 to the Judge to ensure the document is accessed by the court.
-¾ Criminal Registry staff will print the documents, date stamp it and
+ Criminal Registry staff will print the documents, date stamp it and
 place it in the Court file.
-¾ Once in JEMS, documents can be viewed and printed by PA to the
+ Once in JEMS, documents can be viewed and printed by PA to the
 Judge or Magistrate (or the Judge or Magistrate themselves).
-¾ The PAs to Judges and Magistrates will also be able to access the
+ The PAs to Judges and Magistrates will also be able to access the
 folder into which the report will be scanned in order to view
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 5B OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 documents not yet uploaded into JEMS (i.e. on the day sent to the
 Court where it is sent after 9am) and to print them but must not
 delete the report from the folder.
-¾ Documents will be ‘filed’ at Court at the date and time the
+ Documents will be ‘filed’ at Court at the date and time the
 documents were sent to the FTP or DropBox.
 
 6 PRIVACY ISSUES
 Since these reports contain personal information, they will be set up within
-JEMS so that they can be viewed only by subscribers (i.e. authorized
+JEMS so that they can be viewed only by subscribers (i.e. authorised
 personnel) (see 4F above).
 
 7 FORMAT OF DOCUMENTS
@@ -11145,17 +11756,17 @@ d.  the name, physical and e-mail address and telephone number of the
 person filing the report.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5B OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 8 SYSTEM OR USER ERRORS
 Inevitably problems will arise in using this system. Judicial Administration
-is committed to working with other subscribers to maximize the benefits of
+is committed to working with other subscribers to maximise the benefits of
 electronic filing and will do all that it can to support subscribers in
 implementing this procedure.
 
@@ -11179,11 +11790,12 @@ Updated 21st May 2020
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11201,15 +11813,15 @@ prosecuting and defence attorneys and to staff of the relevant agencies.
 
 JEMS is the Judicial Administration's Electronic Management System; it
 allows for electronic filing and viewing of documents stored in the system
-to authorized users.
+to authorised users.
 
 BENEFITS:
-¾ To provide reports to the judiciary in advance of hearing.
-¾ To allow image to be viewed conveniently on JEMS by those with
-authorized access only.
-¾ To ensure faster response time in processing reports.
-¾ Reduce attendance of DCR personnel at front counter filing reports.
-¾ Allow PA to print reports for judges or magistrates in advance of
+ To provide reports to the judiciary in advance of hearing.
+ To allow image to be viewed conveniently on JEMS by those with
+authorised access only.
+ To ensure faster response time in processing reports.
+ Reduce attendance of DCR personnel at front counter filing reports.
+ Allow PA to print reports for judges or magistrates in advance of
 hearing.
 
 INDEX
@@ -11221,11 +11833,11 @@ INDEX
 6. Privacy Issues
 7. Format of Documents
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11245,9 +11857,9 @@ the 1st July 2015 until further order.
 
 3. ELECTRONIC FILING REPORT TYPES
 A.  The Court Administrator with the approval of the Chief Justice
-hereby authorizes the filing electronically of the reports described
+hereby authorises the filing electronically of the reports described
 in B below. From time to time, additional documents may be
-authorized to be processed in this way. Documents filed previously
+authorised to be processed in this way. Documents filed previously
 in the conventional manner will be scanned and included in the
 electronic case file.
 B. The following documents may be filed electronically:
@@ -11262,15 +11874,17 @@ Drug Rehabilitation Court that relate to:
 (d)  Drug Court
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 4. DEFINITIONS
+
 The following terms are defined as follows:
 A.  Conventional manner of filing - The filing of paper documents
 with the Criminal Registry.
@@ -11294,20 +11908,20 @@ consultation with the DCR) having regard for the protection of
 confidential information.
 
 5. METHOD OF FILING
-¾ DCR to e-file report to Judicial Administration through FTP Server
+ DCR to e-file report to Judicial Administration through FTP Server
 by scanning the report to a folder identified on the judicial
 administration system (this should be at least 36 working hours
 before the court hearing date).
-¾ In sending the scan, DCR must include the proper case number (e.g.
+ In sending the scan, DCR must include the proper case number (e.g.
 IND 0013/2014 or (for summary court) 0198/2014 (preceded by BC
 or BT for Brac Courts)) as part of the scanning reference entered
 into the machine from which the document is scanned:
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11315,17 +11929,17 @@ o Reports transmitted without a case number as the reference
 will be rejected.
 o Reports that do not contain on the first page clear reference
 to the case number and the hearing date will be rejected.
-¾ Criminal Registry staff will check the folder each working day
+ Criminal Registry staff will check the folder each working day
 before 9am and upload any report to JEMS (there is an
 accompanying “how to” document for Registry staff).
-¾ Criminal Registry staff will forward the report to the ODPP and to
+ Criminal Registry staff will forward the report to the ODPP and to
 any defence attorney identified in the JEMS record.
-¾ Criminal Registry staff will seal and date stamp the Report
+ Criminal Registry staff will seal and date stamp the Report
 electronically and place it in the JEMS court file.
-¾ Once in JEMS, Reports can be viewed and printed (if needed) by
+ Once in JEMS, Reports can be viewed and printed (if needed) by
 PA to the Judge or Magistrate (or the Judge or Magistrate
 themselves).
-¾ The PAs to Judges and Magistrates will also be able to access the
+ The PAs to Judges and Magistrates will also be able to access the
 folder into which the Report will be scanned in order to view reports
 not yet uploaded into JEMS (i.e. on the day sent to the court where
 it is sent after 9am) and to print them but must not delete the Report
@@ -11333,7 +11947,7 @@ from the folder.
 
 6. PRIVACY ISSUES
 Since these Reports contain personal information, they will be set up within
-JEMS so that they can be viewed only by subscribers (i.e. authorized
+JEMS so that they can be viewed only by subscribers (i.e. authorised
 personnel) (see 4F above).
 
 7. FORMAT OF DOCUMENTS
@@ -11341,16 +11955,17 @@ personnel) (see 4F above).
 All uploaded Reports created by word processing programs must be
 formatted as follows:
 (a)  the size of the type in the body of the text must be no less than 11
-point font ideally Calibri or Arial as these are widely recognized
+point font ideally Calibri or Arial as these are widely recognised
 as the clearest fonts – clarity will be particularly important for
 those viewing the reports within JEMS)
 (b)  where footnotes are used, these should be no less than 8 point font;
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11381,7 +11996,7 @@ as WeTransfer (wetransfer.com) may need to be used.
 
 Inevitably problems will arise in using this system. Judicial
 Administration is committed to working with other subscribers to
-maximize the benefits of electronic filing and will do all that it can to
+maximise the benefits of electronic filing and will do all that it can to
 support subscribers in implementing this procedure.
 
 
@@ -11391,11 +12006,11 @@ Administrator for onward transmission to the Judicial Administration
 Network and IT Manager (Andrew Doussept). Unless exceptionally
 urgent, this should be a written description of the problem.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5C OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11416,16 +12031,17 @@ Reissued on 6 April 2020 on direction of the Chief Justice
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5D OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 GRAND COURT PRACTICE DIRECTION No. 5D OF 2020
-SCAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT
+CAYMAN JUDICIAL ADMINISTRATION CASE MANAGEMENT
 SYSTEM (JEMS) - CRIMINAL REGISTRY
 ELECTRONIC FILING OF TICKETS FROM THE DEPARTMENT OF
 COMMERCE AND INVESTMENT
@@ -11441,9 +12057,9 @@ allows for electronic filing and viewing of documents stored in the system
 to authorised users.
 
 BENEFITS:
-¾ Allow ticket to be viewed conveniently on JEMS.
-¾ To ensure timely receipt of tickets.
-¾ Reduce attendance of Field officers from DCI at front counter
+ Allow ticket to be viewed conveniently on JEMS.
+ To ensure timely receipt of tickets.
+ Reduce attendance of Field officers from DCI at front counter
 filing tickets.
 
 INDEX
@@ -11453,16 +12069,16 @@ INDEX
 4. Method of Filing
 5. System or User Errors
 
-1 AUTHORITY
+1  AUTHORITY
 
 Electronic filing of DCI tickets is conducted by lodging tickets with
 the Criminal Registry of Judicial Administration in accordance with
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5D OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11470,13 +12086,15 @@ Consolidated as at 31st December, 2020
 templates established by the Clerk of Courts with the approval of the
 ChiefJustice and the DCI.
 
-2 EFFECTIVE DATE
+2
+EFFECTIVE DATE
 
 The Electronic filing of the DCI tickets described below has been
 effective from the 1st September 2015 until further order.
 
-3 ELECTRONIC FILING
-A. The Clerk of Courts hereby authorizes the filing electronically of
+3
+ELECTRONIC FILING
+A. The Clerk of Courts hereby authorises the filing electronically of
 tickets described in B below.
 
 From time to time, additional documents may be authorised to be
@@ -11491,72 +12109,75 @@ that relate to:
 
 (a) Summary Court
 
-4 METHOD OF FILING
+4
+METHOD OF FILING
+
 Method 1— Delinquent tickets
-¾ DCI to scan delinquent ticket and summons to Judicial
+ DCI to scan delinquent ticket and summons to Judicial
 Administration in accordance with the template through FTP Server
 by scanning the items in B above to a folder identified on the judicial
 administration system within (48) forty-eight hours.
 o The court has responsibility to schedule the tickets for
-mention on the following first available mention Tuesday.)
-¾ Criminal Registry staff will check ticket folder each working day
+mention on the following first available mention Tuesday.
+ Criminal Registry staff will check ticket folder each working day
 before 9am and print ticket for registration.
-¾ DCI ticket must include the date of birth (only if the ticket is in the
+ DCI ticket must include the date of birth (only if the ticket is in the
 name of a business, the date of birth will not be required).
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 5D OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-¾ As soon as practicable after receipt of a Delinquent ticket and
+
+ As soon as practicable after receipt of a Delinquent ticket and
 summons, documents are to be registered into JEMS.
-¾ Upon registration a court date will be fixed and copy of ticket and
+ Upon registration a court date will be fixed and copy of ticket and
 summons will be provided to the Office of Public Prosecution.
-¾ A copy of the summons will also be issued to RCIPS for service on
+ A copy of the summons will also be issued to RCIPS for service on
 the company/defendant.
 
 Method 2 – Not Guilty plea entered
-¾ Where a “not guilty” plea is entered, the company or individual
+ Where a “not guilty” plea is entered, the company or individual
 within 28 days must notify the Summary Court.
 o Notification by company or individual of not guilty plea
 should be scheduled by the Registry for the first mention
 Tuesday.
-¾ Ticket is registered and a Court date is provided to the Company or
+ Ticket is registered and a Court date is provided to the Company or
 individual. Ticket and summons for Court date are sent to the Office
 of Public Prosecution.
-¾ Criminal Registry staff will check ticket folder each working day
+ Criminal Registry staff will check ticket folder each working day
 before 9am and upload any tickets to JEMS (there is an
 accompanying “how to” document for Registry staff);
-¾ In sending the ticket, DCI ticket must include the date of birth
+ In sending the ticket, DCI ticket must include the date of birth
 (except of course if the ticket is in the name of a business, date of
 birth will not be required). Tickets will be rejected without a date of
 birth.
-¾ As soon as practicable after delinquent and “not guilty” tickets are
+ As soon as practicable after delinquent and “not guilty” tickets are
 e-filed, tickets are to be entered in JEMS.
-¾ Delinquent tickets and “not guilty” tickets after registration will be
+ Delinquent tickets and “not guilty” tickets after registration will be
 returned to DCI and ODPP by e-filing.
-¾ Criminal Registry staff will print the ticket, date stamp it and create
+ Criminal Registry staff will print the ticket, date stamp it and create
 a file for the Court.
 
-5 SYSTEM OR USER ERRORS
+5  SYSTEM OR USER ERRORS
 
 Inevitably problems will arise in using this system. Judicial
 Administration is committed to working with other subscribers to
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5D OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
-maximize the benefits of electronic filing and will do all that it can to
+maximise the benefits of electronic filing and will do all that it can to
 support subscribers in implementing this procedure.
 
 
@@ -11586,11 +12207,12 @@ Reissued as updated on 6 Apr 2020.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11610,12 +12232,12 @@ allows for electronic filing and viewing of documents stored in the system
 to authorised users.
 
 BENEFITS:
-¾ To provide electronic documents to the judiciary in advance of
+ To provide electronic documents to the judiciary in advance of
 hearing.
-¾ To allow image to be viewed conveniently on JEMS by those with
+ To allow image to be viewed conveniently on JEMS by those with
 authorised access only.
-¾ To ensure charges are received before the bail dates.
-¾ To allow electronic signature by Justice of the Peace
+ To ensure charges are received before the bail dates.
+ To allow electronic signature by Justice of the Peace
 
 INDEX
 1. Authority
@@ -11627,38 +12249,32 @@ INDEX
 7. Format of Documents
 8. System or User Errors
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 
-1. AUTHORITY
+1.  AUTHORITY
 
 Electronic filing of court documents is conducted by lodging
 documents with the Criminal Registry of Judicial Administration in
 accordance with Standards and Principles established by the Court
 Administrator with the approval of the Chief Justice.
 
-2. EFFECTIVE DATE
+2.  EFFECTIVE DATE
 
 The Electronic filing of the documents described below is effective
 from the May 21, 2020 until further order.
 
-3. ELECTRONIC FILING DOCUMENT TYPES
-A.  The
-Court
-Administrator
-hereby
-authorizes
-the
-filing
-electronically of the documents described in B below. From time
-to time, additional documents may be authorised to be processed
-in this way.
+3.  ELECTRONIC FILING DOCUMENT TYPES
+A.  The Court Administrator hereby authorises the filing electronically
+of the documents described in B below. From time to time,
+additional documents may be authorised to be processed in this
+way.
 B.  The following documents may be filed electronically:-
 1.  Charges/indictments etc
 2.  Summons
@@ -11671,15 +12287,16 @@ B.  The following documents may be filed electronically:-
 9.  Summons to Medical Practitioner (Coroner)
 10.  Other documents, as required.
 
-that relate to:-
-(a)  Grand Court (criminal)
+that relate to: —
+(a)  Grand Court (Criminal)
 (b)  Summary Court (Criminal)
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11689,7 +12306,8 @@ Consolidated as at 31st December, 2020
 (f)  Special Domestic Violence Court
 (g)  Youth Court
 
-4. DEFINITIONS
+4.  DEFINITIONS
+
 The following terms are defined as follows:-
 A.  Conventional manner of filing - The filing of paper documents
 with the Criminal Registry.
@@ -11710,30 +12328,30 @@ Caymans Islands Police Service (RCIPS). Other subscribers may
 be added by the Court Administrator having regard for the
 protection of confidential information.
 
-5. METHOD OF FILING
-¾ RCIPS to e-file documents to Judicial Administration through SFTP
+5.  METHOD OF FILING
+ RCIPS to e-file documents to Judicial Administration through SFTP
 or DropBox by sharing the documents to the appropriate folder
 identified on the SFTP or DropBox folder on the server of judicial
 administration system.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-¾ In keeping with provision of section 14(3) of the Criminal
-Procedures Code, 2019,  charges must be duly signed by police
-officer when filing by drop box and must be reviewed and signed by
-Justice of the Peace, in exercise of the powers conferred by Section
-14(3) of the Law and shall also be read, as circumstances require.
-This completes the process of filing.
-¾ In sharing a charge document by an enforcement agency -
+ In keeping with provisions of section 14(3) of the Criminal
+Procedure Code (as amended and revised), charges must be duly
+signed by a police officer when filing by drop box and must be
+reviewed and signed by a Justice of the Peace, in exercise of the
+powers conferred by Section 14(3) of the Law and shall also be read,
+as circumstances require. This completes the process of filing.
+ In sharing a charge document by an enforcement agency -
 1. If a charge/summons is filed the following must be specific:
 •
-If defendant is Agencies in Custody, bail or to be summonses
+If defendant is Agencies in Custody, bail or to be summonsed
 •
 Defendant’s full name and physical address
 •
@@ -11751,69 +12369,70 @@ Information set out in 5(1) above.
 The Case number must be visible to the user without having to open the
 document as part of the sharing reference entered into the SFTP or DropBox
 folder from which the document is uploaded;
-¾ Documents transmitted without an indication of a specific reference
+ Documents transmitted without an indication of a specific reference
 of bail, custody, summons and a signature will be rejected.
-¾ Criminal Registry staff will check the folder each working day
+ Criminal Registry staff will check the folder each working day
 before 9:00 am and upload any documents requiring signature to a
 Justice of the Peace.
-¾ If a document is urgent the document should not be shared in the
-normal as stated above, an email marked “urgent” should be sent to
-criminalregistry@judicial.ky to notify staff of the urgent court.
-Unless you provide an email notification the document may not be
-processed until after 3 p.m.
-¾ Documents sent to the Judicial server will be downloaded to apply
+ If a document is urgent the document should not be shared in the
+normal way as stated above, an email marked “urgent” should be
+sent to criminalregistry@judicial.ky to notify staff of the urgent
+court. Unless you provide an email notification the document may
+not be processed until after 3 p.m.
+ Documents sent to the Judicial server will be downloaded to apply
 the court seal and a Justice of the Peace signature as required on a
 charge document.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-¾ Where a seal and signature has been applied, a JP’s electronic
+
+ Where a seal and signature has been applied, a JP’s electronic
 signature, Criminal Registry staff will register the charge by giving
 a number.
-¾ The number for each charge filed will be provided in a JEMS filing
+ The number for each charge filed will be provided in a JEMS filing
 report to accompany the charge document.
-¾ Agencies must apply the number to the charges as assigned in the
+ Agencies must apply the number to the charges as assigned in the
 report to the DPP SFTP or DropBox Folder of the appropriate
 agency and RCIPS SFTP or DropBox Folder along with the case
 number in the reference, the sealed file will trigger the creation of a
 court file, date stamp charge electronically with court seal according
 to the date received and place documents in the court’s file pending
 hearing.
-¾ Once in JEMS, documents can be viewed and printed by staff with
-authorization to view and print from JEMS.
-¾ To avoid duplicate uploading and printing of documents, only
+ Once in JEMS, documents can be viewed and printed by staff with
+authorisation to view and print from JEMS.
+ To avoid duplicate uploading and printing of documents, only
 persons with access to the SFTP or DropBox folder will be allowed
 to print documents shared within the folder. Staff will archive
 documents from folder when uploaded within 14 days.
-¾ Documents uploaded by staff must be deleted from SFTP or
+ Documents uploaded by staff must be deleted from SFTP or
 DropBox immediately after uploading to avoid duplicate
 registration and uploading of documents.
-¾ Documents will be ‘filed’ and date stamped by court at the date and
+ Documents will be ‘filed’ and date stamped by court at the date and
 time the documents were sent to the SFTP or DropBox Folder on
 the Server.
 
-6. PRIVACY ISSUES
+6.  PRIVACY ISSUES
 
 Since these documents contain personal information, they will be set
 up within JEMS so that they can be viewed only by subscribers (i.e.
 authorised personnel) (see 4G above).
 
-7. FORMAT OF DOCUMENTS
+7.  FORMAT OF DOCUMENTS
 
 All uploaded documents created by word processing programs must be
 formatted as follows:
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11836,7 +12455,7 @@ e.  Physical Address,
 f.  E-mail address and telephone number of the person filing the
 report
 g.  Offence(s)
-h.  Particular of offence
+h.  Particulars of offence
 i.  Case number, if any
 
 
@@ -11851,19 +12470,20 @@ Clerk of Court to decide how to proceed.
 
 
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 5E OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-8. SYSTEM OR USER ERRORS
+
+8.  SYSTEM OR USER ERRORS
 
 Inevitably problems will arise in using this system. Judicial
 Administration is committed to working with other subscribers to
-maximize the benefits of electronic filing and will do all that it can to
+maximise the benefits of electronic filing and will do all that it can to
 support subscribers in implementing this procedure.
 
 
@@ -11876,7 +12496,7 @@ urgent, this should be a written description of the problem.
 
 If a problem arises from the receipt or management of documents filed
 under this procedure, the primary point of contact for Judicial
-Administration will be the Clerk of Court or a Deputy Clerk of court.
+Administration will be the Clerk of Court or a Deputy Clerk of Court.
 In their absence, the Supervisor of the Criminal registry at
 criminalregistry@judicial.ky and for RCIPs it will be the RCIPS at
 RCIPS.process@gov.ky.
@@ -11885,12 +12505,11 @@ Suzanne Bothwell
 Court Administrator
 Issued by approval of the Chief Justice on May 21, 2020
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -11933,16 +12552,17 @@ yasmin.ebanks@judicial.ky.
 Subject to the directions of the Judge in each case, the use of
 electronic bundles is especially encouraged at this time to reduce
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 the need for photocopying and circumstances for the transmission
-of COVID-19.
+of COVID-19.”
 
 2.  An important aspect of ensuring that more cases than usual can proceed
 through video conference hearings (“VCR”) and/or on the papers is the
@@ -11981,17 +12601,17 @@ impracticability of conducting Court hearings as a result of the
 COVID-19 Pandemic.
 
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 Existing practice on remote hearings
 5.  The Grand Court Rules regulate the circumstances in which hearings
-may be held outside the jurisdiction ((O.32, r.28 applies to interlocutory
+may be held outside the jurisdiction (O.32, r.28 applies to interlocutory
 hearings and O.33, r.1 applies to trials). These are supplemented by
 practice directions (see the Schedule below) and the FSD Users’ Guide
 (see section B2.4 which is set out in the Schedule below). These FSD
@@ -12021,11 +12641,12 @@ principles
 regime, on a case by case basis, the following guiding principles in
 section 7 of the Bill of Rights (which is substantially based on article 6
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12039,19 +12660,15 @@ empowered by law to do so, inter alia, (1) where publicity would
 prejudice the interests of justice, and (2) in interlocutory
 proceedings.
 
-8.  The Grand Court Law enables the Court to regulate its practice through
-its own rules (section 18(1)), but filling any gaps by reference to current
-English High Court practice. On March 25, 2020, the Master of the
-Rolls and the Lord Chancellor issued Practice Direction 51Y (PD) in
-relation to video and audio hearings during the Coronavirus pandemic.
-The
-UK
-Judiciary
-website
-(www.judiciary.uk/announcments)
-describes the main objects of the modified practice in relation to remote
-hearings as follows:
-x clarify that the court may exercise the power to hold a remote
+8.  The Grand Court Act (as amended and revised) enables the Court to
+regulate its practice through its own rules (section 18(1)), but filling
+any gaps by reference to current English High Court practice. On
+March 25, 2020, the Master of the Rolls and the Lord Chancellor issued
+Practice Direction 51Y (PD) in relation to video and audio hearings
+during the Coronavirus pandemic. The UK Judiciary website
+(www.judiciary.uk/announcments) describes the main objects of the
+modified practice in relation to remote hearings as follows:
+ clarify that the court may exercise the power to hold a remote
 hearing in private where it is not possible for the hearing to be
 simultaneously broadcast in a court building. It may do so
 consistently with the power to derogate from the principle of
@@ -12059,20 +12676,20 @@ open justice and may do so under the provisions of this PD in
 addition to the bases for doing so set out in CPR 39.2. Where
 such an order is made under the PD the provisions in CPR
 39.2(5) do not apply;
-x confirm that the court may not conduct a remote hearing in
+ confirm that the court may not conduct a remote hearing in
 private where arrangements can be made for a member of the
 media to access the remote hearing. It makes clear that in such
 circumstances the court will be conducting the hearing in
 public;
-x clarifies that the court may direct that where it conducts a
+ clarifies that the court may direct that where it conducts a
 remote hearing in private, the court must, where it is
 practicable to do so, order that the hearing is recorded. Where
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12084,7 +12701,7 @@ of Appeal (Civil Division) through The Court of Appeal
 (Recording and Broadcasting) Order 2013 and are expected to
 apply more generally through s.85A of the Courts Act 2003,
 which is intended to be inserted by the Coronavirus Bill;
-x where a remote hearing is either audio or video recorded, any
+ where a remote hearing is either audio or video recorded, any
 person may apply to the court for permission to access the
 recording.”
 
@@ -12102,23 +12719,25 @@ it is carried out;
 (b)  ensuring that the normal advancement of the proceeding is
 facilitated rather than delayed;
  (c)  saving expense…”
-
 11. GCR O.33, r.1 provides that the trial [regarded as distinct from an
 interlocutory hearing] of a cause or matter, or any question or issue
 arising therein, may take place outside the Cayman Islands where for
 some special reason the Court so orders and the Secretary of State for
-Foreign and Commonwealth Affairs has certified that neither he nor the
-authorities in the country concerned have any objection to the Court
+Foreign and Commonwealth Affairs has certified that neither the
+Secretary of State nor the authorities in the country concerned have any
+objection to the Court
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
- sitting in such country. The Secretary of State for Foreign and
+
+
+sitting in such country. The Secretary of State for Foreign and
 Commonwealth Affairs has confirmed that for the duration of the
 Coronavirus emergency the trial of any FSD cause or matter, or any
 question or issue arising therein, may take place in the United
@@ -12150,19 +12769,18 @@ modifications will be guided by the principles set out above.
 
 
 
-
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 SCHEDULE: Current Practice Directions
 1.  PD No, 1/2010,1 which relates to hearings by telephone and by video
 link, provides at para.10:
-x Judges of the FSD may conduct CMCs and, in appropriate
+ Judges of the FSD may conduct CMCs and, in appropriate
 cases, hear summonses for directions and interlocutory
 applications by means of telephone or video conferences when
 they are off the Island and, pursuant to para 10.2 and paras 9.4
@@ -12192,11 +12810,12 @@ management conferences and pre-trial reviews. Further guidance
 
 1 Revoked by PD 2 of 2013.
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12234,11 +12853,11 @@ arranging party’.
 appropriate officer of the Court and make arrangements for the
 VCF transmission. Details of the remote site, and of the equipment
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12276,16 +12895,17 @@ as directed by the Court.
 3.  Paragraph B 2.4 of the FSD Users Guide provides as follows:
 (a)  Ideally an application for a proposed application to be heard
 by telephone or by video link should be made to the assigned
+Judge before he or she goes overseas so that all the relevant
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-Judge before he or she goes overseas so that all the relevant
+
 considerations can be fully ventilated at an oral hearing in
 chambers. However, if that is not feasible in the
 circumstances, the request for a proposed application to be
@@ -12320,11 +12940,11 @@ hear the application on Island.
 (c)  The assigned Judge will usually only agree to hear an
 application by telephone if it is relatively straightforward, not
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12362,22 +12982,23 @@ VIDEO CONFERENCING GENERALLY
 proceedings: it can involve considerable savings in time and cost.
 Its use for the taking of evidence from overseas witnesses will, in
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-particular, be likely to achieve a material saving of costs, It is,
+
+particular, be likely to achieve a material saving of costs. It is,
 however, inevitably not as ideal as having the witness physically
 present in Court. Its convenience should not therefore be allowed
 to dictate its use. A judgment must be made in every case in which
 the use of VCF is being considered not only as to whether it will
 achieve an overall cost saving but as to whether its use will be
 likely to be beneficial to the efficient, fair and economic disposal
-of the litigation. In particular, it needs to be recognized that the
+of the litigation. In particular, it needs to be recognised that the
 degree of control a Court can exercise over a witness at the remote
 site is or may be more limited than it can exercise over a witness
 physically before it.
@@ -12404,11 +13025,11 @@ make all necessary inquiries about this well in advance of the VCF
 and must be able to inform the Court what those inquiries were
 and of their outcome.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12445,11 +13066,12 @@ representatives so that the viewer can see everyone seated there.
 10.  The proceedings, wherever they may take place, form part of a trial
 to which the public is entitled to have access (unless the Court has
 
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12488,11 +13110,11 @@ That party must be in a position to inform the Court what those
 inquiries were, what their outcome was and what arrangements
 have been made. If the oath or affirmation can be administered in
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12519,40 +13141,41 @@ the participating sites.
 
 THE HEARING
 16. The procedure for conducting the transmission will be determined
-by the Judge. He will determine who is to control the cameras. In
-cases where the VCF is being used for an application in the course
-of the proceedings, the Judge will ordinarily not enter the local
-site until both sites are on line. Similarly, at the conclusion of the
-hearing, he will ordinarily leave the local site while both sites are
-still on line. The following paragraphs apply primarily to cases
-where the VCF is being used for the taking of the evidence of a
-witness at a remote site. In all cases, the Judge will need to decide
-whether Court dress is appropriate when using VCF facilities. It
-might be appropriate when transmitting from Courtroom to
+by the Judge. The Judge will determine who is to control the
+cameras. In cases where the VCF is being used for an application
+in the course of the proceedings, the Judge will ordinarily not enter
+the local site until both sites are on line. Similarly, at the
+conclusion of the hearing, he will ordinarily leave the local site
+while both sites are still on line. The following paragraphs apply
+primarily to cases where the VCF is being used for the taking of
+the evidence of a witness at a remote site. In all cases, the Judge
+will need to decide whether Court dress is appropriate when using
+VCF facilities. It might be appropriate when transmitting from
+
+Grand Court Practice Directions (2024 Consolidation)
 
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
 
-Consolidated as at 31st December, 2020
-
+Consolidated as at 31st December, 2023
 
 
-Courtroom. It might not be when a commercial facility is being
-used.
+
+Courtroom to Courtroom. It might not be when a commercial
+facility is being used.
 17. At the beginning of the transmission, the Judge will probably wish
-to introduce himself and the advocates to the witness. He or she
-will probably want to know who is at the remote site and will invite
-the witness to introduce himself and anyone else who is with him.
-The Judge may wish to give directions as to the seating
-arrangements at the remote site so that those present are visible at
-the local site during the taking of the evidence. The Judge will
-probably wish to explain to the witness the methods of taking the
-oath or of affirming, the manner in which the evidence will be
-taken, and who will be conducting the examination and cross-
-examination. The Judge will probably also wish to inform the
-witness of the matters referred to in paragraphs 5 and 6 above (co-
-ordination of picture with sound, and picture quality).
+to introduce themselves and the advocates to the witness. That
+Judge will probably want to know who is at the remote site and
+will invite the witness to introduce themselves and anyone else who
+is with that witness. The Judge may wish to give directions as to
+the seating arrangements at the remote site so that those present
+are visible at the local site during the taking of the evidence. The
+Judge will probably wish to explain to the witness the methods of
+taking the oath or of affirming, the manner in which the evidence
+will be taken, and who will be conducting the examination and
+cross-examination. The Judge will probably also wish to inform
+the witness of the matters referred to in paragraphs 5 and 6 above
+(co-ordination of picture with sound, and picture quality).
 18. The examination of the witness at the remote site should follow as
 closely as possible the practice adopted when a witness is in the
 Courtroom. During examination, cross-examination and re-
@@ -12571,17 +13194,17 @@ an oral hearing, some applications may, in the discretion of the
 Judge, be suitablefor determination on the papers without the need
 for an oral hearing.
 
-Grand Court Practice Directions (2021 Consolidation)
 GRAND COURT PRACTICE
 DIRECTION No. 6 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 B1.1(b)If the applicant considers that the application may be suitable
-for determination on the papers, he should ensure before filing the
-papers that:
+for determination on the papers, the applicant should ensure
+before filing the papers that:
 (i)  the application, together with any supporting evidence, has
 been served on the defendant/respondent (if any);
 (ii) the defendant/respondent (if any) has been allowed the
@@ -12620,11 +13243,23 @@ Chief Justice
 
 9 April 2020
 
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2020
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+
 GRAND COURT PRACTICE
 DIRECTION No. 6A OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12635,14 +13270,12 @@ MODIFYING STANDARD HEARING PRACTICE DURING
 CORONAVIRUS PANDEMIC UNTIL FURTHER NOTICE
 
 Introductory
-1.
-This Practice Direction is further to Practice Direction No. 6 of
+1. This Practice Direction is further to Practice Direction No. 6 of
 2020 'Modifying Standard Remote Hearing Practice During
 Corona virus Pandemic Until Further Notice' issued by the Chief
 Justice on 9 April 2020.
 
-2.
-Practice Direction No. 6 addressed the increased use of remote
+2. Practice Direction No. 6 addressed the increased use of remote
 hearings and how the pre-existing practice will be modified. The
 present Practice Direction addresses the length of hearings and
 special accommodations for counsel and seeks to introduce a
@@ -12650,8 +13283,7 @@ uniform approach in relation to hearings taking place in the
 Cayman Islands and significantly increased number of cases
 involving FSD Judges presiding by video-link from London.
 
-3.
-Notwithstanding the latest changes to the Shelter-in-Place
+3. Notwithstanding the latest changes to the Shelter-in-Place
 Regulations (SL 43 of 2020) which allow parties and their lawyers
 to attend court to fulfil legal obligations, because Government's
 social distancing policies are likely to remain in place for the
@@ -12659,22 +13291,21 @@ immediate future, remote hearings will continue to take place
 unless there is a compelling reason for a hearing to take place in
 Court.
 Sitting times
-4.
-A full day hearing will generally last no longer than 4 hours and a
+4. A full day hearing will generally last no longer than 4 hours and a
 half-day hearing no longer than 2 hours. Subject of course to
-modification as t he interests of justice may require, the standard
+modification as the interests of justice may require, the standard
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 6A OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
 sitting hours for hearings lasting one or more full days will be as
 follows (all times are Cayman Islands time):
-
 •
 8.30am-10.30 am:½ day
 •
@@ -12703,9 +13334,9 @@ matters concerned.
 
 GRAND COURT PRACTICE
 DIRECTION NO 7 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12736,16 +13367,18 @@ or by e- mail to: Jenesha.Simpson@judicial.ky."
 The List of Appeals having been settled and published on 11 April 2020,
 following are directions for the conduct of the various hearings by way of
 video-conference.
-1. The President and Justices of Appeal will appear and preside together
+1.
+The President and Justices of Appeal will appear and preside together
 in Court 6 or Court 1 (as the cases may require) where the Court of
 Appeal will be convened by video-links from the United Kingdom.
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION NO 7 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12793,9 +13426,9 @@ link.
 
 GRAND COURT PRACTICE
 DIRECTION NO 7 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12806,24 +13439,28 @@ in private with the leave of the Court by way of “break out rooms”.
 
 Counsel for the Crown may appear in person or by way of video-link.
 
-3. Family appeals.
+3.
+Family appeals.
 
 The family appeal B.J v D.J listed for 4 and 5 May 2020 will proceed
-in camera, pursuant to section 5 of the Court of Appeal Law and in
-keeping with the private and sensitive nature of such matters.
+in camera, pursuant to section 5 of the Court of Appeal Act (as amended
+and revised) and in keeping with the private and sensitive nature of
+such matters.
 
 
 The parties and their attorneys will appear by way of video-link except
 with the leave of the Court limited to one party and one attorney on
 each side appearing in person.
 
-4. Civil appeals.
+4.
+Civil appeals.
 
 The parties and their attorneys will appear by way of video-link except
 with the leave of Court limited to one party and one attorney on each
 side appearing in person.
 
-5. The proceedings will be recorded via ZOOM or in such other manner
+5.
+The proceedings will be recorded via ZOOM or in such other manner
 as the Court might direct. On the application of any person, any
 recording so made is to be accessed by application to the Registrar, with
 the consent of the Court.
@@ -12831,11 +13468,12 @@ the consent of the Court.
 13 April 2020.
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION 8 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12850,11 +13488,11 @@ and video technology, the judiciary will have regard to the principles of
 open justice, as they do now. As they do now, judges (including the
 magistrates), may determine that a hearing should be held in private if this
 is necessary to secure the proper administration of justice. In particular,
-recognizing the sensitivities of such cases, the usual practice in family and
-Children Law proceedings will be to not broadcast those proceedings and
-in Criminal proceedings the broadcast may be suspended to prevent
-transmission to subsequent witnesses. However, a range of measures will
-continue to support the principle of open justice:
+recognising the sensitivities of such cases, the usual practice in family and
+Children Act (as amended and revised) proceedings will be to not broadcast
+those proceedings and in Criminal proceedings the broadcast may be
+suspended to prevent transmission to subsequent witnesses. However, a
+range of measures will continue to support the principle of open justice:
 
 •
 Access to open hearings by way of live-streaming if and where a
@@ -12875,9 +13513,9 @@ keeping with applicable law and court rules.
 
 GRAND COURT PRACTICE
 DIRECTION 8 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12899,7 +13537,7 @@ if requested.
 •
 Where parties or the press are allowed to observe a hearing remotely
 they are reminded that it will be a contempt of court to make
-unauthorized recordings of the proceedings or to use or to allow the
+unauthorised recordings of the proceedings or to use or to allow the
 use of such recordings to interfere with the administration of justice.
 Where proceedings are being broadcasted, a note will be included in
 the course of the streaming at the bottom of the screen to this effect:
@@ -12916,11 +13554,12 @@ set-up.
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 9 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12929,14 +13568,14 @@ GUIDANCE FOR THE REMOTE NOTARISATION AND ATTESTATION
 OF DOCUMENTS BY ELECTRONIC MEANS
 
 1. These Practice Directions shall be read in conjunction with the Notaries
-Public Law (2014 Revision) ("the Law") and the Notaries Public
-(Virtual Conduct of Notarial Acts) Regulations, 2020, ("the
-Regulations") made by Cabinet on 17th April 2020 in exercise of the
-powers conferred by Section 15 of the Law and shall also be read, as
-circumstances require, in conjunction with the Justices of the Peace
-Regulations, 2015,1 including the Schedule thereto.
+Public Act (as amended and revised) ("the Law") and the Notaries
+Public (Virtual Conduct of Notarial Acts) Regulations (as amended and
+revised), ("the Regulations") made by Cabinet on 17th April 2020 in
+exercise of the powers conferred by Section 15 of the Law and shall
+also be read, as circumstances require, in conjunction with the Justices
+of the Peace Regulations, 2015,1 including the Schedule thereto.
 
-2. These Directions are primarily intended to allow notarial and Ju st ices
+2. These Directions are primarily intended to allow notarial and Justices
 of the Peace ("JP") attestation services to continue to be provided for
 the purposes of court proceedings whilst observing the COVID-19
 Shelter-in-Place Regulations. However, they will, where necessary,
@@ -12950,8 +13589,8 @@ Where any act by a notary public allowed by the Law is to be carried
 out virtually by use of communication technology (as defined by the
 Regulations), the following conditions shall apply —
 (a) the remotely located individual seeking notarial services ("the
-individual" ) must demonstrate that he or she is physically situated
-in the Islands ;
+individual" ) must demonstrate that that individual is physically
+situated in the Islands ;
 (b) the individual shall transmit to the notary public via facsimile,
 email or other electronic means, a legible copy of the relevant
 document in relation to which notarial acts are to be performed ;
@@ -12960,9 +13599,9 @@ document in relation to which notarial acts are to be performed ;
 
 GRAND COURT PRACTICE
 DIRECTION No. 9 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -12977,7 +13616,9 @@ was performed in accordance with the Regulations;
 the individual shall present valid photo identification to the notary
 public during the real time transmission interaction.
 
-4. Recording of notarial act
+4.
+Recording of notarial act
+
 A notary public who uses communication technology to —
 (a) administer an oath shall record, or cause to be recorded, the
 performance of that notarial act;
@@ -12988,7 +13629,8 @@ protocol to such treaty or convention that is applicable to the
 Islands may, upon prior notification of the individual, record, or
 cause to be recorded, the performance of the act.
 
-5. Filing of notarial certificate with the Court
+5.
+Filing of notarial certificate with the Court
 (a) Where required for the purposes of filing with the Court, a notarial
 certificate must disclose that the notarisation was conducted using
 communication technology.
@@ -12999,11 +13641,12 @@ court related purposes.
 Court that the original document will be filed once the Court
 reopens to the public.
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 9 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -13025,9 +13668,9 @@ Justices of the Peace Regulations, 2015.
 
 GRAND COURT PRACTICE
 DIRECTION No. 10 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -13043,20 +13686,21 @@ PROVISION OF ORDERS OF THE COURT BY THE CLERK OF
 COURT
 Preamble
 This Practice Direction is to be read in conjunction with Grand Court Rules
-Order 42, rules 5 and SA as those rules relate respectively to the provision
+Order 42, rules 5 and 5A as those rules relate respectively to the provision
 of orders, filed with the Court, by the Clerk of Court; to the drawing up and
 filing of judgments and orders; and to the form and contents of orders of the
 Court made with the consent of the parties to a cause or matter.
 
 Drawing up and filing of Judgments and Orders (GCR. 0.42, r. 5 and
 r.5A)
-1. GCR Order 42, r. 5 deals with the drawing up and filing of orders. Rule
+1.
+GCR Order 42, r. 5 deals with the drawing up and filing of orders. Rule
 5(5) provides that the attorney for the successful party shall draw up
 the order and circulate it to the attorneys for the other parties who shall
 endorse it ''approved as to form and content". Paragraphs (6) and (7)
 then provide what is to be done by the Clerk of the Court upon receipt
 of a draft order depending upon whether it complies with paragraphs
-(6) or (7) or rule SA. In keeping with these rules the following practice
+(6) or (7) or rule 5A. In keeping with these rules the following practice
 shall apply:
 (i) Every judgment or order should be dated with the date upon
 which it is made. A judgment or order is made when the judge
@@ -13064,11 +13708,12 @@ pronounces it.
 (ii) The attorney responsible for drawing up a judgment or order
 should include the date upon which it was made in the draft
 
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
 DIRECTION No. 10 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
@@ -13091,8 +13736,6 @@ Under the style of cause:
 "IN CHAMBERS/IN OPEN COURT/RESPECTIVE DIVISION
 DATE OF ORDER
 BEFORE HON. JUSTICE
-
-
 ORDER   or ORDER BY CONSENT OF THE PARTIES
 (as the case may be)
 UPON hearing counsel for the applicant etc.
@@ -13101,36 +13744,41 @@ DATED the
 FILED the
 
 
-    JUDGE OF THE GRAND COURT or    CLERK OF THE COURT (as
-the case may be)
-
-
+    JUDGE OF THE GRAND COURT or    CLERK OF THE COURT (as the
+case may be)
+        And on a separate page, not forming part of the Order, with signatures as required:
+“Approved as to form and content by the Parties”
+OR
 
 GRAND COURT PRACTICE
 DIRECTION No. 10 OF 2020
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
+
+“By consent of the parties”
+(as the case may be)
 
 3.
-Order 42 r.5(8} provides:
+Order 42 r.5(8) provides:
 "The Clerk of the Court shall notify the party who drew up the
 judgment or order when it has been filed and shall provide such party
 with as many sealed copies as he may require upon payment of the
 prescribed fee."
 The obligation of the Clerk of the Court is to notify the successful party
-(through his attorney), who drew up the draft order, that the order has been
-filed and to provide copies to that attorney. There is no requirement to notify
-and/or supply copies to other parties. However, in light of the Court of
-Appeal's recent pronouncement in H.E.B. Enterprises Limited et al v
-Bernice Richards (as PR of Estate of Anthony Richards Deceased)
-Judgment delivered 21 September 2020; this practice should be enhanced
-and the practice will accordingly be as follows:
-The Clerk of the Court shall supply copies of sealed orders to the attorneys of all
-parties (or to any party acting in person) rather than just to the party who has
-submitted the draft order.
+(through that successful party’s attorney), who drew up the draft order,
+that the order has been filed and to provide copies to that attorney.
+There is no requirement to notify and/or supply copies to other parties.
+However, in light of the Court of Appeal's recent pronouncement in
+H.E.B. Enterprises Limited et al v Bernice Richards (as PR of Estate
+of Anthony Richards Deceased) Judgment delivered 21 September
+2020, this practice should be enhanced and the practice will accordingly
+be as follows:
+The Clerk of the Court shall supply copies of sealed orders to the attorneys
+of all parties (or to any party acting in person) rather than just to the party
+who has submitted the draft order.
 
 4.
 Practice Direction No.2 of 1999 and Practice Direction No. 2 of
@@ -13141,19 +13789,2839 @@ Made this 29th Day of September 2020.
 
 
 
-Hon Anthony Smellie Chief Justice
+Hon Anthony Smellie
+Chief Justice
 
 
-Grand Court Practice Directions (2021 Consolidation)
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
 GRAND COURT PRACTICE
-DIRECTION No. 10 OF 2020
+DIRECTION No. 11 OF 2020
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 
 
-Publication in consolidated form authorised by the Cabinet this 5th day of January,
-2021.
+GRAND COURT PRACTICE DIRECTION No. 11 OF 2020
+ELECTRONIC FILING (E-FILING) AND E-SERVICE IN THE GRAND
+COURT OF DOCUMENTS VIA THE JUDICIAL ADMINISTRATION E-
+FILING PLATFORM
+
+1.
+Authority
+1.1. This Practice Direction is made by the Chief Justice pursuant to Order 1, Rule
+12(1) of the Grand Court Rules (as amended and revised) ("the GCR").
+2.
+Commencement
+2.1. This Practice Direction will come into effect on 8th January 2021.
+3.
+Introduction
+3.1. In furtherance of the objectives of GCR Order 63 Rule 3 and Order 5 Rules 1(5)
+and (6) this Practice Direction provides for the filing and service of documents
+("e- filing and e-service") by electronic means. The introduction of an electronic
+means of filing and service of documents will improve access to justice by
+increasing efficiencies, timeliness and reducing costs.
+3.2. This Practice Direction applies to all existing cases as well as new cases
+commenced on or after January 8, 2021 and can be used to file documents to
+commence or continue cases that are already before the Court.
+3.3. The filing of documents by electronic means must be done in accordance with
+this Practice Direction.
+4.
+Operation of Electronic filing system
+4.1. The Judicial Administration has acquired an e-filing platform ("APEX CURIA"
+the "Platform"). The Platform may be accessed via an internet Portal on the
+Judicial Website ("www.judicial.ky").
+4.2. The Platform enables parties to issue proceedings and file documents online to
+the Civil (in all Divisions) and Criminal Registries of the Courts at any time
+during or outside normal Court Office opening hours including weekends,
+public holidays and during Court breaks.
+5.
+Electronic Submission of Documents
+5.1. In order to file documents using the Platform, a party must —
+a.
+Access the Portal by visiting the Judicial Administration website at
+www.judicial.ky and clicking on the link to the e-filing Portal;
+
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+b.
+Register a new account or log into an existing account in the fields of data
+required by the Platform.
+a.
+Enter details of a new case or an existing case as required by the fields of
+data of the Platform;
+b.
+Upload the document(s) associated with that case;
+c.
+Pay the appropriate fee online by way of the e-filing Portal; and
+d.
+Submit the document(s).
+6.
+Format of Documents
+6.1. A document to be filed by electronic means must be submitted in a format
+supported by the software of the Platform and so in keeping with the following
+directions.
+6.2. Documents submitted electronically must not be password protected and must
+be: —
+a.
+Prepared electronically using MS Word or open office or any other Word
+Processor in .doc, .dox, .txt, .rtf, .pdf formats: and
+b.
+Converted into Portable Document Format (PDF) before uploading.
+6.3. Where the document is not a text document, the document must be scanned
+using an image resolution of 300 dpi (dots per inch) and saved as a PDF
+document.
+6.4. Documents submitted through the e-filing Portal must comply with the
+requirements specified in the GCR Order 66 and explained in the Explanatory
+Memorandum thereof (as amended and revised) Paragraph 16, sub-paragraph
+16.2 which sets out the following: —
+Paper size:
+letter size of approximately 11 inches
+(28 cm) long by 8.5 inches (21.5 cm)
+wide
+Margins:
+1.5 inches (3.5 cm) at top and bottom
+1.5 inches (3.5 cm) at the left side
+1 inch (2.5 cm) at the right side
+6.5. The aggregate size of a document cannot exceed 100 MB (megabytes) for one
+submission.
+6.6. Where the aggregate size of a document exceeds 100 MB (megabytes) that large
+document must be separated into multiple smaller documents not exceeding 100
+MB ((megabytes) each. Thereafter, each document must be submitted as one
+part of the whole, e.g., - "part 1 of 3", "part 2 of 3, "part 3 of 3" and so on.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2020
+
+Consolidated as at 31st December, 2023
+
+
+
+6.7. Exhibits must be uploaded and submitted separately from the corresponding
+principal document but identified as related to it.
+6.8. Each exhibit must be uploaded and identified separately, e.g., - "exhibit one
+Contract", "exhibit two cheque", "exhibit three Certificate of title", and so on.
+7.
+Identity of Party Filing Documents (GCR O.63 r.5)
+7.1. Every document filed in, or process issued out of the Court Office shall identify
+the filing party in keeping with the requirements of GCR Order 63, Rule 5 and
+as required by the Platform.
+8.
+Electronic Signatures
+8.1. The Platform supports the use of electronic signatures on documents subscribed
+by the registered filing party. A document which requires signature must be
+signed when submitted for filing by electronic means and must be an electronic
+copy of the original signed document. A document which requires attestation
+must be attested to when submitted for filing by electronic means and must be
+an electronic copy of the original attested document.
+8.2. Where parties file documents using the Platform, all original documents filed
+electronically must be made available for inspection if required by another party
+to the proceedings and/or by order of the Court.
+9.
+Filing outside business hours
+9.1. Any document submitted through the Platform for filing outside business hours
+(8:30 am to 5:00 pm Mondays to Fridays) or on a public holiday, Saturday, or
+Sunday, or any other period during which the Registry is closed, will be deemed
+filed as soon as the Registry is next open.
+9.2. Documents will be ascribed times of e-filing and if for any reason the Platform
+becomes non-operational the time of filing will be regarded as the time ascribed
+when the document was filed rather than when the process of filing was
+completed.
+10. Fees
+10.1. The prescribed fees set out in the Court Fee Rules  (as amended and revised)
+are payable for all documents filed electronically as they would be for
+documents filed non- electronically and at the time of filing, whereupon a
+receipt from the Clerk of Court will be generated through the online payment
+system.
+11. Processing by the Registry
+11.1. The Registry will review all documents submitted for filing for compliance with
+the Grand Court Rules ("GCR") and this Practice Direction.
+
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+a.
+Where a document has been submitted using the Platform, an automated
+notification will be generated which will appear in the message centre of
+the account registered to the filing party and also sent to that party by
+email.
+b.
+A document submitted using the Platform that complies with the GCR and
+this Practice Direction shall be filed.
+
+A document submitted for filing that does not comply with the GCR and
+this Practice Direction shall not be filed and a notice of the reasons for
+non- acceptance shall be sent to the message centre of the filing party and
+by email to that party with a notice of the reason(s) for non-acceptance.
+The document may be amended and resubmitted for filing accordingly.
+c.
+Each filed document shall be stamped, dated and paginated sequentially
+based on the case number under which the document is filed or based on
+the case number that is assigned to the document if the document filed
+commences a new case.
+d.
+An electronic certificate will be applied to all documents accepted by the
+registry for filing. The electronic certificate validates the authenticity of
+the document as being duly filed in the Registry.
+e.
+Once a document has been duly filed in the Registry, an automated
+notification will be generated which will appear in the message centre of
+the account registered to the filing party and will also be sent by email, as
+the case may be, to the filing party to confirm that the document has been
+filed and to confirm the date and time of filing.
+f.
+Once a document has been duly filed in the Registry, copies will be
+generated electronically for placement on the Public Registers in keeping
+with GCR Order 63 Rule 8 unless embargoed by direction issued under
+GCR Order 63 Rule 3(4).
+11.2. Subject to paragraph 9 above, a document to which an electronic certificate has
+been applied shall be deemed to be filed on the date and time that the document
+was submitted to the Platform, provided that where a document has not been
+accepted for filing and is resubmitted through the Platform, the date and time of
+filing shall be the date and time of resubmission of that document.
+12. Electronic Service of documents
+12.1. Subject to the requirements of the GCR for personal service of documents in the
+first instance, it is directed that in addition to the means set out in GCR Order
+65 Rule 5(1) for substituted service, any documents requested by the filing party
+to be served may be served electronically by way of the e-filing and e-service
+systems of the Platform.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2020
+
+Consolidated as at 31st December, 2023
+
+
+
+12.2. Electronic service of e-filed documents may be effected through the electronic
+service address of a party which includes:
+a.
+An electronic mail (email) address.
+b.
+Other given electronic media address (SMS or text message).
+12.3. A party specifically consents to accept electronic service by: —
+a.
+serving and filing a notice or written consent on any other party, that the
+party accepts electronic service. The electronic service address at which
+the party agrees to accept service must be stated in the notice or written
+consent;
+b.
+electronically filing any document or acknowledging service of any
+document electronically. The party is deemed to agree to accept service at
+the electronic service address from which the electronic filing or
+acknowledgment is made, provided that self-represented parties must
+affirmatively consent to electronic service as provided under subparagraph
+(a);
+c.
+including an electronic service address in the address for service in the
+prescribed form of originating process filed pursuant to GCR Order 5;
+d.
+registering an account on the Platform. The email address provided during
+registration shall be the electronic service address for the registered party.
+12.4. An electronic service address is presumed valid for a party if the party files
+electronic documents with the Court from that address and has not filed and
+served notice that the address is no longer valid.
+12.5. A party who has consented to electronic service under 12.3 must promptly notify
+the Court and other parties electronically of any change in their electronic
+service address.
+12.6. A party who receives a document that is served electronically and is unable to
+view or download the document must promptly notify the serving party and the
+serving party shall take all reasonable steps to ensure that the document can be
+viewed and downloaded.
+12.7. A document served to an electronic service address is considered served on the
+date and time that it is sent.
+13. Proof of service
+13.1. Electronic confirmation of delivery shall serve as proof of service for all
+documents served electronically provided that if any dispute arises as to whether
+service occurred, it shall be resolved by a Judge.
+13.2. Electronic confirmation of delivery shall include:
+a.
+E-mail delivery or read receipt;
+
+GRAND COURT PRACTICE
+DIRECTION No. 11 OF 2020
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+b.
+Confirmation that an embedded hyperlink in the message envelope was
+accessed;
+c.
+Acknowledgement of receipt by the recipient party, by the recipient party’s
+Attorney-at- Law; or
+d.
+Other means sufficient to satisfy the Court that the document(s) came to
+the notice of the recipient party such as an electronic certificate of e-service
+generated by the platform.
+14. Electronic Service by or on the Court
+14.1. The Court may electronically serve any notice, order, judgment, or other
+document issued by the Court on a party to a case or respondent to the judicial
+process by delivering same to the electronic service address given by that party
+or respondent.
+14.2. A party may serve a document which is required to be served on the Court by
+filing and serving same through the Platform for delivery to the email address
+of the Clerk of Court.
+15. Discontinuation
+15.1. The use of emails for the filing of documents pursuant to Practice Direction 5
+of 2020 is discontinued from the 8th January 2021until further notice.
+
+
+Issued by the Honourable Chief Justice of the Cayman Islands pursuant to Order 1,
+Rule 12(1) of the CR on this 14th day of December 2020.
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2021
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2021
+COURT FEES RULES (as amended and revised) (“the Rules”) -
+GRAND COURT RULES ORDER 62 RULE 3(1)
+
+1.
+Where, in accordance with Rule 3(10(b) of the Rules, the Grand Court or the Court
+of Appeal authorises a bill to be taxed by a person other than the Clerk of the Court,
+the taxing officer shall be a person appointed as such from among those listed within
+Schedule 1 to this Practice Direction (as amended from time to time).
+
+2.
+In determining whether to make that authorisation, the Court will consider whether
+the taxation can thereby be dealt with more expeditiously and effectively taking
+account of the amount of the bill and the complexity of the taxation.
+
+3.
+The Court having made a direction in accordance with Rule 3(1O)(b), the allocation
+to a particular taxing officer will be made by the Clerk of Court who will also taking
+into account the likely complexity of the taxation and any potential for a conflict of
+interest between any of the taxing officers and any of the parties involved in
+thetaxation.
+
+4.
+Where the Court has made a direction in accordance with Rule 3(1O)(b) any of the
+parties to the taxation may, at any time up to 7 days after the lodging of the bill for
+taxation, make representations to the Clerk of the Court regarding any potential
+conflict of interests with any of the taxing officers listed in Schedule 1.
+
+5.
+The Clerk of Court will allocate a taxation to a taxing officer within 10 days of the
+lodging of the bill for taxation and will notify the parties of the identity of the taxing
+officer and the fees that are payable under paragraph 5(2)(a) of Part C of the First
+Schedule to the Rules. No taxation will commence until the fees payable under
+paragraph 5(2)(a) have been received.
+
+6.
+Where fees are payable in accordance with paragraph 5(2)(b) of Part C of the First
+Schedule, the parties will be notified by the Clerk of Court of the amount of fees
+payable within 7 days of the receipt by the Clerk of Court of the taxed bill. The
+certificate will not be issued until these fees are paid.
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2021
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+7.
+Where appropriate in a particular case, the Clerk of Court may delegate the functions
+described under paragraphs 3- 6 hereof to a Deputy Clerk of Court or to the Registrar
+of the Court of Appeal.
+
+Dated this 2nd day of May
+
+
+
+
+
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2021
+
+Consolidated as at 31st December, 2023
+
+
+
+(Schedule 1)
+
+TAXING OFFICERS APPOINTED BY THE CHIEF JUSTICE
+(Grand Court Rules, Order 62 r. 3(1))
+
+
+
+Effective 1st January 2021
+
+Ms Cherry Bridges
+Attorney-at-Law
+Mr William Helfrecht
+Attorney-at-Law
+Mr Delroy Murray
+Attorney-at-Law
+Mr Derek Jones
+Attorney-at-Law
+Mr Robert Jones
+Attorney-at-Law
+
+
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2021
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2021
+EXHIBITS IN CRIMINAL CASES
+
+1.
+This Practice Direction relates to orders and safe custody of Exhibits and Relevant
+Investigative Material and shall be read and construed in keeping with the Exhibits
+Rules.
+
+2.
+Following the commencement of proceedings for an offence, the Court shall consider
+at the first case management hearing (or on arraignment in the Summary Court if the
+case is to be then disposed of) what orders should be made in relation to the
+inspection, retention, transfer, return, destruction or other disposal of items intended
+to be produced in evidence (in whole or in part) at trial or to be represented by
+Exhibits in another form (“Relevant Investigative Material”), including orders for the
+form in which they are to be exhibited. All parties will be expected to have clear
+instructions in this regard prior to that hearing, particularly in cases involving
+perishable items, dangerous items, controlled drugs (in keeping with section 8 of the
+Misuse of Drugs Act (as amended and revised), items of high monetary/personal
+value, or items requiring large amounts of storage space.
+
+3.
+Before any item is marked as an Exhibit at trial, careful consideration should be given
+to whether this is necessary or whether it may be possible to adduce the evidence in
+another manner (e.g. by producing it for temporary inspection by the tribunal of fact,
+or by the use of other evidence of it whether by schedule, photograph, other media or
+otherwise).
+
+4.
+Where the Court considers it appropriate to do so, e.g. on grounds of health, safety,
+security, convenience, or by the agreement of the parties, it may order that an Exhibit
+that is no longer required in Court is transferred to the safe custody of the relevant
+Law Enforcement Agency (or otherwise) on such terms as shall be expedient.
+
+5.
+The Court retains a discretion to make case-specific orders at or before the conclusion
+of trial relating to the retention, transfer, return, destruction or other disposal of
+individual Exhibits and Relevant Investigative Material, including specifying the
+form in which they may be retained and, exceptionally, orders varying the minimum
+retention periods as set out in the Exhibits Rules.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2021
+
+Consolidated as at 31st December, 2023
+
+
+
+
+6.
+Parties have a duty to consider what further or other orders in respect of exhibits and
+Relevant Investigative Material are required or appropriate at the conclusion of trial.
+They should endeavour to agree any such orders and, if they cannot, identify in an
+agreed note all issues of contention for determination at the conclusion of trial.
+
+7.
+The Court may, in the interests of justice and in an appropriate case, hear
+representations from interested third parties as to the disposal of individual Exhibits
+or Relevant Investigative Material.
+
+8.
+Parties have a duty to ensure that any Exhibit that has been opened or unsealed in
+Court for inspection or otherwise is resealed at the first appropriate time and during
+any adjournment.
+
+9.
+The Office of the Director of Public Prosecutions shall forthwith notify in writing the
+relevant Law Enforcement Agency of any order relating to Exhibits or Relevant
+Investigative Material and provide to it a copy of the same.
+
+10. On notification by His Majesty’s Cayman Islands Prison Service of the release or
+discharge of a person to whom Rule [.7] of the Exhibits Rules applies, the Office of
+the Director of Public Prosecutions shall forthwith notify in writing the relevant Law
+Enforcement Agency of the same.
+
+Hon Anthony Smellie QC
+Chief Justice
+The Cayman Islands
+
+
+29 November 2021
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 1 OF 2022
+LISTING AND CUSTODY TIME LIMITS IN CRIMINAL MATTERS
+Judicial Listing Officers’ responsibility and key principles
+
+Much of this Direction is based upon the English Criminal Practice Direction 2015 and it
+must be read in conjunction with the Criminal Procedure Rules 2019 and Practice Direction
+No. 5 of 2015 (Criminal Case Management in the Summary Court).
+
+Listing as a judicial responsibility and function
+A1.  Listing is both a judicial and administrative function. The purpose is to ensure that all
+cases are brought to a hearing or trial in accordance with the interests of justice, that
+the resources available for criminal justice are deployed as effectively as possible,
+and that cases are heard by an appropriate judicial officer or bench with the minimum
+of delay.
+(a)
+The Chief Justice and the Chief Magistrate, in consultation with the Listing
+Officer and Case Progression Offices respectively of the Grand and the
+Summary Court (CPO) shall have the overall responsibility for approving the
+weekly list of all Grand Court and Summary Court matters, respectively. The
+Chief Justice will assign day to day responsibility to the Head of the Grand Court
+Criminal Divisions for the listing of criminal cases.
+(b) The Listing Officer and the CPO respectively of the Grand Court and Summary
+Courts is responsible for carrying out the day-to-day operation of listing practice
+under the direction of the Chief Justice and Chief Magistrate. The Listing
+Officer/CPO has one of the most important functions at the Courts and makes a
+vital contribution to the efficient running of Court and to the efficient operation
+of the administration of criminal justice;
+(c)
+In the Grand Court, the CPO, subject to the daily supervision of the Judge
+responsible for the Criminal Division, is responsible for liaising with the Listing
+Officer to settle the list of Grand Court criminal hearings and trials. To this end
+the CPO and the Listing Officer shall meet every week on Thursday to settle the
+List of criminal cases for the ensuing week.
+(d) In the Summary Courts, the CPO, subject to the supervision of the Chief
+Magistrate, is responsible for administering the listing practice. The day-to-day
+setting of that listing practice is the responsibility of the Chief Magistrate in
+consultation with the Magistrates and with the assistance of the CPO.
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+Key principles of listing
+A2. When approving the lists, the Chief Justice [or the assigned Judge] and Chief
+Magistrate respectively will take into account the following principles:
+(a)
+Ensure the timely trial of cases and resolution of other issues (such as
+confiscation) so that justice is not delayed. The following factors are relevant:
+i.
+In general, each case should be tried within as short a time of its arrival in
+the Court as is consistent with the interests of justice, the needs of victims
+and witnesses, and with the proper and timely preparation by the
+prosecution and defence of their cases in accordance with the directions
+and timetable set;
+ii.
+Priority should be accorded to the trial of young defendants, and cases
+where there are vulnerable or young witnesses. In R v Barker [2010]
+WWCA Crim 4, the Lord Chief Justice of England and Wales highlighted
+“the importance to the trial and investigative process of keeping any delay
+in a case involving a child complainant to an irreducible minimum”;
+iii.
+Custody time limits imposed by the Constitution, the Police Act or habeas
+corpus principles should be observed;
+iv.
+Every effort must be made to avoid delay including in cases in which the
+defendant is on bail;
+(b) Ensure that in the Summary Courts, unless impracticable, non-custody
+anticipated guilty plea cases are listed no longer than 14 days after a charge is
+filed with the Court, and non-custody anticipated not guilty pleas are listed no
+longer than 28 days after a charge is filed [See also in this regard, the provisions
+of paragraph 13.4 – 13.6 of Practice Direction No. 5 of 2015];
+(c)
+Provide, when possible, for certainty and/or as much advance notice as possible,
+of the trial date; and take all reasonable steps to ensure that the trial date remains
+fixed:
+(d) Ensure that a Judge or Magistrate (with any necessary authorisation and of
+appropriate experience) is available to try each case and, wherever desirable and
+practicable, there is judicial continuity, including in relation to post-trial
+hearings.
+(e)
+Strike an appropriate balance in the use of resources, by taking account of:
+i.
+The efficient deployment of the judiciary in the Grand Court and the
+Summary Courts;
+ii.
+The proper use of the courtrooms available at the courts and in this regard
+schedules for allocation of courtrooms will be prepared in consultation
+with the Court Administrator and published along with the Lists on the
+weekly basis;
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+iii.
+The provision in long and/or complex cases for adequate reading and
+judgment writing time for the judiciary; [See in this regard Practice
+Direction No.1 of 2012]
+iv.
+The facilities in the available courtrooms including the security needs
+(such as secure dock), size and equipment, such as video and live link
+facilities;
+v.
+The proper use of the facilities by those who attend the Courts as jurors;
+vi.
+The availability of and need for certified interpreters in the Courts;
+vii. The need to return those remanded or sentenced to custody as soon as
+possible after the remand is made or sentence is passed, and to facilitate
+the efficient operation of the prison services;
+(f)
+Provide where practicable and within available legal aid resources:
+i.
+the defendant with the advocate of their choice where this does not result
+in any delay to the trial of the case.
+(g) Meet the need, in consultation with the Head of Security (and where appropriate
+the RCIPS and Prison Services), for special security measures for high-risk
+defendants;
+(h) Ensure that proper time (including judicial reading time) is afforded to hearings
+in which the court is exercising powers that impact on the rights of individuals,
+such as applications for investigative orders, bail hearings or warrants’
+(i)
+Consider the significance of ancillary proceedings, such as confiscation
+hearings, and the need to deal with such hearings promptly and, where possible,
+for such hearings to be conducted by the trial judge.
+A3  Although the listing practice for each Court will take these principles into account the
+listing practice adopted may vary depending particularly on the number of courtrooms
+and the facilities available, the workload, its volume and type.
+
+Discharge of judicial responsibilities
+A4. The Presiding Judicial Officer of each court is responsible for —
+i.
+ensuring that good practice is implemented throughout the Court, such that all
+hearings commence on time;
+ii.
+ensuring that the cause of trials that do not proceed on the date originally fixed
+are examined to see if there is any systematic issue;
+iii.
+monitoring the general performance of the Court and the listing practices;
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+iv.
+monitoring the timeliness of cases and reporting any cases of serious concern to
+the Chief Justice or Chief Magistrate (as the case might be).
+B
+Listing of trials, Custody Time Limits and transfer of cases [Custody Time Limits
+have been the subject of consultation with the Criminal Justice Reform Committee
+(CJRC) and the Attorney General]
+
+Estimates of trial length
+B1.  Under the regime set out in the Criminal Procedure Rules, the parties will be expected
+to provide an accurate estimate of the length of trial at the hearing where the case is
+to be managed (CMH 1) based on a detailed estimate of the time to be taken with
+each witness to be called, and accurate information about the availability of witnesses.
+B2.  At the hearing the Court will ask the prosecution to clarify any custody time limit
+(“CTL”) dates which may be applicable. Once the CTL is clarified and approved by
+the Court, the Court must direct the court clerk to ensure the CTL date is marked
+clearly on the court file or electronic file. When a case is subject to a CTL all efforts
+must be made at the first hearing to list the case within the CTL and the Judge or
+Magistrate should seek to ensure this. Further guidance on listing CTL cases can be
+found below.
+
+Cases that should usually have fixed trial dates
+B3. The cases where fixtures should be given should usually include the following:
+i.
+Cases involving persons in custody;
+ii.
+Cases involving serious indictable offences;
+iii.
+Cases involving protected, vulnerable and intimidated witnesses
+(including domestic violence cases), whether or not special measures have
+been ordered by the court;
+iv.
+Cases where the witnesses are under 18 or have to come from overseas;
+v.
+Cases estimated to last more than a certain time – the period chosen will
+depend on the availability of judicial officers, counsel (defence and
+prosecution) and courtrooms;
+vi.
+Cases where a previous hearing has not been effective;
+vii. Re-trials; and
+viii. Cases involving expert witnesses.
+
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+Custody Time Limits
+B4.  Unlike in England and Wales1,1 in the Cayman Islands there are no specific custody
+
+time limits imposed by statute other than those which control police powers to keep
+persons in custody pending investigations under section 65 of the Police Act.
+
+
+To help to address this deficit, by Rule 9 of the Criminal Procedure Rules 2019 (CPR)
+time- frames for the taking of arraignments and the fixing of trial dates are imposed.
+Also, by paragraph 11 of Practice Direction 5 of 2015 timeframes for conclusion of
+criminal proceedings in the Summary Courts are identified.
+
+
+The Directions which follow below are intended to reaffirm and clarify the
+responsibility of the Courts and the parties to ensure that cases are disposed of as soon
+as reasonably practicable and in so doing to ensure also that custody time limits
+(CTLs) are strictly observed.
+
+
+It must be emphasised that in keeping with section 7(1) of the Constitutional Bill of
+Rights, everyone has the right to a fair and public hearing in the determination of that
+person’s legal rights and obligations by an independent and impartial court within a
+reasonable time. This right becomes even more compelling when a person is in
+custody awaiting trial.
+
+
+Accordingly the following timeframes and CTLs should be observed and paragraph
+11 of Practice Direction 5 of 2015 must be read as if amended by implication:
+i.
+Every case involving a defendant in custody to be tried before the Summary
+Court should aim to be concluded, save only in exceptional circumstances,
+within 3 months from the date of first hearing;
+ii.
+Every case involving a defendant in custody before the Summary Court to be
+committed for trial in the Grand Court2 should aim to be committed, save only
+in exceptional circumstances, within 6 weeks from the date of first appearance
+in the Summary Court.
+iii.
+Every case involving a defendant in custody to be tried before the Grand Court
+should aim to be concluded, save only in exceptional circumstances, within 9
+months from the date of first appearance in the Grand Court and in keeping with
+Rule 9(4) of the CPR, a date for trial shall be fixed within 6 months of
+arraignment.
+
+1 Section 22 of the Prosecution of Offences Act 1985 enables the Secretary of State by regulations to set time limits in relation
+to preliminary stages of criminal proceeding. This is done by way of the Prosecution of Offences Custody Time Limit
+Regulations 1987 which set time limits for cases to be brought to arraignment.
+2 Pursuant to section 88 of the Criminal Procedure Code (2019 Revision)
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+iv.
+Accordingly and in keeping with Rule 9(3) of the CPR, arraignments should
+ordinarily proceed no later than 28 days following committal or transmittal of a
+case to the Grand Court except where there are outstanding experts’ reports as
+to fitness to plead or the Court is satisfied that the case is complex or involved.
+
+
+In furtherance of the foregoing, at the first hearing, the prosecution will inform the
+court of any applicable CTL when the CTL lapses and the CTL will be endorsed on
+the case file.
+i.
+All efforts must be made to list the case within the CTL.
+ii.
+If suitable, the case should be given priority and listed on a date not less than 2
+weeks before the CTL expires, and the case may be placed in a warned list.
+iii.
+The CTL must be kept under continual review by the parties (the Defence and
+ODPP), HMPS and the presiding judicial officer.
+iv.
+If the CTL is at risk of being exceeded, an additional hearing should take place
+and should be listed before the trial judge or other judge nominated by the Chief
+Justice or Chief Magistrate (as the case may be).
+v.
+Where courtroom or judge availability is an issue, the court must itself list the
+case to consider the extension of any CTL.
+vi.
+Where courtroom or judge availability is not in issue, but all parties and the
+court agree that the case will not be ready for trial before the expiration of the
+CTL, a date may be fixed outside the CTL. This may be done without prejudice
+to any application to extend the CTLs or with the express consent of the defence;
+and this must be noted on the case file.
+B5. As legal argument may delay the swearing in of a jury, it is desirable to extend the
+CTL to a date later than the first day of the trial.
+
+Re-trials ordered by the Court of Appeal and Grand Court
+B6. The Court must comply with the directions of the Court of Appeal and cannot vary
+directions for retrials without reference to the Court of Appeal.
+B7. In cases where a re-trial is ordered by the Court of Appeal without a time-frame being
+directed, the CTL will be 90 days starting from the date that the new indictment is
+preferred i.e. from the date that the indictment is delivered to the Grand Court. In
+cases where a re-trial is ordered of a charge before the Summary Court, whether by
+the Court of Appeal or the Grand Court, the CTL will be 56 days from the date that
+the new charge is preferred i.e. from the date that the charge is delivered to the
+Summary Court. The Courts shall notify the HMPS of this.
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Changes to the date of fixed cases
+B8. Once a trial date or window is fixed, it should not be vacated or moved without good
+reason. Under the Criminal Procedure Rules, parties are expected to be ready by the
+trial date.
+B9.  The Listing Officer or CPO may, in circumstances determined by the presiding judicial
+officer, agree to the movement of the trial to a date to which the defence and
+prosecution both consent, provided the timely hearing of the case is not delayed. The
+prosecution will be expected to have consulted the witnesses before agreeing to any
+change. For indictments changes to trial dates should only be made on approval of
+Head of Grand Court Criminal Division or the Judge who has conduct of the case.
+The Listing Officer or CPO may in circumstances determined by the Head of the
+Grand Court Criminal Division, agree to changes of other listings. For example,
+changes in dates for sentencing where SIRs and VIRs are not ready.
+B10. In all other circumstances, requests to adjourn or vacate fixtures or trial windows must
+be referred to the Assigned Judge or Magistrate for that person’s personal attention.
+
+Listing of hearings other than trials
+C.1. In addition to trials, the court’s listing practice will have to provide court time for
+shorter matters, such as those listed below at C3. These hearings are important, often
+either for setting the necessary case management framework for the proper and
+efficient preparation of cases for trial, or for determining matters that affect the rights
+of individuals. They must be afforded the appropriate level of resource that they
+require to be considered properly, and this may include judicial reading and judgment
+writing time, as well as an appropriate length of hearing.
+C.2. The applicant is responsible for notifying the court, and the other party if appropriate,
+and ensuring that the papers are served in good time, including a time estimate for
+judicial reading time and for the hearing. The applicant must endeavor to complete
+the application within the time estimate provided unless there are exceptional
+circumstances.
+C.3. Hearings other than trials include the following:
+i.
+Applications for search warrants and Production Orders, sufficient reading time
+must be provided, see C.8. below;
+ii.
+Bail applications;
+iii.
+Applications to vacate or adjourn hearings;
+iv.
+Applications for dismissal of charges;
+v.
+Preparation for trial hearings, plea and trial preparation hearings, and other pre-
+trial case management hearings;
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+vi.
+Applications for disclosure by the Crown of further unused material;
+vii. Case progression or case management hearings (CMHs);
+viii. Applications in respect of sentence indications not sought at the CMH;
+ix.
+Sentences;
+x.
+Applications under the Criminal Procedure Code or Evidence Act;
+xi.
+Appeals from the Summary Courts: it is essential in all cases where witnesses
+are likely to be needed on the appeal to check availability before a date is fixed;
+xii. Appeals from the Youth Court: a directions hearing will be required to consider
+special measures, ground rules and appropriate adjustments for the hearing of a
+re-trial.
+C.4. Short hearings should not generally be listed before a judge such that they may delay
+the start or continuation of a trial at the Grand Court. It is envisaged that any such
+short hearing will be completed by 10:30am or start after 4:30pm.
+C.5. Each Court equipped with a video link with the prisons or RCIPS Detention Center
+must have in place arrangements for the conduct of remand hearings, pre-trial
+hearings and sentencing hearings.
+
+Notifying sureties of hearing dates
+C.6. Where a surety has entered into a recognisance in the Summary Court in respect of a
+case allocated or sent to the Grand Court and where the bail order or recognisance
+refers to attendance at the first hearing in the Grand Court, the defendant should be
+reminded by the presiding Magistrate (or by the CPO or Court Clerk acting upon the
+direction of the presiding Magistrate) that the surety should attend the first hearing in
+the Grand Court in order to provide further recognisance if ordered by the Grand
+Court. If attendance is not arranged, the defendant may be remanded in custody
+pending the recognisance being provided.
+C.7. The Court should also notify sureties of the dates of the hearing at the Grand Court at
+which the defendant is ordered to appear as far in advance as possible: see the
+observations of Parker LJ in R v Crown Court at Reading ex p. Bello [1992] 3 All ER
+353. See also the Criminal Procedure Rules, rule 8 by which the Grand Court may
+impose new bail conditions and require new bail forms to be completed.
+
+Application for Production Orders and Search Warrants
+C.8. The use of production orders and search warrants involves the use of intrusive state
+powers that affect the rights and liberties of individuals. It is the responsibility of the
+court to ensure that those powers are not abused. To do so, the court must be presented
+with a properly completed application, on the appropriate form, which includes a
+summary of the investigation to provide the context for the order, a clear explanation
+
+GRAND COURT PRACTICE
+DIRECTION No. 1 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+of how the statutory requirements are fulfilled, and full and frank disclosure of
+anything that might undermine the basis of the application. Further directions on the
+proper making and consideration of such applications will be provided by Practice
+Direction. However, the complexity of the application must be taken into account in
+listing it such that the judge is afforded appropriate reading time and the hearing is
+given sufficient time for the issues to be considered thoroughly, and a short judgment
+given.
+
+Confiscation and Related Hearings
+C.9. By virtue of section 44 of the Proceeds of Crime Act (as amended and revised)
+(POCA), applications for restraint orders should be determined by a Judge of the
+Grand Court.
+C.10.In order to prevent possible dissipation of assets of significant value, applications
+under the POCA should be considered urgent when lists are being fixed. In order to
+prevent potential prejudice, applications for the variation and discharge of orders, for
+the appointment of receivers, and applications to punish alleged breaches of orders as
+a contempt of court should similarly be treated as urgent and listed expeditiously.
+
+Confiscation Hearings
+C.11.It is important that confiscation hearings take place in good time after the defendant
+is convicted or sentenced.
+
+Publication of Lists
+The Listing Officer or CPO of the Grand Court and Summary Court, will, in consultation
+with the Chief Justice and Chief Magistrate respectively continue to publish weekly lists
+of hearings in those Courts. Lists will show the courtrooms which are respectively allocated
+to each Court on the weekly basis. The Registrar of the Court of Appeal will continue to
+publish lists in advance for each session in consultation with the President of the Court of
+Appeal
+
+Effective Date
+This Practice Direction shall come into effect on 14th April 2022
+Dated this 7th day of April 2022
+
+Hon. Anthony Smellie, Q.C.
+Chief Justice
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 2 OF 2022
+PROCEDURE RELATING TO THE COMMENCEMENT AND
+MANAGEMENT OF FINANCIAL SERVICES PROCEEDINGS
+Financial Services Division
+
+1.
+Appointment of Registrar of the FSD
+1.1 With effect from February 2016, Mrs. Shiona Allenger, the Clerk of the Court
+was also designated as the Registrar of the FSD (appointed pursuant to Rule
+2(1) of the Grand Court (Amendment) Rules 2009) and became directly
+responsible for administrative case management as the focal contact person for
+attorneys and other persons doing business with the FSD.
+
+With effect from 30 October 2020 Mrs Bridget Clare (nee Myers) was appointed
+Acting Registrar of the FSD. The FSD Registry will continue to fall under the
+supervision of the Clerk of Courts and Mrs Clare with Mrs Clare being the first
+person to contact.
+1.2 All communications with the FSD Registry should be-
+(a)
+by hand delivery at the FSD Registry, 3rd Floor, Kirk House; or
+(b) by
+e-mail
+addressed
+to
+bridget.clare@judicial.ky
+and/or
+shiona.allenger@judicial.ky
+(c)
+by telephone 244 3808.
+1.3 References hereinafter to the Registrar will include the Acting Registrar and
+vice versa as circumstances may require.
+2.
+Assignment of proceedings to a Judge of the FSD
+2.1 It is the responsibility of the Registrar, acting on the directions of the Chief
+Justice, to assign every financial services proceeding, as defined in GCR O.72,
+r.1(2) to a named judge of the FSD at the time the proceeding is commenced.
+2.2 It is the responsibility of the petitioner's or plaintiff's attorney to provide the
+Registrar with any and all information which appears to be relevant in
+determining which judge should be assigned to the matter. For example-
+(a)
+If the plaintiffs attorney considers that it would be appropriate for two or
+more related matters to be assigned to the same judge, this fact should be
+drawn to the attention of the Registrar in a letter delivered with the
+originating process: or
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+(b) If the plaintiff's attorney considers that it would be inappropriate for a
+matter to be assigned to a particular judge, for whatever reason, this fact
+should be drawn to the attention of the Registrar in a letter delivered with
+the originating process.
+2.3 As soon as a judge has been assigned, the Registrar will -
+(a)
+notify the parties' attorneys; and
+(b) deliver the Court file to the assigned judge.
+2.4 Attorneys can expect to be notified about the name of the assigned judge on the
+next business day following the day on which the originating process is filed at
+the FSD Registry.
+2.5 The Registrar will ensure that the docket of the financial services proceedings
+assigned to each Judge of the FSD is kept up to date and circulated weekly to
+the Chief Justice.
+2.6 Attorneys are reminded that GCR O.72, r. 2(6) requires that the initials of the
+assigned judge be included in the title of the proceeding as part of the cause
+number. It follows that the assigned judge's initials must be included as part of
+the cause number as it appears in all pleadings, affidavits and orders.
+3.
+Procedure for listing hearings
+3.1 Mrs Yasmin Ebanks will continue to serve as Listing Officer for the Grand
+Court including the FSD and will continue to make Listings in consultation with
+the Acting Registrar of the FSD.
+3.2 Listing for FSD cases will be primarily managed by the Acting FSD Registrar
+in liaison with the Listing Officer. All requests for FSD listings must be made
+by
+email
+addressed
+to
+Bridget.Clare@judicial.ky
+or
+to
+Shiona.Allenger@judicial.ky, copied to Yasmin.Ebanks@judicial.ky.
+3.3 For the purposes of this Practice Direction the expression "hearing" shall
+continue to include summonses for directions, case management conferences
+("CMCs") (which may take the form of video or telephone conference calls),
+interlocutory applications and trials.
+3.4 No matter can be listed for hearing unless and until the proceeding has been
+assigned to a judge of the FSD who has had an opportunity to review the Court
+file.
+3.5 All applications whether made by summons or by letter (where the application
+is for a matter to be taken on the papers in keeping with FSD Users Guide
+Section Bl) must be filed with the FSD Registry and the appropriate fees paid
+before presentation to the judge.
+3.6 Practice Direction #1/2000 (Listing Forms) does not apply to the FSD.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+3.7 Notwithstanding that a primary objective of the FSD is to ensure the availability
+of judges, the Registry of the FSD and Listing Officer are not authorised to fix
+any hearing date without the prior approval of the assigned judge. If the assigned
+judge is not already familiar with the issues or cannot readily ascertain the issues
+relevant to the proposed hearing by reviewing the Court file, the parties may be
+required to produce an agreed case memorandum in accordance with GCR O.72,
+r.4(3).
+3.8 In the case of trials or other potentially lengthy hearings, the assigned judge in
+consultation with the Acting Registrar and Listing Officer, will normally fix the
+hearing date at the hearing of a summons for directions or at a CMC in which
+all parties' attorneys (and their leading counsel) will be requiredto participate.
+3.9 The Acting Registrar in conjunction with the Listing Officer will publish a
+monthly list (on the 1st of each month) of hearings scheduled in the FSD for the
+ensuing month.
+4.
+Listing procedure in respect of Capital Reductions
+4.1 When presenting a petition for an order confirming a resolution for reducing the
+share capital of a company (under s.15 of the Companies Act) the petitioner's
+attorney is required (pursuant to GCR O.102, r.6) to issue a summons for
+directions at the same time as presenting the petition.
+4.2 The petitioner's attorney must provide the Registrar with a draft of the proposed
+order for directions including the timetable for the company meeting(s) and
+court hearing(s), together with a covering letter which explains whether and, if
+so, why the matter is particularly time sensitive.
+4.3 If upon reading the petition, affidavit and written submissions, the assigned
+Judge is satisfied that settling a list of creditors should be dispensed with under
+s.15(3) or that the reduction is not an exceptional case where settlement of a list
+of creditors is required under s.15(2), and the materials filed do not disclose any
+other reason for the assigned Judge to require additional evidence or
+submissions, then that Judge may make an order for directions without the need
+for a hearing. In all other cases that Judge will direct the Registrar to fix a hearing
+in chambers.
+5.
+Listing procedure in respect of petitions for supervision orders under s.124
+5.1 Attorneys should anticipate that supervision orders pursuant to s.124 of the
+Companies Act (as amended and revised) will normally be made without the
+need for any hearing (pursuant to CWR O.15, r.5(1).)
+5.2 In the event that the petition gives rise to any issue in respect of which further
+evidence or submissions are required, the assigned judge may convene a CMC
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+or (in consultation with the Registrar) direct the Listing Officer to fix a date for
+hearing the petition in open court.
+6.
+Applications for an order that a company be restored to the Register
+6.1 Applications made by a company or one of its members, which are governed by
+GCR O.102, r.17, are determined by the Registrar of the FSD and Form Nos. 66
+and 67 should be amended accordingly.
+6.2 If the Registrar decides, pursuant to GCR O.102, r.17 (6) (c), that an application
+ought to be referred to a judge for an oral hearing, the Registrar will -
+(a)
+assign the application to a judge of the FSD;
+(b) fix a hearing date; and
+(c)
+give notice of the hearing to the applicant by e-mail.
+6.3 Applications made by creditors, which are governed by GCR O.102, r.18, will
+continue to be heard in open court by a judge of the FSD.
+6.4 At the same time as referring a creditor's application to a judge of the FSD, the
+Registrar will fix a hearing date. To enable the petitioner to advertise the petition
+and give other creditors an opportunity to be heard, the hearing will be fixed on
+a date not less than 21 days nor more than 28 days after the date on which the
+petition is presented.
+7.
+Applications for a direction that payment of court fees be deferred
+7.1 An application by an official liquidator or other officeholder (hereinafter
+"officeholder) for a direction, pursuant to Rule 6(4) of the Court Fees Rules (as
+amended and revised), that payment of court fees be deferred, must be made to
+the assigned judge.
+7.2 Such applications should be made by letter signed by the officeholder
+personally, addressed to the assigned judge and sent to the Registrar.
+7.3 The application will be determined by the assigned judge and that person’s
+decision will be communicated to the applicant and the Registrar by the judge's
+personal assistant.
+7.4 In the event that the application is refused, the officeholder shall have the right
+to ask the Judge to reconsider that Judge’s decision, for which purpose the
+applicant may ask the judge's personal assistant to fix an appointment for the
+officeholder to appear before the Judge in person.
+7.5 The purpose of Rule 6(4) of the Court Fees Rules is to ensure that an
+officeholder who is required or entitled to make an application to the Court in
+the performance of a legal duty in circumstances where the court fees will be
+payable out of a fund under that officeholder’s control, should not be deterred
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+from performing that officeholder’s duty by being put in the position of having
+to pay the court fees out of that officeholder’s own pocket.
+7.6 For the purposes of determining whether an officeholder has under that
+officeholder’s control "sufficient money with which to pay the fees
+immediately" within the meaning of Rule 6(4), the judge will have regard to the
+general rules as to priority contained in CWR Order 20, the effect of which is
+that court fees rank ahead of an officeholder's remuneration.
+7.7 If the officeholder does have some cash or cash equivalent assets under that
+officeholder’s control, the officeholder’s application letter must state (a) the
+amount which is immediately available; (b) the amount which is likely to
+become available to that officeholder within the next 90 days; (c) the purposes
+for which the officeholder intends to spend such cash over the next 90 days; and
+(d) whether the officeholder has received any remuneration or holds funds in
+trust for that purpose.
+7.8 As court fees must be paid in priority to other claims including a liquidator's
+remuneration, an officeholder will be obliged to ensure the payment of court
+fees in keeping with that priority. Court fees deferred are a debt owed to the
+Government and will be enforceable as such
+8.
+Applications for a direction that multiple proceedings be treated as "consolidated" for
+the purposes of assessing court fees
+8.1 An application by a petitioner/plaintiff pursuant to Rule 6(5) of the Court Fees
+Rules (as amended and revised) for a direction that two or more separate
+proceedings governed by the Companies Act and the Companies Winding Up
+Rules or GCR O.102 be treated as consolidated into one for the purposes of
+calculating the amount of fixed fees and/or court hearing fees payable pursuant
+to Rules 3 and/or 5 of the Court Fees Rules (as amended and revised) must be
+made to the Registrar.
+8.2 Such applications shall be made by letter addressed to the Registrar at the time
+of filing the originating process.
+8.3 The application will be determined by the assigned judge and the provisions of
+paragraphs 7.3 and 7.4 above shallapply.
+8.4 In deciding upon an application under Rule 6(5) the assigned judge will have
+regard to the fact that the filing of each proceeding will have engaged the time
+and effort of the Registrar and support staff and whether instead of ordering that
+only one set of fees shall be payable, the additional fees paid or some reasonable
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+proportion of them, shall be applied to cover fees which will be due for the
+hearing of the consolidated proceeding going forward.1
+9.
+Case Management Conferences
+9.1 Without prejudice to the requirements of 0.72, r.4 (2), the assigned Judge may
+convene a CMC whenever that Judge thinks fit.
+9.2 A CMC may take the form of a telephone conference call, especially if foreign
+lawyers and leading counsel have been retained by any of the parties or the
+assigned judge is likely to be off the Island.
+9.3 When a CMC takes the form of a video conference or telephone call, the
+Registrar will direct the IT Department to set up the call and circulate the log-in
+instructions to the Judge and all the parties. Where the CMC takes the form of
+a telephone call, the Registrar will direct one of the parties (usually the
+applicant) to set up the call and circulate the dial in instructions and codes to the
+Judge and all the parties.
+9.4 The etiquette for video conference (or telephone) CMCs requires that all
+participating attorneys (apart from leading counsel or foreign lawyers who may
+participate remotely) must be present in the court room or Judge's chambers and
+be on line before the appointed time, so that the Judge will be the last person to
+join the conference, whereupon the Judge will ask all the participants to identify
+themselves.
+
+Where the CMC will not be determinative of substantive issues, the Judge may,
+in advance to the hearing, dispense with the need for the attorney(s) to be present
+at Court and, in which event; the other provisions of this practice direction will
+apply accordingly.
+9.5 Video conference (or telephonic) CMC's may not be recorded without the
+consent of the Judge. If the Judge permits or directs that the CMC be recorded,
+the Judge will direct that a written transcript be prepared, sent to the judge for
+approval and circulated amongst the parties. Whenever a CMC is not recorded,
+the note taken or approved by the Judge will constitute the official record.
+9.6 Hearing dates may be fixed by the Judge during the course of a CMC and, in
+appropriate cases, CMCs may be convened for the principal purpose of fixing
+the date for the trial or further hearings.
+10. Availability of the Judges of the FSD
+
+1 Direction 8.4 recognises the authority given by Rule 6(5) (with the approval of Cabinet) for the ordering of abatement of fees
+while also recognising that section 41(ba) of the Public Management and Finance Act (2018 Revision) provides that ''.4 ministry
+or portfolio shall not - (ba) waive any revenues".
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 2 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+10.1 Judges of the FSD may conduct CMCs and, in appropriate cases, hear
+summonses for directions and other interlocutory applications by means of
+telephone or video conferences when they are off the Island.
+10.2 Paragraphs 9.4 and 9.5 above shall apply to any hearing which takes place by
+telephone or video conference.
+10.3 As explained at [11) of Practice Direction 6 of 2020 Trials of any FSD cause or
+matter or any question or issue arising therein, may take place in the United
+Kingdom. This will continue until further notice.
+10.4 Practice Directions 6 and 6A of 2020 will continue to apply generally to FSD
+causes or matters until further notice.
+11. This Practice Direction shall come into force on the 13th day of April, 2022. With
+effect from 13th day of April, 2022 Practice Direction No. 1 of 2021 is revoked.
+
+
+
+
+
+
+
+12 April 2022
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 3 OF 2022
+JUDICIAL MEDIATION GUIDELINES
+
+Purpose
+1.
+The Courts of the Cayman Islands are committed to resolving disputes in the most
+efficient manner possible, including the use of non-adjudicative processes.
+Accordingly, Judges and Magistrates will in appropriate cases encourage parties to
+engage in mediation.
+2.
+By the Overiding Objective the Court's duty is to manage cases so as to help the
+parties to settle the whole or part of the proceedings. To this end several members of
+the judiciary have been trained and certified as mediators. They are ably supported
+by a professionally trained co-ordinator.
+3.
+The purpose of this practice note is to set out the guidelines for the referral of matters
+to judicial mediation and the procedures for the conduct of judicial mediations in
+other than family cases. The mediation procedure applicable to the Family Division
+will continue to apply.
+
+Referral to Judicial Mediation
+4.
+A matter may be referred by the Court to judicial mediation at any stage in the
+proceeding in keeping with the Overriding Objective, the MIAMs procedure in the
+Family Division of the Grand Court and Practice Direction 4 of 2022 on the Listing
+of Civil Proceedings in the Civil Division Short Summonses and Assigned Judges.
+5.
+By virtue of section 29 of the Grand Court Act, a judge acting as a judicial mediator
+has the same immunity as a judge acting judicially.
+
+Criteria for Referral to Judicial Mediation
+6.
+A matter referred to mediation will usually have one or more of the following
+features:
+•
+an earlier unsuccessful private mediation;
+•
+one or more parties with limited resources;
+•
+a substantial risk that the costs and time of a trial would be disproportionately
+high compared to the amount in dispute or the subject matter of the dispute;
+•
+an estimated trial length that would occupy substantial judicial and other court
+resources; or
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+•
+aspects that otherwise make it in the interests of justice that the matter be
+referred to judicial mediation.
+7.
+There are proceedings which, as a matter of policy, may not be appropriate for
+mediation. The following disputes will not ordinarily be referred for mediation:
+•
+cases involving the resolution of a matter of public importance which, in the
+public interest, ought to be heard in open court;
+•
+cases in which the Court is to review the exercise of a statutory power or
+discretion;
+•
+cases in which the commission of a crime or serious misconduct is alleged in
+the context of a civil proceeding; and
+•
+cases in which there is a litigant in person.
+
+Preparation for the judicial mediation
+8.
+Directions regarding preparation for the mediation will be made at a MIAM or
+preliminary case conference.
+9.
+The parties will be told when and where the mediation will take place and who is to
+attend. Parties will usually be provided with a statement of the proposed course of the
+mediation. Representatives are welcome to attend.
+10. Parties will be informed prior to the commencement of a mediation of any pre-
+conditions, expectations or particular requirements. These may include a requirement
+to provide specified documents and other information, position papers or confidential
+offers.
+
+Confidentiality
+11. Parties and other participants are to protect the confidentiality of all that is said and
+done by any person in the course of the conduct of a mediation.
+12. It will be the usual practice of the mediator to destroy all materials provided to or
+prepared by the mediator and any other court officer participating in the mediation,
+following completion of the mediation, whether successful or not.
+
+Attendance at mediations
+13. A mediator may authorise the attendance at a mediation of persons other than the
+parties and their legal representatives. Participation of all persons in the mediation
+will be under the direction and control of the mediator.
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+14. In the absence of the mediator's express authorisation to the contrary, it is expected
+that the mediation will be attended by parties or representatives of the parties who
+have full authority to settle the proceeding. Participation by telephone or video-link
+will be allowed only in exceptional circumstances.
+15. The mediator will inform the parties of the identity of all attendees prior to the
+commencement of the mediation.
+
+Legal advice or assistance
+16. A A mediator will not evaluate issues in dispute or provide legal advice to parties,
+and will not assist with the preparation of any terms of settlement. When agreement
+is reached the mediator may give guidance for the settling of the terms of agreement
+16.B. The settled tenns of agreement, may with the consent of the parties, be embodied in
+an order of the Court to be executed by the mediator in that mediator’s judicial
+capacity and in which event, will become binding as such.
+
+Meeting Separately with the Parties - Caucusing
+17. Mediation styles and practices will differ between judicial mediators. Some mediators
+may be prepared to caucus, depending on the nature and circumstances of the case.
+Other mediators may not be prepared to do so.
+18. A mediator will not meet separately with a party and their legal representatives, or
+with the legal representatives of a party, in the absence of some or all of the other
+parties, without the express approval of all parties to the mediation.
+19. Information provided by a party to a mediator in a separate session will not be
+disclosed to any other party unless the mediator has been expressly authorised to do
+so. This will not restrict the mediator from terminating the mediation upon receiving
+information which by its nature is open to an interpretation of illegal, improper or
+unethical conduct.
+
+Adjournment
+20. A mediator may adjourn the mediation to continue at a later date, either under the
+conduct of the same or a different mediator.
+21. If the proceeding fails to settle at mediation, the mediator may give directions for the
+further conduct of the proceeding in their capacity as a judge or associate judge.
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 3 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+Subsequent trial
+22. No member of the Court will hear and determine an issue in a proceeding in which
+that person acted as a mediator, or where that person has become acquainted with any
+confidential information relating to the mediation of the dispute (e.g. where
+confidential information was provided in preparation for a mediation that was
+subsequently conducted by another judicial officer.
+
+
+
+
+
+
+
+
+15 August 2022
+
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 4 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 4 OF 2022
+LISTING OF CIVIL PROCEEDINGS IN THE CIVIL DIVISION, SHORT
+SUMMONSES AND ASSIGNED JUDGES
+
+1.
+Application and Commencement
+
+This Practice Direction applies to civil proceedings other than proceedings in the
+Family Division which are covered by Practice Direction No. 6/12 and proceedings
+in the Financial Services Division which are covered by Practice Direction No. I of
+2021 ("Civil Proceedings").
+
+2.
+Short Summonses
+2.1 This Practice Direction will take effect from 1st October 2022 and will apply to
+every interlocutory summons issued pursuant to GCR O.32 having endorsed
+upon it a time estimate of½ hour or less (hereafter called a "Short Summons").
+2.2 The presiding judge in the Civil Division (currently Madame Justice Ramsay-
+Hale) (the "Presiding Judge") will sit on Thursday of each week (commencing
+6th October 2022) for the purpose of hearing Short Summonses and the listing
+officer shall list Short Summonses to be heard on such days of the week.
+2.3 Parties are reminded of GCR O.32, r.(2) (4) which imposes a duty to notify the
+Listing officer if, for whatever reason, the time estimate is no longer considered
+to be accurate.
+2.4 Applications for consent orders should only be made by Short Summons if the
+order involves the exercise of a judicial discretion. If the parties are entitled to
+the order as of right, it should be processed administratively in accordance with
+GCR O.42, r.(5) and (5)A.
+2.5 Summonses with a time estimate of more than ½ hour shall continue to be listed
+by the Listing Officer in the usual way.
+
+3.
+Assignment of cases to judges
+3.1 In order to maximise the efficiency and cost effectiveness with which Civil
+Cases are dealt with in the Grand Court consideration will be given by the
+Presiding Judge on a continuing basis, in conjunction with the Chief Justice as
+appropriate, as to whether cases that are more time consuming or complex
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 4 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+("Complex Cases") will benefit from being assigned to a particular judge (the
+"Assigned Judge").
+3.2 This decision may be taken early in the life of a case e.g. at the inter-partes
+hearing of an injunction, on an application for leave for judicial review pursuant
+to GCR O. r. 53, r.3, at the hearing of a summons for directions issued pursuant
+to GCR O. 25, r.l (1) or, as the matter progresses towards or is set down for trial.
+3.3 If a party considers that it would be inappropriate for a matter to be assigned to
+a particular judge, for whatever reason, this fact should be drawn to the attention
+of the Presiding Judge at the time.
+3.4 If a Complex Case is allocated to an Assigned Judge then the Listing Officer
+will be so informed and, thereafter, unless a matter is urgent and the Assigned
+Judge is unavailable, after consultation with the Assigned Judge the Listing
+Officer will ensure that interlocutory summonses and, the trial itself, will be
+listed before the Assigned Judge.
+3.5 In accordance with the Overriding Objective as set out in the preamble to the
+Grand Court Rules (as amended and revised), the Assigned Judge will be
+expected to consider, at all times, how best to manage the Complex Cases which
+are assigned to them and to exercise appropriate and proportionate case
+management powers as they shall think fit including, in consultation with the
+parties via the Listing Officer, convening case management conferences and
+giving directions pursuant to e.g. GCR O.25, r.3 and GCR O.28, r.4.
+3.6 The allocation of a particular Complex Case to an Assigned Judge shall remain
+a matter for the Presiding Civil Judge in consultation with the Chief Justice and
+shall remain within their discretion to change if that becomes necessary, for
+whatever reason.
+3.7 Matters that are not designated as Complex Cases shall remain to be heard by
+any available judge.
+
+15 August 2022
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 5 OF 2022
+PROCEDURE RELATING TO THE COMMENCEMENT AND
+MANAGEMENT OF PROCEEDINGS UNDER SECTION 7 OF THE
+LEGAL PRACTITIONERS ACT (as amended and revised)
+
+1.
+By virtue of section 7(1) of the Legal Practitioners Act (as amended and revised)
+("LPA''), Judges of the Grand Court are vested with the authority, for reasonable
+cause shown, to suspend an attorney-at-law from practicing or to order that that
+person’s name be struck off the Court Roll.
+2.
+A judge charged with the responsibility to determine a disciplinary complaint may
+not be the same person who determines whether or not disciplinary charges are to be
+instituted. See in this regard, the judgment of the Court of Appeal in Attorney "A" v
+The Attorney General C/CA {Civil) Appeal No. 13 of 2021 ("LPDC 1 of 2017"} 27
+October 2021.
+3.
+This Practice Direction explains the procedure which will be engaged when a
+disciplinary complaint is made against an attorney. The procedure will involve the
+Chief Justice as head of the Judiciary and the Attorney General (the latter as ex officio
+head of the legal profession of the Cayman Islands pursuant to section 25 of the Grand
+Court Act (as amended and revised) and as representative of the Crown in the Courts
+in all matters in which rights of a public character come into question).
+4.
+When a complaint about the conduct of an attorney is received, whether from a judge,
+a client of that attorney, another attorney or other third party, it shall be referred to
+the Chief Justice. The Chief Justice will consult with the Attorney General and
+consider whether, prima facie, the conduct described in the complaint may warrant
+the commencement of proceedings under section 7 of the LPA in the public interest.
+If, after consultation with the Attorney General, the Chief Justice considers that there
+is no case to answer this will be communicated to the complainant and no further
+steps will be taken.
+5.
+If the Chief Justice, after consultation with the Attorney General, is of the view that
+there is a prima facie case against the attorney, the Chief Justice (if necessary with
+the assistance of the Attorney General or the Attorney Genernal’s designate) will
+consider the charges to be made against the attorney and will afford the attorney an
+opportunity to explain in writing within 14 days (or such longer period as the Chief
+Justice shall provide) why the charge(s) should not be pursued.
+6.
+After further consultation with the Attorney General if the Chief Justice remains of
+the view that charge(s) should proceed the Chief Justice will ask the Solicitor General
+to draft a Notice of Originating Motion setting out the charges and the basis therefor.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 5 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+7.
+The Notice of Originating Motion will not be placed on the Register of Writs and
+other Originating Process open to public inspection and will instead be placed on the
+Restricted Register of Writs and Other Originating Processes. While the Notice of
+Originating Motion is on the Restricted Register it will be open to public inspection
+only with the leave of the Court.
+8.
+The Notice of Originating Motion will be allocated to a judge other than the Chief
+Justice.
+9.
+The Solicitor General will cause the Notice of Originating Motion to be filed and
+served on the subject attorney and the Attorney General and the matter shall then
+proceed in accordance with the Grand Court Rules.
+10. Proceedings under section 7 of the Legal Practitioners Act (as amended and revised)
+will be heard in private, and pleadings and documents anonymised, until the Court
+otherwise orders.
+11. The burden and standard of proof shall be the same as in criminal proceedings.
+12. If an order is made suspending an attorney, or striking an attorney's name from the
+Roll, the Court shall direct the date on which the proceedings in which the order is
+made shall cease to be private. On this date, or as soon as reasonably practicable
+thereafter, the Clerk of the Court shall place the Notice of Originating Motion on the
+Register of Writs and Originating Process and the judgment on the Register of
+Judgments.
+13. Throughout the proceedings the Attorney General or Solicitor General or a designate
+shall act as amicus curiae in that person’s capacity as custodian of the public interest
+and ex officio head of the legal profession under section 25 of the Grand Court Act
+(as amended and revised).
+14. EFFECTIVE DATE
+The Practice Direction shall come into effect on the 31 August 2022
+
+15 August 2022
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 6 OF 2022
+PUBLIC ACCESS TO CRIMINAL COURTS
+
+INTRODUCTION
+1.
+Open justice and the transparency of the legal process are fundamental tenets of the
+Cayman legal system. Public access in respect of criminal proceedings is an aspect of
+and administered in accordance with this open justice principle; however, it is subject
+to limitations as recognised in law. The courts have inherent jurisdiction to determine
+how the principle should be applied in particular cases.
+2.
+Fair and accurate reporting of proceedings is encouraged as integral to the Rule of
+Law and the Courts will continue to have regard to the open justice principle in
+considering the use of technology and access by the media.
+3.
+Where a representative of the media requests access to material referred to in a court
+proceeding, there is a presumption in favour of providing access, in recognition of the
+role of the press as 'public watchdog' in a democratic society. The purpose of media
+access is to enable the public to understand and scrutinise the justice system
+4.
+The presumption in favour of granting access does not mean that representatives of
+the media are 'entitled to disclosure', or that it should take place 'by default'. Not all
+documents need or may be provided. The assigned or sitting Judge or Magistrate ("the
+Appropriate Judicial Officer") may refuse access where there are compelling reasons
+against it. The presumption of providing access is capable of rebuttal for good and
+justifiable countervailing reason. Each decision must be reached on a case-by-case
+and document-by-document basis.
+
+MEDIA REPRESENTATIVES
+5.
+For the purposes of this Practice Direction, a representative of the media is a registrant
+on the Courts Media Register (a "Registrant") or such other person as a Judge or
+Magistrate may, in that person’s discretion, grant temporary recognition as a
+representative of a media outlet.
+
+GENERAL RULE
+6.
+In accordance with the Constitution, criminal proceedings are generally held in
+public, save in such special and limited cases as may be prescribed by law or
+determined in interests of justice. Section 10 of the Criminal Procedure Code (as
+amended and revised) (the "Code") provides that the place in which a criminal court
+sits to try or hear proceedings relating to an offence shall generally be an open court.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Hearings must accordingly be held in a place accessible to the public without physical
+barrier so that members of the public, which expression includes representatives of
+the media, may enter without appointment.
+7.
+Section 7(10) of the Bill of Rights scheduled to the Cayman Islands Constitution
+Order 2009 and Section IO of the Code also provide for discretionary powers to
+exclude the public generally or particular persons from the place or proceedings for a
+number of reasons, including when necessary to safeguard court proceedings or the
+integrity of the justice system.
+8.
+The principles that apply to hearings in private apply also to the anonymisation of a
+party or witness. The court may order that the identity of any party or witness must
+not be disclosed if it considers non-disclosure necessary in order to protect the
+interests of that party or witness.
+9.
+When such powers are exercised, reasons for their exercise shall be given publicly
+with appropriate opportunity provided for representations by affected persons. The
+court may receive such representations orally or in writing and determine the issue:
+9.1. at a hearing, in public or in private; or
+9.2. without a hearing;
+9.3. applications for anonymity or screening of witnesses should be heard in public
+save in exceptional circumstances in the interests of the administration of
+justice, such as when the prosecution may appropriately apply ex parte and
+without notice pursuant to section 7 of the Criminal Evidence (Witness
+Anonymity Act) (2014 Revision), for an anonymity order.
+
+LIVE STREAMING
+10. Access to open court hearings may, if practical and appropriate and insofar as the
+integrity of proceedings can be safeguarded, be by live streaming. Live streaming is
+not to be regarded as the norm or as a right but may be a discretionary supplement to
+the usual court access that underlies the open justice principle. Where available a live
+stream will be accessible outside the precincts of the Courts to Registrants by way of
+encrypted access.
+
+Court of Appeal
+
+Whether or not proceedings are live streamed is a matter for the discretion of the
+Court taking into account the particular circumstances of the case. Typically, since
+the onset of the Covid-19 pandemic in order to ensure public access remotely and in
+keeping with Practice Direction 7 of 2020, appeals to the Court of Appeal are live-
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+streamed and available for public view on the Judicial Website. The nature of appeals
+differs from that of proceedings at first instance in that appeals are usually confined
+to legal argument and thus the considerations may differ. Nonetheless, there may be
+cases in which that is not so or, for a variety of reasons, the Court of Appeal may
+decide that particular appeals will not be live-streamed. As in other Courts, the
+warning required by paragraph 15 below will apply.
+
+REPRESENTATIVES OF THE MEDIA
+12. Representatives of the media may apply to the Court to receive remote access to Court
+proceedings by way oflive stream as an alternative to sitting in the courtroom. There
+is no entitlement to do so, and each case will be decided on its merits by the
+Appropriate Judicial Officer taking into account, inter alia, cost and practicality. If a
+live stream is available it will be accessible by way of the media portal on the Judicial
+Website and with use of a password and all parties to the proceedings in court shall
+be notified that live streaming has been permitted.
+13. Applications from representatives of the media and others to observe a hearing
+remotely should be made in advance to allow for inclusion during hearing setup. Such
+applications should be made to the Deputy Clerk of the Court (Criminal), the Clerk
+of the Court, or such other person as they shall designate (the "Administrative
+Officer"). These applications will usually be considered at any case management
+hearing.
+
+OVERFLOW CASES
+14. At the Court's discretion, live streaming may be permitted outside the courtroom but
+within the precincts of the Court to maximise public access. This may be in
+circumstances, for example, in a case of great public interest where the courtroom
+proves insufficient to accommodate all who wish to attend. If and when a public
+gallery is available elsewhere, the Judge or Magistrate may permit live streaming as
+an exceptional measure. It is not to be taken as the usual course when the public
+gallery in a courtroom cannot accommodate all who wish to attend. The open justice
+principle will usually be satisfied if there is public access to an open court.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+15. Where live streaming is available, recording of the stream is prohibited without
+express consent of the Court. Those allowed to observe a hearing remotely are
+reminded that it will be a contempt of court to make unauthorised recordings of the
+proceedings or to use or to allow the use of such recordings to interfere with the
+administration of justice. In keeping with section 111 of the Penal Code (as amended
+and revised) and established practice, where such proceedings are being live
+streamed, a warning note shall be included at the bottom of the screen in the course
+of the streaming to this effect: "This is a formal court proceeding in respect of which
+the usual rules as set out in Practice Direction 1 of 2014 apply. No photographs,
+filming, recordings, or dissemination may be made except with the approval of the
+Court."
+
+RESTRICTIONS ON CASE INFORMATION IN LIMITED CIRCUMSTANCES
+16. The Courts may hold proceedings in private and place restrictions on access to court
+documents or reporting when necessary, in the interests of the administration of
+justice or as otherwise prescribed by law. For example, names may be redacted in
+judgments, rulings, or orders. Cases in which the Courts' jurisdiction to hear evidence
+in private may be exercised and/or redaction may be necessary include those where
+there is a risk of:
+16.1. prejudicing law enforcement action or the administration of justice, (which
+includes risk of disruption);
+16.2. affecting national security;
+16.3. putting anyone's safety at risk;
+16.4. identifying an anonymous witness. It is an offence to disclose information in
+contravention to a witness anonymity order pursuant to the Criminal Evidence
+(Witness Anonymity) Act (as amended and revised);
+16.5. identifying young persons;
+16.6. breaching the prohibition imposed by section 31 of the Criminal Procedure
+Code (as amended and revised) upon the reporting of the identity of a
+complainant in a rape case;
+16.7. breaching medical confidentiality;
+16.8. breaching legal privilege;
+16.9. contravening the protection of personal information (particularly in the case of
+the vulnerable) which is sensitive or if disclosed could give rise to a risk of harm;
+or
+16.10.
+breaching a contempt of Court order.
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+Such decisions as to restrictions or redactions are judicial decisions and can only be
+taken on a case-by-case basis within legal proceedings.
+17. A rationale for decisions protecting information that is sensitive or could give rise to
+a risk of harm or be damaging or would breach any right of confidence (especially
+for the vulnerable such as young persons or the mentally disabled) is that there is no
+obvious public interest in public disclosure.
+18. In any case in which an embargo on the publication of open court proceedings is
+considered necessary for the proper administration of justice, the Court will give
+reasons, if practical in writing, and seek to ensure that the public and representatives
+of the press are notified of the embargo to avoid the risk of non-compliance.
+19. Judges should consider at the end of each hearing, with a view to possible future
+requests for a recording, transcript, or inspection, whether a note should be made for
+the case file to indicate that redaction may be necessary.
+
+POSTPONEMENT OF REPORTING
+20. In criminal cases, broadcasting or otherwise reporting on proceedings may be
+suspended in the interests of justice, for example, to prevent transmission to
+subsequent witnesses or otherwise compromise proceedings.
+21. Subject to the limited exceptions to an open hearing (referred to in this Practice
+Direction) or as otherwise specified in relevant legislation, legal argument before a
+Judge will be held in public. It may be in the absence of the jury if there is one but in
+the presence of representatives of the media, and this will usually be subject to an
+order for delayed reporting. Where there is a jury, the Judge will usually order that
+media publication of this part of the proceedings (legal submissions in absence of
+jury) be postponed until the jury have reached their conclusion. This would usually
+be on the ground that there is a risk of substantial prejudice to the administration of
+justice because the jury might read about the submissions and be improperly
+influenced by them.
+
+PUBLIC NOTICE OF HEARINGS
+22. An Administrative Officer shall no later than in the week before each hearing of an
+offence in the Grand Court and the day before each hearing of an offence in the
+Summary Court cause to be published on the Judicial Website and/or in the public
+precincts of the Court a listing containing the following information in relation to
+cases:
+22.1. The name of the defendant;
+22.2. The Indictment or charge number, as appropriate;
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+22.3. The nature of the charge or indictment and of the hearing;
+22.4. The court in which the hearing is to take place;
+22.5. The name of the Judge or Magistrate assigned to that Court.
+23. In the event that any matter is brought before a court in circumstances that make such
+publication impossible within the specified timeframe, the Administrative Officer
+shall cause publication to be made as soon as possible.
+
+PUBLICATION OF REGISTER OF CRIMINAL PROCEEDINGS ON THE
+JUDICIAL WEBSITE
+24. Subject to redaction or other exclusion in the interests of justice or otherwise
+prescribed by law, directed or ordered in accordance with this Practice Direction, the
+following case information shall be published on the Judicial Website or otherwise
+be available to the public:
+24.l. Charges and indictments;
+24.2. Final orders, directions, rulings and judgments;
+24.3. Applications for orders or directions (excluding factual material);
+24.4. The dates of public hearings;
+24.5. The Judge or Magistrate by whom a decision, order direction or judgment at a
+public hearing was made;
+24.6. Summary of Allegations.
+
+EMBARGO OR RESTRICTION ON PUBLICATION
+25. [n cases in which a restriction on publication is prescribed by law (for example, in
+cases involving children) the prosecutor shall supply the Deputy Clerk of the Court
+(Criminal) with a copy of the relevant document suitably redacted or anonymised to
+be published on the Judicial Website or otherwise.
+26. In other cases, where a prosecutor or defendant seeks to omit, redact, anonymise or
+delay the publication of any information required by paragraph 22 or 24, that
+prosecutor shall apply in writing, providing to the Deputy Clerk of the Court
+(Criminal), in a timely manner, details of the proposed omission and/or a draft of any
+proposed redaction or anonymisation and/or what information should be subject to
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+ delay in publication. The application should be accompanied by reasons that it is
+contrary to law or the interests of justice for the full information to be published or
+for there to be a delay in such publication. An Administrative Officer shall forthwith
+place the matter before the Appropriate Judicial Officer for decision. The Appropriate
+Judicial Officer shall consider the extent to which it is appropriate to allow timely
+representations from any other party and when and to whom reasons for the decision
+should be given.
+
+OFFICIAL RECORDING OF PROCEEDINGS
+27. A recording is deemed to be a document for the purposes of this Practice Direction.
+28. A recording of proceedings will be kept in accordance with established court practices
+and the National Archives and Public Records Act (as amended and revised) as
+amended or revised and policies made thereunder.
+29. Court stenographers are engaged to provide the verbatim records of proceedings in
+Grand Court in criminal cases. In Summary Court, the notes kept by the Chief
+Magistrate and Magistrates will continue to comprise the official record of procedures
+until an official digital recording system is engaged.
+30. Transcripts in criminal appeals are provided to parties only where truly necessary for
+the preparation and presentation of an appeal. Preparation of transcripts is
+burdensome and costly. Neither the public nor the media has an entitlement to a
+transcript. Transcripts of criminal proceedings whether in the Grand Court or
+Summary Courts are not routinely made. See Practice Direction 3 of 2017 (Court
+Stenographer Services) and Court of Appeal Rules (as amended and revised) rule
+33A.
+31. Where transcripts of open court hearings are (I) available or (2) otherwise sought for
+good reason, copies (or extracts) may, subject to direction or order, be obtained on
+application to the Deputy Clerk of the Court (Criminal) explaining the purpose to
+which the transcript will be put and on payment of the prescribed fee. The Judge or
+Magistrate shall determine whether or not provision of the same will be
+disproportionately costly or burdensome. The Deputy Clerk of Court (Criminal) shall
+keep a written record by way of receipt that a transcript has been provided and to
+whom and on what date.
+
+TEXT-BASED COMMUNICATIONS, RECORDINGS, PHOTOGRAPHS
+32. Readers are reminded that the Practice Guidance issued with Practice Direction 1 of
+2014 remains in force as amplified by this Practice Direction.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+33. Unless otherwise specifically ordered, live text-based communications by legal
+commentators or registered representatives of the media for the sole purpose of fair
+and accurate reporting are permitted at all public heatings. Phones, laptops, and other
+electronic devices must be used silently. Unregistered representatives of the media
+and legal commentators shall be required to identify themselves as such before or at
+the outset of the relevant hearing and may be required to produce evidence of their
+status and identity. The Court shalI have discretion as to whether such status should
+be recognised and whether or not a proper journalistic or legal commentary purpose
+is served.
+34. Other members of the public who wish to make records in this way must apply for
+permission to the Judge or Magistrate charged with the conduct of the hearing
+35. Except as set out above, mobile phones and other recording electronic devices must
+be switched off.
+36. No sound recording may be taken except with the permission of the Judge or
+Magistrate charged with conduct of the hearing. Where appropriate the Judge or
+Magistrate may permit a legal commentator or registered representative of the media
+to record proceedings. In all cases in which a recording of proceedings is allowed, it
+shall be permitted only so long as it is used as an aide memoire to fair and accurate
+reporting; the recording must not be broadcast or used for any other purpose. It will
+be a matter for the Court to decide whether or not a proper journalistic or legal
+commentary purpose is served.
+37. Photographs or other images, still or moving, in court or within the precincts of the
+court are not permitted. Jurors and vulnerable parties and witnesses, especially, must
+be protected from publicity.
+
+INSPECTING A COURT FILE BY AN ATTORNEY, DEFENDANT IN PERSON,
+OR YOUNG PERSON
+38. Where an attorney is on record for a defendant or a defendant acts in person, that
+person shall be allowed to review case documents, upon satisfying the Administrative
+Officer as to that person’s status, without having to complete a formal application. In
+the event that a document is within the categories set out in paragraph 61 herein or by
+direction or order made in accordance with this Practice Direction redacted or
+otherwise excluded in the interests of justice or as prescribed by law, the
+Administrative Officer shall before such review consult with the Appropriate Judicial
+Officer as to the appropriate course.
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+39. An affected Young Person, that person’s parents, legal guardian(s), other person in
+loco parentis and attorneys of record may inspect and/or obtain copies of select Youth
+Court documents (or documents in other Court proceedings affecting the Young
+Person) by making application in writing in Form [l]. There may be a risk that the
+interests of another Young Person are thereby prejudiced and in such a case or in
+respect of any document that may fall within the categories set out in paragraph 61
+herein, the Administrative Officer shall consult with the Appropriate Judicial Officer
+before granting the application. Photo identification and other documents deemed
+appropriate might be requested to confirm the identity of the applicant before
+allowing the viewing of a Youth Court document. Youth Court documents will not
+be emailed.
+40. The Administrative Officer will arrange by agreement with the applicant a suitable
+and timely date and time to view case documents.
+
+PUBLIC ACCESS TO MATERIAL IN PROCEEDINGS
+41. As set out in paragraphs 22 and 24 herein, information will be published on the
+Judicial Website. Application for other information and material may involve
+significant clerical and judicial time. The open justice principle is not unlimited and
+as explained there may be countervailing principles or rights that outweigh it in a
+particular case. Open justice forms part of the overriding principle that justice must
+be done. The principle serves two primary purposes: namely, to enable public scrutiny
+of court decisions and to enable the public to understand how the justice system works
+and why decisions are taken.
+42. The Court does not itself retain all case documents. Some may, for example, be
+returned to the prosecution. Typically, the Court will return non-documentary
+exhibits, in particular, to the prosecution for retention in accordance with the Rules.
+Thus, access granted by the Court on application relates to court records, namely
+those records retained by the Court.
+43. Not all records retained by the Court are accessible or disclosable. Materials may be
+disclosed in a case but not referenced in the proceedings, and so may not be
+accessible. Some records may have personal annotations made merely for ease of
+reference by the Judge or Magistrate; such annotations are therefore not accessible.
+Access will usually be granted to material actually seen or referred to in the course of
+the proceedings, including documents such as maps, photographs, CCTV footage,
+audio, and videotapes. Accessible documents may, with leave of the Court, include
+applications and supporting evidence for witness anonymity that may be
+appropriately redacted. They may also include skeleton arguments and written legal
+submissions that have been referred to in Court but may be redacted or anonymised
+by order of the Court upon representations from and with the involvement of counsel.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+44. Where a witness has given evidence, observing the testimony given in open court is
+usually sufficient for open justice purposes. The written statement of the witness is
+not evidence and need not be provided. Parts of statements (and other documents) are
+often not read out because of their sensitive nature. Where a witness statement (or
+other document) has been referred to by the Judge or Magistrate and relied on for a
+ruling or conclusion but not read out, access to the Judgment will usually be sufficient
+for an understanding of the salient aspects of the witness statement.
+45. It will be a matter for the Appropriate Judicial Officer to decide in such cases whether
+to provide the statement or other document (redacted or otherwise). Where the
+Appropriate Judicial Officer considers it appropriate, that Judicial Officer may permit
+a representative of the media to see the whole of a witness statement but only on the
+condition that those parts not read out (and not relied on) may not be used or reported.
+46. A member of the public (including a representative of the media) may be permitted
+to take a photograph on a hand-held device of a document as a copy in lieu of
+photocopying on payment of a reasonable cost as may be prescribed. Redaction may
+be necessary and again a reasonable cost may be charged for the same.
+MEDIA ACCESS
+47. Where possible, rulings that are likely to affect reporting should be decided at an early
+stage. The parties should if practicable raise any issue relating to restriction of access,
+redaction, or other limits on reporting at case management hearings, so that, should
+the media wish to challenge them, they may do so at the time.
+48. Judges and Magistrates should, so long as it does not interfere with the administration
+of justice, give the media, on request, the opportunity to make representations on
+matters that are of importance to them. Where time permits, representations should
+be reduced to writing prior to oral submissions. In appropriate cases, the Court may
+allow a defendant to be heard on the issues, in which instance the procedure whenever
+determined may be treated as pait of the proceedings.
+49. Making requests during the course of proceedings, particularly at a time of sensitive
+evidence, may be disruptive to the proceedings and place a great burden on the Court.
+It may also distress others. Representatives of the media have a responsibility to take
+this into account and minimise requests that may be time- consuming and distracting
+from the purpose of any hearing.
+50. In complex or high-profile cases, Judges and Magistrates should consider at a case
+management hearing whether any special arrangements need to be made for media
+representation, including:
+50.1. the provision or copying of relevant documents;
+50.2. special seating arrangements;
+50.3. overflow room facilities; and
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+50.4. how any day-to-day requests from the media may be managed without
+unnecessary interuption to the proceedings.
+51. Representatives of the media should, if they wish for special arrangements to be
+made, submit written representations well in advance of the case management hearing
+and should be permitted to make oral representation at the hearing.
+
+APP LI CATIONS FOR SUPPLY OF INFORMATION ABOUT PROCEEDINGS
+52. Unless expressly otherwise specified in this Practice Direction, when by Form [2]
+addressed to the Deputy Clerk of the Court (Criminal) specifying, in particular, the
+information requested and shall pay any fee prescribed. A non-party applying for
+access to material must explain why such access will advance the open justice
+principle.
+53. Such applications will be considered on their merit, taking into account the open
+justice principle and the imperative of avoiding disproportionately burdensome and
+costly disclosure. If the Court holds documents that have not been referenced in Court
+or adduced in evidence, these need not be disclosed. The public and representatives
+of the media are not entitled to see documents not referred to or used in open Court.
+The Administrative Officer may determine the identity and status of an unregistered
+applicant seeking case information or requesting inspection of case documents.
+54. In all cases the open justice principle requires that all applications be dealt with in a
+timely manner.
+55. These provisions are without prejudice to the paragraphs herein relating to Recording
+of Proceedings.
+56. In appropriate circumstances, the Administrative Officer will-
+56.1. supply to the applicant, by word-of-mouth or in writing, information about the
+case; or
+56.2. allow the applicant to inspect or copy a document, or part of a document (on
+payment of the prescribed fee), containing information about the case.
+57. Viewing case documents may be by inspection of hard copy, Zoom or other electronic
+communication or other means deemed by the court to be appropriate.
+58. In any case the Court may determine an application:
+58.1. at a hearing, in public or in private; or
+58.2. without a hearing.
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+Provision not requiring Written Application
+59. Provided that in a case in which the information sought is that set out in paragraphs
+22 or 24 herein and for some reason the information is not still on the Judicial
+Website, the application may be oral. In such a case the Administrative Officer shall
+record on the case file the application, when and by whom it was made and the
+outcome of the application.
+60. The Administrative Officer, subject to any direction or Court order to the contrary in
+respect of the same, shall supply-by word-of-mouth or by direction to the Judicial
+Website-information as to:
+60.l. the date of any public hearing (unless any party has yet to be notified of that
+date);
+60.2. the alleged offence, charge or indictment and any plea entered;
+60.3. the court's decision in a public hearing;
+60.4. the Judge or Magistrate by whom a decision, order, direction, or judgment at a
+public hearing was made;
+60.5. whether the case is under appeal;
+60.6. Summary of Allegations
+
+Closed materials
+61. The following documents shall not be open to inspection without written permission
+of the Appropriate Judicial Officer:
+61.1. Public Interest Immunity material, so deemed by order of the Court;
+61.2. A document that was sealed by current order of the Court at any stage in criminal
+proceedings;
+61.3. Files relating to sexual offences and witness statements involving the evidence
+of witnesses in firearms cases.
+61.4. Youth Court cases;
+61.5. Witness statements of those subject to witness anonymity orders or in cases
+involving the same;
+61.6. Letters or communications presented to the Judge or Magistrate for
+consideration but not adduced into evidence;
+61.7. Medical, Probation or social enquiry reports;
+61.8. Any other document that is not in the public domain;
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+62. The Administrative Officer in any case to which paragraphs 16 or 61 herein apply or
+may apply shall seek direction from the Appropriate Judicial Officer.
+63. Before permission for disclosure is given in such a case, opportunity shall be given
+to the Director of Public Prosecutions and any other interested party to make
+representations.
+Reasons for Refusal
+64. In refusing an application for disclosure the Appropriate Judicial Officer should give
+briefreasons and refer to:
+64.1. The application;
+64.2. The nature of the material requested;
+64.3. Whether the application has 'legitimate journalistic purpose';
+64.4. The principle of open justice and relevant Constitutional Rights;
+64.5. Any presumption in favour of disclosure;
+64.6. The countervailing reasons against disclosure;
+64.7. The refusal of the application;
+64.8. The grounds for refusal.
+
+APPLICATIONS BY "PERSONS AFFECTED" PURSUANT TO SECTION 193 OF
+THE CRIMINAL PROCEDURE CODE
+65. Applicants are reminded that certain categories of information are published on the
+Judicial Website. Applications for provision of a copy of an order, ruling, judgment,
+deposition, or other part of a record of proceedings under the Code pursuant to section
+193 of the Code shall be by Form [3] addressed to the Deputy Clerk of the Court
+(Criminal).
+66. The applicant shall therein identify the basis upon which that applicant applies as a
+person affected and provide such proof as is reasonably requested. The applicant
+should explain why the already published information is insufficient. The
+Administrative Officer shall, as appropriate, seek direction from the Appropriate
+Judicial Officer.
+67. The Administrative Officer shall thereafter provide the document or record to a
+person affected so long as that Administrative Officer is satisfied or directed that such
+provision is in the interests of justice and is not otherwise precluded by law.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+68. In any case to which paragraph 61 applies, before the Appropriate Judicial Officer
+grants permission to provide the information, opportunity shall be given to the
+Director of Public Prosecutions and any other interested party to make
+representations.
+69. In any case, the Court may determine an application:
+69.1. at a hearing, in public or in private; or
+69.2. without a hearing.
+
+TIMELINE
+70. Pursuant to this Practice Direction case information will be published on the Judicial
+Website and thus publicly available. The timeline for dealing with applications in
+respect of other information or documents will be on a case-by-case basis depending
+on the circumstances, the nature of what is sought, and the judicial and clerical time
+required for consideration of the applications. The Court will endeavour to grant
+permitted access promptly and within 2-5 days of receipt of an application will notify
+the applicant of the status of the application.
+71. This Practice Direction supersedes Practice Directions No. 2 of 2015, entitled
+"Applications for Inspection of Criminal Court Files, Section 193 of the Criminal
+Procedure Code (as amended and revised)", and (insofar as they relate to criminal
+proceedings) Practice Direction 8 of 2020 entitled, "Public Access to Court
+Proceedings by Audio or Video Links". Nothing in this Practice Direction shall be
+taken to affect Rule 14 of the Criminal Procedure Rules 2019. Practice Direction l
+of2014 (Use of portable cameras, recording and electronic devices in court buildings)
+remains in force.
+
+
+
+10 October 2022
+
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Form [1]
+Form for Application for Inspection or Copies of
+Non-Public Material in Youth Court and Related Criminal
+Cases
+
+Practice Direction 6 of 2022
+[Paragraphs 39 & 61]
+
+Part A: To Be Completed by Applicant
+
+I    Title of the Case which is the Subject of this Application:
+
+II   Status of Applicant:
+1.  □ An Affected Young Person
+3.  □ A Legal Guardian
+2.  □ The Parent of an Affected Young Person
+4.  □Another Person "in Loco Parentis"
+
+5.  □ The Attorney of Record
+
+III  Photo Identification Provided:
+       1.  □Driver's Licence:#___________________, or
+       2.  □ Passport: Country of Issue: __________________________    # __________________, or
+
+       3.  □ Other accepted identification:
+
+
+IV   Application for Youth Court Document/s:
+
+     The Purpose of this Application is to
+      1.   □ Inspect, and/or
+      2.   □ Obtain copy/ies
+     Details of the Requested Youth Court Document/s:
+      1.
+    ______________________________________________________________________
+      2.
+    ______________________________________________________________________
+      3.
+    ______________________________________________________________________
+
+V
+Application for General Criminal Case Document/s Affecting the Young Person:
+The Purpose of this Application is to
+     1. □ Inspect, and/or
+     2. □Obtain copy/ies
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+
+
+
+Details of the D Summary Court or D Grand Court Document/s Affecting the Young Person:
+    1.  ____________________________________________________________________________________
+
+
+
+
+    2.  ____________________________________________________________________________________
+
+
+
+
+    3.  ____________________________________________________________________________________
+
+
+
+
+
+Part B: To Be Completed by the*Administrative Officer & Signed by*Appropriate Judicial Officer
+I.
+*Name of Administrative Officer: ___________________________________  (*See Directions
+       6/2022, paragraph 13)
+II.
+Title of Administrative Officer: ____________________________________________________
+III. I have certified that the requested document/s fall within the categories set out in paragraph 61 of
+      Practice Direction No. 6 of 2022:  □Yes   □No
+  IV.   Date Arranged for Provision of or Viewing of Requested Documents:
+
+            ______________________________________________________________________________
+                                 (Please note that Youth Court documents cannot be emailed)
+  V. In the case of documents included in the categories set out in paragraph 61 of Practice Direction No.
+         6 of 2022, I hereby undertake to consult with the Appropriate Judicial Officer.
+
+VI.
+Upon Consultation, the *Appropriate Judicial Officer:
+           l.
+has approved □ provision and/or □ viewing of the following document/s:
+
+i.   ________________________________________________________
+
+ii.  ________________________________________________________
+
+iii. ________________________________________________________
+
+
+AND/OR
+           2. has denied □  provision and/or □ viewing of the following document/s:
+
+i.   ________________________________________________________
+
+ii.  ________________________________________________________
+
+iii. ________________________________________________________
+
+
+
+___________________________
+Signature Administrative Officer
+
+
+___________________________
+Signature of* Appropriate Judicial Officer (See paragraph 4, Practice Directions 6/2022)
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Form [2]
+Procedures for Application for Information about a Case
+
+Practice Direction 6 of 2022
+[Paragraph 22, 24, 52 & 60]
+Part 1 For Information of Applicant
+I  Case Information Not Requiring Written Application:
+          Subject to any court direction or order to the contrary, information about case aspects listed in
+paragraphs 22, 24, 52, 57, and paragraph 60 of this Practice Direction —
+i)
+may be requested and provided by word-of-mouth, including by direction to www.Judicial.ky,
+and
+ii)
+in appropriate cases, hard copies of documents may be inspected or viewed via Zoom or other
+electronic communication, or other means deemed appropriate by the Court, on payment of
+the prescribed fee.
+
+II   To Be Completed by Applicant
+A. Title of case subject to the above listed paragraphs: ___________________________________
+
+B. Title Date of application: _______________ C. Title Name of applicant: _____________________
+
+For information of applicant: In appropriate cases, the application may be referred to the
+Appropriate Judicial Officer, who may decide the application at a hearing: in public; in p1ivate; or
+without a hearing.
+______________________________________________________________________________________
+
+For Official Completion
+A. Prescribed fee paid: □Yes    □No.
+B. Outcome of application: □Granted     □Not Granted
+C. Reason for not granting application:
+
+_____________________________________________________________________________________
+
+ _____________________________________________________________________________________
+
+Part 2 Case Information Requiring Written Application:
+"Closed Material" requiring written application for disclosure by means of this form is detailed in paragraphs
+9, 16, 61, 68 & 70 of this Practice Direction.
+ To Be Completed by the Deputy Clerk of Court Criminal
+In these cases, the following actions and information shall be recorded via this Form by the Deputy Clerk
+of Court (Criminal):
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+
+A. Title of the case which is the subject of application for "Closed Information":
+______________________________________________________________________________________
+
+B. Name of applicant: __________________________________________________________________
+
+C. Status of applicant: □Party to the case □Non-Party to case, including registered member of media
+
+D. Identity and status of unregistered non-party to the case: _______________________________
+         _____________________________________________________________________________________
+
+E. Explanation as to reason case access would advance the Open Justice principle:
+______________________________________________________________________________________
+
+______________________________________________________________________________________
+F. Was the requested information referenced in court and/or introduced into evidence:
+   □Yes □No
+
+G. Following referral to the Appropriate Judicial Officer, the application was decided —
+   □at a hearing:  □in public; □in private; or □without a hearing.
+
+H. Before permission for disclosure is given in such a case, opportunity has been given to the
+     Director of Public Prosecutions and any other interested party to make representations:
+   □Yes □No
+
+I.   Upon subsequent direction by the Appropriate Judicial Officer or Court order, the Deputy Clerk
+      of Court (Criminal) may, respectively —
+i)   supply the applicant with information about the case —
+      □in writing; or
+      □the applicant may inspect, copy, or view via Zoom or other electronic communication,
+      or other means deemed appropriate by the Court, on payment of a *prescribed fee.
+ii)  □not supply the information
+J.   Reasons for non-disclosure: In refusing an application for disclosure the Appropriate Judicial
+    Officer shall refer to paragraph 64 and provide a brief summary of reasons for non- disclosure:
+
+__________________________________________________________________________________________
+
+K. Timeliness of response to application: Response was made —
+        □within 2-5 days' of application; □within _____ days. Reason for delay:
+        ________________________________________________________________________________
+        ________________________________________________________________________________
+*Prescribed Fee Paid: □Yes   □No
+
+GRAND COURT PRACTICE
+DIRECTION No. 6 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Form [3]
+Practice Direction 6 of 2022
+[Paragraphs 24 & 65 to 70]
+Application by Persons Affected
+Pursuant to Section 193 of Criminal Procedure Code
+
+For Copy/ies of
+An Order, Ruling, Judgment, Deposition, or Other Part of a
+Record of Proceedings
+
+Form to be Submitted to the Deputy Clerk of Court (Criminal)
+
+Part A: Details of Application
+
+I.   Title of the Case that Is the Subject of this Application:
+      ______________________________________________________________________________
+
+II.  Name of applicant ______________________________________________________________
+
+
+III. Procedures for Consideration of Application by Deputy Clerk of Court (Criminal):
+      1. Status as an "affected person":
+
+i)   □ has provided proof
+
+ii) □ has not provided proof
+
+       2. Applicant's evidence of insufficiency of information available on register of criminal proceedings:
+
+i)  □ has provided credible evidence;
+
+ii) □ has not provided credible evidence.
+
+Part B: Details of Outcome
+
+I. Upon consultation by the Deputy Clerk, the Appropriate Judicial Officer decided the application:
+
+i)  □ At a public hearing
+
+ii) □ At a private hearing
+
+iii)□ Without a hearing
+
+II. Representations
+
+Grand Court Practice Directions (2024 Consolidation)
+
+
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+
+III. The Appropriate Judicial Officer ruled that disclosure:
+
+i)  □ is in the interest of Open Justice;
+
+ii) □ is not in the interest of Open Justice.
+
+iii)□ is prohibited by law.
+
+IV. Timeline
+1.
+Information was provided to the applicant within:
+
+i)  □ 2 to 5 days of.application
+
+ii) □ Other:
+2.
+Delay in response due to:
+
+i)  □ Nature of request
+
+ii) □ Judicial and clerical time required
+
+
+
+
+____________________________________________
+Signature Deputy Clerk of Court (Criminal)
+
+
+GRAND COURT PRACTICE
+DIRECTION No. 7 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+GRAND COURT PRACTICE DIRECTION No. 7 OF 2022
+McKENZIE FRIENDS (CIVIL AND FAMILY COURTS)
+1)
+This Practice Direction applies to civil and family proceedings in the Grand Court
+and to Family Proceedings in the Summary Courts. It does not apply in criminal cases.
+It is issued as guidance by the Chief Justice. It is intended to remind courts and
+litigants of the principles set out in the case authorities and does not change the law.
+It is issued in light of the increase in personal litigants at all levels of the civil and
+family courts and in conjunction with the Guide to proceedings in the Grand Court
+for people without a legal representative, published on the same date. Both are
+available on the Courts' website at www.judicial.ky.
+Reasonable assistance from a McKenzie Friend
+2)
+There is a presumption in favour of permitting a personal litigant to have reasonable
+assistance from a layperson, sometimes called a McKenzie Friend, a term which has
+come to be associated with the case of McKenzie v McKenzie1. Personal litigants
+assisted by McKenzie Friends remain litigants in person. McKenzie Friends have no
+independent right to provide assistance. They have no right to act as advocates or to
+carry out the conduct of litigation but may attend as a friend to lend support as
+explained below. A person who has legal training but has not been engaged as an
+attorney may serve as a McKenzie friend.2
+What McKenzie Friends may do
+3)
+McKenzie Friends may:
+i)
+provide moral support for personal litigants;
+ii)
+take notes with the permission of the judge;
+iii) help with case papers;
+iv) quietly give advice on any aspect of the conduct of the case which is being heard.
+What McKenzie Friends may not do
+4)
+McKenzie Friends may not:
+i)
+Conduct the litigation, acting as the personal litigant's agent in relation to the
+proceedings;
+ii)
+Manage the personal litigant's cases outside court, for example by signing court
+documents; or
+
+1 [1970] 3 All R. 1034 at 1336
+2 See McKenzie v McKenzie (above) a Constable v Constable [20181, Court of Appeal Bermuda, 10 October 2019.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 7 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+iii) Exercise a right of audience by addressing the court, making oral submissions
+or examining witnesses unless this has, in very exceptional circumstances, been
+authorised by the court.
+
+It is a criminal offence to exercise rights of audience or to conduct litigation
+unless properly qualified and authorised to do so as an attorney or as an officer
+of an incorporated entity. At present there are no statutorily prescribed
+exceptions or circumstances in which a McKenzie Friend can apply for rights
+of audience or to conduct litigation for reward on behalf of another person.
+Confidentiality
+5)
+A McKenzie Friend must observe strict confidentiality in relation to any documents
+they have sight of and any information they hear in relation to the proceedings. Breach
+of such confidentiality will usually amount to a contempt of court, giving rise to
+sanctions including a fine and imprisonment.
+Exercising the Right to Reasonable Assistance
+6)
+While personal litigants ordinarily have a right to receive reasonable assistance from
+McKenzie Friends the court retains the power to refuse to permit the giving of such
+assistance. The refusal may occur on initial application or at any time during the
+hearing.
+7)
+A personal litigant may be denied the assistance of a McKenzie Friend or a particular
+McKenzie Friend because its provision might undermine or has undermined the
+efficient administration of justice. Illustrations of circumstances where this might
+arise, which are not exhaustive, are:
+i)
+the assistance is being provided for an improper purpose;
+ii)
+the assistance is unreasonable in nature or degree;
+iii) the McKenzie Friend is subject to an order such as a civil proceedings order or
+a civil restraint order or has been declared to be a vexatious litigant; by a court
+in the Cayman Islands;
+iv) the McKenzie Friend is using the case to promote that person’s own cause or
+interests or those of some other person, group or organisation, and not the
+interests of the personal litigant;
+v)
+the McKenzie Friend is directly or indirectly conducting the litigation;
+vi) the court is not satisfied that the McKenzie Friend fully understands and will
+comply with the duty of confidentiality.
+8)
+The following factors are NOT of themselves sufficient to justify the court refusing
+to permit a McKenzie Friend to assist a personal litigant:
+
+GRAND COURT PRACTICE
+DIRECTION No. 7 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+(i)
+The case or application is simple or straightforward, or is, for instance, a
+directions or case management hearing;
+(ii) The personal litigant appears capable of conducting the case without assistance;
+(iii) The personal litigant is unrepresented through choice;
+(iv) The other party is not represented;
+(v) The proposed McKenzie Friend belongs to an organisation that promotes a
+particular cause;
+(vi) The proceedings are confidential and the court papers contain sensitive
+information relating to a family's affairs
+9)
+A personal litigant who wishes to exercise this right should inform the judge as soon
+as possible indicating the identity of the proposed McKenzie Friend. The proposed
+McKenzie Friend should produce a short curriculum vitae or other statement setting
+out relevant experience, confirming that that personal litigant has no personal interest
+in the case and understands the McKenzie Friend's role and the duty of
+confidentiality.
+10) The court may refuse to allow a personal litigant to exercise the right to receive
+assistance at the start of a hearing. The court may also circumscribe or remove the
+right during the course of a hearing, where the court forms the view that a McKenzie
+Friend, or a particular McKenzie Friend, may give, has given, or is giving, assistance
+that impedes the efficient administration of justice. The court may in the first instance
+issue a firm and unequivocal warning to the personal litigant and/or McKenzie Friend.
+It is likely that the court may give reasons for refusal and the personal litigant, but not
+the McKenzie Friend, has a right to appeal the decision.
+11) Where a personal litigant is receiving assistance from a McKenzie Friend in care
+proceedings, the court should consider the desirability of the McKenzie Friend's
+attendance at any joint consultations directed by the court and, if that personal litigant
+is to attend, the most effective and appropriate way in which that person should be
+involved in the joint consultation, bearing in mind the limits of their role, and should
+give directions accordingly.
+
+Personal litigants are in general permitted to communicate any information, including
+filed evidence, relating to the proceedings to McKenzie Friends for the purpose of
+obtaining advice or assistance in relation to the proceedings. In the case of
+proceedings involving children, however, this may only be done with the permission
+of the judge to avoid contravening provisions of the Children Act. This requires an
+application to the judge for permission and if the judge grants it then ordinarily
+conditions will be imposed giving further protection to confidentiality.
+
+Grand Court Practice Directions (2024 Consolidation)
+
+GRAND COURT PRACTICE
+DIRECTION No. 7 OF 2022
+
+Consolidated as at 31st December, 2023
+
+
+
+12) Legal representatives of other parties should ensure that documents are served on
+personal litigants in good time to enable them to seek assistance regarding their
+content from McKenzie Friends in advance of any hearing or case management
+meeting.
+Remuneration
+13) Personal litigants can enter into lawful agreements to pay certain fees to McKenzie
+Friends for the provision of reasonable assistance in court or out of court by, for
+instance, carrying out clerical or mechanical activities, such as photocopying
+documents, preparing bundles, delivering documents to opposing parties or the court.
+14) Such fees are recoverable, in principle, from the opposing party as a recoverable
+disbursement upon taxation: Grand Court Rules Order 62 rules 19(1) and 19(2).
+
+
+
+
+10 October, 20223
+
+
+
+3 This Practice Direction is adopted and adapted, with thanks, from similar directions issued by the High Court of Northern
+Ireland.
+
+GRAND COURT PRACTICE
+DIRECTION No. 7 OF 2022
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+Publication in consolidated form authorised by the Cabinet this 30th day of
+January, 2024.
 Kim Bullings
 Clerk of the Cabinet
 
@@ -13162,14 +16630,14 @@ Clerk of the Cabinet
 
 
 
-
-Grand Court Practice Directions (2021 Consolidation)
-ENDNOTES
-
-Consolidated as at 31st December, 2020
+Grand Court Practice Directions (2024 Consolidation)
 
 ENDNOTES
-Table of Practice Directions (includes revoked):
+
+Consolidated as at 31st December, 2023
+
+ENDNOTES
+Table of Practice Directions (includes superseded/revoked):
 SL #
 PD/C #
 Practice Direction/Circular
@@ -13180,31 +16648,161 @@ Gazette
 Publica-
 tion
 
+2022
+
+
+
+
+
+46/2022 PD 7/22
+McKenzie Friends (Civil and Family
+Courts)
+Current
+13-Oct-22
+LG40/2022/s4
+13-Oct-22
+34/2022 PD 6/22
+Public Access to Criminal Courts
+Current
+13-Oct-22
+LG40/2022/s3
+13-Oct-22
+38/2022 PD 5/22
+Procedure
+Relating
+to
+the
+Commencement and Management of
+Proceedings Under Section 7 of the
+Legal Practitioners Act (2022 Revision)
+Current
+31-Aug-22
+LG35/2022/s1
+1-Sep-22
+34/2022 PD 4/22
+Listing of Civil Proceedings in the Civil
+Division,
+Short
+Summonses
+and
+Assigned Judges
+Current
+19-Aug-22
+LG32/2022/s2
+19-Aug-22
+33/2022 PD 3/22
+Judicial Mediation Guidelines
+Current
+19-Aug-22
+LG32/2022/s1
+19-Aug-22
+16/2022 PD 2/22
+Procedure
+Relating
+to
+the
+Commencement and Management of
+Financial Services Proceedings
+Current
+13-Apr-22
+LG16/2022/s1
+14-Apr-22
+15/2022 PD 1/22
+Listings and Custody Time Limits in
+Criminal Matters
+Current
+14-Apr-22
+LG16/2022/s1
+14-Apr-22
+
+2021
+
+
+
+
+
+91/2021 PD 5/14
+(Amended)
+(Court Fees (Amendment) (No. 3) Rules
+2013)
+Current
+21-Jan-21
+GE102/2021/s1
+15-Dec-21
+83/2021 PD 3/21
+Practice Direction Exhibits in Criminal
+Cases
+Current
+30-Nov-21
+LG68/2021/s1
+30-Nov-21
+44/2021 PD 2/21
+Court Fees Rules (2021 Revision) (“the
+Rules”) GCR Order 62 Rule 3(1)
+Current
+7-May-21
+GE39/2021/s1
+7-May-21
+90/2021 PD 1/21
+Procedure
+Relating
+to
+the
+Commencement and Management of
+Financial Services Proceedings
+Revoked1
+30-Apr-21
+GE37/2021/s3
+30-Apr-21
+
 2020
 
 
 
 
 
+42/2021 PD 11/20
+Electronic Filing (E-Filing) and E-Service
+in the Grand Court of documents via
+the Judicial Administration E-Filing
+Platform
+Current
+8-Jan-20
+GE1/2021/s1
+6-Jan-21
 
-PD
-10/20
-1. Drawing up and Filing of Judgments and
-     Orders
+PD 10/20
+1. Drawing up and Filing of Judgments
+     and Orders
 2. Form of Orders made by the Court
     Approved as to Form and Content or
     with the Consent of the Parties
-3. Provision of Orders of the Court by the
-    Clerk of Court
+3. Provision of Orders of the Court by
+    the Clerk of Court
 Current
 2-Oct-20
 GE83/2020/s1
 2-Oct-20
 
+ENDNOTES
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+SL #
+PD/C #
+Practice Direction/Circular
+Status
+Commence
+-ment
+Gazette
+Publica-
+tion
+
 PD 9/20
-Guidance for the remote notarisation and
-attestation of documents by electronic
-means
+Guidance for the remote notarisation
+and attestation of documents by
+electronic means
 Current
 5-May-20
 GE38/2020/s2
@@ -13212,51 +16810,49 @@ GE38/2020/s2
 
 PD 8/20
 Public Access to Court Proceedings by
-Audio or Video Links During the Covid 19
-Pandemic
-Current
+Audio or Video Links During the Covid
+19 Pandemic
+Superseded2
 5-May-20
 GE38/2020/s1
 5-May-20
 
 PD 7/20
-Sittings of the Court of Appeal by way of
-videoconference in response to the Covid
-Regulations, 2020
+Sittings of the Court of Appeal by way
+of videoconference in response to the
+Covid Regulations, 2020
 Current
 14-Apr-20
 GE30/2020/s2
 14-Apr-20
 
-PD
-6A/20
-FSD Modifying Standard Hearing Practice
-During Pandemic
+PD 6A/20
+FSD Modifying Standard Hearing
+Practice During Pandemic
 Current
 8-May-20
 GE39/2020/s2
 8-May-20
 
 PD 6/20
-FSD Modifying Standard Remote Hearing
-Practice During Coronavirus Pandemic
+FSD Modifying Standard Remote
+Hearing Practice During Coronavirus
+Pandemic
 Current
 14-Apr-20
 GE30/2020/s1
 14-Apr-20
 
-PD
-5E/20
-Electronic filing of Charges Reports from
-the Royal Cayman Islands Police Services
-(RCIPS)
+PD 5E/20
+Electronic filing of Charges Reports
+from the Royal Cayman Islands Police
+Services (RCIPS)
 Current
 3-Jun-20
 GE45/2020/s2
 3-Jun-20
 
-PD
-5D/20
+PD 5D/20
 Electronic Filing of Tickets from
 Department of Commerce and
 Investment
@@ -13265,16 +16861,16 @@ Current
 GE29/2020/s8
 9-Apr-20
 
-PD
-5C/20
+PD 5C/20
 Electronic Filing of Court Reports from
-Department of Community Rehabilitation  Current
+Department of Community
+Rehabilitation
+Current
 9-Apr-20
 GE29/2020/s7
 9-Apr-20
 
-PD
-5B/20
+PD 5B/20
 Electronic Filing of Court Reports from
 ODPP
 Current
@@ -13282,19 +16878,17 @@ Current
 GE45/2020/s1
 3-Jun-20
 
-PD
-5B/20
+PD 5B/20
 Electronic Filing of Court Reports from
 ODPP
-Superseded
+Superseded3
 9-Apr-20
 GE29/2020/s6
 9-Apr-20
 
-PD
-5A/20
-Family Registry Electronic Filing of Court
-Reports From DCFS
+PD 5A/20
+Family Registry Electronic Filing of
+Court Reports From DCFS
 Current
 9-Apr-20
 GE29/2020/s5
@@ -13303,14 +16897,14 @@ GE29/2020/s5
 PD 5/20
 Use of Emails for Filing, Electronic
 Signatures, Court Seals and Stamps
-Current
+Revoked4
 9-Apr-20
 GE29/2020/s4
 9-Apr-20
 
 PD 4/20
-Family Division Remote Hearings Family
-Mention Days
+Family Division Remote Hearings
+Family Mention Days
 Current
 9-Apr-20
 GE29/2020/s3
@@ -13323,30 +16917,17 @@ Current
 GE29/2020/s2
 9-Apr-20
 
-ENDNOTES
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-SL #
-PD/C #
-Practice Direction/Circular
-Status
-Commence
--ment
-Gazette
-Publica-
-tion
-
 PD 2/20
-Covid 19 Guidance for the Family Division  Current
+Covid 19 Guidance for the Family
+Division
+Current
 9-Apr-20
 GE29/2020/s1
 9-Apr-20
 
 PD 1/20
-Mediation Information and Assessment
-Rules 2020
+Mediation Information and
+Assessment Rules 2020
 Current
 8-May-20
 GE39/2020/s2
@@ -13358,18 +16939,16 @@ GE39/2020/s2
 
 
 
-56/2019
-PD 4/19
-Criminal procedure unfit to plead or not
-guilty by reason of insanity
+56/2019 PD 4/19
+Criminal procedure unfit to plead or
+not guilty by reason of insanity
 Current
 30-Oct-19
 GE75/2019/s1
 
 30-Oct-19
 
-55/2019
-PD 3/19
+55/2019 PD 3/19
 Proceedings in Family Division Costs
 Estimates
 Current
@@ -13378,11 +16957,10 @@ GE69/2019/s1
 
 9-Oct-19
 
-54/2019
-PD 2/19
-Adoption of Judicial Insolvency Network
-Modalities For Court To Court Commun-
-ications
+54/2019 PD 2/19
+Adoption of Judicial Insolvency
+Network Modalities For Court To Court
+Commun-ications
 Current
 1-Aug-19
 G17/2019/s1
@@ -13391,10 +16969,25 @@ G17/2019/s1
 19-Aug-19
 
 
-53/2019
-PD 1/19
-Directions for Proceedings brought under
-s238 Companies Law
+
+Grand Court Practice Directions (2024 Consolidation)
+
+ENDNOTES
+
+Consolidated as at 31st December, 2023
+
+SL #
+PD/C #
+Practice Direction/Circular
+Status
+Commence
+-ment
+Gazette
+Publica-
+tion
+53/2019 PD 1/19
+Directions for Proceedings brought
+under s238 Companies Law
 Current
 23-Aug-19
 
@@ -13409,8 +17002,7 @@ GE56/2019/s1
 
 
 
-28/2018
-PD 1/18
+28/2018 PD 1/18
 Court-to-court Communications and
 cooperation in cross-border insolvency
 and restructuring cases
@@ -13429,29 +17021,28 @@ G16/2018/s1
 
 
 
-69/2017
-PD 4/17
+69/2017 PD 4/17
 Filing of Winding Up Petitions
 Current
 14-Aug-17
 G17/2017/s4
 14-Aug-17
-6872017 PD 3/17
+687201
+7
+PD 3/17
 Court Stenographer Services
 Current
 14-Aug-17
 G17/2017/s3
 14-Aug-17
-67/2017
-PD 2/17
+67/2017 PD 2/17
 Registration of Foreign Maintenance
 Orders
 Current
 14-Aug-17
 G17/2017/s2
 14-Aug-17
-66/2017
-PD 1/17
+66/2017 PD 1/17
 Payments into Court of Trust Funds
 Current
 14-Aug-17
@@ -13464,11 +17055,10 @@ G17/2017/s1
 
 
 
-23/2016
-PD 2/16
-Mediation Information and Assessment
-Rules, 2016
-Revoked1
+23/2016 PD 2/16
+Mediation Information and
+Assessment Rules, 2016
+Revoked5
 
 14-Jun-16
 G43/2016/s1
@@ -13479,7 +17069,7 @@ Financial Services Division Procedure
 Relating to the Commencement and
 Management of Financial Services
 Proceedings
-Current
+Revoked6
 15-Feb-16
 G6/2016/s4
 14-Mar-16
@@ -13489,7 +17079,7 @@ Financial Services Division Procedure
 Relating to the Commencement and
 Management of Financial Services
 Proceedings
-Superseded
+Superseded7
 15-Feb-16
 GE10/2016/s5
 12-Feb-16
@@ -13500,12 +17090,11 @@ GE10/2016/s5
 
 
 
-36/2015
-PD 6/15
+36/2015 PD 6/15
 Procedure Relating to the
 Commencement and Management of
 Financial Services Proceedings
-Revoked2
+Revoked8
 
 
 10-Aug-15
@@ -13515,41 +17104,24 @@ GE60/2015/s5
 12-Aug-15
 
 
-35/2015
-PD 5/15
-Cayman Islands Summary Court Criminal
-Case Management
+35/2015 PD 5/15
+Cayman Islands Summary Court
+Criminal Case Management
 Current
 1-Sep-15
 GE60/2015/s4
 12-Aug-15
-34/2015
-PD 4/15
-Taking Evidence From Witnesses, Affiants
-And Deponents Who Do Not Speak
-English
+34/2015 PD 4/15
+Taking Evidence From Witnesses,
+Affiants And Deponents Who Do Not
+Speak English
 Current
 12-Aug-15
 GE60/2015/s3
 12-Aug-15
-
-Grand Court Practice Directions (2021 Consolidation)
-ENDNOTES
-
-Consolidated as at 31st December, 2020
-
-SL #
-PD/C #
-Practice Direction/Circular
-Status
-Commence
--ment
-Gazette
-Publica-
-tion
-33/2015
-PD 3/15
-List of Approved Real Estate Appraisers
+33/2015 PD 3/15
+List of Approved Real Estate
+Appraisers
 Current
 12-Aug-15
 GE60/2015/s2
@@ -13557,16 +17129,17 @@ GE60/2015/s2
 7/2015
 PD 2/15
 Applications for inspection of Criminal
-Court Files - Section 193 of the Criminal
-Procedure Code (2013 Revision)
-Current
+Court Files - Section 193 of the
+Criminal Procedure Code (2013
+Revision)
+Superseded9
   16-Mar-15
 G6/2015/s2   16-Mar-15
 4/2015
 PD 1/15
-Applications for Sealing Court Orders and
-Inspecting Court Files (Civil) (As Amended
-July 2015)
+Applications for Sealing Court Orders
+and Inspecting Court Files (Civil) (As
+Amended July 2015)
 Current
 
 12-Aug-15
@@ -13579,90 +17152,89 @@ GE60/2015/s1
 
 
 
-31/2014
-PD
-16/14
-International Child Abduction (Including
-1980 Hague Convention)
+
+ENDNOTES
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+SL #
+PD/C #
+Practice Direction/Circular
+Status
+Commence
+-ment
+Gazette
+Publica-
+tion
+31/2014 PD 16/14
+International Child Abduction
+(Including 1980 Hague Convention)
 Current
 
 30-Jun-14
 G13/2014/s4
 30-Jun-14
-30/2014
-PD
-15/14
-Inherent Jurisdiction (Including Wardship)
-Proceedings
+30/2014 PD 15/14
+Inherent Jurisdiction (Including
+Wardship) Proceedings
 Current
 30-Jun-14
 G13/2014/s3
 30-Jun-14
-22/2014
-PD
-14/14
-Direct Communication with a Judge in a
-Foreign Court
+22/2014 PD 14/14
+Direct Communication with a Judge in
+a Foreign Court
 Current
 14-May-14
 GE33/2014/s9
 14-May-14
-21/2014
-PD
-13/14
+21/2014 PD 13/14
 Contribution Orders
 Current
 14-May-14
 GE33/2014/s8
 14-May-14
-20/2014
-PD
-12/14
-Arrival of Children in Grand Cayman by Air  Current
+20/2014 PD 12/14
+Arrival of Children in Grand Cayman by
+Air
+Current
 14-May-14
 GE33/2014/s7
 14-May-14
-19/2014
-PD
-11/14
+19/2014 PD 11/14
 Court Bundles in Family Proceedings
 Current
 14-May-14
 GE33/2014/s6
 14-May-14
-18/2014
-PD
-10/14
+18/2014 PD 10/14
 Court Welfare Officers Report
 Current
 14-May-14
 GE33/2014/s5
 14-May-14
-17/2014
-PD 9/14
+17/2014 PD 9/14
 Committal for Contempt of Court
 Current
 14-May-14
 GE33/2014/s4
 14-May-14
-16/2014
-PD 8/14
+16/2014 PD 8/14
 Taking Evidence from Non-English
 Speakers
-Revoked3
+Revoked10
 14-May-14
 GE33/2014/s3
 14-May-14
-15/2014
-PD 7/14
+15/2014 PD 7/14
 Remand Proceedings by way of tele-
 conference
 Current
 14-May-14
 GE33/2014/s2
 14-May-14
-14/2014
-PD 6/14
+14/2014 PD 6/14
 Summary Court Applications on
 weekends and Public Holidays
 Current
@@ -13671,9 +17243,10 @@ GE33/2014/s1
 14-May-14
 5/2014
 PD 5/14
-(Court Fees (Amendment) (No. 3) Rules
-2013)
-Current
+(Court Fees (Amendment) (No. 3)
+Rules 2013)
+Superseded1
+1
 10-Feb-14
 G3/2014/s1
 10-Feb-14
@@ -13695,17 +17268,18 @@ G2/2014/s3
 28-Jan-14
 2/2014
 PD 2/14
-Communications Between Counsel And
-The Court Etc.
+Communications Between Counsel
+And The Court Etc.
 Current
 28-Jan-14
 G2/2014/s2
 28-Jan-14
 6/2014
 PC 1/14
-Practice Circular - Requirement for Strict
-Compliance with Court Orders Made In
-the Family Division of the Grand Court
+Practice Circular - Requirement for
+Strict Compliance with Court Orders
+Made In the Family Division of the
+Grand Court
 Current
 10-Feb-14
 G3/2014/s2
@@ -13720,10 +17294,54 @@ Current
 G2/2014/s1
 28-Jan-14
 
-ENDNOTES
-Grand Court Practice Directions (2021 Consolidation)
+2013
 
-Consolidated as at 31st December, 2020
+
+
+
+
+45/2013 PD 4/13
+Pre-Action Protocol For Judicial Review  Current
+2-Aug-17
+GE63/2017/S3
+2-Aug-17
+44/2013 PD 3/13
+Procedure for Hearing of Winding up
+Petitions
+Current
+27-Sep-13
+GE78/2013/s2
+27-Sep-13
+43/2013 PD 2/13
+Procedure Relating to the Commence-
+ment and Management of Financial
+Services Proceedings
+Current
+
+27-Sep-13
+GE78/2013/s1
+27-Sep-13
+17/2013 PD 1/13
+Consent Orders In Ancillary Relief
+Proceedings
+Current
+
+1-May-13
+G8/2013/s1
+22-Apr-13
+
+2012
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+ENDNOTES
+
+Consolidated as at 31st December, 2023
 
 SL #
 PD/C #
@@ -13734,67 +17352,19 @@ Commence
 Gazette
 Publica-
 tion
-
-2013
-
-
-
-
-
-45/2013
-PD 4/13
-Pre-Action Protocol For Judicial Review
-Current
-
-GE63/2017/S3
-2-Aug-17
-44/2013
-PD 3/13
-Procedure for Hearing of Winding up
-Petitions
-Current
-
-GE78/2013/s2
-
-43/2013
-PD 2/13
-Procedure Relating to the Commence-
-ment and Management of Financial
-Services Proceedings
-Current
-
-GE78/2013/s1
-
-17/2013
-PD 1/13
-Consent Orders In Ancillary Relief
-Proceedings
-Current
-
-G8/2013/s1
-22-Apr-13
-
-2012
-
-
-
-
-
-90/2012
-PD 7/12
+90/2012 PD 7/12
 Payment Schedules - Authorised
 Signatories
 Current
 1-Dec-12
 
 
-49/2012
-PD 6/12
+49/2012 PD 6/12
 Listing of Family Law Proceedings and
 Memo from Chief Justice
 Current
 8-Oct-12
-G21/2012/s1
+G21/2012/s2
 8-Oct-12
 
 PC 6/12
@@ -13803,38 +17373,36 @@ Practice Circular - Memorandum
 
 
 
-48/2012
-PD 5/12
-Applications under the Registered Land
-Law
+48/2012 PD 5/12
+Applications under the Registered
+Land Law
 Current
 8-Oct-12
 G21/2012/s1
 8-Oct-12
-15/2012
-PD 4/12
-Limited Admission as an Attorney-at-Law
+15/2012 PD 4/12
+Limited Admission as an Attorney-at-
+Law
 Current
 26-Mar-12
 G7/2012/s7
 26-Mar-12
-14/2012
-PD 3/12
-Attire for proceedings in the Grand Court
+14/2012 PD 3/12
+Attire for proceedings in the Grand
+Court
 Current
 26-Mar-12
 G7/2012/s6
 26-Mar-12
-13/2012
-PD 2/12
-Proceedings in the Grand Court in which
-the Judge Presides from Overseas
+13/2012 PD 2/12
+Proceedings in the Grand Court in
+which the Judge Presides from
+Overseas
 Current
 26-Mar-12
 G7/2012/s5
 26-Mar-12
-12/2012
-PD 1/12
+12/2012 PD 1/12
 Delivery of Reserved Judgments
 Current
 26-Mar-12
@@ -13842,6 +17410,7 @@ G7/2012/s4
 26-Mar-12
 
 2011
+
 
 
 
@@ -13862,8 +17431,7 @@ G11/2011/s1
 
 
 
-30/2010
-PD 2/10
+30/2010 PD 2/10
 Schemes of Arrangements  and
 Compromise under Section 86 of the
 Companies Law
@@ -13875,13 +17443,12 @@ G20/2010/s2
 27-Sep-10
 
 
-29/2010
-PD 1/10
+29/2010 PD 1/10
 Procedure Relating to the Commence-
 ment and Management of Financial
 Services Proceedings
 
-Revoked4
+Revoked12
 27-Sep-10
 G20/2010/s1
 27-Sep-10
@@ -13892,9 +17459,9 @@ G20/2010/s1
 
 
 
-26/2008
-PD 1/08
-Register of Judgments Register of Writs
+26/2008 PD 1/08
+Register of Judgments Register of
+Writs
 Current
 8-Dec-08
 G25/2008/s2
@@ -13909,14 +17476,14 @@ G25/2008/s2
 4/2006
 PD 2/06
 Orders
-Revoked5
+Revoked13
 
 
 
 
 PD 1/06
-Liquidators' Remumeration
-Revoked6
+Liquidators' Renumeration
+Revoked14
 
 
 
@@ -13935,11 +17502,34 @@ Current
 
 
 
+2/2004
+PD 1/04
+Correction of Judgements and
+Amended Index of Practice Directions,
+to replace the current index
+Current
+5-Apr-04
+G7/2004/s1
+5-Apr-04
 
-Grand Court Practice Directions (2021 Consolidation)
+2003
+
+
+
+
+
+
+PD 2/03
+Remuneration of Official Liquidators
+Revoked15
+
+G26/2003/s1
+
+
 ENDNOTES
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
+Consolidated as at 31st December, 2023
 
 SL #
 PD/C #
@@ -13950,38 +17540,11 @@ Commence
 Gazette
 Publica-
 tion
-2/2004
-PD 1/04
-Correction of Judgements and Amended
-Index of Practice Directions, to replace
-the current index
-Current
-5-Apr-04
-G7/2004/s1
-
-
-5-Apr-04
-
-
-
-2003
-
-
-
-
-
-
-PD 2/03
-Liquidators' renumeration
-Revoked7
-
-
-
 
 PD 1/03
-Official Liquidators: Security for the due
-performance of their duties
-Revoked8
+Official Liquidators: Security for the
+due performance of their duties
+Revoked16
 
 GE/2009/s2
 22-Jan-09
@@ -13996,7 +17559,7 @@ GE/2009/s2
 PD 1/02
 Schemes of Arrangement and Compro-
 mise under the Companies Law
-Revoked9
+Revoked17
 
 
 
@@ -14012,9 +17575,9 @@ PD 1/01
 Guidelines relating to the Taxation of
 Costs
 Current
-
-
-
+1-Jun-2011
+G11/2011/s2
+23-May-11
 
 2000
 
@@ -14027,8 +17590,8 @@ PD 1/00
 Listing Forms
 Current
 
-
-
+G1/2000/s1
+4-Jan-00
 
 1999
 
@@ -14049,19 +17612,19 @@ Indictments
 Current
 
 G12/1999/s7
-
+7-Jun-99
 
 PD 3/99
 Short Summons List
-Revoked10
+Revoked18
 
-
-
+G5/1999/s9
+1-Mar-99
 
 PD 2/99
-Drawing Up and Filing of Judgments and
-Orders
-Revoked11
+Drawing Up and Filing of Judgments
+and Orders
+Revoked19
 
 G4/1999/s9
 15-Feb-99
@@ -14082,7 +17645,7 @@ G4/1999/s8
 
 PD 1/98
 Short Summons List
-Revoked12
+Revoked20
 
 
 
@@ -14099,8 +17662,8 @@ Confidentiality and Publication of
 Chamber's Proceedings
 Current
 
-
-
+G16/2003/s17
+11-Aug-03
 
 PD 2/97
 Register of Judgments and Register of
@@ -14109,14 +17672,14 @@ Current
 
 G10/1997/s5
 
-
+12-May-97
 
 PD 1/97
 Legal Aid Forms
 Current
 
-
-
+G10/1997/s4
+12-May-97
 
 1996
 
@@ -14127,7 +17690,7 @@ Current
 
 PD 3/96
 Formal Orders in Grand Court
-Revoked13
+Revoked21
 
 G7/1996/s6
 1-Apr-96
@@ -14140,8 +17703,8 @@ G7/1996/s5
 1-Apr-96
 
 PD 1/96
-Land Acquisition Law (Revised) – Payment
-of Compensation into Court
+Land Acquisition Law (Revised) –
+Payment of Compensation into Court
 Current
 
 G2/1996/s11
@@ -14161,32 +17724,17 @@ Current
 G2/1996/s9
 22-Jan-96
 
-ENDNOTES
-Grand Court Practice Directions (2021 Consolidation)
-
-Consolidated as at 31st December, 2020
-
-SL #
-PD/C #
-Practice Direction/Circular
-Status
-Commence
--ment
-Gazette
-Publica-
-tion
-
 PD 4/95
 Payment Schedules – Authorised
 Signatures
-Revoked14
+Revoked22
 22-Jan-96
 G2/1996/s8
 22-Jan-96
 
 PD 3/95
-Attachment of Earnings Orders – Method
-of Payment
+Attachment of Earnings Orders –
+Method of Payment
 Current
 1-May-95
 GE9/1995/s10
@@ -14200,72 +17748,119 @@ Current
 GE9/1995/s9
 1-May-95
 
+Grand Court Practice Directions (2024 Consolidation)
+
+ENDNOTES
+
+Consolidated as at 31st December, 2023
+
+SL #
+PD/C #
+Practice Direction/Circular
+Status
+Commence
+-ment
+Gazette
+Publica-
+tion
+
 PD 1/95
 Arrangements for Listing of Chamber
 Summonses
-Revoked15
+Revoked23
 1-May-95
 GE9/1995/s8
 1-May-95
 
 
-1 PD 2  of 2016
+1 PD 1  of 2021
+
+
+Revoked by  PD 2  of 2022
+2 PD 8  of 2020
+
+
+Superseded by PD 6 of 2022 (insofar as it relates to criminal matters)
+3 PD 5B of 2020
+
+
+Superseded by republication of PD5B of 2020 in GE45/2020/s1
+4 PD 5  of 2020
+
+
+Revoked by  PD 11  of 2020
+5 PD 2  of 2016
 
 
 Revoked by  PD 1  of 2020
-2 PD 6  of 2015
+6 PD 1  of 2016
+
+
+Revoked by  PD 1  of 2021
+7 PD 1 of 2016
+
+
+Superseded by  republication of PD1 of 2016 in G6/2016/s4
+8 PD 6  of 2015
 
 
 Revoked by  PD 1  of 2016
-3 PD 8  of 2014
+9 PD 2  of 2015
+
+
+Superseded by PD 6 of 2022
+10 PD 8  of 2014
 
 
 Revoked by  PD 4  of 2015
-4 PD 1 of 2010
+11 PD 5  of 2014
+Amended by PD 5 (Amended) (GE102/2021/s2) and Superseded  by  PD 2  of
+2021
+12 PD 1 of 2010
 
 
 Revoked by  PD 2  of 2013
-5 PD 2 of 2006
+13 PD 2 of 2006
 
 
 Revoked by  PD 10 of 2020
-6 PD 1 of 2006
+14 PD 1 of 2006
 
 
 Revoked by  GC (Amdt No.2)Rules 2008,R. 3(2) (GE5/2009/s2)
-7 PD 2 of 2003
+15 PD 2 of 2003
 
 
 Revoked by  PD 1 of 2006
-8 PD 1 of 2003
+16 PD 1 of 2003
 
 
 Revoked by  GC (Amdt No.2) Rules 2008, R.3(1) (GE5/2009/s2)
-9 PD 1 of 2002
+17 PD 1 of 2002
 
 
 Revoked by  PD 2 of 2010
-10 PD 3 of 1999
+18 PD 3 of 1999
 
 
 Revoked by ______
-11 PD 2 of 1999
+19 PD 2 of 1999
 
 
 Revoked by PD 10 of 2020
-12 PD 1 of 1998
+20 PD 1 of 1998
 
 
 Revoked by PD 3 of 1999
-13 PD 3 of 1996
+21 PD 3 of 1996
 
 
 Revoked by  ______
-14 PD 4 of 1995
+22 PD 4 of 1995
 
 
 Revoked by PD 7 of 2012
-15 PD 1 of 1995
+23 PD 1 of 1995
 
 
 Revoked by PD 3 of 1999
@@ -14282,53 +17877,11 @@ Revoked by PD 3 of 1999
 
 
 
-Grand Court Practice Directions (2021 Consolidation)
-ENDNOTES
-
-Consolidated as at 31st December, 2020
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ENDNOTES
-Grand Court Practice Directions (2021 Consolidation)
+Grand Court Practice Directions (2024 Consolidation)
 
-Consolidated as at 31st December, 2020
-
-
+Consolidated as at 31st December, 2023
 
 
 
@@ -14341,4 +17894,163 @@ Consolidated as at 31st December, 2020
 
 
 
-(Price: $69.60)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Grand Court Practice Directions (2024 Consolidation)
+
+ENDNOTES
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ENDNOTES
+Grand Court Practice Directions (2024 Consolidation)
+
+Consolidated as at 31st December, 2023
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Price: $83.20)
