@@ -6,7 +6,7 @@ IMMIGRATION (TRANSITION)
 (TEMPORARY WORK PERMITS AND
 BUSINESS VISITORS’ PERMITS)
 REGULATIONS
-(2022 Revision)
+(2024 Revision)
 
 
 
@@ -23,13 +23,17 @@ Regulations, 2019 made the 21st January, 2019, as amended by the Citation of Act
 Parliament Act, 2020 [Act 56 of 2020], and consolidated with —
 
 Immigration (Transition) (Temporary Work Permits and Business Visitors’ Permits)
-(Amendment) Regulations, 2020 made the 24th June, 2020.
+(Amendment) Regulations, 2020 made the 24th June, 2020
+Immigration (Transition) (Temporary Work Permits and Business Visitors’ Permits)
+(Amendment) Regulations, 2022 made the 13th December, 2022
+Immigration (Transition) (Temporary Work Permits and Business Visitors’ Permits)
+(Amendment) Regulations, 2023 made the 31st March, 2023.
 
 
-Consolidated and revised this 31st day of December, 2021.
+Consolidated and revised this 31st day of December, 2023.
 
 Immigration (Transition) (Temporary Work Permits and Business
-Visitors’ Permits) Regulations (2022 Revision)
+Visitors’ Permits) Regulations (2024 Revision)
 Arrangement of Regulations
 
 
@@ -40,7 +44,7 @@ Immigration (Transition) Act
 IMMIGRATION (TRANSITION) (TEMPORARY
 WORK PERMITS AND BUSINESS VISITORS’
 PERMITS) REGULATIONS
-(2022 Revision)
+(2024 Revision)
 Arrangement of Regulations
 Section
 Page
@@ -70,7 +74,7 @@ Table of Endnote references: ...................................................
 
 
 Immigration (Transition) (Temporary Work Permits and Business
-Visitors’ Permits) Regulations (2022 Revision)
+Visitors’ Permits) Regulations (2024 Revision)
 Regulation 1
 
 
@@ -81,4 +85,4 @@ Immigration (Transition) Act
 IMMIGRATION (TRANSITION) (TEMPORARY
 WORK PERMITS AND BUSINESS VISITORS’
 PERMITS) REGULATIONS
-(2022 Revision)
+(2024 Revision)
