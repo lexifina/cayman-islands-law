@@ -1,49 +1,53 @@
 CAYMAN ISLANDS
 
 
-MONEY SERVICES LAW
-(2020 Revision)
+MONEY SERVICES ACT
+(2024 Revision)
+
 
 
 
 
 
 PUBLISHING DETAILS
-Law 13 of 2000 consolidated with Laws 38 of 2002, 35 of 2009 and 19 of 2019.
+Law 13 of 2000 consolidated with Laws 38 of 2002, 35 of 2009, 19 of 2019 and Act 5 of
+2023 and as amended by Act 56 of 2020.
 
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
 Originally enacted —
 Law 13 of 2000-18th September, 2000
 Law 38 of 2002-19th December, 2002
 Law 35 of 2009-2nd December, 2009
-Law 19 of 2019-26th July, 2019.
+Law 19 of 2019-26th July, 2019
+Act 56 of 2020-7th December, 2020
+Act 5 of 2023-28th April, 2023.
 
-Consolidated and revised this 31st day of December, 2019.
+Consolidated and revised this 31st day of December, 2023.
 
-Note (not forming part of the Law): This Revision replaces the 2010 Revision which
+Note (not forming part of this Act): This Revision replaces the 2020 Revision which
 should now be discarded.
 
-Money Services Law (2020 Revision)
+Money Services Act (2024 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-MONEY SERVICES LAW
-(2020 Revision)
+MONEY SERVICES ACT
+(2024 Revision)
 Arrangement of Sections
 Section
 Page
 1.
 Short title ...................................................................................................................................5
 2.
-Definitions ..................................................................................................................................5
+Interpretation .............................................................................................................................5
 3.
-Extent of the Law .......................................................................................................................6
+Extent of the Act ........................................................................................................................6
 4.
-Licence required to carry on money services business ..............................................................6
+Licence required to carry on money services business ..............................................................7
 5.
 Application for, and grant of, licence ..........................................................................................7
 5A.
@@ -51,9 +55,9 @@ Requirement for account or arrangement approved by Authority....................
 6.
 Net worth requirements..............................................................................................................8
 6A.
-Shares not to be issued or transferred without approval of Authority ..........................................8
+Shares not to be issued or transferred without approval of Authority ..........................................9
 7.
-Advertisement of money services business................................................................................9
+Advertisement of money services business.............................................................................. 10
 8.
 Accounting records and systems of business control ............................................................... 10
 8A.
@@ -61,7 +65,7 @@ Compliance with anti-money laundering procedures ...............................
 9.
 Returns .................................................................................................................................... 11
 10.
-Accounts .................................................................................................................................. 11
+Accounts .................................................................................................................................. 12
 11.
 Auditor’s certificate .................................................................................................................. 12
 12.
@@ -70,7 +74,7 @@ Authority may summon auditor ...................................................
 Auditor’s notice of resignation .................................................................................................. 12
 14.
 Notice of termination of auditor’s appointment ......................................................................... 12
-14A. Obligations of auditors ............................................................................................................. 12
+14A. Obligations of auditors ............................................................................................................. 13
 15.
 Consequences of auditor’s disclosure ...................................................................................... 14
 16.
@@ -87,7 +91,7 @@ Criteria of prudent management. ................................................
 Authority may apply to Court to preserve customers’ interests ................................................. 18
 
 Arrangement of Sections
-Money Services Law
+Money Services Act
 
 
 22.
@@ -99,29 +103,29 @@ False or misleading information ................................................
 25.
 General penalty ....................................................................................................................... 19
 26.
-Offences by officers of corporate bodies .................................................................................. 19
+Offences by corporations, partnerships, limited liability partnerships etc. ................................. 19
 27.
-Appeals ................................................................................................................................... 19
+Appeals ................................................................................................................................... 20
 28.
-Immunity .................................................................................................................................. 20
+Immunity .................................................................................................................................. 21
 29.
-Regulations ............................................................................................................................. 20
+Regulations ............................................................................................................................. 21
 30.
 Policy directions. ...................................................................................................................... 21
-30A. Transaction fee ........................................................................................................................ 21
+30A. Transaction fee ........................................................................................................................ 22
 31.
-Repealed ................................................................................................................................. 21
+Repealed ................................................................................................................................. 22
 ENDNOTES
 23
 Table of Legislation History: .............................................................................................................. 23
 
 
-Money Services Law (2020 Revision)
+Money Services Act (2024 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-MONEY SERVICES LAW
-(2020 Revision)
+MONEY SERVICES ACT
+(2024 Revision)
