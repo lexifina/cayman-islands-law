@@ -1,45 +1,51 @@
 CAYMAN ISLANDS
 
 
-NATIONAL ROADS AUTHORITY LAW
+NATIONAL ROADS AUTHORITY ACT
+(2024 Revision)
 
-(2016 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Law 10 of 2004 consolidated with Laws 15 of 2004 and 15 of 2015.
+Law 10 of 2004 consolidated with Laws 15 of 2004, 15 of 2015 and Act 17 of 2022 and
+as amended by Law 35 of 2020 and Acts 56 of 2020 and 17 of 2022.
 
-Revised under the authority of the Law Revision Law (1999 Revision).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Originally enacted  —
-Law 10 of 2004-11th  June, 2004
+Originally enacted —
+Law 10 of 2004-11th June, 2004
 Law 15 of 2004-14th July, 2004
-Law 15 of 2015-12th August, 2015.
+Law 15 of 2015-12th August, 2015
+Law 35 of 2020-4th September, 2020
+Act 56 of 2020-7th December, 2020
+Act 17 of 2022-14th December, 2022.
 
-Consolidated and revised this 28th day of July, 2016.
+Consolidated and revised this 31th day of December, 2023.
 
-Note (not forming part of the Law): This revision replaces the 2006 Revision which
+Note (not forming part of this Act): This revision replaces the 2016 Revision which
 should now be discarded.
 
+National Roads Authority Act (2024 Revision)
+Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-NATIONAL ROADS AUTHORITY LAW
-(2016 Revision)
+NATIONAL ROADS AUTHORITY ACT
+(2024 Revision)
 Arrangement of Sections
 Section
 Page
-PART I - Preliminiary
+PART 1 - Preliminary
 1.
 Short title ...................................................................................................................................5
 2.
-Definitions ..................................................................................................................................5
-PART II - Establishment and Administration of National
+Interpretation .............................................................................................................................5
+PART 2 - Establishment and Administration of National
 Roads Authority
 3.
 Establishment of National Roads Authority and vesting of property ............................................7
@@ -57,9 +63,9 @@ Meetings of Board...............................................................
 Disclosure of director’s interests .............................................................................................. 12
 10.
 Director’s pecuniary interests ................................................................................................... 13
-PART III - Personnel of Authority
+PART 3 - Personnel of Authority
 11.
-Managing Director and Deputy Managing Director ................................................................... 13
+Managing Director and Deputy Managing Director ................................................................... 14
 12.
 Functions, powers and duties of Managing Director ................................................................. 14
 13.
@@ -72,13 +78,13 @@ Transfer of public officers to Authority .......................................
 Pension fund............................................................................................................................ 16
 
 Arrangement of Sections
-National Roads Authority Law
+National Roads Authority Act(2024 Revision)
 
 
 17.
-Medical care for employees of Authority and applicability of Health Insurance Law (2016
+Medical care for employees of Authority and applicability of Health Insurance Act (2021
 Revision) ................................................................................................................................. 16
-PART IV - Financial Provisions
+PART 4 - Financial Provisions
 18.
 Discontinuance of Roads Development Fund and establishment of Road Fund ....................... 17
 19.
@@ -97,12 +103,12 @@ Financial year .................................................................
 25.
 Capital and borrowing powers of Authority ............................................................................... 20
 26.
-Applicability of Public Management and Finance Law .............................................................. 20
+Applicability of Public Management and Finance Act ............................................................... 20
 27.
 Power of Authority regarding funds, gifts, land, etc. ................................................................. 20
 28.
 Annual payment to core government ....................................................................................... 21
-PART V - General
+PART 5 - General
 29.
 Disposal of premises no longer required by Authority .............................................................. 21
 30.
@@ -121,16 +127,19 @@ SCHEDULE
 25
 Property to be Vested in National Roads Authority
 25
+ENDNOTES
+27
+Table of Legislation history: ............................................................................................................... 27
 
 
-National Roads Authority Law
+National Roads Authority Act (2024 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-NATIONAL ROADS AUTHORITY LAW
-(2016 Revision)
+NATIONAL ROADS AUTHORITY ACT
+(2024 Revision)
 
-PART I - Preliminiary
+PART 1 - Preliminary
