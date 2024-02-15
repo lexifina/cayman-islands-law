@@ -2,7 +2,7 @@ CAYMAN ISLANDS
 
 
 SUMMARY JURISDICTION ACT
-(2023 Revision)
+(2024 Revision)
 
 
 
@@ -11,7 +11,7 @@ SUMMARY JURISDICTION ACT
 
 PUBLISHING DETAILS
 Law 10 of 1975 consolidated with Laws 6 of 1979, 3 of 1981, 3 of 1983, 11 of 1985, 26
-of 2003, 32 of 2005, 22 of 2014 and Acts 56 of 2020 and 3 of 2022.
+of 2003, 32 of 2005, 22 of 2014 and Acts 56 of 2020, 3 of 2022 and 22 of 2022 (part).
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
@@ -25,14 +25,15 @@ Law 26 of 2003-3rd December, 2003
 Law 32 of 2005-9th November, 2005
 Law 22 of 2014-27th November, 2014
 Act 56 of 2020-7th December, 2020
-Act 3 of 2022-8th June, 2022.
+Act 3 of 2022-8th June, 2022
+Act 22 of 2022-14th December, 2022.
 
-Consolidated and revised this 31st day of December, 2022.
+Consolidated and revised this 31st day of December, 2023.
 
-Note (not forming part of the Law): This revision replaces the 2019 Revision which
+Note (not forming part of the Law): This revision replaces the 2023 Revision which
 should now be discarded.
 
-Summary Jurisdiction Act (2023 Revision)
+Summary Jurisdiction Act (2024 Revision)
 Arrangement of Sections
 
 
@@ -40,23 +41,23 @@ CAYMAN ISLANDS
 
 
 SUMMARY JURISDICTION ACT
-(2023 Revision)
+(2024 Revision)
 
 Arrangement of Sections
 Section
 Page
-PART I - Introductory
+PART 1 - Introductory
 1.
 Short title ...................................................................................................................................7
 2.
-Definitions ..................................................................................................................................7
+Interpretation .............................................................................................................................7
 3.
 Establishment of summary courts ..............................................................................................8
 4.
 Territorial jurisdiction of the courts .............................................................................................8
 5.
 Seal of the courts .......................................................................................................................8
-PART II - Judicial and Other Officers
+PART 2 - Judicial and Other Officers
 6.
 Appointment of magistrates .......................................................................................................8
 6A.
@@ -71,14 +72,14 @@ Re-appointment of Justices of the Peace ........................................
 Chief Clerk and other officers of the court ................................................................................ 10
 11.
 Duties of the Chief Clerk .......................................................................................................... 11
-PART III - Composition and Jurisdiction of the Court
+PART 3 - Composition and Jurisdiction of the Court
 12.
 Composition of the court and exercise of jurisdiction ................................................................ 11
 13.
 Criminal jurisdiction .................................................................................................................. 12
 
 Arrangement of Sections
-Summary Jurisdiction Act (2023 Revision)
+Summary Jurisdiction Act (2024 Revision)
 
 
 14.
@@ -91,14 +92,14 @@ Power to administer oaths ......................................................
 General powers of process ...................................................................................................... 13
 18.
 Procedure when court ceases to be duly constituted during hearing ........................................ 13
-PART IV - Sittings of Courts
+PART 4 - Sittings of Courts
 19.
 Places and times of sittings of courts ....................................................................................... 14
 20.
 Nature of business at any sitting .............................................................................................. 14
 21.
 Adjournment ............................................................................................................................ 14
-PART V - Practice and Procedure
+PART 5 - Practice and Procedure
 22.
 General provisions as to practice and procedure ..................................................................... 14
 23.
@@ -111,7 +112,7 @@ Interpretation of evidence, etc. ...............................................
 Record of proceedings ............................................................................................................. 15
 27.
 Office of the court .................................................................................................................... 15
-PART VI - General Provisions
+PART 6 - General Provisions
 28.
 Procuring attendance of witnesses .......................................................................................... 16
 29.
@@ -130,7 +131,7 @@ Enforcement ....................................................................
 Proceedings in which magistrate has interest .......................................................................... 19
 36.
 Sale of forfeitures .................................................................................................................... 19
-PART VII - Appeals from Decisions of the Courts
+PART 7 - Appeals from Decisions of the Courts
 Criminal Appeals
 19
 37.
@@ -139,32 +140,32 @@ Civil Appeals
 19
 38.
 Civil appeals ............................................................................................................................ 19
-PART VIII - Miscellaneous
+PART 8 - Miscellaneous
 39.
-Power to deal with misbehaviour in court, etc. ......................................................................... 20
+Repealed ................................................................................................................................. 20
 40.
 Protection of judicial and other officers .................................................................................... 20
 41.
 Protection of magistrate acting bona fide pursuant to defective order of the court or other
 magistrate ................................................................................................................................ 20
 42.
-Formal defect not to invalidate court order ............................................................................... 21
+Formal defect not to invalidate court order ............................................................................... 20
 43.
-Representation of parties in proceedings before the court ....................................................... 21
+Representation of parties in proceedings before the court ....................................................... 20
 43A. Training ................................................................................................................................... 21
 43B. Suspension of appointment ..................................................................................................... 21
 
-Summary Jurisdiction Act (2023 Revision)
+Summary Jurisdiction Act (2024 Revision)
 Arrangement of Sections
 
 
 43C. Honorary title ........................................................................................................................... 21
 43D. Retention of appointment ......................................................................................................... 21
-43E. Regulations ............................................................................................................................. 22
+43E. Regulations ............................................................................................................................. 21
 44.
 Rules ....................................................................................................................................... 22
 45.
-Construction of other laws ....................................................................................................... 23
+Construction of other laws ....................................................................................................... 22
 46.
 Transitional .............................................................................................................................. 23
 SCHEDULE
@@ -177,7 +178,7 @@ Table of Legislation history: ..................................................
 
 
 
-Summary Jurisdiction Act (2023 Revision)
+Summary Jurisdiction Act (2024 Revision)
 Section 1
 
 
@@ -185,6 +186,6 @@ CAYMAN ISLANDS
 
 
 SUMMARY JURISDICTION ACT
-(2023 Revision)
+(2024 Revision)
 
-PART I - Introductory
+PART 1 - Introductory
