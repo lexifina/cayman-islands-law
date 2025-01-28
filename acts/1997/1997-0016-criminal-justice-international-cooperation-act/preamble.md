@@ -3,7 +3,7 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) ACT
-(2023 Revision)
+(2025 Revision)
 
 
 
@@ -16,8 +16,9 @@ Law 16 of 1997 consolidated with Laws 29 of 2003, 1 of 2010. 19 of 2012 (part) a
 56 of 2020, the Misuse of Drugs (International Cooperation) Order, 1998, the Criminal
 Justice (International Cooperation) (Amendment of Schedule) Order, 2019, the Criminal
 Justice (International Cooperation) (Amendment of Schedule) (No. 2) Order, 2019, the
-Criminal Justice (International Cooperation) (Amendment of Schedule 1) Order, 2020 and
-the Criminal Justice (International Cooperation) (Amendment of Schedule 1) Order, 2022.
+Criminal Justice (International Cooperation) (Amendment of Schedule 1) Order, 2020, the
+Criminal Justice (International Cooperation) (Amendment of Schedule 1) Order, 2022 and
+the Criminal Justice (International Cooperation) (Amendment of Schedule 1) Order, 2024.
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
@@ -33,14 +34,15 @@ Order, 1998-10th February, 1998
 Order, 2019-7th May, 2019
 Order, 2019-17th December, 2019
 Order, 2020-9th April, 2020
-Order, 2022-15th March, 2022.
+Order, 2022-15th March, 2022
+Order 2024-5th December, 2023.
 
-Consolidated and revised this 31st December, 2022.
+Consolidated and revised this 31st December, 2024.
 
-Note (not forming part of the Act): This revision replaces the 2021 Revision which should
+Note (not forming part of the Act): This revision replaces the 2023 Revision which should
 now be discarded.
 
-Criminal Justice (International Cooperation) Act (2023 Revision)
+Criminal Justice (International Cooperation) Act (2025 Revision)
 Arrangement of Sections
 
 
@@ -49,7 +51,7 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) ACT
-(2023 Revision)
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -103,7 +105,7 @@ Conflict of laws ...............................................................
 Application of certain provisions of the Proceeds of Crime Act ................................................. 15
 
 Arrangement of Sections
-Criminal Justice (International Cooperation) Act (2023 Revision)
+Criminal Justice (International Cooperation) Act (2025 Revision)
 
 
 25.
@@ -123,7 +125,7 @@ ENDNOTES
 Table of Legislation history: ............................................................................................................... 53
 
 
-Criminal Justice (International Cooperation) Act (2023 Revision)
+Criminal Justice (International Cooperation) Act (2025 Revision)
 Section 1
 
 
@@ -132,4 +134,4 @@ CAYMAN ISLANDS
 
 CRIMINAL JUSTICE (INTERNATIONAL
 COOPERATION) ACT
-(2023 Revision)
+(2025 Revision)
