@@ -2,7 +2,7 @@ CAYMAN ISLANDS
 
 
 COMPANIES MANAGEMENT ACT
-(2024 Revision)
+(2025 Revision)
 
 
 
@@ -11,9 +11,11 @@ COMPANIES MANAGEMENT ACT
 
 PUBLISHING DETAILS
 Law 15 of 1999 consolidated with Laws 4 of 2000, 6 of 2001, 39 of 2002, 24 of 2016, 1
-of 2017, 44 of 2017, 26 of 2020 and with Acts 56 of 2020 and 2 of 2023.
+of 2017, 44 of 2017, 26 of 2020 and with Acts 56 of 2020, 2 of 2023, 16 of 2023 and 12
+of 2024.
 
 Revised under the authority of the Law Revision Act (2020 Revision).
+
 Originally enacted —
 Law 15 of 1999-6th August, 1999
 Law 4 of 2000-14th July, 2000
@@ -24,14 +26,16 @@ Law 1 of 2017-27th February, 2017
 Law 44 of 2017-16th November, 2017
 Law 26 of 2020-1st July, 2020
 Act 56 of 2020-7th December, 2020
-Act 2 of 2023-28th April, 2023.
+Act 2 of 2023-28th April, 2023
+Act 16 of 2023-23rd November, 2023
+Act 12 of 2024-11th December, 2024.
 
-Consolidated and revised this 31st day of December, 2023.
+Consolidated and revised this 1st day of January, 2025.
 
-Note (not forming part of this Act): This revision replaces the 2021 Revision which
+Note (not forming part of this Act): This revision replaces the 2024 Revision which
 should now be discarded.
 
-Companies Management Act (2024 Revision)
+Companies Management Act (2025 Revision)
 Section 1
 
 
@@ -39,7 +43,7 @@ CAYMAN ISLANDS
 
 
 COMPANIES MANAGEMENT ACT
-(2024 Revision)
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -93,7 +97,7 @@ Regulations ....................................................................
 Savings and transitional ........................................................................................................... 23
 
 Section 1
-Companies Management Act (2024 Revision)
+Companies Management Act (2025 Revision)
 
 
 ENDNOTES
@@ -103,7 +107,7 @@ Table of Legislation history: ..................................................
 
 
 
-Companies Management Act (2024 Revision)
+Companies Management Act (2025 Revision)
 Section 1
 
 
@@ -112,4 +116,4 @@ CAYMAN ISLANDS
 
 
 COMPANIES MANAGEMENT ACT
-(2024 Revision)
+(2025 Revision)
