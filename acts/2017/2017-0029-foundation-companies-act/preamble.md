@@ -1,27 +1,51 @@
 CAYMAN ISLANDS
 
 
-FOUNDATION COMPANIES LAW, 2017
-
-(Law 29 of 2017)
-
+FOUNDATION COMPANIES ACT
+(2025 Revision)
 
 
-Law 29 of 2017
+
+
+
 
 PUBLISHING DETAILS
-Commenced: 18th day of October, 2017
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Foundation Companies Law, 2017
+The Foundation Companies Law, 2017 [Law 29 of 2017] consolidated with the Foundation
+Companies (Amendment) Act, 2023 [Act 17 of 2023] and as amended by the Civil
+Partnership Law, 2020 [Law 35 of 2020] and the Citation of Acts of Parliament Act, 2020
+[Act 56 of 2020].
+
+
+Originally enacted —
+Law 29 of 2017-27th March, 2017
+Law 35 of 2020-4th September, 2020
+Act 56 of 2020-7th December, 2020
+Act 17 of 2023-23rd November, 2023.
+
+
+Originally made —
+SL 78 of 2017-17th October, 2017
+SL 17 of 2024-30th July, 2024
+
+
+
+
+
+
+
+Consolidated and revised this 31st day of December, 2024.
+
+Foundation Companies Act (2025 Revision)
 Arrangement of Sections
 
-Law 29 of 2017
 
 CAYMAN ISLANDS
 
 
-FOUNDATION COMPANIES LAW, 2017
-(Law 29 of 2017)
+FOUNDATION COMPANIES ACT
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -31,10 +55,10 @@ Short title and commencement ...................................................
 2.
 Definitions ..................................................................................................................................5
 3.
-Application of Laws ....................................................................................................................6
+Application of this Act ................................................................................................................6
 PART 2 - BECOMING A FOUNDATION COMPANY
 4.
-Foundation company requirements ............................................................................................7
+Foundation company requirements ............................................................................................6
 5.
 Declaration of foundation company ............................................................................................7
 PART 3 - THE CONSTITUTIONS OF FOUNDATION
@@ -57,9 +81,8 @@ FOUNDATION COMPANIES
 Bylaws ..................................................................................................................................... 10
 
 Arrangement of Sections
-Foundation Companies Law, 2017
+Foundation Companies Act (2025 Revision)
 
-Law 29 of 2017
 
 13.
 Registered office ...................................................................................................................... 11
@@ -84,30 +107,28 @@ PART 6 - MISCELLANEOUS
 22.
 Provision about offences.......................................................................................................... 15
 23.
-Regulations ............................................................................................................................. 16
+Regulations ............................................................................................................................. 15
 SCHEDULE 1
 17
-THE COMPANIES LAW APPLICABLE TO FOUNDATION COMPANIES
+THE COMPANIES ACT (2025 Revision) APPLICABLE TO FOUNDATION COMPANIES
 17
 SCHEDULE 2
 20
 MODEL CONSTITUTION
 20
+ENDNOTES
+33
+Table of Legislation history: ............................................................................................................... 33
 
 
-Foundation Companies Law, 2017
+Foundation Companies Act (2025 Revision)
 Section 1
 
-Law 29 of 2017
 
 CAYMAN ISLANDS
 
 
-FOUNDATION COMPANIES LAW, 2017
-(Law 29 of 2017)
-A LAW TO ALLOW CERTAIN COMPANIES TO BE REGISTERED AS FOUNDATION
-COMPANIES; FOR THEIR CONSTITUTION, OPERATION, MANAGEMENT AND
-WINDING-UP; AND TO PROVIDE FOR INCIDENTAL AND CONNECTED MATTERS
-ENACTED by the Legislature of the Cayman Islands.
-.
+FOUNDATION COMPANIES ACT
+(2025 Revision)
+
 PART 1 - PRELIMINARY
