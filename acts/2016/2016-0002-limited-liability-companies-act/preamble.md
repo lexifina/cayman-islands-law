@@ -2,7 +2,7 @@ CAYMAN ISLANDS
 
 
 LIMITED LIABILITY COMPANIES ACT
-(2023 Revision)
+(2025 Revision)
 
 
 
@@ -12,9 +12,9 @@ LIMITED LIABILITY COMPANIES ACT
 
 PUBLISHING DETAILS
 Law 2 of 2016 consolidated with Laws 3 of 2017, 9 of 2017, 43 of 2017, 11 of 2019, 5 of
-2020, 20 of 2020, Act 12 of 2022 and with the Limited Liability Companies (Amendment
-of section 80) Regulations, 2022 [SL# 20 of 2022] as amended by the Citation of Acts of
-Parliament Act, 2020 [Act 56 of 2020].
+2020, 20 of 2020, Acts 12 of 2022,19 of 2023 and 15 of 2024 and with the Limited Liability
+Companies (Amendment of section 80) Regulations, 2022 [SL# 20 of 2022] and as
+amended by the Citation of Acts of Parliament Act, 2020 [Act 56 of 2020].
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
@@ -27,20 +27,24 @@ Law 11 of 2019-26th July, 2019
 Law 5 of 2020-31st January, 2020
 Law 20 of 2020-20th May, 2020
 Act 56 of 2020-7th December, 2020
-Act 12 of 2022-10th October, 2022.
+Act 12 of 2022-10th October, 2022
+Act 19 of 2023-23rd November, 2023
+Act 15 of 2024-11th December, 2024.
 
 Originally made—
 
-SL 20 of 2022-9th June, 2022.
+SL 20 of 2022-9th June, 2022
+SL 18 of 2024-30th July, 2024
+SL52 of 2024-17th December, 2024.
 
 
-Consolidated and revised this 31st day of December, 2022.
+Consolidated and revised this 1st day of January, 2025.
 
 
-Note (not forming part of this Act): This revision replaces the 2021 Revision which
+Note (not forming part of this Act): This revision replaces the 2023 Revision which
 should now be discarded.
 
-Limited Liability Companies Act (2023 Revision)
+Limited Liability Companies Act (2025 Revision)
 Arrangement of Sections
 
 
@@ -48,7 +52,7 @@ CAYMAN ISLANDS
 
 
 LIMITED LIABILITY COMPANIES ACT
-(2023 Revision)
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -57,7 +61,7 @@ Short title ....................................................................
 2.
 Interpretation .............................................................................................................................7
 3.
-Saving of rules of equity........................................................................................................... 10
+Saving of rules of equity.............................................................................................................9
 4.
 Registrar and Register of limited liability companies ................................................................ 10
 4A.
@@ -72,16 +76,16 @@ Registered Office ..............................................................
 8.
 Amendment to registration statement ...................................................................................... 15
 9.
-Capacity and separate legal personality................................................................................... 16
+Capacity and separate legal personality................................................................................... 15
 PART 3 - MEMBERSHIP
 10.
 Admission of members ............................................................................................................ 17
 11.
-Transfer of a limited liability company interest .......................................................................... 20
+Transfer of a limited liability company interest .......................................................................... 19
 12.
 Right of assignee to become a member ................................................................................... 21
 13.
-Cessation of membership and effect of bankruptcy or death of a member ............................... 22
+Cessation of membership and effect of bankruptcy or death of a member ............................... 21
 14.
 Redemption and repurchase of a limited liability company interest ........................................... 22
 15.
@@ -97,7 +101,7 @@ Limited Liability Companies Act
 17.
 Remedies for breach of a limited liability company agreement ................................................. 23
 18.
-Lack of capacity or power; ultra vires ....................................................................................... 24
+Lack of capacity or power; ultra vires ....................................................................................... 23
 19.
 Classes and voting .................................................................................................................. 24
 PART 5 - LIABILITY TO THIRD PARTIES AND
@@ -110,7 +114,7 @@ PART 6 - ALLOCATIONS AND DISTRIBUTIONS
 22.
 Allocation of profits and losses................................................................................................. 27
 23.
-Allocation of distributions ......................................................................................................... 28
+Allocation of distributions ......................................................................................................... 27
 24.
 Distributions ............................................................................................................................. 28
 25.
@@ -125,15 +129,15 @@ Classes of manager and voting rights ...........................................
 29.
 Remedies for breach of a LLC agreement by manager ............................................................ 32
 30.
-Delegation of rights and powers to manage ............................................................................. 33
+Delegation of rights and powers to manage ............................................................................. 32
 31.
 Reliance on reports and information by manager ..................................................................... 33
 32.
 Resignation of manager ........................................................................................................... 33
 33.
-Access to and confidentiality of information; records ................................................................ 34
+Access to and confidentiality of information; records ................................................................ 33
 34.
-Business transactions of member or manager with the limited liability company ...................... 35
+Business transactions of member or manager with the limited liability company ...................... 34
 34A. Registrar to make list of managers available for inspection ...................................................... 35
 PART 8 - WINDING-UP OF A LIMITED LIABILITY COMPANY
 35.
@@ -159,7 +163,7 @@ Provision for facilitating reconstruction and amalgamation of limited liability 
 44.
 Power to acquire LLC interests of dissentient members ........................................................... 41
 
-Limited Liability Companies Act (2023 Revision)
+Limited Liability Companies Act (2025 Revision)
 Arrangement of Sections
 
 
@@ -189,28 +193,23 @@ Continuation of foreign entities ...............................................
 Deregistration of limited liability companies .............................................................................. 59
 56.
 Conversion of an exempted company to a limited liability company ......................................... 62
-PART 10A – Administrative fines
-56A. Registrar’s power to fine .......................................................................................................... 63
-56B. Fine amounts ........................................................................................................................... 64
-56C. The power to fine ..................................................................................................................... 64
-56D. Limitation period ...................................................................................................................... 64
-56E. Relationship with penalties ...................................................................................................... 64
-56F. Registrar may issue guidance .................................................................................................. 64
-56G. Registrar’s rule-making power for Part ..................................................................................... 64
-56H. Regulation-making powers for this Part.................................................................................... 65
+PART 10A – REPEALED
+56A-H.Repealed................................................................................................................................ 63
 PART 11 - MISCELLANEOUS
 57.
-Annual returns ......................................................................................................................... 65
+Annual returns ......................................................................................................................... 64
 58.
-Tax undertaking ....................................................................................................................... 66
+Tax undertaking ....................................................................................................................... 64
 59.
-Filings by electronic means ...................................................................................................... 66
+Filings by electronic means ...................................................................................................... 65
+59A. Administrative services ............................................................................................................ 65
+59B. Express fees ............................................................................................................................ 65
 60.
-Application of other Cayman Islands laws ................................................................................ 66
+Application of other Cayman Islands Laws ............................................................................... 66
 61.
-Register of members ............................................................................................................... 67
+Register of members ............................................................................................................... 66
 62.
-Register of managers .............................................................................................................. 68
+Register of managers .............................................................................................................. 67
 63.
 Accounts and Records ............................................................................................................. 68
 64.
@@ -218,112 +217,28 @@ Agreement as to benefits .......................................................
 65.
 Per diem penalty cap ............................................................................................................... 69
 66.
-Contracts ................................................................................................................................. 70
+Contracts ................................................................................................................................. 69
 67.
 Prohibited sale of securities ..................................................................................................... 71
 68.
 Electronic business by limited liability companies..................................................................... 71
 69.
 Regulations ............................................................................................................................. 71
-PART 12 - BENEFICIAL OWNERSHIP REGISTERS -
-Preliminary
-70.
-Interpretation ........................................................................................................................... 71
-71.
-Application ............................................................................................................................... 73
-72.
-Competent authority ................................................................................................................ 74
-Identifying Beneficial Owners, Relevant Legal Entities and Registrable Persons
-74
-
-Arrangement of Sections
-Limited Liability Companies Act
-
-
-73.
-Duty of limited liability companies to identify beneficial owners ................................................ 74
-74.
-Duty of limited liability companies to identify relevant legal entities .......................................... 75
-75.
-Duty of limited liability companies to give notice to registrable persons .................................... 76
-76.
-Duty of beneficial owners and relevant legal entities to supply information ............................... 77
-77.
-Individuals and relevant legal entities that are registrable persons ........................................... 77
-Establishing Beneficial Ownership Registers
-78
-78.
-Duty to establish and maintain beneficial ownership register ................................................... 78
-79.
-Role of corporate services provider.......................................................................................... 78
-80.
-Required particulars................................................................................................................. 79
-81.
-Duty of limited liability company to keep register up to date ..................................................... 80
-82.
-Consequences of failure to disclose beneficial ownership ........................................................ 80
-83.
-Duty of other persons to update register .................................................................................. 81
-84.
-Removal of entries from limited liability company’s beneficial ownership register ..................... 82
-85.
-Power of Grand Court to rectify beneficial ownership register .................................................. 82
-Access to Beneficial Ownership Information
-83
-86.
-Duty of competent authority to establish search platform ......................................................... 83
-87.
-Duties of corporate services providers ..................................................................................... 83
-88.
-Limits on searches that may be executed ................................................................................ 84
-89.
-Disclosure of beneficial ownership information by the Cayman Islands Monetary Authority ..... 84
-90.
-Non-disclosure of information concerning requests for beneficial ownership information .......... 84
-90A. Request for additional information ........................................................................................... 85
-Enforcement
-85
-Restrictions Notices
-85
-91.
-Right to issue restrictions notice .............................................................................................. 85
-92.
-Effect of restrictions notice ....................................................................................................... 85
-93.
-Protection of third party rights .................................................................................................. 86
-94.
-Breach of restrictions an offence .............................................................................................. 86
-95.     Limited liability company issuing LLC interests in breach of restriction ..................................... 87
-96.
-Relaxation of restrictions.......................................................................................................... 87
-97.
-Orders for sale ......................................................................................................................... 88
-98.
-Proceeds of sale of relevant interest ........................................................................................ 88
-99.
-Corporate services provider may withdraw restrictions notice .................................................. 88
-Offences
-89
-100. Failure of a limited liability company to establish or maintain beneficial ownership register ...... 89
-101. Failure to comply with notices .................................................................................................. 89
-102. Failure to provide information................................................................................................... 90
-103. Unlawful search or disclosure of beneficial ownership information ........................................... 90
-104. Offences by officers and managers.......................................................................................... 90
-Supplementary Provisions
-91
-105. Exemptions .............................................................................................................................. 91
-106. Regulations ............................................................................................................................. 91
-107. Transitional Provision .............................................................................................................. 92
+PART 12 - REPEALED
+70-107.Repealed............................................................................................................................... 71
+108. Validation of payment and collection of fees ............................................................................ 71
+109. Orders or determinations by court not affected ........................................................................ 72
 SCHEDULE
-95
-Administrative fines
-95
+73
+Repealed
+73
 ENDNOTES
-99
-Table of Legislation history: ............................................................................................................... 99
+75
+Table of Legislation history: ............................................................................................................... 75
 
 
-Limited Liability Companies Act (2023 Revision)
+
+Limited Liability Companies Act (2025 Revision)
 Section 1
 
 
@@ -331,4 +246,4 @@ CAYMAN ISLANDS
 
 
 LIMITED LIABILITY COMPANIES ACT
-(2023 Revision)
+(2025 Revision)
