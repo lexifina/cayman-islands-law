@@ -2,7 +2,7 @@ CAYMAN ISLANDS
 
 
 PARTNERSHIP ACT
-(2024 Revision)
+(2025 Revision)
 
 
 
@@ -11,8 +11,8 @@ PARTNERSHIP ACT
 
 PUBLISHING DETAILS
 Law 26 of 1983 consolidated with Laws 4 of 1984, 23 of 1986, 15 of 1987, 5 of 1990, 10
-of 1994, 27 of 2001, 38 of 2010, 15 of 2012 and 2 of 2013 and as amended by Act 56 of
-2020.
+of 1994, 27 of 2001, 38 of 2010, 15 of 2012 and 2 of 2013, Act 19 of 2024 and as
+amended by Act 56 of 2020.
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
@@ -27,15 +27,25 @@ Law 27 of 2001-26th September, 2001
 Law 38 of 2010-15th September, 2010
 Law 15 of 2012-31st August, 2012
 Law 2 of 2013-10th January, 2013
-Act 56 of 2020-7th December, 2020.
+Act 56 of 2020-7th December, 2020
+Act 19 of 2024-11th December, 2024.
 
-Consolidated and revised this 31st day of December, 2023.
+Originally enacted —
+
+SL 54 of 2024-17th December, 2024.
 
 
-Note (not forming part of this Act): This revision replaces the 2013 Revision which
+
+
+
+
+Consolidated and revised this 1st day January, 2025.
+
+
+Note (not forming part of this Act): This revision replaces the 2024 Revision which
 should now be discarded.
 
-Partnership Act (2024 Revision)
+Partnership Act (2025 Revision)
 Arrangement of Sections
 
 
@@ -43,7 +53,7 @@ CAYMAN ISLANDS
 
 
 PARTNERSHIP ACT
-(2024 Revision)
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -85,7 +95,7 @@ Persons liable by “holding out” ............................................
 Admission or representation of partner .................................................................................... 11
 
 Arrangement of Sections
-Partnership Act (2024 Revision)
+Partnership Act (2025 Revision)
 
 
 17.
@@ -157,37 +167,43 @@ Registration of limited partnership ............................................
 Registrar .................................................................................................................................. 21
 49.
 Details required for registration ................................................................................................ 21
+49A. Name convention ..................................................................................................................... 22
 50.
-Annual fee ............................................................................................................................... 22
+Annual fee ............................................................................................................................... 23
 51.
-Changes in limited partnership................................................................................................. 22
+Changes in limited partnership................................................................................................. 23
 52.
-Modifications of general law ..................................................................................................... 22
+Modifications of general law ..................................................................................................... 24
 53.
-Advertisement in the Gazette ................................................................................................... 24
+Advertisement in the Gazette ................................................................................................... 25
 54.
-Inspection of statements .......................................................................................................... 24
+Inspection of statements .......................................................................................................... 25
+54A. Administrative services ............................................................................................................ 25
 55.
-Express fees ............................................................................................................................ 24
-56.
-Regulations ............................................................................................................................. 24
-57.
-Saving ..................................................................................................................................... 25
+Express fees ............................................................................................................................ 26
 
-Partnership Act (2024 Revision)
+Partnership Act (2025 Revision)
 Arrangement of Sections
 
 
+56.
+Regulations ............................................................................................................................. 26
+57.
+Saving ..................................................................................................................................... 27
 PART 7 - Supplemental
 58.
-Saving for rules of equity and common law .............................................................................. 25
+Saving for rules of equity and common law .............................................................................. 27
+59.
+Validation of payment and collection of fees ............................................................................ 27
+60.
+Orders or determinations by court not affected ........................................................................ 28
 ENDNOTES
-27
-Table of Legislation history: ............................................................................................................... 27
+29
+Table of Legislation history: ............................................................................................................... 29
 
 
 
-Partnership Act (2024 Revision)
+Partnership Act (2025 Revision)
 Section 1
 
 
@@ -195,6 +211,6 @@ CAYMAN ISLANDS
 
 
 PARTNERSHIP ACT
-(2024 Revision)
+(2025 Revision)
 
 PART 1 - Introductory
