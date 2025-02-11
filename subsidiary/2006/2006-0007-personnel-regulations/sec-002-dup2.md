@@ -1,7 +1,8 @@
 2. Attendance
 
 (1) The normal hours of work for —
-(a) full-time wage workers shall be between 37½ and 40 hours per week as
+(a)
+full-time wage workers shall be between 37½ and 40 hours per week as
 agreed between the appointing officer and the employee concerned;
 (b) full-time employees whose hours of attendance are shift-based shall be
 between 37½ and 45 hours per week as agreed between the appointing
@@ -9,7 +10,8 @@ officer and the employee concerned, provided that the normal hours of
 work in a particular week may be less than 37½ hours or more than 45
 hours as long as the total hours over the shift cycle average to the number
 of hours agreed per week;
-(c) other full-time employees shall be 37½ hours per week; and
+(c)
+other full-time employees shall be 37½ hours per week; and
 (d) part-time employees shall be such proportion of the normal hours for full-
 time employees as is agreed between the appointing officer and the
 employee concerned.
@@ -20,13 +22,14 @@ that prior notification is provided to the appointing officer.
 (3) If an employee is a member of the Cayman Islands Civil Service Association,
 the employee may attend meetings of the Executive held during normal working
 hours, provided that —
-(a) prior notification is provided to the appointing officer; and
+(a)
+prior notification is provided to the appointing officer; and
 
 SCHEDULE 1
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
-(b) the normal requirement of service to the public is not adversely affected.2
+(b) the normal requirement of service to the public is not adversely affected.
 (4) An employee is entitled to two rest breaks of at least fifteen minutes and a meal
 break of 60 minutes in every working day of 7.5 hours or longer, provided that
 no remuneration is payable during a meal break.

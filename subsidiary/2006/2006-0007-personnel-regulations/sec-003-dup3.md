@@ -8,7 +8,7 @@ the factors in paragraph 2(1) of this Schedule have changed.
 
 
 SCHEDULE 3
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
 SCHEDULE 3
@@ -16,7 +16,8 @@ SCHEDULE 3
 Performance-related remuneration
 
 Performance-related remuneration shall be calculated as follows —
-(a) performance shall be assessed in accordance with a five point rating scale
+(a)
+performance shall be assessed in accordance with a five point rating scale
 as follows —
 (i)
 Rating 5: Achieved the agreed performance in all respects and
@@ -33,7 +34,8 @@ way;
 be entitled to a performance-related remuneration payment equal to 10%
 of the staff member’s wages or salary, and this shall be paid as soon as is
 practical after the performance assessment has been completed;
-(c) where a staff member is assessed with a rating of 4, the staff member shall
+(c)
+where a staff member is assessed with a rating of 4, the staff member shall
 be entitled to a performance related-remuneration payment equal to 5% of
 the staff member’s wages or salary, and this shall be paid as soon as is
 practical after the performance assessment has been completed;
@@ -41,7 +43,8 @@ practical after the performance assessment has been completed;
 be entitled to a performance related-remuneration payment equal to 2.5%
 of the staff member’s wages or salary, and this shall be paid as soon as is
 practical after the performance assessment has been completed;
-(e) where a staff member is assessed with a rating of 2, the staff member shall
+(e)
+where a staff member is assessed with a rating of 2, the staff member shall
 not be entitled to any performance-related remuneration payment;
 (f)
 where a staff member is assessed with a rating of 1, the staff member shall
@@ -50,9 +53,10 @@ shall be advised in writing that this level of performance is not acceptable
 and if performance does not improve within a reasonable period of time
 dismissal action will be taken on the grounds of significant inadequate
 performance in accordance with the provisions of section 44 (4) of the
-Public Service Management Act (2018 Revision) and regulation 42.
+principal Act and regulation 42.
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 4
 
 
@@ -73,11 +77,14 @@ a new employment agreement shall be prepared and agreed with the civil servant.
 4.
 Employment agreements shall be in the form shown in the Annex to this Schedule
 and shall contain the following information —
-(a) the name of the employee;
+(a)
+the name of the employee;
 (b) the name of the employer as the Cayman Islands Government;
-(c) the position appointed to;
+(c)
+the position appointed to;
 (d) the period of employment;
-(e) the place of work;
+(e)
+the place of work;
 (f)
 the start date;
 (g) the employee’s remuneration;
@@ -103,7 +110,7 @@ an outline of disciplinary and termination processes; and
 Employment agreements shall be signed by the employee and the appointing officer.
 
 SCHEDULE 4
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
 ANNEX TO SCHEDULE 4
@@ -147,7 +154,8 @@ Regulations, current at the date this Agreement was entered into, is attached to
 Agreement.  [Attach a copy of Schedule 1 to the Personnel Regulations to the back
 of employment agreement]
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 4
 
 
@@ -169,16 +177,18 @@ status affecting eligibility for medical benefits.
 Remuneration and Benefits
 8.
 The employee’s remuneration will consist of:
-(a) Salary/Wages of CI$ [Insert $ amount e.g. $ per annum or $ per hour],
+(a)
+Salary/Wages of CI$ [Insert $ amount e.g. $ per annum or $ per hour],
 on Salary/Wage Grade [insert grade] Point [insert point]; [OR] Personal
 to Holder Salary/Wages of CI$ [Insert amount e.g. $per annum or $ per
 hour], in accordance with section 43 of the Public Service Management
 Act (2018 Revision) and as specified in paragraph 3 of Schedule 1 to the
-Personnel Regulations (2022 Revision) (a copy of which is attached to this
+Personnel Regulations (2025 Revision) (a copy of which is attached to this
 Agreement);
 (b) Standard Allowances as follows: [Insert list of relevant standard
 allowances, as appropriate, and relevant amounts];
-(c) Where a performance related remuneration scheme has been applied to the
+(c)
+Where a performance related remuneration scheme has been applied to the
 employee, a performance-related payment of up to 10% of the salary or
 wages of the employee, as specified in paragraph 3 of Schedule 1 to the
 Personnel Regulations (a copy of which is attached to this Agreement);
@@ -186,7 +196,8 @@ Personnel Regulations (a copy of which is attached to this Agreement);
 employee, other performance incentive remuneration, as specified in
 paragraph 3 of Schedule 1 to the Personnel Regulations (a copy of which
 is attached to this Agreement);
-(e) [Where the employee is under age 65 and is not currently receiving
+(e)
+[Where the employee is under age 65 and is not currently receiving
 payments from the Public Service Pensions Plan, employer and employee
 pension contributions as specified in paragraph 3 of Schedule 1 to the
 Personnel Regulations]; [OR] [Where the employee is under age 65 and is
@@ -199,7 +210,7 @@ contributions as specified in paragraph 3 of Schedule 1 to the Personnel
 Regulations]; [OR] [Where the employee has attained early retirement age
 
 SCHEDULE 4
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
 as defined in section 3 of the Public Service Pensions Act (2021 Revision)
@@ -246,12 +257,16 @@ be repaid to the employer and that to this end the employer may recover
 the overpayment from the employee by way of deduction from the
 employee’s wages or salaries over a reasonable period.
 
-Limited Engagement in Private Gainful Activity by the Employee
 
-Personnel Regulations (2022 Revision)
+
+
+
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 4
 
 
+Limited Engagement in Private Gainful Activity by the Employee
 10. The employee agrees not to, without the written agreement of the Chief Officer,
 engage in any private gainful activity that conflicts with the employee’s duties or
 might be reasonably perceived to conflict with those duties or that impinges upon the
@@ -259,7 +274,8 @@ employee’s ability to complete duties diligently and conscientiously in a mann
 would normally be expected by a principal employer.
 Additional Undertakings by the Employee
 11. The employee agrees to —
-(a) comply with the Public Servant’s Code of Conduct specified in section 5
+(a)
+comply with the Public Servant’s Code of Conduct specified in section 5
 of the Public Service Management Act (2018 Revision), and workplace
 rules, as amended from time to time.  A copy of these documents, current
 at the date this Agreement was entered into, is attached to this Agreement;
@@ -268,14 +284,15 @@ rules for the civil service entity concerned, to the back of the Agreement]
 (b) participate in the employer’s performance management system including
 the signing, completion and execution of annual performance agreements
 and annual performance assessments; and
-(c) warranty that the information contained in this Agreement is accurate to
+(c)
+warranty that the information contained in this Agreement is accurate to
 the best of the employee’s knowledge and, without limiting the generality
 of this provision, in particular, that the terms set out in paragraph 8(e) of
 this Agreement are correct.
 Disciplinary and Termination Agreements
 12. The employer may discipline the employee or terminate [his/her] employment under
 the terms and conditions of employment as specified in Schedule 1 to the Personnel
-Regulations (2022 Revision) (a copy of which is attached to this Agreement).
+Regulations (2025 Revision) (a copy of which is attached to this Agreement).
 No Presumption of Further Employment
 13. The parties expressly agree that the employment of the employee establishes no
 presumption or expectation on the part of either party that the employee will be
@@ -283,19 +300,20 @@ offered further employment at the end of the employment period.
 Termination of Employment
 14. The employee and employer shall provide periods of notice for the termination of
 employment as specified in paragraph 19 of Schedule 1 to the Personnel Regulations
-(2022 Revision) (employee) and in paragraph 20 of Schedule 1 to the Personnel
-Regulations (2022 Revision) (employer).
+(2025 Revision) (employee) and in paragraph 20 of Schedule 1 to the Personnel
+Regulations (2025 Revision) (employer).
 No Liability of Governor
 15. Nothing in this Agreement imposes any liability on the Governor of the Cayman
 Islands acting in the Governor’s personal capacity.
-Interpretation
 
 SCHEDULE 4
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
-16. This Agreement shall be interpreted in accordance with the Laws of the Cayman
-Islands, and in the event of a dispute the Laws of the Cayman Islands will apply.
+Interpretation
+16. This Agreement shall be interpreted in accordance with the principal Acts of the
+Cayman Islands, and in the event of a dispute the principal Acts of the Cayman Islands
+will apply.
 Agreement Contains All Terms
 17. Except for any provision that applies by virtue of law, this document constitutes the
 entire Agreement between the employer and the employee and replaces all previous
@@ -325,28 +343,38 @@ Treasury Department
 Portfolio of the Civil Service
 Public Service Pensions Board
 Immigration Department (if applicable).
-Publication in consolidated and revised form authorised by the Cabinet this 11th
-day of January, 2022.
+Publication in consolidated and revised form authorised by the Cabinet this 21st
+day of January, 2025.
 Kim Bullings
 Clerk of Cabinet
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 4
 
 
 
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 ENDNOTES
 
 
 ENDNOTES
 Table of Legislation history:
 SL #
-Law #
+Act #
 Legislation
 Commencement
 Gazette
+6/2024
+Personnel (Amendment) Regulations, 2024
+22-Mar-2024
+LG14/2024/s1
+
+Personnel Regulations (2022 Revision)
+27-Jan-2022
+LG6/2024/s7
 164/2020
 Personnel (Amendment) Regulations, 2020
 1-Jan-2021
@@ -434,11 +462,8 @@ GE28/2006/s2
 
 
 
-
-
-
 ENDNOTES
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
 
@@ -485,7 +510,8 @@ Personnel Regulations  (2022 Revision)
 
 
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 ENDNOTES
 
 
@@ -534,7 +560,10 @@ ENDNOTES
 
 
 ENDNOTES
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
+
+
+
 
 
 
@@ -574,7 +603,7 @@ Personnel Regulations  (2022 Revision)
 1 Reg 47
 
 
-Not in force – see Regulation 3(2) of Personnel Regulations (2022 Revision)
+Not in force – see Regulation 3(2) of Personnel Regulations (2025 Revision)
 2 Para 3(3)(b) of Sch 1
 
-Not in force – see Regulation 3(2) of Personnel Regulations (2022 Revision)
+Not in force – see Regulation 3(2) of Personnel Regulations (2025 Revision)

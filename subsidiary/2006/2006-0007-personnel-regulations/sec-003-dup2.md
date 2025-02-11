@@ -2,7 +2,8 @@
 
 (1) An employee’s remuneration shall be an amount agreed between the appointing
 officer and the employee and that amount shall be made up of —
-(a) Wages or salary within the remuneration band assigned by the Portfolio of
+(a)
+Wages or salary within the remuneration band assigned by the Portfolio of
 the Civil Service, and at a point within that band agreed between the
 appointing officer and the employee;
 (b) Such of the following standard allowances as are agreed between the
@@ -23,7 +24,7 @@ appointing officer but shall not exceed $1,500 per year.
 (A) Allowances as specified in the Schedule to the Police
 Regulations; and
 (B) Beat officers’ allowance of $150 per month.
-(v) a Fire Service allowance for firemen as follows —
+(v) a Fire Service allowance for firefighters as follows —
 
 Little Cayman allowance: $400 per month.
 (vi) a Prison Service allowance for Prison Officers as follows —
@@ -33,11 +34,13 @@ Housing allowance: $125 per month.
 care workers who are required to sleep-in at a client’s house to
 provide relevant care to the client;
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 1
 
 
-(c) for part-time employees, the pro-rated portion of the items specified in sub
+(c)
+for part-time employees, the pro-rated portion of the items specified in sub
 subparagraphs (a) to (b) for the equivalent full-time position; and
 (d)  where the person appointed is returning from overseas study and is being
 appointed to a permanent position in the civil service, a settlement
@@ -48,7 +51,8 @@ employee leaves the service before the settlement allowance is fully
 repaid, by way of deduction from any other payments due to the employee.
 (2) An employee shall be entitled to the following items of remuneration in addition
 to the remuneration established in accordance with paragraph 1 —
-(a) pension contributions for employees who are members of the Public
+(a)
+pension contributions for employees who are members of the Public
 Service Pension Scheme and required to contribute to it in accordance with
 the provisions of the Public Service Pensions Act (2021 Revision) as
 follows —
@@ -62,13 +66,14 @@ an equivalent employer contribution of 6% of any acting allowance
 or duty allowance;
 Note: In relation to any employment agreement, paragraph 3(2) shall
 expire on 30th June, 2015 and shall be replaced on 1st July, 2015 by the
-corresponding paragraph 3(2)(a) of the Personal Regulations that were in
-force immediately prior to the commencement of the Personnel
+corresponding paragraph 3(2)(a) of the Personnel Regulations that were
+in force immediately prior to the commencement of the Personnel
 (Amendment) (No.2) Regulations, 2012 (i.e. immediately prior to 31st
 August, 2012).
 (b) medical, dental and optical benefits in accordance with paragraph 9 of this
 Schedule;
-(c) where the employee was already entitled to it on 30 June 2005, a five-year
+(c)
+where the employee was already entitled to it on 30 June 2005, a five-year
 cash grant paid at the end of every five years of employment for an
 employee, that employee’s spouse and one additional person at the
 following rates —
@@ -84,7 +89,7 @@ M 31 and below
 $160
 
 SCHEDULE 1
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
 (d) in respect of any hours worked in a week in excess of the normal hours,
@@ -106,7 +111,8 @@ the appointing officer;
 shift based, overtime at time-and-a-half for any hours worked in
 excess of the normal hours worked over the shift cycle, regardless of
 the days of the week on which those hours were worked;
-(e) public holiday overtime pay as follows —
+(e)
+public holiday overtime pay as follows —
 (i)
 for employees on bands I or below whose normal working hours are
 not shift based and who are required to work on a public holiday, that
@@ -131,7 +137,8 @@ remuneration level received by the individual to act in the substantive post,
 the employee shall be entitled to an acting allowance at such other point
 on the remuneration band of the substantive post as the appointing officer
 
-Personnel Regulations (2022 Revision)
+Personnel Regulations (2025 Revision)
+
 SCHEDULE 1
 
 
@@ -162,28 +169,31 @@ arrangements as are operated by the chief officer under regulation 47
 and agreed in writing with the employee; and
 (j)  at the discretion of the Deputy Governor, a nonpensionable, one-time
 honorarium payment.
-(3) (a) Overtime to be paid to salaried employees under subparagraph (2)(d)(ii) shall
+(3) (a)
+Overtime to be paid to salaried employees under subparagraph (2)(d)(ii) shall
 be calculated by dividing the employee’s normal monthly salary by the standard
 hours worked per month;
-(b) The standard hours worked per month shall be calculated using the
-formula: 21.75 (the average number of working days in a month) times Y;
-where Y is the number of normal work hours per day. For —
+(b)2 The standard hours worked per month shall be calculated using the formula:
+21.75 (the average number of working days in a month) times Y; where Y is the
+number of normal work hours per day. For —
 (i)
 employees whose normal hours of work are 37½ hours per week, Y
 is 7.5 (37½ divided by 5), and the standard hours worked per month
 is therefore 163.13 (21.75 times 7.5);
 (ii) other employees, Y is the normal hours of work (calculated on a daily
 basis) agreed with the appointing officer in accordance with
-paragraph 2 of this Schedule; for example if the agreed normal hours
+paragraph 2 of this Schedule; for example, if the agreed normal hours
 of work are 40 hours per week then Y is 8 (40 divided by 5), and the
 standard hours worked per month is therefore 174 (21.75 times 8).
-(4) (a) The period and method of payment of remuneration shall, unless the nature of
-the remuneration component requires otherwise, be as follows —
+
 
 SCHEDULE 1
-Personnel Regulations  (2022 Revision)
+Personnel Regulations  (2025 Revision)
 
 
+(4) (a)
+The period and method of payment of remuneration shall, unless the nature of
+the remuneration component requires otherwise, be as follows —
 (i)
 wages, salary and other dollar-based remuneration components will
 be paid —
@@ -198,7 +208,8 @@ Service Pensions Board in the name of the employee;
 (b) where the employee has, for whatever reason, only worked part of a pay
 period, the remuneration for that period will be calculated and paid on a
 pro-rated basis; and
-(c) remuneration will be payable from the date on which the employee takes
+(c)
+remuneration will be payable from the date on which the employee takes
 up the position or duties to which the remuneration relates.
 (5)  Where an employee dies in service, for salaried staff a payment equivalent to
 three months’ salary and for wage workers a payment equivalent to six bi-
