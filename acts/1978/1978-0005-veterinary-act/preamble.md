@@ -1,31 +1,59 @@
 CAYMAN ISLANDS
 
 
-VETERINARY LAW
+VETERINARY ACT
+(2025 Revision)
 
-(1997 Revision)
 
 
 
 
 
 PUBLISHING DETAILS
-Revised under the authority of the Law Revision Law (19 of 1975).
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Originally enacted —
-Law 5 of 1978-6th April, 1978.
+Law 5 of 1978 consolidated with the Citation of Acts of Parliament Act, 2020 [Act 56 of
+2020], the Cayman Islands Constitution Order 2009 (UKSI 2009 No. 1379) and the
+Cayman Islands Constitution (Amendment) Order 2020 (UKSI 2020 No. 1283).
 
-Revised this 7th day of January, 1997.
+Originally Enacted —
+Law 5 of 1978-6th April, 1978
+Act 56 of 2020-7th December, 2020.
 
-Veterinary Law
+Originally made —
+U.K. Order 2009-10th June, 2009
+U.K. Order 2020-11th November, 2020.
+
+
+
+
+Consolidated and revised this 31st day of December, 2024.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Note (not forming part of this Act): This revision replaces the 1997 Revision which
+should now be discarded.
+
+Veterinary Act (2025 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-VETERINARY LAW
-(1997 Revision)
+VETERINARY ACT
+(2025 Revision)
 Arrangement of Sections
 Section
 Page
@@ -69,20 +97,23 @@ Accounts and audit .............................................................
 Annual reports and estimates ............................................................................................................ 12
 
 Arrangement of Sections
-Veterinary Law
+Veterinary Act (2025 Revision)
 
 
 Procedure and meetings ................................................................................................................... 12
 Protection of members ...................................................................................................................... 13
 Remuneration of members ................................................................................................................ 13
+ENDNOTES
+15
+Table of Legislation history: ............................................................................................................... 15
 
 
-Veterinary Law
+Veterinary Act (2025 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-VETERINARY LAW
-(1997 Revision)
+VETERINARY ACT
+(2025 Revision)
