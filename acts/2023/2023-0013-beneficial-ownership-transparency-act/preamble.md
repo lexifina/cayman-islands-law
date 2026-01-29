@@ -2,36 +2,46 @@ CAYMAN ISLANDS
 
 
 BENEFICIAL OWNERSHIP
-TRANSPARENCY ACT, 2023
-
-(Act 13 of 2023)
-2023.
+TRANSPARENCY ACT
+(2026 Revision)
 
 
 
 
 
-Act 13 of 2023
+
 
 PUBLISHING DETAILS
+Act 13 of 2023 consolidated with Acts 3 and 11 of 2025
 
-Beneficial Ownership Transparency Act, 2023
+Revised under the authority of the Law Revision Act (2020 Revision).
+
+Originally enacted —
+Act 13 of 2023-23rd November, 2023
+Act 3 of 2025-6th February, 2025
+Act 11 of 2025-5th November, 2025.
+
+
+
+
+Consolidated and revised this 14th day of January, 2026.
+
+Beneficial Ownership Transparency Act (2026 Revision)
 Arrangement of Sections
 
-Act 13 of 2023
 
 CAYMAN ISLANDS
 
 
 BENEFICIAL OWNERSHIP TRANSPARENCY
-ACT, 2023
-(Act 13 of 2023)
+ACT
+(2026 Revision)
 Arrangement of Sections
 Section
 Page
 PART 1 - PRELIMINARY
 1.
-Short title and commencement ..................................................................................................5
+Short title ...................................................................................................................................5
 2.
 Interpretation .............................................................................................................................5
 3.
@@ -63,78 +73,76 @@ Duty to establish and maintain register ........................................
 Duty to keep register current .................................................................................................... 16
 
 Arrangement of Sections
-Beneficial Ownership Transparency Act, 2023
+Beneficial Ownership Transparency Act (2026 Revision)
 
-Act 13 of 2023
 
 15.
 Duty to notify relevant changes ................................................................................................ 17
 16.
-Retention on the register.......................................................................................................... 17
+Retention on the register.......................................................................................................... 18
 17.
 Power of the Grand Court to rectify beneficial ownership register ............................................ 18
 PART 4 - RESTRICTIONS NOTICE
 18.
-Consequences of failing to disclose beneficial ownership ........................................................ 18
+Consequences of failing to disclose beneficial ownership ........................................................ 19
 19.
-Issue of restrictions notice by corporate services provider ....................................................... 19
+Issue of restrictions notice by corporate services provider ....................................................... 20
 20.
-Effect of restrictions notice ....................................................................................................... 20
+Effect of restrictions notice ....................................................................................................... 21
 21.
-Applications to the Grand Court ............................................................................................... 20
+Applications to the Grand Court ............................................................................................... 21
 PART 5 - ACCESS TO BENEFICIAL OWNERSHIP
 INFORMATION
 22.
-Access to beneficial ownership information .............................................................................. 22
+Access to beneficial ownership information .............................................................................. 23
+22A. Protection of searches from dissemination ............................................................................... 26
 23.
-No disclosure of information .................................................................................................... 24
+No disclosure of information .................................................................................................... 26
 PART 6 - POWERS AND ENFORCEMENT
 24.
-Competent authority or the Registrar may request information ................................................. 24
+Competent authority or the Registrar may request information ................................................. 27
 25.
-Duty of the corporate services provider to forward correspondence ......................................... 25
+Duty of the corporate services provider to forward correspondence ......................................... 27
 26.
-Administrative fines.................................................................................................................. 25
+Administrative fines.................................................................................................................. 27
 27.
-Criminal penalties .................................................................................................................... 26
+Criminal penalties .................................................................................................................... 28
 PART 7 - MISCELLANEOUS
 28.
-Competent authority may issue guidance ................................................................................ 28
+Competent authority may issue guidance ................................................................................ 31
 29.
-Registrar's rule-making power ................................................................................................. 29
+Registrar's rule-making power ................................................................................................. 31
 30.
-Regulations ............................................................................................................................. 29
+Regulations ............................................................................................................................. 31
 31.
-Amendments by order ............................................................................................................. 30
+Amendments by order ............................................................................................................. 33
 32.
-Protection of civil servants from liability .................................................................................... 31
+Protection of civil servants from liability .................................................................................... 33
 33.
-Conflict .................................................................................................................................... 31
+Conflict .................................................................................................................................... 33
 34.
-Agreements regarding sharing of information........................................................................... 31
+Agreements regarding sharing of information........................................................................... 34
 35.
-Savings and transitional ........................................................................................................... 31
+Savings and transitional ........................................................................................................... 34
 SCHEDULE
-33
-(section 34) ....................................................................................................................................... 33
+37
 COUNTRIES OR TERRITORIES THAT HAVE ENTERED INTO AGREEMENTS WITH THE
 GOVERNMENT FOR THE SHARING OF BENEFICIAL OWNERSHIP INFORMATION
-33
+37
+ENDNOTES
+39
+Table of Legislation history: ............................................................................................................... 39
 
 
-Beneficial Ownership Transparency Act, 2023
+Beneficial Ownership Transparency Act (2026 Revision)
 Section 1
 
-Act 13 of 2023
 
 CAYMAN ISLANDS
 
 
 BENEFICIAL OWNERSHIP TRANSPARENCY
-ACT, 2023
-(Act 13 of 2023)
-AN ACT TO PROVIDE FOR THE CONSOLIDATION AND ENHANCEMENT OF THE
-BENEFICIAL OWNERSHIP LEGISLATIVE FRAMEWORK IN THE ISLANDS; AND FOR
-INCIDENTAL AND CONNECTED PURPOSES
-ENACTED by the Legislature of the Cayman Islands.
+ACT
+(2026 Revision)
+
 PART 1 - PRELIMINARY
