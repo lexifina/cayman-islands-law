@@ -1,45 +1,55 @@
 CAYMAN ISLANDS
 
-Beneficial Ownership Transparency Act, 2023
-(Act 13 of 2023)
+Beneficial Ownership Transparency Act
+(2026 Revision)
 BENEFICIAL OWNERSHIP
-TRANSPARENCY REGULATIONS, 2024
-(SL 26 of 2024)
+TRANSPARENCY REGULATIONS
+(2026 Revision)
 
 
 
-(SL 26 of 2024)
+
+
 
 PUBLISHING DETAILS
 
+Revised under the authority of the Law Revision Act (2020 Revision).
+
+Beneficial Ownership Transparency Regulations, 2024 [SL 26 of 2024] consolidated
+with the Beneficial Ownership Transparency (Amendment) Regulations, 2025 [SL 16
+of 2025] and the Beneficial Ownership Transparency (Amendment) Regulations,
+2026 [SL 1 of 2026].
+
+Originally made —
+
+SL 26 of 2024 made 30th July, 2024
+SL 16 of 2025 made 25th February, 2025
+SL 1 of 2026 made 21st January, 2026.
+
+
+Consolidated and revised this 23rd January, 2026.
 
 
 
 
 
-
-
-
-
-
-Beneficial Ownership Transparency Regulations, 2024
+Beneficial Ownership Transparency Regulations (2026 Revision)
 Arrangement of Regulations
 
-(SL 26 of 2024)
 
 CAYMAN ISLANDS
 
-Beneficial Ownership Transparency Act, 2023
-(Act 13 of 2023)
+Beneficial Ownership Transparency Act
+(2026 Revision)
 BENEFICIAL OWNERSHIP TRANSPARENCY
-REGULATIONS, 2024
-(SL 26 of 2024)
+REGULATIONS
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 PART 1 - PRELIMINARY
 1.
-Citation and commencement .....................................................................................................7
+Citation ......................................................................................................................................7
 2.
 Definitions ..................................................................................................................................7
 PART 2 - ADDITIONAL MATTERS FOR BENEFICIAL
@@ -58,12 +68,11 @@ PROVIDER
 7.
 Changes to information ............................................................................................................ 10
 8.
-Deposit of beneficial ownership information ............................................................................. 10
+Deposit of beneficial ownership information ............................................................................. 11
 
 Arrangement of Regulations
-Beneficial Ownership Transparency Regulations, 2024
+Beneficial Ownership Transparency Regulations (2026 Revision)
 
-(SL 26 of 2024)
 
 PART 4 - RESTRICTIONS NOTICES
 9.
@@ -94,71 +103,68 @@ Holding an interest in a legal person directly .................................
 20.
 Holding an interest in a legal person indirectly through a legal entity ........................................ 15
 21.
-Shares or rights held indirectly ................................................................................................. 16
+Shares or voting rights held indirectly ...................................................................................... 16
 22.
-Required particulars of senior managing officials and trustees ................................................. 16
+Required particulars of certain persons .................................................................................... 17
 23.
 Contact details of licensed fund administrator .......................................................................... 17
 PART 7 - INTERPRETATION OF MISCELLANEOUS TERMS
 AND RULES RESPECTING THE HOLDING OF SHARES AND
 RIGHTS
 24.
-Application of Part 7................................................................................................................. 17
+Application of Part 7................................................................................................................. 18
 25.
-Joint interests and arrangements ............................................................................................. 17
+Joint interests and arrangements ............................................................................................. 18
 26.
-Calculating shareholdings ........................................................................................................ 17
+Calculating shareholdings ........................................................................................................ 18
 27
-Voting rights ............................................................................................................................ 18
+Repealed ................................................................................................................................. 18
 28
 Voting rights in a legal person .................................................................................................. 18
 29
 Rights treated as held by person who controls their exercise ................................................... 18
 30
-Rights exercisable only in certain circumstances ..................................................................... 18
+Rights exercisable only in certain circumstances ..................................................................... 19
 31.
 Rights attached to shares or interests held by way of security ................................................. 19
 PART 8 - MISCELLANEOUS
 32.
 Fee .......................................................................................................................................... 19
 33.
-Criteria for the exercise of the competent authority’s exemption powers .................................. 19
+Criteria for the exercise of the competent authority’s exemption powers .................................. 20
 SCHEDULE 1
 21
-(regulation 12(1))............................................................................................................................... 21
-Administrative Fines
+BREACHES FOR WHICH AN ADMINISTRATIVE FINE MAY BE IMPOSED
 21
 SCHEDULE 2
 25
-(regulation 13(2))............................................................................................................................... 25
 Application for an appeal to the competent authority
 25
 
-Beneficial Ownership Transparency Regulations, 2024
+Beneficial Ownership Transparency Regulations (2026 Revision)
 Arrangement of Regulations
 
-(SL 26 of 2024)
 
 SCHEDULE 3
 27
-(regulation 32) ................................................................................................................................... 27
 Fee
 27
+ENDNOTES
+29
+Table of Legislation history: ............................................................................................................... 29
 
 
 
-Beneficial Ownership Transparency Regulations, 2024
+Beneficial Ownership Transparency Regulations (2026 Revision)
 Regulation 1
 
-(SL 26 of 2024)
 
 CAYMAN ISLANDS
 
-Beneficial Ownership Transparency Act, 2023
-(Act 13 of 2023)
+Beneficial Ownership Transparency Act
+(2026 Revision)
 BENEFICIAL OWNERSHIP TRANSPARENCY
-REGULATIONS, 2024
-(SL 26 of 2024)
-In exercise of the powers conferred by sections 26 and 30 of the Beneficial Ownership
-Transparency Act, 2023, the Cabinet makes the following Regulations —
+REGULATIONS
+(2026 Revision)
+
 PART 1 - PRELIMINARY
