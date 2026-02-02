@@ -15,8 +15,7 @@ and Virtual Asset Trading Platforms
 
 
 
-DECEMBER 2024
-
+FEBRUARY 2026
 
 
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
@@ -65,12 +64,11 @@ Risk Management
 12. Virtual Asset Trading Platforms
 14
 13. Reporting
-16
+15
 14. Enforcement
-16
+15
 15. Effective Date
 16
-
 
 
 
@@ -89,6 +87,8 @@ MAA
 Monetary Authority Act
 VASP
 Virtual Asset Service Provider
+
+
 
 
 
@@ -158,8 +158,6 @@ This Rule applies to virtual asset custodians and virtual asset trading platform
 are regulated by the Authority under the Act.
 
 
-
-
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
 
 
@@ -167,6 +165,7 @@ RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
 Cayman Islands Monetary Authority
 
 Page 5 of 17
+
 
 4.2.
 This Rule outlines the ongoing regulatory obligations of virtual asset custodians
@@ -218,9 +217,9 @@ promote and contribute to the implementation of appropriate culture,
 corporate values, and behaviours within the custodian or trading
 platform;
 
+
 1 A regulated entity refers to any natural person(s) or arrangement(s) that has been licensed or registered under
 the Act.
-
 
 
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
@@ -230,7 +229,6 @@ RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
 Cayman Islands Monetary Authority
 
 Page 6 of 17
-
 
 c)
 ensure that it has appropriately considered and documented the roles
@@ -284,7 +282,6 @@ to the controls governing the segregation of duties.
 The custodian or trading platform must implement a governance framework
 that includes policies and practices on remuneration which promote sound and
 effective risk management, and not create incentives to relax risk standards.
-
 
 
 
@@ -361,8 +358,14 @@ take place. Any changes to fees, commissions, or terms of service must be
 brought to the attention of the client in a clear and timely manner.
 
 7.10. Any disclosure of conflicts of interest must be in written form and include
-sufficient detail, taking into account the nature of the client, to enable the client
+sufficient detail, taking into account the nature of the client, to enable the
+client to take or make an informed decision with respect to the product or
+service in the context of which the conflict of interest arises.
 
+Repealed
+Repealed
+Repealed
+Repealed
 
 
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
@@ -372,9 +375,6 @@ RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
 Cayman Islands Monetary Authority
 
 Page 8 of 17
-
-to take or make an informed decision with respect to the product or service in
-the context of which the conflict of interest arises.
 
 7.11. Every director and senior officer must disclose any conflicts of interest to the
 governing body on at least an annual basis. Where new conflicts arise, directors
@@ -430,6 +430,13 @@ by the custodian or trading platform.
 
 
 
+Client protection
+
+7.18. The custodian or trading platform should ensure that their products and
+services, offered to each client, are suitable having regard to the client’s needs,
+Repealed
+Repealed
+Repealed
 
 
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
@@ -440,11 +447,6 @@ Cayman Islands Monetary Authority
 
 Page 9 of 17
 
-
-Client protection
-
-7.18. The custodian or trading platform should ensure that their products and
-services, offered to each client, are suitable having regard to the client’s needs,
 objectives and financial situation, risk tolerance, knowledge, experience and
 understanding of the risks involved.
 
@@ -496,6 +498,13 @@ c)
 have appropriate resources to assess the quality of the service provided
 by the outsourced service provider.
 
+7.26. A custodian or trading platform must make available to the Authority, upon
+request, all information necessary to assess compliance with this Rule in
+relation to any outsourced activity. Compliance with this Rule must be
+consistent with the Rule and Statement of Guidance on Outsourcing.
+
+Data protection
+Repealed
 
 
 RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
@@ -506,13 +515,6 @@ Cayman Islands Monetary Authority
 
 Page 10 of 17
 
-
-7.26. A custodian or trading platform must make available to the Authority, upon
-request, all information necessary to assess compliance with this Rule in
-relation to any outsourced activity. Compliance with this Rule must be
-consistent with the Rule and Statement of Guidance on Outsourcing.
-
-Data protection
 
 7.27. A custodian or trading platform must have systems and procedures in place to
 safeguard the security, integrity, and confidentiality of information.
@@ -567,6 +569,15 @@ trading platform; or
 c)
 such amount as determined by the Authority.
 
+8.2.
+Risk based capital must be determined having regard to the size, scope,
+complexity and nature of the activities and operations of the custodian or
+trading platform and the type and level of risks the custodian or trading platform
+is exposed to.
+
+8.3.
+A custodian or trading platform must hold any additional capital buffer as
+required by the Authority.
 
 
 
@@ -577,16 +588,6 @@ RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
 Cayman Islands Monetary Authority
 
 Page 11 of 17
-
-8.2.
-Risk based capital must be determined having regard to the size, scope,
-complexity and nature of the activities and operations of the custodian or
-trading platform and the type and level of risks the custodian or trading platform
-is exposed to.
-
-8.3.
-A custodian or trading platform must hold any additional capital buffer as
-required by the Authority.
 
 8.4.
 Custodians or trading platforms must review the adequacy of their capital at
@@ -644,17 +645,6 @@ The custodian or trading platform must employ forward-looking risk
 management practices and always consider risks to clients and the reputation
 of the Cayman Islands, in addition to risks to their own business.
 
-
-
-RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
-
-
-
-Cayman Islands Monetary Authority
-
-Page 12 of 17
-
-
 9.2.
 In conducting business activities, a custodian or trading platform must act with
 due skill, care, and diligence, in the best interests of their clients and the
@@ -665,6 +655,18 @@ Internal controls
 9.3.
 A custodian or trading platform must establish, implement, and maintain sound
 internal controls appropriate to the size, complexity, and nature of its activities.
+
+Repealed
+Repealed
+
+
+RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
+
+
+
+Cayman Islands Monetary Authority
+
+Page 12 of 17
 
 9.4.
 Internal controls, strategies, policies, and procedures must be approved by the
@@ -718,17 +720,6 @@ establish a custody policy with internal rules and procedures to ensure
 the safekeeping or the control of such virtual assets, or the means of
 access to the virtual assets; and
 
-
-
-RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
-
-
-
-Cayman Islands Monetary Authority
-
-Page 13 of 17
-
-
 c)
 ensure that virtual assets and fiat funds belonging to clients are
 protected from third party creditors.
@@ -740,6 +731,18 @@ maintain a register of positions in the name of each client, reflecting the valu
 and client ownership of the virtual assets. The custodian or trading platform
 must, on this register, maintain an ongoing record of any movement in client
 positions, and evidence of corresponding transactions.
+
+Repealed
+Repealed
+
+
+RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
+
+
+
+Cayman Islands Monetary Authority
+
+Page 13 of 17
 
 11.3. A custodian or trading platform holding virtual assets on behalf of clients must
 ensure that client assets are adequately segregated in compliance with the
@@ -784,17 +787,6 @@ a)
 implement industry best practices for the generation, storage and usage
 of private keys;
 
-
-
-
-RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
-
-
-
-Cayman Islands Monetary Authority
-
-Page 14 of 17
-
 b)
 implement backup procedures for all private keys which are in line with
 industry best practices;
@@ -814,6 +806,17 @@ Naming and schema
 
 11.8. The custodian or trading platform that provide virtual asset custody services
 must ensure that naming conventions and schema for information used to
+Repealed
+
+
+RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
+
+
+
+Cayman Islands Monetary Authority
+
+Page 14 of 17
+
 identify and protect client assets allow for the custodian or trading platform,
 the Authority, or any mandated third-party, to manage the custodian or trading
 platform and client assets, as required.
@@ -852,17 +855,6 @@ the client’s acknowledgement of this notification.
 
 12.7. Virtual asset trading platforms must establish appropriate and effective systems
 and procedures to ensure their platforms are robust and can adapt to market
-
-
-
-RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
-
-
-
-Cayman Islands Monetary Authority
-
-Page 15 of 17
-
 stress. Platforms should also be able to reject orders that exceed pre-
 determined volumes or price thresholds, or transactions involving a particular
 sender/receiver.
@@ -879,6 +871,18 @@ the terms of the agreement as well as the risks involved.
 
 12.10. Virtual asset trading platforms that provide financing to clients must put in
 place:
+
+Repealed
+Repealed
+
+
+RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
+
+
+
+Cayman Islands Monetary Authority
+
+Page 15 of 17
 
 a)
 measures to ensure client losses are limited; and
@@ -918,17 +922,6 @@ platform participants’ ongoing obligations and defining the following:
 a)
 criteria to participate in trading activities;
 
-
-
-
-RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
-
-
-
-Cayman Islands Monetary Authority
-
-Page 16 of 17
-
 b)
 rules and requirements for fair and orderly trading; and
 
@@ -951,6 +944,17 @@ acted upon.
 14.
 Enforcement
 
+Repealed
+
+
+RULE – VIRTUAL ASSET CUSTODIANS AND VIRTUAL ASSET TRADING PLATFORMS
+
+
+
+Cayman Islands Monetary Authority
+
+Page 16 of 17
+
 14.1. Whenever there has been a breach of this Rule, the Authority’s policies and
 procedures as contained in its Enforcement Manual will apply, in addition to any
 other powers provided in the Act and the MAA, as amended.
@@ -961,6 +965,8 @@ Effective Date
 15.1  This Rule will come into effect upon commencement of the relevant sections of
 the Act relating to licencing of virtual asset custodians and virtual asset trading
 platforms.  Early adoption of this Rule is encouraged.
+
+
 
 
 
