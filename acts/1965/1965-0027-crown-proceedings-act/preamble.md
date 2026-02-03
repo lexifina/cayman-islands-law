@@ -1,47 +1,51 @@
 CAYMAN ISLANDS
 
 
-CROWN PROCEEDINGS LAW
+CROWN PROCEEDINGS ACT
+(2026 Revision)
 
-(1997 Revision)
 
 
 
 
 PUBLISHING DETAILS
-Consolidated with Law 17 of 1966 and Law 13 of 1968.
+Law 27 of 1965 consolidated with Laws 17 of 1966 and 13 of 1968 as amended by Act
+56 of 2020.
 
+Revised under the authority of the Law Revision Act (2020 Revision).
 
-Revised under the authority of the Law Revision Law (19 of 1975).
-
-
-Originally enacted-
-
+Originally enacted —
 Law 27 of 1965-1st July, 1965
 Law 17 of 1966-9th June, 1966
-Law 13 of 1968-30th May, 1968.
+Law 13 of 1968-30th May, 1968
+Act 56 of 2020-7th December, 2020.
 
 
-Consolidated and revised this 29th day of April, 1997.
+Consolidated and revised this 31st December, 2025.
 
-Crown Proceedings Law (1997 Revision)
+
+
+Note (not forming part of this Act):  This revision replaces the 1997 Revision which
+should now be discarded.
+
+Crown Proceedings Act (2026 Revision)
 Arrangement of Sections
 
 
 CAYMAN ISLANDS
 
 
-CROWN PROCEEDINGS LAW
-(1997 Revision)
+CROWN PROCEEDINGS ACT
+(2026 Revision)
 Arrangement of Sections
 Section
 Page
-PART I-Introductory
+PART 1 - Introductory
 1.
 Short title ...................................................................................................................................5
 2.
-Definitions and interpretation .....................................................................................................5
-PART II-Substantive Law
+Interpretation .............................................................................................................................5
+PART 2 - Substantive Law
 3.
 Liability of the Crown in tort ........................................................................................................6
 4.
@@ -54,7 +58,7 @@ Liability in respect of Crown docks, harbours, etc..............................
 Postal articles ............................................................................................................................8
 8.
 Armed forces .............................................................................................................................8
-PART III - Jurisdiction and Procedure
+PART 3 - Jurisdiction and Procedure
 9.
 Right to sue the Crown ..............................................................................................................9
 10.
@@ -71,17 +75,17 @@ Appeals and stays of execution .................................................
 Scope of this Part .................................................................................................................... 11
 
 Arrangement of Sections
-Crown Proceedings Law
+Crown Proceedings Act (2026 Revision)
 
 
-PART IV-Judgments and Execution
+PART 4 - Judgments and Execution
 16.
 Satisfaction of orders against the Crown .................................................................................. 11
 17.
 Execution by the Crown ........................................................................................................... 12
 18.
 Attachment of money payable by the Crown ............................................................................ 12
-PART V-Miscellaneous and Supplementary
+PART 5 - Miscellaneous and Supplementary
 19.
 Discovery................................................................................................................................. 12
 20.
@@ -96,16 +100,19 @@ Rules of court .................................................................
 Financial provisions ................................................................................................................. 14
 25.
 Savings ................................................................................................................................... 15
+ENDNOTES
+17
+Table of Legislation history: ............................................................................................................... 17
 
 
-Crown Proceedings Law (1997 Revision)
+Crown Proceedings Act (2026 Revision)
 Section 1
 
 
 CAYMAN ISLANDS
 
 
-CROWN PROCEEDINGS LAW
-(1997 Revision)
-ENACTED by the Legislature of the Cayman Islands.
-PART I-Introductory
+CROWN PROCEEDINGS ACT
+(2026 Revision)
+
+PART 1 - Introductory
