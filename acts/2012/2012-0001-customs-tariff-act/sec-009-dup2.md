@@ -93,7 +93,7 @@ KG
 22%
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -202,10 +202,8 @@ KG
 
 
 
-
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -244,6 +242,7 @@ Wheat or meslin flour
 KG
 0%
 11.02
+
 Cereal flours other than of wheat or
 meslin:
 KG
@@ -256,6 +255,7 @@ KG
 Maize (corn) flour
 KG
 0%
+
 1102.30.00
 Rice flour
 KG
@@ -300,7 +300,8 @@ KG
 11.08
 1108.00.00
 Starches;
-inulin:Corn,Wheat,Potato,Cassava,etc.
+inulin: Corn, Wheat, Potato, Cassava,
+etc.
 KG
 0%
 11.09
@@ -309,7 +310,7 @@ Wheat gluten, whether or not dried.
 KG
 0%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -359,6 +360,14 @@ not include—
 (c)  Fertilisers of heading 31.01 or 31.05.
 
 
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
 
 
 
@@ -369,18 +378,6 @@ Unit of
 Measure
 Rate of
 Duty
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 12.01
 1201.00.00
 Soybeans, whether or not broken:
@@ -422,6 +419,7 @@ whether or not broken:
 KG
 22%
 
+
 Flours and meals of oil seeds or
 oleaginous fruits, other than those of
 mustard:
@@ -438,7 +436,6 @@ Other
 KG
 22%
 12.09
-
 Seeds, fruit and spores, of a kind used
 for sowing:
 
@@ -499,15 +496,8 @@ fresh, chilled, frozen or dried, whether
 or not ground; fruit
 KG
 22%
-12.13
-1213.00.00
-Cereal straw and husks, unprepared,
-whether or not chopped, ground,
-pressed, or in the form of pellets
-TON
-22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -519,12 +509,21 @@ SCHEDULE 1
 
 
 
+12.13
+1213.00.00
+Cereal straw and husks, unprepared,
+whether or not chopped, ground,
+pressed, or in the form of pellets
+TON
+22%
 12.14
+
 Rutabagas (swedes), mangolds, fodder
 roots, hay, alfalfa (lucerne), clover,
 sainfoin, forage kale, lupines, vetches
 and similar forage products, whether
 or not in the form of pellets:
+
 
 
 1214.10.00
@@ -540,7 +539,7 @@ TON
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -614,7 +613,7 @@ products:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -627,7 +626,7 @@ specified or included
 14. Notes.
 1.
 This Chapter does not cover the following products which are to be classified in
-Section XI: vegetable materials or fibres of vegetable materials of a kind used
+Section 11: vegetable materials or fibres of vegetable materials of a kind used
 primarily in the manufacture of textiles, however prepared, or other vegetable
 materials which have undergone treatment so as to render them suitable for use
 only as textile materials.
@@ -705,12 +704,12 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section III
+Section 3
 ANIMAL OR VEGETABLE FATS AND OILS AND THEIR CLEAVAGE
 PRODUCTS; PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE
 WAXES
@@ -729,7 +728,7 @@ Chapter 21);
 (d)  Greaves (heading 23.01) or residues of headings 23.04 to 23.06;
 (e)  Fatty acids, prepared waxes, medicaments, paints, varnishes, soap,
 perfumery, cosmetic or toilet preparations, sulphonated oils or other goods
-of Section VI; or
+of Section 6; or
 (f)  Factice derived from oils (heading 40.02).
 2.
 Heading 15.09 does not apply to oils obtained from olives by solvent extraction
@@ -768,7 +767,7 @@ Pig fat and poultry fat
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -886,7 +885,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -966,15 +965,14 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section IV
+Section 4
 PREPARED FOODSTUFFS; BEVERAGES, SPIRITS AND VINEGAR;
 TOBACCO AND MANUFACTURED TOBACCO SUBSTITUTES
 Note.
@@ -1031,7 +1029,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1056,6 +1054,7 @@ KG
 Of liver of any animal
 KG
 22%
+
 
 Of poultry of heading 01.05:
 
@@ -1176,7 +1175,7 @@ KG
 22%
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -1259,9 +1258,8 @@ KG
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1318,6 +1316,7 @@ sugar or other sweetening matter
 KG
 0%
 18.06
+
 Chocolate and other food preparations
 containing cocoa:
 
@@ -1351,7 +1350,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -1426,7 +1425,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1477,6 +1476,7 @@ similar forms
 KG
 0%
 19.04
+
 Prepared foods obtained by the
 swelling or roasting of cereals or
 cereal products (for example,
@@ -1486,6 +1486,7 @@ flakes or other worked grains (except
 flour, groats and meal), pre-cooked or
 otherwise prepared, not elsewhere
 specified or included:
+
 
 
 1904.10.00
@@ -1547,7 +1548,7 @@ Waffles and wafers
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -1565,6 +1566,7 @@ Rusks, toasted bread and similar toasted
 products
 KG
 22%
+
 
 Other: All other Bakery Products
 
@@ -1586,7 +1588,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1638,7 +1640,7 @@ no account is to be taken of small quantities of any ingredients which may have
 been added to the preparation for seasoning, preservation or other purposes.
 These preparations may contain a small quantity of visible pieces of fruit.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -1770,7 +1772,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1837,7 +1839,7 @@ LTR
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -1911,7 +1913,7 @@ KG
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -1973,7 +1975,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -2011,6 +2013,7 @@ Measure
 Rate of
 Duty
 22.01
+
 Waters, including natural or
 artificial mineral waters and
 aerated waters, not containing
@@ -2065,7 +2068,7 @@ LTR
 Other:
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2101,7 +2104,9 @@ fortified wines; grape must other
 than that of heading 20.09:
 
 
+
 Sparkling wine
+
 
 
 2204.10.10
@@ -2189,7 +2194,7 @@ Rum and tafia:
 LTR
 $11.85/LITRE
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -2240,7 +2245,7 @@ LTR
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2335,7 +2340,7 @@ included:
 KG
 0%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -2373,7 +2378,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2477,15 +2482,14 @@ LB
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section V
+Section 5
 MINERAL PRODUCTS
 Notes.
 1.
@@ -2526,7 +2530,7 @@ magnesium oxide, of heading 38.24; optical elements of sodium chloride
 or of magnesium oxide (heading 90.01);
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2631,7 +2635,7 @@ natural barium carbonate (witherite),
 TON
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -2688,6 +2692,7 @@ into blocks or slabs.
 TON
 22%
 25.17
+
 Pebbles, gravel, broken or crushed
 stone, of a kind commonly used for
 concrete aggregates, for road
@@ -2701,6 +2706,7 @@ heading; tarred macadam; granules,
 chippings and powder, of stones of
 heading 25.15 or 25.16, whether or not
 heat-treated.
+
 
 
 2517.10.00
@@ -2726,7 +2732,7 @@ TON
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2791,6 +2797,7 @@ hydroxide of heading 28.25.
 TON
 22%
 25.23
+
 Portland cement, aluminous cement,
 slag cement, supersulphate cement
 and similar hydraulic cements,
@@ -2856,7 +2863,7 @@ natural brine; natural boric acid.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -2885,7 +2892,7 @@ TON
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -2907,12 +2914,12 @@ other waste or scrap containing precious metal or precious metal
 compounds, of a kind used principally for the recovery of precious metal
 (heading 71.12); or
  (g)  Copper, nickel or cobalt mattes produced by any process of smelting
-(Section XV).
+(Section 15).
 2.
 For the purposes of headings 26.01 to 26.17, the term "ores" means minerals of
 mineralogical species actually used in the metallurgical industry for the
 extraction of mercury, of the metals of heading 28.44 or of the metals of Section
-XIV or XV, even if they are intended for non-metallurgical purposes.  Headings
+14 or 15, even if they are intended for non-metallurgical purposes.  Headings
 26.01 to 26.17 do not, however, include minerals which have been submitted to
 processes not normal to the metallurgical industry.
 3.
@@ -2931,7 +2938,7 @@ tanks of leaded gasoline and leaded anti-knock compounds (for example,
 tetraethyl lead), and consisting essentially of lead, lead compounds and iron
 oxide.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -3080,7 +3087,7 @@ Containing mainly zinc:
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -3157,7 +3164,7 @@ TON
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -3238,7 +3245,7 @@ M3
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -3291,7 +3298,9 @@ the basic constituents of the
 preparations; waste oils:
 
 
+
 Petroleum Oils
+
 
 
 Light oils and preparations:
@@ -3322,7 +3331,9 @@ GAL
 28
 cents/GAL
 
+
 Other:
+
 
 
 2710.19.30
@@ -3360,7 +3371,7 @@ Natural gas
 M3
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -3394,7 +3405,9 @@ Other
 GAL
 22%
 
+
 In gaseous state:
+
 
 
 2711.21.00
@@ -3465,12 +3478,12 @@ KWH
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section VI
+Section 6
 PRODUCTS OF THE CHEMICAL OR ALLIED INDUSTRIES
 
 Notes.
@@ -3488,8 +3501,8 @@ heading of this Act.
 3.
 Goods put up in sets consisting of two or more separate constituents, some or all of
 which fall in this Section and are intended to be mixed together to obtain a product of
-Section VI or VII, are to be classified in the heading appropriate to that product,
-provided that the constituents are —
+Section 6 or 7, are to be classified in the heading appropriate to that product, provided
+that the constituents are —
 (a)  having regard to the manner in which they are put up, clearly identifiable
 as being intended to be used together without first being repacked;
 (b)  presented together; and
@@ -3509,7 +3522,7 @@ whether or not containing impurities;
  (c)  The products mentioned in (a) above dissolved in other solvents provided
 that the solution constitutes a normal and necessary method of putting up
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -3547,9 +3560,9 @@ oxysulphide, thiocarbonyl halides, cyanogen, cyanogen halides and
 cyanamide and its metal derivatives (heading 28.51) other than calcium
 cyanamide, whether or not pure (Chapter 31).
 3.
-Subject to the provisions of Note 1 to Section VI, this Chapter does not cover —
+Subject to the provisions of Note 1 to Section 6, this Chapter does not cover —
  (a)  Sodium chloride or magnesium oxide, whether or not pure, or other
-products of Section V;
+products of Section 5;
  (b)  Organo-inorganic compounds other than those mentioned in Note 2 above;
  (c)  Products mentioned in Note 2, 3, 4 or 5 to Chapter 31;
  (d)  Inorganic products of a kind used as luminophores, of heading 32.06; glass
@@ -3557,7 +3570,7 @@ frit and other glass in the form of powder, granules or flakes, of heading
 32.07;
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -3572,7 +3585,7 @@ dust or powder of such stones (headings 71.02 to 71.05), or precious metals
 or precious metal alloys of Chapter 71;
  (g)  The metals, whether or not pure, metal alloys or cermets, including
 sintered metal carbides (metal carbides sintered with a metal), of Section
-XV; or
+15; or
  (h)  Optical elements, for example, of the halides of the alkali or alkaline-earth
 metals (heading 90.01).
 4.
@@ -3589,8 +3602,8 @@ Heading 28.44 applies only to —
  (a)  Technetium (atomic No. 43), promethium (atomic No. 61), polonium
 (atomic No. 84) and all elements with an atomic number greater than 84;
  (b)  Natural or artificial radioactive isotopes (including those of the precious
-metals or of the base metals of Sections XIV and XV), whether or not
-mixed together;
+metals or of the base metals of Sections 14 and 15), whether or not mixed
+together;
  (c)  Compounds, inorganic or organic, of these elements or isotopes, whether
 or not chemically defined, whether or not mixed together;
  (d)  Alloys, dispersions (including cermets), ceramic products and mixtures
@@ -3603,7 +3616,7 @@ headings 28.44 and 28.45, refers to—
  (i)  individual nuclides, excluding, however, those existing in nature in
 the monoisotopic state;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -3733,7 +3746,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -3878,7 +3891,7 @@ chloride hydroxides; bromides and
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -4026,7 +4039,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -4128,7 +4141,7 @@ X
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -4177,7 +4190,7 @@ This Chapter does not cover —
 organic colouring matter, synthetic organic products of a kind used as
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -4216,7 +4229,7 @@ numerical order in these sub-Chapters.
  (2)  Esters of ethyl alcohol with acid-function organic compounds of sub-
 Chapters I to VII are to be classified in the same heading as the
 corresponding acid-function compounds.
-(3)  Subject to Note 1 to Section VI and Note 2 to Chapter 28 —
+(3)  Subject to Note 1 to Section 6 and Note 2 to Chapter 28 —
  (a)  Inorganic salts of organic compounds such as acid-, phenol- or enol-
 function compounds or organic bases, of sub-Chapters I to X or
 heading 29.42, are to be classified in the heading appropriate to the
@@ -4224,7 +4237,7 @@ organic compound; and
  (b)  Salts formed between organic compounds of sub-Chapters I to X or
 heading 29.42 are to be classified in the heading appropriate to the
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -4271,7 +4284,7 @@ specifically covered by any other subheading and that there is no residual
 subheading named "Other" in the series of subheadings concerned.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -4351,7 +4364,9 @@ Toluene
 LTR
 22%
 
+
 Xylenes:
+
 
 
 2902.41.00
@@ -4429,7 +4444,7 @@ KG
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -4584,7 +4599,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -4605,7 +4620,9 @@ halogenated, sulphonated, nitrated or
 nitrosated derivatives.
 
 
+
 Saturated monohydric alcohols:
+
 
 
 2905.11.00
@@ -4735,7 +4752,7 @@ Other
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -4754,10 +4771,14 @@ sulfonated, nitrated or nitrosated
 derivatives:
  22%
 29.07
+
 Phenol, phenol-alcohols:
 
 
+
+
 Monophenols:
+
 
 
 2907.11.00
@@ -4850,11 +4871,9 @@ sulfonated, nitrated or nitrosated
 derivatives:
 
 
-
 Acyclic ethers and their halogenated,
 sulfonated, nitrated or nitrosated
 derivatives:
-
 
 
 2909.11.00
@@ -4868,7 +4887,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -5002,7 +5021,7 @@ Butanal (butyraldehyde, normal isomer)
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -5078,14 +5097,18 @@ heading 29.12.
 KG
 22%
 29.14
+
 Ketones and quinones, whether or not
 with other oxygen function, and their
 halogenated, sulphonated, nitrated or
 nitrosated derivatives.
 
 
+
+
 Acyclic ketones without other oxygen
 function:
+
 
 
 2914.11.00
@@ -5152,7 +5175,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -5306,7 +5329,7 @@ esters
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -5324,12 +5347,14 @@ Other
 KG
 22%
 29.16
+
 Unsaturated acyclic monocarboxylic
 acids, cyclic mono- carboxylic acids,
 their anhydrides, halides, peroxides
 and peroxyacids; their halogenated,
 sulfonated, nitrated or nitrosated
 derivatives:
+
 
 
 Unsaturated acyclic monocarboxylic
@@ -5440,7 +5465,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -5581,7 +5606,7 @@ and esters
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -5669,8 +5694,10 @@ Other:
 KG
 22%
 
+
 Acyclic polyamines and their
 derivatives; salts thereof:
+
 
 
 2921.21.00
@@ -5718,7 +5745,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -5778,10 +5805,12 @@ Oxygen-function amino-compounds
 
 
 
+
 Amino-alcohols, other than those
 containing more than one kind of
 oxygen function, their ethers and
 esters; salts thereof:
+
 
 
 2922.11.00
@@ -5849,7 +5878,7 @@ and normethadone (INN); salts thereof
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -5867,10 +5896,12 @@ Other
 KG
 22%
 
+
 Amino-acids, other than those
 containing more than one kind of
 oxygen function, and their esters; salts
 thereof:
+
 
 
 2922.41.00
@@ -5926,11 +5957,9 @@ Other
 KG
 22%
 29.24
-
 Carboxyamide-function compounds;
 amide function compounds of
 carbonic acid:
-
 
 
 Acyclic amides (including acyclic
@@ -5992,7 +6021,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -6069,7 +6098,7 @@ KG
 Other
 KG
 22%
-29.3
+29.30
 Organo-sulfur compounds:
 
 
@@ -6150,7 +6179,7 @@ Other lactones:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -6282,7 +6311,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -6398,7 +6427,7 @@ Other:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -6515,7 +6544,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -6548,7 +6577,9 @@ synthesis, and their salts, ethers,
 esters and other
 
 
+
 derivatives
+
 
 
 2938.10.00
@@ -6646,7 +6677,7 @@ Fenetylline (INN) and its salts
 KG
 0%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -6720,7 +6751,9 @@ or 29.39:
 KG
 22%
 29.41
+
 Antibiotics:
+
 
 
 2941.10.00
@@ -6767,7 +6800,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -6779,7 +6812,7 @@ Chapter 30 - Pharmaceutical products
 This Chapter does not cover —
 (a)  Foods or beverages (such as dietetic, diabetic or fortified foods, food
 supplements, tonic beverages and mineral waters), other than nutritional
-preparations for intravenous administration (Section IV);
+preparations for intravenous administration (Section 4);
 (b)  Plasters specially calcined or finely ground for use in dentistry (heading
 25.20);
 (c)  Aqueous distillates or aqueous solutions of essential oils, suitable for
@@ -6810,11 +6843,11 @@ materials; and
 waters.
 4.
 Heading 30.06 applies only to the following, which are to be classified in that
-heading and in no other heading of this Act —
+heading and in no other heading of this Act  —
 (a)  Sterile surgical catgut, similar sterile suture materials and sterile tissue
 adhesives for surgical wound closure;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -6848,6 +6881,7 @@ Measure
 Rate of
 Duty
 30.01
+
 Glands and other organs for organo-
 therapeutic uses, dried, whether or not
 powdered; extracts of glands or other
@@ -6857,6 +6891,7 @@ its salts; other human or animal
 substances prepared for therapeutic or
 prophylactic uses, not elsewhere
 specified or included:
+
 
 
 3001.10.00
@@ -6900,7 +6935,7 @@ processes; vaccines, toxins, cultures
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -6941,6 +6976,7 @@ Human blood:
 KG
 12%
 30.03
+
 Medicaments (excluding goods of
 heading 30.02, 30.05 or 30.06)
 consisting of two or more constituents
@@ -6948,6 +6984,7 @@ which have been mixed together for
 therapeutic or prophylactic uses, not
 put up in measured doses or in forms
 or packings for retail sale:
+
 
 
 3003.10.00
@@ -6987,6 +7024,7 @@ Other
 KG
 12%
 30.04
+
 Medicaments (excluding goods of
 heading 30.02, 30.05 or 30.06)
 consisting of mixed or unmixed
@@ -6997,6 +7035,7 @@ transdermal administration systems)
 or in forms or packings for retail sale:
 
 
+
 3004.10.00
 Containing penicillins or derivatives
 thereof, with a penicillanic acid structure,
@@ -7004,7 +7043,7 @@ or streptomycins or their derivatives:
 KG
 12%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7078,8 +7117,10 @@ Other
 KG
 12%
 30.06
+
 Pharmaceutical goods specified in
 note 4 to this chapter:
+
 
 
 3006.10.00
@@ -7125,7 +7166,7 @@ KG
 3006.70.00
 Gel preparations designed to be used in
 human or veterinary medicine as a
-lubricant for parts the body for surgical
+lubricant for parts of the body for surgical
 operations or physical examinations or as
 a coupling agent
 KG
@@ -7137,7 +7178,7 @@ KG
 12%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7183,7 +7224,7 @@ put up in the forms or packages described in heading 31.05 —
 (ii)  Natural phosphates of heading 25.10, calcined or further heat-treated
 than for the removal of impurities;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7259,7 +7300,7 @@ KG
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7336,7 +7377,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7386,7 +7427,7 @@ agglomerated with glue, gelatin or other binder; or
 sheet of any material.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7477,7 +7518,7 @@ granules or flakes:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7580,7 +7621,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7656,7 +7697,7 @@ Other
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7787,7 +7828,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7855,7 +7896,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -7905,7 +7946,7 @@ intermixed or merely coloured; or
 34.05, 38.09, etc.).
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -7997,7 +8038,7 @@ Artificial waxes and prepared waxes:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8038,7 +8079,7 @@ sale or in plates, horseshoe shapes,
 sticks or similar forms; other
 preparations for use in dentistry, with
 a basis of plaster (of calcined gypsum
-or calcium sulfate):
+or calcium sulfate).
 KG
 22%
 
@@ -8046,7 +8087,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8134,7 +8175,7 @@ Glues
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8175,7 +8216,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8241,7 +8282,7 @@ articles of heading 36.04 Gross Cntnrs.
 36.06 Ferrocerium and other
 pyrophoric alloys in all forms; articles
 of combustible materials as specified
-in note 2 to this chapter:
+in note 2 to this Chapter:
 KG
 22%
 36.06
@@ -8265,7 +8306,7 @@ KG
 22%
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8332,11 +8373,13 @@ Other:
 M2
 22%
 37.02
+
 Photographic film in rolls, sensitised,
 unexposed, of any material other than
 paper, paperboard or textiles; instant
 print film in rolls, sensitised,
 unexposed.
+
 
 
 3702.10.00
@@ -8379,7 +8422,7 @@ M2
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8419,14 +8462,14 @@ varnishes, glues, adhesives and
 similar preparations); unmixed
 products for photographic uses, put
 up in measured portions or put up for
-retail sale in a form ready for use:
+retail sale in a form ready for use.
 KG
 22%
 
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8459,9 +8502,8 @@ metals, arsenic or their mixtures and meeting the requirements of Note 3
 manufacture of chemical compounds of base metals (heading 26.20), spent
 catalysts of a kind used principally for the recovery of precious metal
 (heading 71.12) or catalysts consisting of metals or metal alloys in the form
-of, for example, finely divided powder or woven gauze (Section XIV or
-XV).
-2.    (1) For the purpose of heading 38.22, the expression "certified reference
+of, for example, finely divided powder or woven gauze (Section 14 or 15).
+2.   (1)  For the purpose of heading 38.22, the expression "certified reference
 materials" means reference materials which are accompanied by a
 certificate which indicates the values of the certified properties, the
 methods used to determine these values and the degree of certainty
@@ -8475,7 +8517,7 @@ Heading 38.24 includes the following goods which are not to be classified in
 any other heading of this Act —
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8521,7 +8563,7 @@ The expression "other wastes" does not, however, cover wastes which contain
 mainly petroleum oils or oils obtained from bituminous minerals (heading
 27.10).
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8633,7 +8675,7 @@ KG
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8682,7 +8724,9 @@ other liquids used for the same
 purposes as mineral oils:
 
 
+
 Antiknock preparations:
+
 
 
 3811.11.00
@@ -8745,7 +8789,7 @@ accelerators and catalytic
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8842,22 +8886,21 @@ KG
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section VII
+Section 7
 PLASTICS AND ARTICLES THEREOF; RUBBER AND ARTICLES
 THEREOF
 Notes.
 1.
 Goods put up in sets consisting of two or more separate constituents, some or all of
 which fall in this Section and are intended to be mixed together to obtain a product of
-Section VI or VII, are to be classified in the heading appropriate to that product,
-provided that the constituents are—
+Section 6 or 7, are to be classified in the heading appropriate to that product, provided
+that the constituents are—
 (a)   having regard to the manner in which they are put up, clearly identifiable as
 being intended to be used together without first being repacked;
 (b)   presented together; and
@@ -8881,7 +8924,7 @@ retained on the removal of the external influence.
 
 Throughout this Act any reference to "plastics" also includes vulcanised fibre.
 The expression, however, does not apply to materials regarded as textile
-materials of Section XI.
+materials of Section 11.
 2.
 This Chapter does not cover —
 (a)
@@ -8890,7 +8933,7 @@ Waxes of heading 27.12 or 34.04;
 (c)
 Heparin or its salts (heading 30.01);
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -8914,13 +8957,12 @@ containers of heading 42.02;
 Plaits, wickerwork or other articles of Chapter 46;
 (k) Wall coverings of heading 48.14;
 (l)
-Goods of Section XI (textiles and textile articles);
-(m) Articles of Section XII (for example, footwear, headgear, umbrellas, sun
+Goods of Section 11 (textiles and textile articles);
+(m) Articles of Section 12 (for example, footwear, headgear, umbrellas, sun
 umbrellas, walking-sticks, whips, riding-crops or parts thereof);
 (n) Imitation jewellery of heading 71.17;
-(o) Articles of Section XVI (machines and mechanical or electrical
-appliances);
-(p) Parts of aircraft or vehicles of Section XVII;
+(o) Articles of Section 16 (machines and mechanical or electrical appliances);
+(p) Parts of aircraft or vehicles of Section 17;
 (q) Articles of Chapter 90 (for example, optical elements, spectacle frames,
 drawing instruments);
 (r)
@@ -8946,7 +8988,7 @@ Other synthetic polymers;
 (d) Silicones (heading 39.10);
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -8999,7 +9041,7 @@ For the purposes of heading 39.18, the expression "wall or ceiling coverings of
 plastics" applies to products in rolls, suitable for wall or ceiling decoration,
 consisting of plastics fixed permanently on a backing of any material other than
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9049,7 +9091,7 @@ named "Other", provided that the chemically modified polymers are
 not more specifically covered by another subheading.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -9136,7 +9178,7 @@ Polyamides:
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9261,7 +9303,7 @@ Other plates, sheets, film, foil and
 strip, of plastics.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -9347,7 +9389,7 @@ coverings of heading 39.18)
 M2
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9426,8 +9468,10 @@ plastic.
 X
 22%
 39.25
+
 Builders' ware of plastics, not
 elsewhere specified or included:
+
 
 
 3925.10.00
@@ -9491,7 +9535,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -9500,7 +9544,7 @@ Customs Tariff Act (2023 Revision)
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9517,10 +9561,10 @@ natural rubber, balata, gutta-percha, guayule, chicle and similar natural gums,
 synthetic rubber, factice derived from oils, and such substances reclaimed.
 2.
 This Chapter does not cover —
-(a)  Goods of Section XI (textiles and textile articles);
+(a)  Goods of Section 11 (textiles and textile articles);
 (b)  Footwear or parts thereof of Chapter 64;
 (c)  Headgear or parts thereof (including bathing caps) of Chapter 65;
-(d)  Mechanical or electrical appliances or parts thereof of Section XVI
+(d)  Mechanical or electrical appliances or parts thereof of Section 16
 (including electrical goods of all kinds), of hard rubber;
 (e)  Articles of Chapter 90, 92, 94 or 96; or
 (f)  Articles of Chapter 95 (other than sports gloves, mittens and mitts and
@@ -9551,7 +9595,7 @@ permitted;
 depolymerised natural rubber, mixtures of unsaturated synthetic
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -9604,7 +9648,7 @@ geometric shape, uncut or simply cut to rectangular (including square) shape,
 whether or not having the character of articles and whether or not printed or
 otherwise surface-worked, but not otherwise cut to shape or further worked.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9733,7 +9777,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -9873,7 +9917,7 @@ Surgical
 DPR
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -9905,7 +9949,9 @@ Of cellular rubber
 NO.
 22%
 
+
 Other:
+
 
 
 4016.91.00
@@ -9948,14 +9994,13 @@ NO.
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section VIII
+Section 8
 RAW HIDES AND SKINS, LEATHER, FURSKINS AND ARTICLES
 THEREOF; SADDLERY AND HARNESS; TRAVEL GOODS,
 HANDBAGS AND SIMILAR CONTAINERS; ARTICLES OF ANIMAL
@@ -9999,17 +10044,8 @@ Unit of
 Measure
 Rate of
 Duty
-41.01
-4101.00.00
-Raw hides and skins of bovine
-(including buffalo) or equine animals
-(fresh, or salted, dried, limed, pickled
-or otherwise preserved, but not
-tanned, parchment-dressed or further
-PCS
-22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10021,8 +10057,17 @@ SCHEDULE 1
 
 
 
+41.01
+4101.00.00
+Raw hides and skins of bovine
+(including buffalo) or equine animals
+(fresh, or salted, dried, limed, pickled
+or otherwise preserved, but not
+tanned, parchment-dressed or further
 prepared), whether or not dehaired or
 split.
+PCS
+22%
 41.02
 4102.00.00
 Raw skins of sheep or lambs (fresh, or
@@ -10097,6 +10142,18 @@ split, other than leather of heading
 41.14.
 M2
 0%
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
 41.14
 4114.00.00
 Chamois (including combination
@@ -10105,18 +10162,6 @@ patent laminated leather; metallised
 leather.
 M2
 22%
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 41.15
 4115.00.00
 Composition leather with a basis of
@@ -10132,7 +10177,7 @@ M2
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10158,7 +10203,7 @@ artificial fur is attached on the outside except as mere trimming
 (f)  Whips, riding-crops or other articles of heading 66.02;
 (g)  Cuff-links, bracelets or other imitation jewellery (heading 71.17);
 (h)  Fittings or trimmings for harness, such as stirrups, bits, horse brasses
-and buckles, separately presented (generally Section XV);
+and buckles, separately presented (generally Section 15);
 (i)  Strings, skins for drums or the like, or other parts of musical
 instruments (heading 92.09);
 (j)  Articles of Chapter 94 (for example, furniture, lamps and lighting
@@ -10180,7 +10225,7 @@ fittings or minor ornamentation, provided that these parts do not give the
 articles their essential character.  If, on the other hand, the parts give the
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -10233,9 +10278,13 @@ plastics, of textile materials, of
 vulcanised fibre or of paperboard, or
 wholly or mainly covered with such
 materials or with paper.
+
+
 Trunks, suit-cases, vanity-cases,
 executive-cases, brief-cases, school
 satchels and similar containers:
+
+
 4202.11.00
 With outer surface of leather, of
 composition leather or of patent leather
@@ -10268,7 +10317,7 @@ textile materials
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10296,11 +10345,16 @@ With outer surface of plastic sheeting or of
 textile materials
 NO.
 22%
+
 4202.39.00
 Other
 NO.
 22%
+
+
 Other:
+
+
 4202.91.00
 With outer surface of leather, of
 composition leather or of patent leather
@@ -10337,13 +10391,17 @@ composition leather.
 NO.
 22%
 42.06
+
 Articles of gut (other than silk-worm
 gut), of goldbeater's skin, of bladders
 or of tendons.
+
+
 4206.10.00
 Catgut
 NO.
 22%
+
 4206.90.00
 Other
 NO.
@@ -10352,7 +10410,7 @@ NO.
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -10419,7 +10477,7 @@ cuttings), unassembled, or assembled
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10448,14 +10506,13 @@ NO.
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section IX
+Section 9
 WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL; CORK AND
 ARTICLES OF CORK; MANUFACTURES OF STRAW, OF ESPARTO
 OR OF OTHER PLAITING MATERIALS; BASKETWARE AND
@@ -10482,16 +10539,16 @@ in dyeing or in tanning (heading 14.04);
 thereof);
 (i)  Goods of heading 68.08;
 (j)  Imitation jewellery of heading 71.17;
-(k)  Goods of Section XVI or Section XVII (for example, machine parts, cases,
+(k)  Goods of Section 16 or Section 17 (for example, machine parts, cases,
 covers, cabinets for machines and apparatus and wheelwrights' wares);
-(l)  Goods of Section XVIII (for example, clock cases and musical instruments
+(l)  Goods of Section 18 (for example, clock cases and musical instruments
 and parts thereof);
 (m)  Parts of firearms (heading 93.05);
 (n)  Articles of Chapter 94 (for example, furniture, lamps and lighting fittings,
 prefabricated buildings);
 (o)  Articles of Chapter 95 (for example, toys, games, sports requisites);
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10544,7 +10601,7 @@ Saqui-Saqui, Sepetir, Sipo, Sucupira, Suren, Tauari, Teak, Tiama, Tola, Virola,
 White Lauan, White Meranti, White Seraya, Yellow Meranti.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -10649,7 +10706,7 @@ organic binding substances.
 M3
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10739,6 +10796,7 @@ NO.
 Shingles and shakes
 SQ
 22%
+
 4418.90.00
 Other
 NO.
@@ -10775,7 +10833,7 @@ NO.
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -10815,7 +10873,7 @@ NO.
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10891,7 +10949,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -10959,7 +11017,7 @@ Other
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -10977,6 +11035,7 @@ articles, made directly to shape from
 plaiting materials or made up from
 goods of heading 46.01; articles of
 loofah.
+
 4602.10.00
 Of vegetable materials
 NO.
@@ -10988,14 +11047,13 @@ NO.
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section X
+Section 10
 PULP OF WOOD OR OF OTHER FIBROUS CELLULOSIC MATERIAL;
 RECOVERED (WASTE AND SCRAP) PAPER OR PAPERBOARD;
 PAPER AND PAPERBOARD AND ARTICLES THEREOF
@@ -11066,7 +11124,7 @@ TON
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11098,12 +11156,12 @@ more than half the total thickness, or articles of such materials, other than
 wall coverings of heading 48.14 (Chapter 39);
 (h)  Articles of heading 42.02 (for example, travel goods);
 (i)  Articles of Chapter 46 (manufactures of plaiting material);
-(j)  Paper yarn or textile articles of paper yarn (Section XI);
+(j)  Paper yarn or textile articles of paper yarn (Section 11);
 (k)  Articles of Chapter 64 or Chapter 65;
 (l)  Abrasive paper or paperboard (heading 68.05) or paper- or paperboard-
 backed mica (heading 68.14) (paper and paperboard coated with mica
 powder are, however, to be classified in this Chapter);
-(m)  Metal foil backed with paper or paperboard (Section XV);
+(m)  Metal foil backed with paper or paperboard (Section 15);
 (n)  Articles of heading 92.09; or
 (o)  Articles of Chapter 95 (for example, toys, games, sports requisites) or
 Chapter 96 (for example, buttons).
@@ -11115,7 +11173,7 @@ paper, paperboard, cellulose wadding and webs of cellulose fibres, coloured or
 marbled throughout the mass by any method.  Except where heading 48.03
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11164,7 +11222,7 @@ together in parallel strands or woven;
 (b)   Borders and friezes, of paper, treated as above, whether or not in rolls,
 suitable for wall or ceiling decoration;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11250,7 +11308,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11350,7 +11408,7 @@ paper, whether or not put up in boxes.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11387,6 +11445,7 @@ stationery
 KG
 22%
 48.18
+
 Toilet paper and similar paper,
 cellulose wadding or webs of cellulose
 fibres, of a kind used for household or
@@ -11400,6 +11459,8 @@ or hospital articles, articles of apparel
 and clothing accessories, of paper
 pulp, paper, cellulose wadding or webs
 of cellulose fibres.
+
+
 4818.10.00
 Toilet paper
 KG
@@ -11419,6 +11480,7 @@ and napkin liners for babies and similar
 sanitary articles
 KG
 22%
+
 4818.50.00
 Articles of apparel and clothing
 accessories
@@ -11449,7 +11511,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11463,6 +11525,7 @@ Customs Tariff Act (2023 Revision)
 Sacks and bags.
 KG
 22%
+
 4819.40.00
 Other sacks and bags, including cones
 KG
@@ -11498,6 +11561,7 @@ memorandum pads, diaries and similar
 articles
 KG
 22%
+
 4820.20.00
 Exercise books
 KG
@@ -11510,6 +11574,7 @@ KG
 Composition books
 KG
 0%
+
 4820.30.00
 Binders (other than book covers), folders
 and file covers
@@ -11558,7 +11623,7 @@ fibres.
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11575,6 +11640,7 @@ Gummed or adhesive paper, in strips or
 rolls:
 KG
 22%
+
 4823.20.00
 Filter paper and paperboard
 KG
@@ -11589,10 +11655,12 @@ Trays, dishes, plates, cups and the like, of
 paper or paperboard
 KG
 22%
+
 4823.70.00
 Moulded or pressed articles of paper pulp
 KG
 22%
+
 4823.90.00
 Other
 KG
@@ -11601,7 +11669,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11652,7 +11720,7 @@ For the purposes of heading 49.03, the expression "children's picture books"
 means books for children in which the pictures form the principal interest and
 the text is subsidiary.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11714,10 +11782,13 @@ whether or not bound or illustrated.
 KG
 0%
 49.05
+
 Maps and hydrographic or similar
 charts of all kinds, including atlases,
 wall maps, topographical plans and
 globes, printed.
+
+
 4905.10.00
 Globes
 KG
@@ -11763,7 +11834,7 @@ KG
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11775,6 +11846,7 @@ Customs Tariff Act (2023 Revision)
 
 have, a recognised face value;
 Travellers cheques; banknotes.
+
 4907.00.11
 Stamp-impressed paper; Cheque
 forms; Stock, share or bond
@@ -11820,6 +11892,7 @@ Other:
 Pictures, designs and photographs
 KG
 0%
+
 4911.99.00
 Other: Other architectural and
 engineering plans
@@ -11828,15 +11901,14 @@ NO.
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section XI
+Section 11
 TEXTILES AND TEXTILE ARTICLES
 50.
 Chapter 50 - Silk.
@@ -11875,7 +11947,7 @@ of Chapter 64;
 (n)  Hair-nets or other headgear or parts thereof of Chapter 65;
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -11920,7 +11992,7 @@ referred to in Note 3, 4, 5 or 6 below.
 (B) below, yarns (single, multiple (folded) or cabled) of the following
 descriptions are to be treated as "twine, cordage, ropes and cables"—
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -11964,7 +12036,7 @@ printed;
 hanks or skeins;
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12013,7 +12085,7 @@ in the form of a number of items in the length.
 8.
 For the purposes of Chapters 50 to 60 —
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12060,7 +12132,7 @@ delustring agents (for example, titanium dioxide).
 Yarn which —
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12103,7 +12175,7 @@ finish other than white (unless the context otherwise requires),
 in the piece; or
 (ii)  consists of coloured yarn of a single uniform colour.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12154,7 +12226,7 @@ or looped surface no account shall be taken of the ground fabric;
 the ground fabric shall be taken into account.  However, embroidery
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12219,8 +12291,7 @@ M2
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12335,7 +12406,7 @@ M2
 12%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12450,7 +12521,7 @@ KG
 12%
 Of yarns of different colours:
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12466,6 +12537,7 @@ SCHEDULE 1
 Plain weave
 KG
 12%
+
 5209.42.00
 Denim
 KG
@@ -12475,11 +12547,17 @@ Other fabrics of 3-thread or 4-thread twill,
 including cross twill
 KG
 12%
+
 5209.49.00
 Other fabrics
 KG
 12%
+
+
 Printed:
+
+
+
 5209.51.00
 Plain weave
 KG
@@ -12526,7 +12604,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12628,8 +12706,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12725,7 +12802,7 @@ KG
 12%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -12845,8 +12922,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -12869,7 +12945,7 @@ the textile material is present merely as a carrying medium;
 nonwovens (heading 68.05);
 (d)  Agglomerated or reconstituted mica, on a backing of felt or nonwovens
 (heading 68.14); or
-(e)  Metal foil on a backing of felt or nonwovens (Section XV).
+(e)  Metal foil on a backing of felt or nonwovens (Section 15).
 2.
 The term "felt" includes needleloom felt and fabrics consisting of a web of
 textile fibres the cohesion of which has been enhanced by a stitch-bonding
@@ -12898,7 +12974,7 @@ Heading 56.04 does not cover textile yarn, or strip or the like of heading 54.04
 or 54.05, in which the impregnation, coating or covering cannot be seen with
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13005,7 +13081,7 @@ Other
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13018,6 +13094,7 @@ SCHEDULE 1
 
 
 Other
+
 5608.90.10
 Mosquito Netting
 KG
@@ -13039,7 +13116,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13106,8 +13183,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13184,7 +13260,7 @@ M2
 12%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13200,6 +13276,7 @@ including woven, knitted or crocheted
 fabrics; lace in the piece, in strips or in
 motifs, other than fabrics of headings
 60.02 to 60.06.
+
 5804.10.00
 Tulles and other net fabrics
 KG
@@ -13208,6 +13285,7 @@ KG
 Mechanically made lace:
 KG
 12%
+
 5804.30.00
 Hand-made lace
 KG
@@ -13277,8 +13355,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13329,7 +13406,7 @@ flock or dust fixed directly on a backing of paper (heading 48.14) or on a texti
 backing (generally heading 59.07).
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13364,7 +13441,7 @@ similar substances;
 fabrics (heading 68.05);
 (g)  Agglomerated or reconstituted mica, on a backing of textile fabrics
 (heading 68.14); or
-(h)  Metal foil on a backing of textile fabrics (Section XV).
+(h)  Metal foil on a backing of textile fabrics (Section 15).
 6.
 Heading 59.10 does not apply to —
 (a)  Transmission or conveyor belting, of textile material.
@@ -13373,12 +13450,12 @@ coated, covered or laminated with rubber or made from textile yarn or cord
 impregnated, coated, covered or sheathed with rubber (heading 40.10).
 7.
 Heading 59.11 applies to the following goods, which do not fall in any other
-heading of Section XI—
+heading of Section 11 —
 (a)  Textile products in the piece, cut to length or simply cut to rectangular
 (including square) shape (other than those having the character of the
 products of headings 59.08 to 59.10), the following only —
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13458,7 +13535,7 @@ M2
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13517,8 +13594,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13592,7 +13668,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13646,7 +13722,7 @@ hanging well down at the back and striped trousers;
 which is relatively short at the front, does not close and has narrow skirts
 cut in at the hips and hanging down behind;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13699,7 +13775,7 @@ overall may have pockets or footstraps; or
 pieces, put up for retail sale and comprising—
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13774,7 +13850,7 @@ brace overalls, breeches and shorts
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13888,7 +13964,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -13943,7 +14019,7 @@ hanging well down at the back and striped trousers;
 which is relatively short at the front, does not close and has narrow skirts
 cut in at the hips and hanging down behind;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -13998,7 +14074,7 @@ addition, and
 of breeches or one bib and brace overall.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -14085,7 +14161,7 @@ shirt-blouses.
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14196,9 +14272,8 @@ NO.
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -14284,7 +14359,7 @@ KG
 Other made up articles, including
 dress patterns.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14301,15 +14376,18 @@ Floor-cloths, dish-cloths, dusters and
 similar cleaning cloths
 KG
 22%
+
 6307.20.00
 Life-jackets and life-belts
 KG
 22%
 Other
+
 6307.90.10
 Flags of all nations
 KG
 22%
+
 6307.90.20
 Other
 KG
@@ -14340,14 +14418,13 @@ KG
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section XII
+Section 12
 FOOTWEAR, HEADGEAR, UMBRELLAS, SUN UMBRELLAS,
 WALKING-STICKS, SEAT-STICKS, WHIPS, RIDING-CROPS AND
 PARTS THEREOF; PREPARED FEATHERS AND ARTICLES MADE
@@ -14364,7 +14441,7 @@ This Chapter does not cover —
 sheeting of plastics) without applied soles.  These products are classified
 according to their constituent material;
 (b)  Footwear of textile material, without an outer sole glued, sewn or
-otherwise affixed or applied to the upper (Section XI);
+otherwise affixed or applied to the upper (Section 11);
 (c)  Worn footwear of heading 63.09;
 (d)  Articles of asbestos (heading 68.12);
 (e)  Orthopaedic footwear or other orthopaedic appliances, or parts thereof
@@ -14387,7 +14464,7 @@ any resulting change of colour; and
 4.
 Subject to Note 3 to this Chapter —
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14469,9 +14546,8 @@ PRS
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -14558,7 +14634,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14618,7 +14694,7 @@ DOZ
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -14630,7 +14706,7 @@ down; artificial flowers; articles of human hair
 1.
 This Chapter does not cover —
 (a)  Straining cloth of human hair (heading 59.11);
-(b)  Floral motifs of lace, of embroidery or other textile fabric (Section XI);
+(b)  Floral motifs of lace, of embroidery or other textile fabric (Section 11);
 (c)  Footwear (Chapter 64);
 (d)  Headgear or hair-nets (Chapter 65);
 (e)  Toys, sports requisites or carnival articles (Chapter 95); or
@@ -14685,7 +14761,7 @@ Of other materials
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14707,11 +14783,14 @@ wigs or the like.
 KG
 22%
 67.04
+
 Wigs, false beards, eyebrows and
 eyelashes, switches and the like, of
 human or animal hair or of textile
 materials; articles of human hair not
 elsewhere specified or included.
+
+
 6704.10.00
 Of synthetic textile materials:
 KG
@@ -14727,14 +14806,13 @@ KG
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section XIII
+Section 13
 ARTICLES OF STONE, PLASTER, CEMENT, ASBESTOS, MICA OR
 SIMILAR MATERIALS; CERAMIC PRODUCTS; GLASS AND
 GLASSWARE
@@ -14771,7 +14849,7 @@ example, slate pencils) or 96.10 (for example, drawing slates); or
 In heading 68.02 the expression "worked monumental or building stone"
 applies not only to the varieties of stone referred to in heading 25.15 or 25.16
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -14879,7 +14957,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -14975,6 +15053,7 @@ woven fabric, clothing, headgear,
 footwear, gaskets), whether or not
 reinforced, other than goods of
 heading 68.11 or 68.13.
+
 KG
 22%
 68.13
@@ -14984,11 +15063,10 @@ Friction material and articles thereof
 segments, discs, washers, pads), not
 mounted, for brakes, for clutches or
 the like, with a basis of asbestos, of
-other mineral substances or of
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15000,8 +15078,21 @@ SCHEDULE 1
 
 
 
+other mineral substances or of
 cellulose, whether or not combined
 with textile or other materials.
+68.13
+6813.00.00
+Friction material and articles thereof
+(for example, sheets, rolls, strips,
+segments, discs, washers, pads), not
+mounted, for brakes, for clutches or
+the like, with a basis of asbestos, of
+other mineral substances or of
+cellulose, whether or not combined
+with textile or other materials.
+NO.
+22%
 68.14
 6814.00.00
 Worked mica and articles of mica,
@@ -15025,7 +15116,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -15095,7 +15186,7 @@ of similar siliceous earths.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15206,7 +15297,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -15254,7 +15345,7 @@ Mineral wools with silica.
 (b) Mineral wools with a silica, but with an alkaline oxide (K2O or Na2O) or
 a boric oxide (B2O3).
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15365,7 +15456,7 @@ NO.
 27%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -15422,10 +15513,14 @@ NO.
 Other
 NO.
 22%
+
+
 Glassware of a kind used for table
 (other than drinking glasses) or
 kitchen purposes other than of glass-
 ceramics:
+
+
 7013.31.00
 Of lead crystal
 NO.
@@ -15475,7 +15570,7 @@ Glasses for non-corrective spectacles
 NO.
 0%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15539,14 +15634,13 @@ NO.
 
 
 
-
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section XIV
+Section 14
 NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS
 STONES, PRECIOUS METALS, METALS CLAD WITH PRECIOUS
 METAL, AND ARTICLES THEREOF; IMITATION JEWELLERY; COIN
@@ -15557,7 +15651,7 @@ precious metals, metals clad with precious metal, and articles thereof;
 imitation jewellery; coin
 71. Notes.
 1.
-Subject to Note 1 (a) to Section VI and except as provided below, all articles
+Subject to Note 1 (a) to Section 6 and except as provided below, all articles
 consisting wholly or partly —
  (a)  Of natural or cultured pearls or of precious or semi-precious stones
 (natural, synthetic or reconstructed), or
@@ -15579,11 +15673,11 @@ This Chapter does not cover —
  (d)  Supported catalysts (heading 38.15);
  (e)  Articles of heading 42.02 or 42.03 referred to in Note 2 (B) to Chapter 42;
  (f)  Articles of heading 43.03 or 43.04;
- (g)  Goods of Section XI (textiles and textile articles);
+ (g)  Goods of Section 11 (textiles and textile articles);
  (h)  Footwear, headgear or other articles of Chapter 64 or 65;
  (i)  Umbrellas, walking-sticks or other articles of Chapter 66;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15594,7 +15688,7 @@ SCHEDULE 1
 or powder of precious or semi-precious stones (natural or synthetic);
 articles of Chapter 82 with a working part of precious or semi-precious
 stones (natural, synthetic or reconstructed); machinery, mechanical
-appliances or electrical goods, or parts thereof, of Section XVI.  However,
+appliances or electrical goods, or parts thereof, of Section 16.  However,
 articles and parts thereof, wholly of precious or semi-precious stones
 (natural, synthetic or reconstructed) remain classified in this Chapter,
 except unmounted worked sapphires and diamonds for styli (heading
@@ -15632,7 +15726,7 @@ material made with a base of metal upon one or more surfaces of which there is
 affixed by soldering, brazing, welding, hot-rolling or similar mechanical means
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -15640,7 +15734,7 @@ Customs Tariff Act (2023 Revision)
 a covering of precious metal.  Except where the context otherwise requires, the
 expression also covers base metal inlaid with precious metal.
 8.
-Subject to Note 1 (a) to Section VI, goods answering to a description in heading
+Subject to Note 1 (a) to Section 6, goods answering to a description in heading
 71.12 are to be classified in that heading and in no other heading of this Act.
 9.
 For the purposes of heading 71.13, the expression "articles of jewellery"
@@ -15675,7 +15769,7 @@ metals.
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15743,11 +15837,13 @@ Silver (including silver plated with gold
 or platinum), unwrought or in semi-
 manufactured forms, or in powder
 form.
+
 7106.10.00
 Powder
 G
 22%
 Other:
+
 7106.91.00
 Unwrought
 G
@@ -15786,7 +15882,7 @@ G
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -15894,7 +15990,7 @@ Of base metal clad with precious metal
 NO.
 0%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -15912,9 +16008,11 @@ with precious metal
 NO.
 42%
 71.15
+
 Other articles of precious metal or of
 metal clad with precious metal.
 G
+
 7115.10.00
 Catalysts in the form of wire cloth or grill,
 of platinum
@@ -15961,12 +16059,12 @@ G
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section XV
+Section 15
 BASE METALS AND ARTICLES OF BASE METAL
 Notes.
 1.
@@ -15978,14 +16076,13 @@ powder (headings 32.07 to 32.10, 32.12, 32.13 or 32.15);
 (d)  Umbrella frames or other articles of heading 66.03;
 (e)  Goods of Chapter 71 (for example, precious metal alloys, base metal clad
 with precious metal, imitation jewellery);
-(f)  Articles of Section XVI (machinery, mechanical appliances and electrical
+(f)  Articles of Section 16 (machinery, mechanical appliances and electrical
 goods);
 (g)  Assembled railway or tramway track (heading 86.08) or other articles of
-Section XVII (vehicles, ships and boats, aircraft);
-(h)  Instruments or apparatus of Section XVIII, including clock or watch
-springs;
+Section 17 (vehicles, ships and boats, aircraft);
+(h)  Instruments or apparatus of Section 18, including clock or watch springs;
 (i)  Lead shot prepared for ammunition (heading 93.06) or other articles of
-Section XIX (arms and ammunition);
+Section 19 (arms and ammunition);
 (j)  Articles of Chapter 94 (for example, furniture, mattress supports, lamps
 and lighting fittings, illuminated signs, prefabricated buildings);
 (k)  Articles of Chapter 95 (for example, toys, games, sports requisites);
@@ -16004,7 +16101,7 @@ base metal, of heading 83.06.
 In Chapters 73 to 76 and 78 to 82 (but not in heading 73.15) references to parts
 of goods do not include references to parts of general use as defined above.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16057,7 +16154,7 @@ of which, by virtue of Note 5, it is classified; and
 (c)  A cermet of heading 81.13 is regarded as a single base metal.
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -16076,7 +16173,7 @@ Products which passes through a sieve having a mesh aperture.
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16131,7 +16228,7 @@ Continuous cast products of solid section, whether or not subjected to
 primary hot-rolling; and
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -16186,7 +16283,7 @@ the rolling process (reinforcing bars and rods);
 - be twisted after rolling.
 (m)  Angles, shapes and sections
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16195,7 +16292,7 @@ SCHEDULE 1
 
 
 Products having a uniform solid cross-section along their whole length
-which do not conform to any  of the definitions at (i), (j), (k) or (l) above
+which do not conform to any of the definitions at (i), (j), (k) or (l) above
 or to the definition of wire.
 
 Chapter 72 does not include products of heading 73.01 or 73.02.
@@ -16240,7 +16337,7 @@ subheading (if it exists) if only one of the alloy elements exceeds the minimum
 percentage laid down in Chapter Note 1 (c); by analogy, it is considered
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -16375,7 +16472,7 @@ Flat-rolled products of stainless steel.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16442,7 +16539,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -16539,7 +16636,7 @@ frames and thresholds for doors,
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16611,6 +16708,7 @@ intersection.
 Netting and fencing
 M2
 17%
+
 7314.20.20
 Grill
 M2
@@ -16625,17 +16723,13 @@ M2
 Other grill
 M2
 22%
-
-
 Other cloth, grill, netting and fencing:
 Plated or coated with Zinc or Plastics
-
-
-
 7314.40.10
 Netting and fencing
 M2
 22%
+
 7314.40.20
 Cloth, Grill
 M2
@@ -16644,23 +16738,24 @@ M2
 Expanded metal
 M2
 22%
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 73.15
 Chain and parts thereof, of iron or
 steel.
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
 Articulated link chain and parts
 thereof:
+
 7315.11.00
 Roller chain
 KG
@@ -16669,15 +16764,21 @@ KG
 Other chain
 KG
 22%
+
 7315.19.00
 Parts
 KG
 22%
+
 7315.20.00
 Skid chain
 KG
 22%
+
+
 Other chain:
+
+
 7315.81.00
 Stud-link
 KG
@@ -16701,14 +16802,12 @@ of iron or steel.
 KG
 22%
 73.17
-
 Nails, tacks, drawing pins, corrugated
 nails, staples (other than those of
 heading 83.05) and similar articles, of
 iron or steel, whether or not with heads
 of other material, but excluding such
 articles with heads of copper.
-
 
 7317.00.10
 Nails, corrugated nails, staples
@@ -16754,10 +16853,12 @@ Stoves, ranges, grates, cookers
 boilers for central heating), barbecues,
 braziers, gas-rings, plate warmers and
 similar non-electric domestic
+appliances, and parts thereof, of iron
+or steel.
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16769,12 +16870,11 @@ SCHEDULE 1
 
 
 
-appliances, and parts thereof, of iron
-or steel.
 7321.10.00
 Cooking appliances and plate warmers:
 NO.
 22%
+
 7321.80.00
 Other appliances:
 NO.
@@ -16802,7 +16902,6 @@ articles and parts thereof, of iron or
 steel; iron or steel wool; pot scourers
 and scouring or polishing pads, gloves
 and the like, of iron or steel:
-
 7323.10.00
 Iron or steel wool; pot scourers and
 scouring or polishing pads, gloves and the
@@ -16810,6 +16909,7 @@ like
 KG
 22%
 Other:
+
 7323.91.00
 Of cast iron, not enamelled
 KG
@@ -16861,7 +16961,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -16913,7 +17013,7 @@ cross-section along their whole length, which do not conform to any of the
 definitions of bars, rods, wire, plates, sheets, strip, foil, tubes or pipes.  The
 expression also covers cast or sintered products, of the same forms, which have
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -16967,7 +17067,7 @@ be taken to be tubes and pipes provided the inner and outer cross-sections are
 concentric and have the same form and orientation.  Tubes and pipes of the
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17073,7 +17173,7 @@ Of refined copper
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17167,7 +17267,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17219,7 +17319,7 @@ Flat-surfaced products (other than the unwrought products of heading
 75.02), coiled or not, of solid rectangular (other than square) cross-section
 with or without rounded corners (including "modified rectangles" of
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17287,7 +17387,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17337,8 +17437,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17391,7 +17490,7 @@ Flat-surfaced products (other than the unwrought products of heading
 with or without rounded corners (including modified rectangles of which
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17459,7 +17558,7 @@ Aluminium waste and scrap.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17576,7 +17675,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17621,7 +17720,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17636,7 +17735,7 @@ This Chapter is reserved for future use.
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17686,7 +17785,7 @@ Flat-surfaced products (other than the unwrought products of heading
 78.01), coiled or not, of solid rectangular (other than square) cross-section
 with or without rounded corners (including modified rectangles of which
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17771,7 +17870,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17821,7 +17920,7 @@ Flat-surfaced products (other than the unwrought products of heading
 79.01), coiled or not, of solid rectangular (other than square) cross-section
 with or without rounded corners (including "modified rectangles" of
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17888,7 +17987,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -17933,8 +18032,7 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -17987,7 +18085,7 @@ Flat-surfaced products (other than the unwrought products of heading
 with or without rounded corners (including "modified rectangles" of
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18061,7 +18159,7 @@ Tin plates, sheets and strip.
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -18099,7 +18197,7 @@ NO.
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18209,7 +18307,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -18235,7 +18333,7 @@ their identity and function after the application of the abrasive.
 Parts of base metal of the articles of this Chapter are to be classified with the
 articles of which they are parts, except parts separately specified as such and
 tool-holders for hand tools (heading 84.66). However, parts of general use as
-defined in Note 2 to Section XV are in all cases excluded from this Chapter.
+defined in Note 2 to Section 15 are in all cases excluded from this Chapter.
 
 Heads, blades and cutting plates for electric shavers or electric hair clippers are
 to be classified in heading 85.10.
@@ -18288,7 +18386,7 @@ NO.
 17%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18316,6 +18414,7 @@ toothless saw blades).
 Hand saws
 NO.
 17%
+
 8202.20.00
 Band saw blades
 NO.
@@ -18344,11 +18443,14 @@ Other
 NO.
 17%
 82.03
+
 Files, rasps, pliers (including cutting
 pliers), pincers, tweezers, metal cutting
 shears, pipe-cutters, bolt croppers,
 perforating punches and similar hand
 tools.
+
+
 8203.10.00
 Files, rasps and similar tools
 NO.
@@ -18377,6 +18479,7 @@ sockets, with or without handles.
 NO.
 17%
 82.05
+
 Hand tools (including glaziers'
 diamonds), not elsewhere specified or
 included; blow lamps; vices, clamps
@@ -18385,6 +18488,8 @@ and parts of, machine tools; anvils;
 portable forges; hand or pedal-
 operated grinding wheels with
 frameworks.
+
+
 8205.10.00
 Drilling, threading or tapping tools
 NO.
@@ -18394,7 +18499,7 @@ Hammers and sledge hammers
 NO.
 17%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -18411,6 +18516,7 @@ Planes, chisels, gouges and similar
 cutting tools for working wood
 NO.
 17%
+
 8205.40.00
 Screwdrivers
 NO.
@@ -18451,6 +18557,7 @@ sale.
 PCS
 17%
 82.07
+
 Interchangeable tools for hand tools,
 whether or not power-operated, or for
 machine-tools (for example, for
@@ -18460,11 +18567,14 @@ milling, turning or screw driving),
 including dies for drawing or extruding
 metal, and rock drilling or earth boring
 tools.
+
+
 Rock drilling or earth boring tools:
 8207.13.00
 With working part of cermets
 NO.
 22%
+
 8207.19.00
 Other, including parts
 NO.
@@ -18473,6 +18583,7 @@ NO.
 Dies for drawing or extruding metal
 NO.
 22%
+
 8207.30.00
 Tools for pressing, stamping or punching
 NO.
@@ -18515,7 +18626,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18636,7 +18747,7 @@ NO.
 Spoons, forks, ladles, skimmers, cake-
 servers, fish-knives, butter-knives,
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -18656,11 +18767,15 @@ least one article plated with precious
 metal
 PCS
 22%
+
 8215.20.00
 Other sets of assorted articles
 PCS
 22%
+
+
 Other:
+
 22%
 8215.91.00
 Plated with precious metal
@@ -18675,7 +18790,7 @@ PCS
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18778,7 +18893,7 @@ Other, suitable for furniture
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -18879,7 +18994,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18905,15 +19020,14 @@ KG
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section XVI
+Section 16
 MACHINERY AND MECHANICAL APPLIANCES; ELECTRICAL
 EQUIPMENT; PARTS THEREOF; SOUND RECORDERS AND
 REPRODUCERS, TELEVISION IMAGE AND SOUND RECORDERS
@@ -18930,9 +19044,9 @@ uses, of vulcanised rubber other than hard rubber (heading 40.16);
 (heading 43.03), of a kind used in machinery or mechanical appliances or
 for other technical uses;
 (c)  Bobbins, spools, cops, cones, cores, reels or similar supports, of any
-material (for example, Chapter 39, 40, 44 or 48 or Section XV);
+material (for example, Chapter 39, 40, 44 or 48 or Section 15);
 (d)  Perforated cards for Jacquard or similar machines (for example, Chapter
-39 or 48 or Section XV);
+39 or 48 or Section 15);
 (e)  Transmission or conveyor belts or belting, of textile material (heading
 59.10) or other articles of textile material for technical uses (heading
 59.11);
@@ -18940,17 +19054,17 @@ material (for example, Chapter 39, 40, 44 or 48 or Section XV);
 headings 71.02 to 71.04, or articles wholly of such stones of heading 71.16,
 except unmounted worked sapphires and diamonds for styli (heading
 85.22);
-(g)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+(g)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
 (h)  Drill pipe (heading 73.04);
-(i)  Endless belts of metal wire or strip (Section XV);
+(i)  Endless belts of metal wire or strip (Section 15);
 (j)  Articles of Chapter 82 or 83;
-(k)  Articles of Section XVII;
+(k)  Articles of Section 17;
 (l)  Articles of Chapter 90;
 (m)  Clocks, watches or other articles of Chapter 91;
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -18999,7 +19113,7 @@ For the purposes of these Notes, the  expression "machine" means any machine,
 machinery, plant, equipment, apparatus or appliance cited in the headings of
 Chapter 84 or 85.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19024,7 +19138,7 @@ articles for technical uses or parts thereof, of glass (heading 70.19 or
 of heading 85.25; or
 (f)  Hand-operated mechanical floor sweepers, not motorised (heading 96.03).
 2.
-Subject to the operation of Note 3 to Section XVI, a machine or appliance which
+Subject to the operation of Note 3 to Section 16, a machine or appliance which
 answers to a description in one or more of the headings 84.01 to 84.24 and at
 the same time to a description in one or other of the headings 84.25 to 84.80 is
 to be classified under the appropriate heading of the former group and not the
@@ -19049,7 +19163,7 @@ Heading 84.24 does not cover —
 Ink-jet printing machines (heading 84.43 or 84.71).
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -19094,7 +19208,7 @@ one or more other units; and
 (c)  It is able to accept or deliver data in a form (codes or signals) which can
 be used by the system.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19118,7 +19232,7 @@ Other steel balls are to be classified in heading 73.26.
 A machine which is used for more than one purpose is, for the purposes of
 classification, to be treated as if its principal purpose were its sole purpose.
 
-Subject to Note 2 to this Chapter and Note 3 to Section XVI, a machine the
+Subject to Note 2 to this Chapter and Note 3 to Section 16, a machine the
 principal purpose of which is not described in any heading or for which no one
 purpose is the principal purpose is, unless the context otherwise requires, to be
 classified in heading 84.79.  Heading 84.79 also covers machines for making
@@ -19166,7 +19280,7 @@ TON
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -19223,6 +19337,7 @@ NO.
 Other
 NO.
 22%
+
 8407.30.00
 Reciprocating piston engines of a kind
 used for the propulsion of vehicles of
@@ -19280,7 +19395,7 @@ NO.
 Turbo-jets, turbo-propellers and other
 gas turbines.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19296,6 +19411,7 @@ SCHEDULE 1
 Turbo-jets:
 NO.
 22%
+
 8411.20.00
 Turbo-propellers:
 NO.
@@ -19310,6 +19426,7 @@ NO.
 22%
 84.12
 Other engines and motors.
+
 8412.10.00
 Reaction engines other than turbo-jets
 NO.
@@ -19402,7 +19519,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -19506,7 +19623,7 @@ and apparatus, for liquids or gases.
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19607,7 +19724,7 @@ appliances; steam or sand blasting
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -19633,7 +19750,11 @@ Steam or sand blasting machines and
 similar jet projecting machines
 NO.
 22%
+
+
 Other appliances:
+
+
 8424.81.00
 Agricultural or horticultural
 NO.
@@ -19690,6 +19811,7 @@ NO.
 Other, bucket type
 NO.
 22%
+
 8428.33.00
 Other, belt type
 NO.
@@ -19719,7 +19841,7 @@ Other machinery
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19737,11 +19859,16 @@ graders, levellers, scrapers,
 mechanical shovels, excavators,
 shovel loaders, tamping machines and
 road rollers.
+
+
 - Bulldozers and angledozers:
+
+
 8429.11.00
 Track laying
 NO.
 22%
+
 8429.19.00
 Other
 NO.
@@ -19750,6 +19877,7 @@ NO.
 Graders and levellers
 NO.
 22%
+
 8429.30.00
 Scrapers
 NO.
@@ -19829,7 +19957,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -19846,6 +19974,7 @@ NO.
 22%
 Other harvesting machinery; threshing
 machinery:
+
 8433.51.00
 Combine harvester-threshers
 NO.
@@ -19943,7 +20072,7 @@ nuts or vegetables
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -19959,6 +20088,7 @@ SCHEDULE 1
 Other machinery
 NO.
 22%
+
 8438.90.00
 Parts
 NO.
@@ -20045,7 +20175,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20136,7 +20266,7 @@ Metal-rolling mills and rolls therefor.
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -20239,7 +20369,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20288,6 +20418,7 @@ With self-contained electric motor:
 Drills of all kinds
 NO.
 22%
+
 8467.22.00
 Saws
 NO.
@@ -20336,7 +20467,7 @@ machines.
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -20387,6 +20518,7 @@ NO.
 Desktop computers
 NO.
 22%
+
 8471.90.00
 Other
 NO.
@@ -20430,7 +20562,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20532,7 +20664,7 @@ or roller bearings; plain shaft bearings
 KG
 27%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -20582,11 +20714,14 @@ packings; mechanical seals.
 NO.
 22%
 84.85
+
 Machinery parts, not containing
 electrical connectors, insulators, coils,
 contacts or other electrical features,
 not specified or included elsewhere in
 this Chapter.
+
+
 8485.10.00
 Ships' or boats' propellers and blades
 therefor
@@ -20601,7 +20736,7 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20653,7 +20788,7 @@ however, be fitted with non-printed connecting elements.
 Thin- or thick-film circuits comprising passive and active elements obtained
 during the same technological process are to be classified in heading 85.42.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -20731,7 +20866,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20785,6 +20920,7 @@ NO.
 Mercuric oxide
 NO.
 22%
+
 8506.40.00
 Silver oxide
 NO.
@@ -20801,6 +20937,7 @@ NO.
 Other primary cells and primary batteries
 NO.
 22%
+
 8506.90.00
 Parts
 NO.
@@ -20847,7 +20984,7 @@ vacuum cleaners
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -20863,6 +21000,7 @@ SCHEDULE 1
 Floor polishers
 NO.
 22%
+
 8509.30.00
 Kitchen waste disposers
 NO.
@@ -20872,10 +21010,12 @@ Food grinders and mixers; fruit or
 vegetable juice extractors
 NO.
 22%
+
 8509.80.00
 Other appliances
 NO.
 22%
+
 8509.90.00
 Parts
 NO.
@@ -20888,6 +21028,7 @@ contained electric motor.
 NO.
 22%
 85.11
+
 Electrical ignition or starting
 equipment of a kind used for spark-
 ignition or compression-ignition
@@ -20898,11 +21039,14 @@ plugs and glow plugs, starter motors);
 generators (for example, dynamos,
 alternators) and cut-outs of a kind
 used in conjunction with such engines.
+
+
 Sparking plugs
 8511.10.10
 For motor vehicles
 HUN
 27%
+
 8511.10.20
 Other: including boats and aircraft
 HUN
@@ -20960,7 +21104,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -20971,6 +21115,7 @@ Customs Tariff Act (2023 Revision)
 
 
 Parts
+
 8511.90.10
 For Motor vehicles
 NO.
@@ -20980,11 +21125,14 @@ Other: including boats and aircrafts
 NO.
 22%
 85.12
+
 Electrical lighting or signalling
 equipment (excluding articles of
 heading 85.39), windscreen wipers,
 defrosters and demisters, of a kind
 used for cycles or motor vehicles.
+
+
 8512.10.00
 Lighting or visual signalling equipment of
 a kind used on bicycles
@@ -21015,6 +21163,7 @@ Windscreen wipers, defrosters and
 demisters
 
 
+
 8512.40.10
 For Motor vehicles
 NO.
@@ -21028,6 +21177,7 @@ Parts
 For Motor vehicles
 NO.
 27%
+
 8512.90.20
 Other
 NO.
@@ -21064,7 +21214,7 @@ not capable of cutting; electric
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -21141,6 +21291,7 @@ Other electro-thermic appliances
 Coffee or tea makers
 NO.
 22%
+
 8516.72.00
 Toasters
 NO.
@@ -21153,7 +21304,6 @@ NO.
 Electric heating resistors
 NO.
 22%
-
 8516.90.00
 Parts
 NO.
@@ -21170,7 +21320,7 @@ digital line systems; videophones:
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -21190,11 +21340,17 @@ NO.
 Other
 NO.
 22%
+
+
 Facsimile machines and teleprinters
+
+
+
 8517.21.00
 Facsimile machines
 NO.
 22%
+
 8517.22.00
 Teleprinters
 NO.
@@ -21236,6 +21392,7 @@ players, cassette-players and other
 sound reproducing apparatus, not
 incorporating a sound recording
 device:
+
 8519.10.00
 Coin- or disc-operated record-players
 NO.
@@ -21243,6 +21400,7 @@ NO.
 Other record-players
 NO.
 22%
+
 8519.21.00
 Without loudspeaker
 NO.
@@ -21277,7 +21435,7 @@ Other, cassette-type
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -21296,10 +21454,13 @@ $100.
 NO.
 0%
 85.20
+
 Magnetic tape recorders and other
 sound recording apparatus, whether or
 not incorporating a sound reproducing
 device.
+
+
 8520.10.00
 Dictating machines not capable of
 operating without an external source of
@@ -21343,16 +21504,20 @@ Chapter 37.
 NO.
 22%
 85.24
+
 Records, tapes and other recorded
 media for sound or other similarly
 recorded phenomena, including
 matrices and masters for the
 production of records, but excluding
 products of Chapter 37:
+
+
 8524.10.00
 Gramophone records
 NO.
 22%
+
 8524.30.00
 Discs for laser reading systems:
 NO.
@@ -21389,7 +21554,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -21489,7 +21654,7 @@ Other
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -21602,7 +21767,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -21648,6 +21813,7 @@ and other bases for the goods of heading
 85.37, not equipped with their apparatus
 NO.
 22%
+
 8538.90.00
 Other
 NO.
@@ -21667,6 +21833,7 @@ violet or infra-red lamps:
 Tungsten halogen
 NO.
 22%
+
 8539.22.00
 Other, of a power not exceeding 200 W
 and for a voltage exceeding 100 V
@@ -21706,7 +21873,7 @@ Other
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -21745,6 +21912,7 @@ crystals (solar systems) (Residential
 use only).
 NO.
 0%
+
 8541.12.00
 Diodes, transistors and similar
 semiconductor devices;
@@ -21809,7 +21977,7 @@ NO.
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -21849,15 +22017,14 @@ NO.
 
 
 
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section XVII
+Section 17
 VEHICLES, AIRCRAFT, VESSELS AND ASSOCIATED TRANSPORT
 EQUIPMENT
 Notes.
@@ -21871,8 +22038,8 @@ Section —
 (a)  Joints, washers or the like of any material (classified according to their
 constituent material or in heading 84.84) or other articles of vulcanised
 rubber other than hard rubber (heading 40.16);
-(b)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+(b)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
 (c)  Articles of Chapter 82 (tools);
 (d)  Articles of heading 83.06;
 (e)  Machines or apparatus of headings 84.01 to 84.79, or parts thereof; articles
@@ -21896,7 +22063,7 @@ For the purposes of this Section—
 under the appropriate heading of Chapter 87;
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -21944,7 +22111,7 @@ other parts of wheels;
 (d)  Buffers for rolling-stock; hooks and other coupling gear and corridor
 connections;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -22046,7 +22213,7 @@ NO.
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -22101,11 +22268,13 @@ NO.
 Road tractors for semi-trailers
 NO.
 29.50%
+
 8701.20.60
 Used road tractors for semi-trailers
 (valued $12,000 CIF and under)
 NO.
 29.50%
+
 8701.30.00
 Track-laying tractors
 NO.
@@ -22137,7 +22306,7 @@ compression-ignition
 internal
 combustion piston engine (diesel or semi-
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -22153,12 +22322,17 @@ diesel) and electric motor as motors for
 propulsion (any value)
 NO.
 5%
+
 8702.30.00
 Hybrid Motor vehicles for public transport
 of 10 or more persons, incl. driver, with
 both spark-ignition internal combustion
 reciprocating piston engine and electric
 motor as motors for propulsion (any value)
+
+
+
+
 NO.
 5%
 8702.40.00
@@ -22166,6 +22340,8 @@ Electric Motor vehicles for public transport
 of 10 or more persons, incl. driver, with
 only electric motor for propulsion (any
 value)
+
+
 NO.
 0%
 8702.90.00
@@ -22183,6 +22359,7 @@ Vehicles specially designed for travelling
 on snow; golf cars and similar vehicles
 NO.
 29.50%
+
 8703.10.12
 Go-Carts, All-terrain vehicles (ATV) and
 similar off road vehicles
@@ -22224,6 +22401,43 @@ Used vehicles valued $12,000 CIF and
 under
 NO.
 29.50%
+8703.30.10
+Valued up to $20,000
+8703.30.20
+Valued from $20,001 to $25,000
+NO.
+29.50%
+
+8703.30.30
+Valued from $25,001 to $30,000
+NO.
+32%
+8703.30.40
+Valued over $30,000
+NO.
+37%
+8703.30.60
+Used vehicles valued $12,000 CIF and
+under
+NO.
+42%
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 8703.40.10
 Hybrid motor vehicles for personal use with
@@ -22235,22 +22449,8 @@ plugging into an external source of electric
 power  (valued up to $29,999)
 
 
-
-
 NO.
 10%
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 8703.40.20
 Hybrid motor vehicles for commercial use
 with
@@ -22266,10 +22466,16 @@ motors
 for
 propulsion, other than those capable of
 being charged by plugging into an external
-source of electric power  (valued up to
+source of electric power (valued up to
 $29,999)
 NO.
 12%
+
+
+
+
+
+
 8703.40.30
 Hybrid motor vehicles for personal use with
 both spark-ignition internal combustion
@@ -22277,7 +22483,9 @@ reciprocating piston engine and electric
 motor as motors for propulsion, other than
 those capable of being charged by
 plugging into an external source of electric
-power  (valued $30,000 to $60,999)
+power (valued $30,000 to $60,999)
+
+
 NO.
 12%
 8703.40.40
@@ -22295,8 +22503,10 @@ motors
 for
 propulsion, other than those capable of
 being charged by plugging into an external
-source of electric power  (valued $30,000
-to $60,999)
+source of electric power (valued $30,000 to
+$60,999)
+
+
 NO.
 15%
 8703.40.50
@@ -22306,10 +22516,13 @@ reciprocating piston engine and electric
 motor as motors for propulsion, other than
 those capable of being charged by
 plugging into an external source of electric
-power  (valued $61,000 to $99,999)
+power (valued $61,000 to $79,999)
+
+
 NO.
 15%
-8703.40.60
+
+8703.40.55
 Hybrid motor vehicles for commercial use
 with
 both
@@ -22324,30 +22537,24 @@ motors
 for
 propulsion, other than those capable of
 being charged by plugging into an external
-source of electric power  (valued $61,000
-to $99,999)
+source of electric power (valued $61,000 to
+$79,999)
+
+
+
+
+
+
 NO.
+
+
+
+
+
+
 17%
 
-8703.40.70
-Hybrid motor vehicles for personal use with
-both spark-ignition internal combustion
-reciprocating piston engine and electric
-motor as motors for propulsion, other than
-those capable of being charged by
-plugging into an external source of electric
-power  (valued $100,000 and above)
-NO.
-17%
-8703.40.80
-Hybrid motor vehicles for commercial use
-with
-both
-spark-ignition
-internal
-combustion reciprocating piston engine
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -22359,6 +22566,67 @@ SCHEDULE 1
 
 
 
+
+8703.40.60
+Hybrid motor vehicles for personal use with
+both spark-ignition internal combustion
+reciprocating piston engine and electric
+motor as motors for propulsion, other than
+those capable of being charged by
+plugging into an external source of electric
+power (valued $80,000 to $99,999)
+
+
+
+
+
+
+NO.
+30%
+
+8703.40.65
+Hybrid motor vehicles for commercial use
+with
+both
+spark-ignition
+internal
+combustion reciprocating piston engine
+and
+electric
+motor
+as
+motors
+for
+propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $80,000 to
+$99,999)
+
+
+
+
+
+NO.
+34%
+
+8703.40.70
+Hybrid motor vehicles for personal use with
+both spark-ignition internal combustion
+reciprocating piston engine and electric
+motor as motors for propulsion, other than
+those capable of being charged by
+plugging into an external source of electric
+power (valued $100,000 and above)
+NO.
+34%
+
+8703.40.80
+Hybrid motor vehicles for commercial use
+with
+both
+spark-ignition
+internal
+combustion reciprocating piston engine
 and
 electric
 motor
@@ -22369,9 +22637,225 @@ propulsion, other than those capable of
 being charged by plugging into an external
 source of electric power (valued $100,000
 and above)
+
+
+
 NO.
-20%
+40%
+8703.50.10
+Hybrid motor vehicles for personal use
+with both compression-ignition internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, other than those capable of
+being charged by plugging into an
+external source of electric power (valued
+up to $29,999)
+NO.
+29.50%
+
+8703.50.20
+
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued up to
+$29,999)
+NO.
+10%
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8703.50.30
+
+Hybrid motor vehicles for personal use with
+both
+compression-ignition
+internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $30,000 to
+$60,999)
+NO.
+12%
+
+
+
+
+
+
+8703.50.40
+
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $30,000 to
+$60,999)
+NO.
+12%
+
+
+
+
+
+
+8703.50.50
+Hybrid motor vehicles for personal use with
+both
+compression-ignition
+internal
+combustion piston engine (diesel or
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $61,000 to
+$79,999)
+
+
+
+
+
+
+
+NO.
+15%
+
+
+803.50.55
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $61,000 to
+$79,999)
+
+
+NO.
+17%
+8703.50.60
+
+Hybrid motor vehicles for personal use with
+both
+compression-ignition
+internal
+combustion piston engine (diesel or
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $80,000 to
+$99,999)
+
+
+
+
+NO.
+30%
+8703.50.65
+Hybrid motor vehicles for commerciall use
+with both compression-ignition internal
+combustion piston engine (diesel or
+
+
+Customs Tariff Act (2026 Revision)
+
+SCHEDULE 1
+
+
+
+
+
+
+
+
+
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $80,000 to
+$99,999)
+
+
+NO.
+34%
+
+
+
+
+
+8703.50.70
+Hybrid motor vehicles for personal use with
+both
+compression-ignition
+internal
+combustion piston engine (diesel or
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $100,000
+and above)
+
+
+
+
+
+
+NO.
+34%
+
+
+
+
+
+
+
+8703.50.80
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or
+semidiesel) and electric motor as motors
+for propulsion, other than those capable of
+being charged by plugging into an external
+source of electric power (valued $100,000
+and above)
+
+NO.
+40%
+
+
+
+
+
+
+
+
+
 8703.60.10
+
 Hybrid motor vehicles for personal use with
 both spark-ignition internal combustion
 reciprocating piston engine and electric
@@ -22379,10 +22863,11 @@ motor as motors for propulsion, capable of
 being charged by plugging into an external
 source of electric power (valued up to
 $29,999)
+
 NO.
 10%
-
 8703.60.20
+
 Hybrid motor vehicles for commercial use
 with
 both
@@ -22399,10 +22884,11 @@ propulsion, capable of being charged by
 plugging into an external source of electric
 power (valued up to $29,999)
 
-
 NO.
 12%
+
 8703.60.30
+
 Hybrid motor vehicles for personal use with
 both spark-ignition internal combustion
 reciprocating piston engine and electric
@@ -22410,9 +22896,25 @@ motor as motors for propulsion, capable of
 being charged by plugging into an external
 source of electric power (valued $30,000 to
 $60,999)
+
+
+
 NO.
 12%
 8703.60.40
+
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
 Hybrid motor vehicles for commercial use
 with
 both
@@ -22428,20 +22930,27 @@ for
 propulsion, capable of being charged by
 plugging into an external source of electric
 power (valued $30,000 to $60,999)
+
+
 NO.
 15%
 8703.60.50
+
 Hybrid motor vehicles for personal use with
 both spark-ignition internal combustion
 reciprocating piston engine and electric
 motor as motors for propulsion, capable of
 being charged by plugging into an external
 source of electric power (valued $61,000 to
-$99,999)
+$79,999)
+
+
+
 NO.
 15%
 
-8703.60.60
+8703.60.55
+
 Hybrid motor vehicles for commercial use
 with
 both
@@ -22455,25 +22964,67 @@ as
 motors
 for
 propulsion, capable of being charged by
-
-
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 plugging into an external source of electric
-power (valued $61,000 to $99,999)
+power (valued $61,000 to $79,999)
+
 NO.
 17%
+
+
+
+
+
+
+8703.60.60
+
+Hybrid motor vehicles for commercial use
+with
+both
+spark-ignition
+internal
+combustion reciprocating piston engine
+and
+electric
+motor
+as
+motors
+for
+propulsion, capable of being charged by
+plugging into an external source of electric
+power (valued $80,000 to $99,999)
+
+
+
+NO.
+30%
+8703.60.65
+
+Hybrid motor vehicles for commercial use
+with
+both
+spark-ignition
+internal
+combustion reciprocating piston engine
+and
+electric
+motor
+as
+motors
+for
+propulsion, capable of being charged by
+plugging into an external source of electric
+power (valued $80,000 to $99,999)
+
+NO.
+34%
+
+
+
+
+
+
 8703.60.70
+
 Hybrid motor vehicles for personal use with
 both spark-ignition internal combustion
 reciprocating piston engine and electric
@@ -22481,9 +23032,27 @@ motor as motors for propulsion, capable of
 being charged by plugging into an external
 source of electric power (valued $100,000
 and above)
+
+
+
 NO.
-17%
+34%
+
+
+Customs Tariff Act (2026 Revision)
+
+SCHEDULE 1
+
+
+
+
+
+
+
+
+
 8703.60.80
+
 Hybrid motor vehicles for commercial use
 with
 both
@@ -22499,8 +23068,10 @@ for
 propulsion, capable of being charged by
 plugging into an external source of electric
 power (valued $100,000 and above)
+
+
 NO.
-20%
+40%
 
 
 Other
@@ -22510,168 +23081,9 @@ ignition internal combustion piston
 engine (diesel or semi-diesel):
 
 
-8703.30.10
-Valued up to $20,000
-NO.
-29.50%
-8703.30.20
-Valued from $20,001 to $25,000
-NO.
-32%
-8703.30.30
-Valued from $25,001 to $30,000
-NO.
-37%
-8703.30.40
-Valued over $30,000
-NO.
-42%
-8703.30.60
-Used vehicles valued $12,000 CIF and
-under
-NO.
-29.50%
-8703.50.10
-Hybrid motor vehicles for personal use with
-both
-compression-ignition
-internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued up to
-$29,999)
-NO.
-10%
-
-
-8703.50.20
-Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued up to
-$29,999)
-NO.
-12%
-
-
-
-
-
-
-
-
-
-8703.50.30
-Hybrid motor vehicles for personal use with
-both
-compression-ignition
-
-internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-NO.
-12%
-
-
-
-Customs Tariff Act (2023 Revision)
-
-SCHEDULE 1
-
-
-
-
-
-
-
-
-
-source of electric power (valued $30,000 to
-$60,999)
-
-
-8703.50.40
-Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued $30,000 to
-$60,999)
-NO.
-15%
-
-
-
-
-
-
-8703.50.50
-Hybrid motor vehicles for personal use with
-both
-compression-ignition
-internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued $61,000 to
-$99,999)
-NO.
-15%
-
-
-8703.50.60
-Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued $61,000 to
-$99,999)
-NO.
-17%
-
-
-8703.50.70
-Hybrid motor vehicles for personal use with
-both
-compression-ignition
-internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued $100,000
-and above)
-NO.
-17%
-
-
-8703.50.80
-Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
-combustion piston engine (diesel or semi-
-diesel) and electric motor as motors for
-propulsion, other than those capable of
-being charged by plugging into an external
-source of electric power (valued $100,000
-and above)
-NO.
-20%
-
-
 
 8703.70.10
+
 Hybrid motor vehicles for personal use with
 both
 compression-ignition
@@ -22683,14 +23095,6 @@ plugging into an external source of electric
 power (valued up to $29,999)
 NO.
 10%
-
-
-
-
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
 
 
 
@@ -22700,8 +23104,9 @@ Customs Tariff Act (2023 Revision)
 
 
 8703.70.20
+
 Hybrid motor vehicles for commercial use
-with  both  compression-ignition internal
+with both compression-ignition internal
 combustion piston engine (diesel or semi-
 diesel) and electric motor as motors for
 propulsion, capable of being charged by
@@ -22711,7 +23116,10 @@ NO.
 12%
 
 
+
+
 8703.70.30
+
 Hybrid motor vehicles for personal use with
 both
 compression-ignition
@@ -22726,8 +23134,9 @@ NO.
 
 
 8703.70.40
+
 Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
+with both compression-ignition internal
 combustion piston engine (diesel or semi-
 diesel) and electric motor as motors for
 propulsion, capable of being charged by
@@ -22737,7 +23146,9 @@ NO.
 15%
 
 
+
 8703.70.50
+
 Hybrid motor vehicles for personal use with
 both
 compression-ignition
@@ -22746,27 +23157,80 @@ combustion piston engine (diesel or semi-
 diesel) and electric motor as motors for
 propulsion, capable of being charged by
 plugging into an external source of electric
-power (valued $61,000 to $99,999)
+power (valued $61,000 to $79,999)
 NO.
 15%
 
 
 
 
-8703.70.60
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
+
+8703.70.55
+
 Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
+with both compression-ignition internal
 combustion piston engine (diesel or semi-
 diesel) and electric motor as motors for
 propulsion, capable of being charged by
 plugging into an external source of electric
-power (valued $61,000 to $99,999)
+power (valued $61,000 to $79,999)
 NO.
 17%
 
 
 
+
+
+
+8703.70.60
+
+Hybrid motor vehicles for personal use with
+both
+compression-ignition
+internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, capable of being charged by
+plugging into an external source of electric
+power (valued $80,000 to $99,999)
+NO.
+30%
+
+
+
+
+
+8703.70.65
+
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, capable of being charged by
+plugging into an external source of electric
+power (valued $80,000 to $99,999)
+NO.
+34%
+
+
+
+
+
+
 8703.70.70
+
 Hybrid motor vehicles for personal use with
 both
 compression-ignition
@@ -22777,17 +23241,60 @@ propulsion, capable of being charged by
 plugging into an external source of electric
 power (valued $100,000 and above)
 NO.
-17%
+34%
+
+
+
+
+
+
+
 
 
 8703.70.80
-Hybrid motor vehicles for commercial use
-with both  compression-ignition internal
-combustion piston engine (diesel or semi-
-NO.
-20%
 
-Customs Tariff Act (2023 Revision)
+Hybrid motor vehicles for commercial use
+with both compression-ignition internal
+combustion piston engine (diesel or semi-
+diesel) and electric motor as motors for
+propulsion, capable of being charged by
+plugging into an external source of electric
+power (valued $100,000 and above)
+NO.
+40%
+
+
+
+8703.80.10
+
+Electric motor vehicles for personal use
+(valued up to $29,999)
+NO.
+0%
+
+
+
+
+
+
+8703.80.20
+
+Electric motor vehicles for commercial use
+(valued up to $29,999)
+
+NO.
+
+
+5%
+
+8703.80.30
+Electric motor vehicles for personal use
+(valued $30,000 to $60,999)
+
+NO.
+5%
+
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -22799,54 +23306,74 @@ SCHEDULE 1
 
 
 
-diesel) and electric motor as motors for
-propulsion, capable of being charged by
-plugging into an external source of electric
-power (valued $100,000 and above)
-
-
-8703.80.10
-Electric motor vehicles for personal use
-(valued up to $29,999)
-NO.
-0%
-8703.80.20
-Electric motor vehicles for commercial use
-(valued up to $29,999)
-NO.
-5%
-8703.80.30
-Electric motor vehicles for personal use
-(valued $30,000 to $60,999)
-NO.
-5%
 8703.80.40
+
 Electric motor vehicles for commercial use
 (valued $30,000 to $60,999)
 NO.
 10%
+
+
 8703.80.50
+
 Electric motor vehicles for personal use
-(valued $61,000 to $99,999)
+(valued $61,000 to $79,999)
 NO.
 10%
-8703.80.60
-Electric motor vehicles for commercial use
-(valued $61,000 to $99,999)
+
+
+
+
+
+8703.80.55
+
+Electric motor vehicles for commerciall use
+(valued $61,000 to $79,999)
 NO.
 15%
+
+
+
+
+
+8703.80.60
+
+Electric motor vehicles for personal use
+(valued $80,000 to $99,999)
+NO.
+20%
+
+
+
+
+
+
+8703.80.65
+
+Electric motor vehicles for commercial use
+(valued $80,000 to $99,999)
+NO.
+30%
+
+
+
+
 
 8703.80.70
+
 Electric motor vehicles for personal use
 (valued $100,000 and above)
 NO.
-15%
+30%
 8703.80.80
+
 Electric motor vehicles for commercial use
 (valued $100,000 and above)
 NO.
-17%
+34%
+
 8703.80.87
+
 Electric
 motor
 vehicles
@@ -22871,18 +23398,21 @@ NO.
 Valued over $30,000
 NO.
 42%
-87.04
 Motor vehicles for the transport of
 goods.
+87.04
 8704.10.00
 Other
-NO.
-29.50%
 8704.10.60
 Used vehicles valued $12,000 CIF and
 under
 NO.
 29.50%
+
+
+
+
+
 87.05
 8705.00.00
 Special purpose motor vehicles, other
@@ -22896,8 +23426,13 @@ mobile radiological units).
 NO.
 29.50%
 
+
+
+
+
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -22912,23 +23447,44 @@ Customs Tariff Act (2023 Revision)
 Chassis fitted with engines, for the
 motor vehicles of headings 87.01 to
 87.05.
+
 NO.
-27%
+27.00%
 87.07
 8707.00.00
+
 Bodies (including cabs), for the motor
 vehicles of headings 87.01 to 87.05.
 NO.
 27%
+
+
 87.08
+
 Parts and accessories of the motor
 vehicles of headings 87.01 to 87.05.
+
+
+
+
+
+
+
 8708.10.00
 Bumpers and parts thereof
 NO.
 27%
+
+
 Other parts and accessories of bodies
 (including cabs):
+
+
+
+
+
+
+
 8708.21.00
 Safety seat belts
 NO.
@@ -22937,12 +23493,22 @@ NO.
 Other
 NO.
 27%
+
+
 Brakes and servo-brakes and parts
 thereof:
+
+
+
+
+
+
+
 8708.31.00
 Mounted brake linings
 NO.
 27%
+
 8708.39.00
 Other
 NO.
@@ -22951,12 +23517,16 @@ NO.
 Gear boxes
 NO.
 27%
+
 8708.50.00
+
 Drive-axles with differential, whether or
 not provided with other transmission
 components
+
 NO.
 27%
+
 8708.60.00
 Non-driving axles and parts thereof
 NO.
@@ -22966,6 +23536,11 @@ Road wheels and parts and accessories
 thereof
 NO.
 27%
+
+
+
+
+
 8708.80.00
 Suspension shock-absorbers
 NO.
@@ -22988,33 +23563,21 @@ Steering wheels, steering columns and
 steering boxes
 NO.
 27%
+
+
+
+
+
+
 8708.99.00
 Other
 NO.
 27%
-87.09
-
 Works trucks, self-propelled, not fitted
 with lifting or handling equipment, of
 the type used in factories, warehouses,
-dock areas or airports for short
-distance transport of goods; tractors of
-the type used on railway station
-platforms;
-parts
-of
-the
-foregoing
-vehicles.
 
-
-Vehicles:
-8709.11.00
-Electrical
-NO.
-0%
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -23026,6 +23589,21 @@ SCHEDULE 1
 
 
 
+dock areas or airports for short
+distance transport of goods; tractors
+of the type used on railway station
+platforms; parts of the foregoing
+vehicles.
+87.09
+
+Vehicles:
+
+
+8709.11.00
+Electrical
+NO.
+0%
+
 8709.19.00
 Other
 NO.
@@ -23034,6 +23612,11 @@ NO.
 Parts
 NO.
 27%
+
+
+
+
+
 87.10
 8710.00.00
 Tanks and other armoured fighting
@@ -23043,53 +23626,128 @@ vehicles.
 NO.
 29.50%
 87.11
-Motorcycles (including mopeds) and
-cycles fitted with an auxiliary motor,
-with or without side-cars; side-cars.
 8711.10.00
 With reciprocating internal combustion
 piston engine of a cylinder capacity not
 exceeding 90 cc
 NO.
+29.50%
+
+
+
+
+
+8711.10.00
+
+With reciprocating internal combustion
+piston engine of a cylinder capacity not
+exceeding 90 cc
+
+NO.
 32%
+
+
+
+
+
+
 8711.60.00
 Motorcycles, incl. mopeds, with electric
 motor for propulsion
 NO.
 0%
+
+
+
+
+
 8711.90.00
 Other: Motorcycles over 90 cc
 NO.
 37%
-
 8711.90.20
 Electric bicycles (incl. electric unicycles,
 hover boards, scooters and quad cycles
 etc.)
 NO.
 0%
+
+
+
+
+
+
+8711.90.20
+
+Electric bicycles (incl. electric unicycles,
+hover boards, scooters and quad cycles
+etc.)
+
+
+NO.
+0%
+
+
+
+
+
+
 8711.90.25
 Hybrid motorcycles
 NO.
 15%
+
+
+
+
+
 8711.90.50
 Segway
 NO.
-10%
+15%
+
+
+
+
+
 87.12
 8712.00.00
 Bicycles and other cycles (including
 delivery tricycles), not motorised.
 NO.
-0%
+10%
+
+
+
+
+
 87.13
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
 Carriages
 for
 disabled
 persons,
 whether or not motorised or otherwise
 mechanically propelled.
+NO.
+0%
+
+
 Not mechanically propelled:
+
+
+
 8713.10.10
 Not mechanically propelled (Commercial)
 NO.
@@ -23099,6 +23757,7 @@ Not mechanically propelled (Non-
 commercial)
 NO.
 0%
+
 8713.10.30
 Mechanically propelled (Commercial)
 NO.
@@ -23111,10 +23770,19 @@ NO.
 Other
 NO.
 0%
-87.14
+
+
 Parts and accessories of vehicles of
-headings 87.11 to 87.13. Of motorcycles
-(including mopeds):
+headings 87.11 to 87.13. Of
+motorcycles (including mopeds):
+
+
+
+
+
+
+
+87.14
 8714.11.00
 Saddles
 KG
@@ -23123,7 +23791,6 @@ KG
 Of carriages for disabled persons
 KG
 0%
-
 8714.91.00
 Frames and forks, and parts thereof
  NO.
@@ -23132,36 +23799,31 @@ Frames and forks, and parts thereof
 Wheels rims and spokes
 KG
 22%
+
 8714.93.00
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
-Hubs, other than coaster braking hubs and
-hub brakes, and free-wheel sprocket-
+Hubs, other than coaster braking hubs
+and hub brakes, and free-wheel sprocket-
 wheels
- NO.
+KG
 22%
+
+
+
+
+
 8714.94.00
 Brakes, including coaster braking hubs
 and hub brakes, and parts thereof
  NO.
 22%
+
 8714.95.00
 Saddles
-NO.
+ NO.
 22%
 8714.96.00
 Pedals and crank-gear, and parts thereof
-KG
+NO.
 22%
 8714.99.00
 Other
@@ -23178,10 +23840,7 @@ NO.
 22%
 87.16
 8716.00.00
-Trailers
-and
-semi-trailers;
-other
+Trailers and semi-trailers; other
 vehicles, not mechanically propelled;
 parts thereof.
 NO.
@@ -23190,9 +23849,26 @@ NO.
 
 
 
-Customs Tariff Act (2023 Revision)
+
+
+
+
+
+
+
+
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
+
+
+
+
+
+
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -23217,7 +23893,7 @@ Measure
 Rate of
 Duty
 88.01
-8801.00.00
+ 8801.00.00
 Balloons and dirigibles; gliders, hang
 gliders and other non-powered aircraft.
    NO.
@@ -23257,8 +23933,9 @@ parts of the foregoing articles.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -23306,6 +23983,7 @@ Inflatable
 Inflatable: Up to 18 feet
 NO.
 0%
+
 8903.10.20
 Inflatable: Over 18 feet
 NO.
@@ -23362,9 +24040,8 @@ Tugs and pusher craft.
 NO.
 12%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -23406,14 +24083,14 @@ TON
 
 
 
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
 
-Section XVIII
+Section 18
 OPTICAL, PHOTOGRAPHIC, CINEMATOGRAPHIC, MEASURING,
 CHECKING, PRECISION, MEDICAL OR SURGICAL INSTRUMENTS
 AND APPARATUS; CLOCKS AND WATCHES; MUSICAL
@@ -23433,15 +24110,15 @@ of composition leather (heading 42.04) or of textile material (heading
 (b)  Supporting belts or other support articles of textile material, whose
 intended effect on the organ to be supported or held derives solely from
 their elasticity (for example, maternity belts, thoracic support bandages,
-abdominal support bandages, supports for joints or muscles) (Section XI);
+abdominal support bandages, supports for joints or muscles) (Section 11);
 (c)  Refractory goods of heading 69.03; ceramic wares for laboratory, chemical
 or other technical uses, of heading 69.09;
 (d)  Glass mirrors, not optically worked, of heading 70.09, or mirrors of base
 metal or of precious metal, not being optical elements (heading 83.06 or
 Chapter 71);
 (e)  Goods of heading 70.07, 70.08, 70.11, 70.14, 70.15 or 70.17;
-(f)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV) or similar goods of plastics (Chapter 39);
+(f)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15) or similar goods of plastics (Chapter 39);
 (g)  Pumps incorporating measuring devices, of heading 84.13; weight-
 operated counting or checking machinery, or separately presented weights
 for balances (heading 84.23); lifting or handling machinery (headings
@@ -23451,9 +24128,8 @@ heading 84.66, including fittings with optical devices for reading the scale
 (for example, "optical" dividing heads) but not those which are in
 themselves essentially optical instruments (for example, alignment
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -23481,7 +24157,7 @@ heading 85.44;
 (k)  Capacity measures, which are to be classified according to their constituent
 material; or
 (l)  Spools, reels or similar supports (which are to be classified according to
-their constituent material, for example, in heading 39.23 or Section XV).
+their constituent material, for example, in heading 39.23 or Section 15).
 2.
 Subject to Note 1 above, parts and accessories for machines, apparatus,
 instruments or articles of this Chapter are to be classified according to the
@@ -23496,19 +24172,20 @@ machine, instrument or apparatus of heading 90.10, 90.13 or 90.31) are to
 be classified with the machines, instruments or apparatus of that kind;
 (c) All other parts and accessories are to be classified in heading 90.33.
 3.
-The provisions of Note 4 to Section XVI apply also to this Chapter.
+The provisions of Note 4 to Section 16 apply also to this Chapter.
 4.
 Heading 90.05 does not apply to telescopic sights for fitting to arms, periscopic
 telescopes for fitting to submarines or tanks, or to telescopes for machines,
-appliances, instruments or apparatus of this Chapter or Section XVI; such
+appliances, instruments or apparatus of this Chapter or Section 16; such
 telescopic sights and telescopes are to be classified in heading 90.13.
 5.
 Measuring or checking optical instruments, appliances or machines which, but
 for this Note, could be classified both in heading 90.13 and in heading 90.31 are
 to be classified in heading 90.31.
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -23563,7 +24240,6 @@ mirrors and other optical elements, of
 any material, unmounted, other than
 such elements of glass not optically
 worked.
-
 9001.10.00
 Optical fibres, optical fibre bundles and
 cables
@@ -23587,9 +24263,8 @@ Spectacle lenses of glass
 PRS
 0%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -23603,6 +24278,7 @@ SCHEDULE 1
 Spectacle lenses of other materials
 PRS
 0%
+
 9001.90.00
 Other
 PRS
@@ -23614,7 +24290,11 @@ mounted, being parts of or fittings for
 instruments or apparatus, other than
 such elements of glass not optically
 worked.
+
+
 Objective lenses:
+
+
 9002.10.10
 For Cameras
 NO.
@@ -23651,6 +24331,7 @@ corrective, protective or other.
 Sunglasses
 DOZ
 0%
+
 9004.90.00
 Other
 DOZ
@@ -23701,8 +24382,9 @@ or criminological purposes
 NO.
 0%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -23716,6 +24398,7 @@ Customs Tariff Act (2023 Revision)
 Instant print cameras
 NO.
 0%
+
 9006.50.00
 Other cameras:
 NO.
@@ -23725,15 +24408,19 @@ Photographic flashlight apparatus and
 flashbulbs:
 NO.
 0%
+
 9006.90.00
 Parts and accessories:
 NO.
 0%
 90.07
+
 Cinematographic cameras and
 projectors, whether or not
 incorporating sound recording or
 reproducing apparatus.
+
+
 Cameras:
 
 9007.11.00
@@ -23806,9 +24493,8 @@ Direct write-on-wafer apparatus
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -23822,6 +24508,7 @@ SCHEDULE 1
 Step and repeat aligners
 NO.
 22%
+
 9010.49.00
 Other
 NO.
@@ -23832,6 +24519,7 @@ photographic (including cinematographic)
 laboratories; negatoscopes
 NO.
 22%
+
 9010.60.00
 Projection screens
 NO.
@@ -23870,6 +24558,7 @@ Microscopes other than optical
 microscopes; diffraction apparatus
 NO.
 22%
+
 9012.90.00
 Parts and accessories
 NO.
@@ -23888,7 +24577,7 @@ Telescopic sights for fitting to arms;
 periscopes; telescopes designed to form
 parts of machines, appliances,
 instruments or apparatus of this Chapter
-or Section XVI
+or Section 16
 NO.
 22%
 9013.20.00
@@ -23905,6 +24594,7 @@ Parts and accessories
 NO.
 22%
 90.14
+
 Direction finding compasses; other
 navigational instruments and
 appliances.
@@ -23926,8 +24616,9 @@ Other instruments and appliances
 NO.
 22%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -23949,6 +24640,7 @@ hydrological, meteorological or
 geophysical instruments and
 appliances, excluding compasses;
 rangefinders.
+
 9015.10.00
 Rangefinders
 NO.
@@ -24018,12 +24710,15 @@ Parts and accessories
 NO.
 22%
 90.18
+
 Instruments and appliances used in
 medical, surgical, dental or veterinary
 sciences, including scintigraphic
 apparatus, other electro-medical
 apparatus and sight-testing
 instruments.
+
+
 
 
 Electro-diagnostic apparatus
@@ -24037,9 +24732,8 @@ Electro-cardiographs
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -24053,6 +24747,7 @@ SCHEDULE 1
 Ultrasonic scanning apparatus
 NO.
 22%
+
 9018.13.00
 Magnetic resonance imaging apparatus
 NO.
@@ -24103,20 +24798,18 @@ Other ophthalmic instruments and
 appliances
 NO.
 22%
+
 9018.90.00
 Other instruments and appliances
 NO.
 22%
 90.19
-
 Mechano-therapy appliances; massage
 apparatus; psychological aptitude-
 testing apparatus; ozone therapy,
 oxygen therapy, aerosol therapy,
 artificial respiration or other
 therapeutic respiration apparatus.
-
-
 9019.10.00
 Mechano-therapy appliances; massage
 apparatus; psychological aptitude-testing
@@ -24154,8 +24847,9 @@ Orthopaedic or fracture appliances
 NO.
 0%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -24169,7 +24863,11 @@ Customs Tariff Act (2023 Revision)
 Artificial teeth and dental fittings:
 NO.
 22%
+
+
 Other artificial parts of the body:
+
+
 9021.31.00
 Artificial joints
 NO.
@@ -24183,6 +24881,7 @@ Hearing aids, excluding parts and
 accessories
 NO.
 0%
+
 9021.50.00
 Pacemakers for stimulating heart
 muscles, excluding parts and accessories
@@ -24251,9 +24950,8 @@ or checking the flow or level of liquids
 NO.
 0%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -24355,8 +25053,9 @@ included
 NO.
 0%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -24469,9 +25168,8 @@ Other
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -24486,10 +25184,13 @@ Parts and accessories
 NO.
 22%
 90.31
+
 Measuring or checking instruments,
 appliances and machines, not
 specified or included elsewhere in this
 Chapter; profile projectors.
+
+
 9031.10.00
 Machines for balancing mechanical parts
 NO.
@@ -24570,8 +25271,9 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -24584,11 +25286,10 @@ This Chapter does not cover —
 (a)  Clock or watch glasses or weights (classified according to their constituent
 material);
 (b)  Watch chains (heading 71.13 or 71.17, as the case may be);
-(c)  Parts of general use defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39) or of precious
-metal or metal clad with precious metal (generally heading 71.15); clock
-or watch springs are, however, to be classified as clock or watch parts
-(heading 91.14);
+(c)  Parts of general use defined in Note 2 to Section 15, of base metal (Section
+15), or similar goods of plastics (Chapter 39) or of precious metal or metal
+clad with precious metal (generally heading 71.15); clock or watch springs
+are, however, to be classified as clock or watch parts (heading 91.14);
 (d)  Bearing balls (heading 73.26 or 84.82, as the case may be);
 (e)  Articles of heading 84.12 constructed to work without an escapement;
 (f)  Ball bearings (heading 84.82); or
@@ -24638,9 +25339,8 @@ other than those of heading 91.01.
 NO.
 7%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -24660,6 +25360,7 @@ NO.
 Instrument panel clocks and clocks of
 a similar type for vehicles, aircraft,
 spacecraft or vessels.
+
 9104.00.10
 For Motor Vehicles
 NO.
@@ -24669,11 +25370,15 @@ Other
 NO.
 22%
 91.05
+
 Other clocks.
+
+
 9105.10.00
 Alarm clocks:
 NO.
 22%
+
 9105.20.00
 Wall clocks:
 NO.
@@ -24744,7 +25449,6 @@ NO.
 Clock cases and cases of a similar
 type for other goods of this Chapter,
 and parts thereof.
-
 9112.20.00
 Cases
 NO.
@@ -24762,8 +25466,9 @@ NO.
 91.14
 Other clock or watch parts.
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -24777,6 +25482,7 @@ Customs Tariff Act (2023 Revision)
 Springs, including hair-springs
 NO.
 22%
+
 9114.20.00
 Jewels
 NO.
@@ -24797,9 +25503,8 @@ NO.
 
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -24809,8 +25514,8 @@ Chapter 92 - Musical instruments; parts and accessories of such articles
 92. Notes.
 1.
 This Chapter does not cover —
-(a)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+(a)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
 (b)  Microphones,
 amplifiers,
 loud-speakers,
@@ -24891,8 +25596,9 @@ organs, guitars, accordions).
 NO.
 0%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -24940,7 +25646,10 @@ NO.
 Musical instrument strings
 NO.
 0%
+
+
 Other:
+
 
 9209.91.00
 Parts and accessories for pianos
@@ -24969,14 +25678,13 @@ NO.
 
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
 
-Section XIX
+Section 19
 ARMS AND AMMUNITION; PARTS AND ACCESSORIES THEREOF
 
 93.
@@ -24986,8 +25694,8 @@ Chapter 93 - Arms and ammunition; parts and accessories thereof
 This Chapter does not cover —
  (a)  Goods of Chapter 36 (for example, percussion caps, detonators, signalling
 flares);
- (b)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+ (b)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
  (c)  Armoured fighting vehicles (heading 87.10);
  (d) Telescopic sights or other optical devices suitable for use with arms, unless
 mounted on a firearm or presented with the firearm on which they are
@@ -25043,8 +25751,9 @@ rifles
 NO.
 102%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -25059,6 +25768,7 @@ Other sporting, hunting or target-shooting
 rifles
 NO.
 102%
+
 9303.90.00
 Other: For farmers
 NO.
@@ -25101,6 +25811,7 @@ Cayman Islands Sport Shooting
 Association
 NO.
 22%
+
 9305.29.15
 Other: For Members of the Cayman
 Islands Sport Shooting Association
@@ -25136,12 +25847,8 @@ for captive-bolt humane killers and parts
 thereof
 THS
 42%
-
-
 Shotgun cartridges and parts thereof;
 air gun pellets:
-
-
 9306.21.00
 Cartridges
 THS
@@ -25160,9 +25867,8 @@ Other cartridges and parts thereof
 THS
 42%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25187,13 +25893,14 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
 
-Section XX
+Section 20
 MISCELLANEOUS MANUFACTURED ARTICLES
 
 94.
@@ -25209,8 +25916,8 @@ This Chapter does not cover —
 (b)  Mirrors designed for placing on the floor or ground (for example, cheval-
 glasses (swing-mirrors)) of heading 70.09;
 (c)  Articles of Chapter 71;
-(d)  Parts of general use as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39), or safes of heading
+(d)  Parts of general use as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39), or safes of heading
 83.03;
 (e)  Furniture specially designed as parts of refrigerating or freezing equipment
 of heading 84.18; furniture specially designed for sewing machines
@@ -25232,9 +25939,8 @@ The articles (other than parts) referred to in headings 94.01 to 94.03 are to be
 classified in those headings only if they are designed for placing on the floor or
 ground.
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25291,6 +25997,7 @@ Seats other than garden seats or camping
 equipment, convertible into beds
 NO.
 22%
+
 9401.50.00
 Seats of cane, osier, bamboo or similar
 materials
@@ -25300,6 +26007,7 @@ NO.
 Other seats, with wooden frames:
 NO.
 22%
+
 9401.70.00
 Other seats, with metal frames:
 NO.
@@ -25323,8 +26031,9 @@ chairs, having rotating as well as both
 NO.
 22%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -25340,10 +26049,12 @@ parts of the foregoing articles.
 Other furniture and parts thereof.
 NO.
 22%
+
 9403.10.00
 Metal furniture of a kind used in offices
 NO.
 22%
+
 9403.20.00
 Other metal furniture
 NO.
@@ -25428,9 +26139,8 @@ Non-electrical lamps and lighting fittings
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25445,6 +26155,7 @@ Illuminated signs, illuminated name-plates
 and the like
 NO.
 22%
+
 9405.90.00
 Parts:
 NO.
@@ -25458,8 +26169,9 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -25473,7 +26185,7 @@ This Chapter does not cover —
 (a)  Christmas tree candles (heading 34.06);
 (b)  Fireworks or other pyrotechnic articles of heading 36.04;
 (c)  Yarns, monofilament, cords or gut or the like for fishing, cut to length but
-not made up into fishing lines, of Chapter 39, heading 42.06 or Section XI;
+not made up into fishing lines, of Chapter 39, heading 42.06 or Section 11;
 (d)  Sports bags or other containers of heading 42.02, 43.03 or 43.04;
 (e)  Sports clothing or fancy dress, of textiles, of Chapter 61 or 62;
 (f)  Textile flags or bunting, or sails for boats, sailboards or land craft, of
@@ -25483,15 +26195,15 @@ of Chapter 64, or sports headgear of Chapter 65;
 (h)  Walking-sticks, whips, riding-crops or the like (heading 66.02), or parts
 thereof (heading 66.03);
 (i)  Unmounted glass eyes for dolls or other toys, of heading 70.18;
-(j)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+(j)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
 (k)  Bells, gongs or the like of heading 83.06;
 (l)  Pumps for liquids (heading 84.13), filtering or purifying machinery and
 apparatus for liquids or gases (heading 84.21), electric motors (heading
 85.01), electric transformers (heading 85.04) or radio remote control
 apparatus (heading 85.26);
 (m)  Sports vehicles (other than bobsleighs, toboggans and the like) of Section
-XVII;
+17;
 (n)  Children's bicycles (heading 87.12);
 (o)  Sports craft such as canoes and skiffs (Chapter 89), or their means of
 propulsion (Chapter 44 for such articles made of wood);
@@ -25503,9 +26215,8 @@ propulsion (Chapter 44 for such articles made of wood);
 (t)  Racket strings, tents or other camping goods, or gloves, mittens and mitts
 (classified according to their constituent material).
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25556,6 +26267,7 @@ Electric trains, including tracks, signals
 and other accessories therefor
 NO.
 22%
+
 9503.20.00
 Reduced-size ("scale") model assembly
 kits, whether or not working models,
@@ -25563,6 +26275,7 @@ excluding those of subheading
 9503.10.00.
 NO.
 22%
+
 9503.30.00
 Other construction sets and constructional
 toys
@@ -25617,8 +26330,9 @@ Articles and accessories for billiards
 NO.
 22%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -25635,6 +26349,7 @@ other similar articles, other than bowling
 alley equipment
 NO.
 22%
+
 9504.40.00
 Playing cards
 PKS
@@ -25673,6 +26388,7 @@ Water-skis, surf-boards, sailboards and
 other water-sport equipment:
 NO.
 22%
+
 9506.30.00
 Golf clubs and other golf equipment:
 NO.
@@ -25681,6 +26397,7 @@ NO.
 Articles and equipment for table-tennis
 NO.
 22%
+
 9506.50.00
 Tennis, badminton or similar rackets,
 whether or not strung:
@@ -25726,9 +26443,8 @@ theatres.
 NO.
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25743,6 +26459,8 @@ Travelling circuses and travelling
 menageries
 NO.
 22%
+
+
 Other
 NO.
 22%
@@ -25751,8 +26469,9 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -25765,10 +26484,10 @@ This Chapter does not cover —
 (a)  Pencils for cosmetic or toilet uses (Chapter 33);
 (b)  Articles of Chapter 66 (for example, parts of umbrellas or walking-sticks);
 (c)  Imitation jewellery (heading 71.17);
-(d)  Parts of general use, as defined in Note 2 to Section XV, of base metal
-(Section XV), or similar goods of plastics (Chapter 39);
+(d)  Parts of general use, as defined in Note 2 to Section 15, of base metal
+(Section 15), or similar goods of plastics (Chapter 39);
 (e)  Cutlery or other articles of Chapter 82 with handles or other parts of
-carving or moulding materials;  heading 96.01 or 96.02 applies, however,
+carving or moulding materials; heading 96.01 or 96.02 applies, however,
 to separately presented handles or other parts of such articles;
 (f)  Articles of Chapter 90 (for example, spectacle frames (heading 90.03),
 mathematical drawing pens (heading 90.17), brushes of a kind specialised
@@ -25805,9 +26524,8 @@ Articles of this Chapter, other than those of headings 96.01 to 96.06 or 96.15,
 remain classified in the Chapter whether or not composed wholly or partly of
 precious metal or metal clad with precious metal, of natural or cultured pearls,
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -25892,8 +26610,9 @@ brushes
 NO.
 22%
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26006,9 +26725,8 @@ Ribbons
 DOZ
 22%
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26073,13 +26791,14 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
 
-Section XXI
+Section 21
 WORKS OF ART, COLLECTORS PIECES AND ANTIQUES
 
 97.
@@ -26117,9 +26836,8 @@ Note are to be classified separately.
 
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 1
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26143,6 +26861,7 @@ drawings of heading 49.06 and other
 than hand-painted or hand-decorated
 manufactured articles; collages and
 similar decorative plaques.
+
 9701.10.00
 Paintings, drawings and pastels
 NO.
@@ -26191,13 +26910,14 @@ NO.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
 
 
 
 
-Section XXII
+Section 22
 OTHER SPECIAL CLASSIFICATION PROVISIONS
 
 98.
@@ -26254,11 +26974,8 @@ NO.
 
 
 
-
-
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 2
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26307,8 +27024,9 @@ loaders (Heading 84.29), Special purpose motor vehicles breakdown lorries
 29.5%, heading 84.29 at 22% & heading 87.05 at 29.5%.
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 2
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26350,9 +27068,8 @@ officer of the Customs Department, are reasonable for the period of the
 intended visit.
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 2
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26401,8 +27118,9 @@ be expected to carry, regardless of whether the items are new or used.
 6. Equipment and appliances for the relief of the seriously bodily disabled
 Notes:
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 2
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26461,9 +27179,8 @@ fishing vessels.
 
 Notes:
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 2
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26520,8 +27237,9 @@ magazines.
 
 Notes:
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 2
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26579,9 +27297,8 @@ future members.
 
 Notes:
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 2
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26593,8 +27310,9 @@ who are residing in the Islands.
 
 
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 3
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26688,9 +27406,8 @@ $5.00
 
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 4
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26729,7 +27446,7 @@ Unpackaged goods —
 $2.00 per day
 Part 3
 (section 4(3))
-Charges for removal to the Queen's Warehouse
+Charges for removal to the King's Warehouse
 Goods in packages —
     For each 100 lbs or part thereof
 $1.00 per package
@@ -26737,8 +27454,9 @@ Unpackaged goods —
     For each 100 lbs or part thereof
 $1.00 per package
 
+Customs Tariff Act (2026 Revision)
+
 SCHEDULE 4
-Customs Tariff Act (2023 Revision)
 
 
 
@@ -26747,7 +27465,7 @@ Customs Tariff Act (2023 Revision)
 
 Part 4
 (section 4(4))
-Charges for storage in the Queen's warehouse
+Charges for storage in the King's warehouse
 Goods in packages —
     For each 100 lbs or part thereof
 $2.00 per package per day
@@ -26757,9 +27475,8 @@ $2.00 per day
 
 
 
-Customs Tariff Act (2023 Revision)
-
 SCHEDULE 5
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26772,43 +27489,71 @@ Part 1
 Imported Goods in respect of which Environmental Tax is chargeable
 Imported Goods
 Environmental Tax
-Used automobiles, automotives and other
-mechanically propelled vehicles of not more
-than $12,000 C.I.F. value (other than
-construction and mining machinery (Tariff
-codes 8429.11.00, 8429.19.00, 8429.20.00,
-8429.30.00,
-8429.40.00,
-8429.51.00,
-8429.52.00, 8429.59.00 and 8430.00.00),
-mowers for lawns, parks or sporting-grounds
-(Tariff code 8433.19.00), Golf and Go-carts,
-All Terrain vehicles (ATVs) and similar off
-road vehicles (Tariff codes 8703.10.10 and
-8703.10.12) and motor cycles (Tariff codes
-8711.10.00 and 8711.90.00)).
+Any motor vehicle (whether electric, hybrid
+or otherwise) valued at $79,999 or less for
+cost, insurance and freight (other than goods
+under headings 84.29 and 84.30, mowers for
+lawns, parks or sports-grounds under
+heading
+8433.11.00,
+8433.19.00
+and
+8433.20.00, golf cars, go-carts, all-terrain
+vehicles (ATVs) and similar off-road
+vehicles under heading 87.03, and motor
+cycles under heading 87.11)
 $1,000
+Any motor vehicle (whether electric, hybrid
+or otherwise) valued at $80,000 or more for
+cost, insurance and freight (other than goods
+under headings 84.29 and 84.30, mowers for
+lawns, parks or sports-grounds under
+heading
+8433.11.00,
+8433.19.00
+and
+8433.20.00, golf cars, go-carts, all-terrain
+vehicles (ATVs) and similar off-road
+vehicles under heading 87.03, and motor
+cycles under heading 87.11)
+$2,000
+(2) Subparagraph (1) does not apply in respect of goods for which an importer provides
+documentary evidence that arrangements had been made for importation of the goods
+before the date of the commencement of this amending Order.
+
+
+
+
+
+Customs Tariff Act (2026 Revision)
+
+SCHEDULE 5
+
+
+
 
 Part 2
 Imported Goods in respect of which an Inspection Fee is chargeable
 Imported Goods
 Inspection Fee
-Cargo containers including flat racks(single
-consignee) being imported or through the
-ports of the Cayman Islands
+Cargo containers including flat racks
+(single consignee) being imported or
+through the ports of the Cayman Islands
 $100 per container
 Loose cargo being imported through the
 ports of the Cayman Islands
 15 cents per cubic foot or part thereof
 
 
+
+
 SCHEDULE 6
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
 
- SCHEDULE 6
+SCHEDULE 6
 (section 2(3))
 Rules for the Classification and Interpretation of Schedule 1 shall be
 governed by the following rules
@@ -26848,7 +27593,7 @@ be classified by reference to paragraph (a) shall be classified as if they
 consisted of the material or component which gives them their essential
 character, insofar as this criterion is applicable;
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 6
 
@@ -26898,7 +27643,7 @@ abbreviations and symbols listed in the first column below have the meanings lis
 in the second column below in relation to those abbreviations and symbols —
 
 SCHEDULE 6
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -26958,7 +27703,7 @@ Imperial Gallon
 Pair
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 6
 
@@ -26967,13 +27712,13 @@ SCHEDULE 6
 
 
 
-Publication in consolidated and revised form authorised by the Cabinet this 10th
-day of January, 2023.
+Publication in consolidated and revised form authorised by the Cabinet this 28th
+day of January, 2026.
 Kim Bullings
 Clerk of the Cabinet
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 ENDNOTES
 
@@ -26985,6 +27730,16 @@ Law/Act #
 Legislation
 Commencement
 Gazette
+36/2025
+
+Customs Tariff (Amendment of Schedules) Order, 2025
+1-Oct-2025
+LG34/2025/s3
+
+
+Customs Tariff Act (2023 Revision)
+17=Jan-2023
+LG2/2025/s6
 51/2022
 
 Customs Tariff (Amendment of Schedule 1) Order, 2022
@@ -27030,7 +27785,7 @@ G22/2016/s2
 
 Customs Tariff (Amendment of Schedule) Order, 2016
 3-Feb-2016
-GE08/2016/S1
+GE8/2016/S1
 
 
 Customs Tariff Law (2015 Revision)
@@ -27082,11 +27837,8 @@ GE58/2012/s1
 
 
 
-
-
-
 ENDNOTES
-Customs Tariff Act
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -27128,4 +27880,7 @@ Customs Tariff Act
 
 
 
-(Price $73.60)
+
+
+
+(Price $74.40)

@@ -58,11 +58,13 @@ KG
 02.07
 Meat and edible offal, of the poultry of
 heading 0105, fresh, chilled or frozen:
+
 0207.10.00
 Meat of fowls of the species Gallus
 domesticus: chicken
 KG
 0%
+
 0207.20.00
 Meat of turkeys:
 KG
@@ -72,9 +74,11 @@ Meat of ducks, geese or guinea fowls:
 KG
 0%
 02.08
+
 Other meat and edible meat offal, fresh,
 chilled or frozen:
 KG
+
 0208.10.00
 Of rabbits or hares
 KG
@@ -87,7 +91,6 @@ KG
 Of primates
 KG
 17%
-
 0208.40.00
 Of whales, dolphins and porpoises
 (mammals of the order Cetacea); of
@@ -95,28 +98,32 @@ manatees and dugongs (mammals of the
 order Sirenia)
 KG
 17%
+
+
 Of reptiles (including snakes)
+
+
 0208.50.10
 Of Turtles
 KG
 17%
-
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
 0208.50.20
 Of Reptiles (including snakes), excluding
 Turtles
 KG
 17%
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
+
 0208.90.00
 Others
 KG
@@ -133,7 +140,11 @@ KG
 Meat and edible meat offal, salted, in
 brine, dried or smoked; edible flours
 and meals of meat or meat offal:
+
+
 Meat of swine:
+
+
 0210.11.00
 Hams, shoulders and cuts thereof, with
 bone in
@@ -151,13 +162,16 @@ KG
 Meat of bovine animals. .Salt Beef
 KG
 0%
+
+
 Other, including edible flours and meals
 of meat or meat offal:
+
+
 0210.91.00
 Of primates
 KG
 17%
-
 0210.92.00
 Of whales, dolphins and porpoises
 (mammals of the order Cetacea); of
@@ -165,7 +179,12 @@ manatees and dugongs (mammals of the
 order Sirenia)
 KG
 17%
+
+
 Of reptiles (including snakes)
+
+
+
 0210.93.10
 Of Turtles
 KG
@@ -182,12 +201,6 @@ KG
 
 
 
-
-
-
-
-
-
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1

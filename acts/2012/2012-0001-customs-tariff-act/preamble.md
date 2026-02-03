@@ -2,7 +2,7 @@ CAYMAN ISLANDS
 
 
 CUSTOMS TARIFF ACT
-(2023 Revision)
+(2026 Revision)
 
 
 
@@ -15,9 +15,10 @@ Law 1 of 2012 consolidated with Law 12 of 2012, and with the Customs Tariff
 (No. 2) Order, 2014,  the Customs Tariff (Amendment of Schedules) Order, 2015, the
 Customs Tariff (Amendment of Schedule) Order, 2016, the Customs Tariff (Amendment
 of Schedule) (No.2) Order, 2016, the Customs Tariff (Amendment of Schedule 2) Order,
-2018, the Customs Tariff (Amendment of Schedule 1) Order, 2019, and the , the Customs
-Tariff (Amendment of Schedule 1) Order, 2022 as amended by the Citation of Acts of
-Parliament Act, 2020 [Act 56 of 2020].
+2018, the Customs Tariff (Amendment of Schedule 1) Order, 2019, the Customs Tariff
+(Amendment of Schedule 1) Order, 2022 and, the Customs Tariff (Amendment of
+Schedules) Order, 2025 as amended by the Citation of Acts of Parliament Act, 2020 [Act
+56 of 2020].
 
 Revised under the authority of the Law Revision Act (2020 Revision).
 
@@ -34,19 +35,20 @@ Order of 2016-29th January, 2016
 Order (No. 2) of 2016-14th October, 2016
 Order of 2018-4th September, 2018
 Order of 2019-3rd September, 2019
-Order of 2022-16th November, 2022.
+Order of 2022-16th November, 2022
+Order of 2025-10th September, 2025.
 
-Consolidated and revised this 31st day of December, 2022.
-
-
-
+Consolidated and revised this 31st day of December, 2025.
 
 
 
-Note: (not forming part of this Act):  This revision replaces the 2017 Revision which
+
+
+
+Note: (not forming part of this Act):  This revision replaces the 2023 Revision which
 should now be discarded.
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 Arrangement of Sections
 
 
@@ -54,7 +56,7 @@ CAYMAN ISLANDS
 
 
 CUSTOMS TARIFF ACT
-(2023 Revision)
+(2026 Revision)
 Arrangement of Sections
 Section
 Page
@@ -82,7 +84,7 @@ SCHEDULE 1
 13
 Import Duties – Index of Sections and Chapters
 13
-Section I
+Section 1
 LIVE ANIMALS; ANIMAL PRODUCTS
 13
 1.
@@ -98,10 +100,10 @@ not elsewhere specified or included ............................................
 Chapter 5 - Products of animal origin, not elsewhere specified or included .............................. 23
 
 Arrangement of Sections
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
-Section II
+Section 2
 VEGETABLE PRODUCTS
 25
 6.
@@ -125,14 +127,14 @@ Chapter 13 - Lac; gums, resins and other vegetable saps and extracts............
 14.
 Chapter 14 - Vegetable plaiting materials; vegetable products not elsewhere specified or
 included ................................................................................................................................... 41
-Section III
+Section 3
 ANIMAL OR VEGETABLE FATS AND OILS AND THEIR CLEAVAGE PRODUCTS;
 PREPARED EDIBLE FATS; ANIMAL OR VEGETABLE WAXES
 42
 15.
 Chapter 15 - Animal or vegetable fats and oils and their cleavage products; prepared
 edible fats; animal or vegetable waxes .................................................................................... 42
-Section IV
+Section 4
 PREPARED FOODSTUFFS; BEVERAGES, SPIRITS AND VINEGAR; TOBACCO AND
 MANUFACTURED TOBACCO SUBSTITUTES
 45
@@ -155,7 +157,7 @@ Chapter 22 - Beverages, spirits and vinegar ....................................
 Chapter 23 - Residues and waste from the food industries; prepared animal fodder ................ 60
 24.
 Chapter 24 - Tobacco and manufactured tobacco substitutes .................................................. 62
-Section V
+Section 5
 MINERAL PRODUCTS
 63
 25.
@@ -165,14 +167,14 @@ Chapter 26 - Ores, slag and ash ................................................
 27.
 Chapter 27 - Mineral fuels, mineral oils and products of their distillation; bituminous
 substances; mineral waxes ...................................................................................................... 71
-Section VI
+Section 6
 PRODUCTS OF THE CHEMICAL OR ALLIED INDUSTRIES
 74
 28.
 Chapter 28 - Inorganic chemicals; organic or inorganic compounds of precious metals, of
 rare-earth metals, of radioactive elements or of isotopes ......................................................... 74
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 Arrangement of Sections
 
 
@@ -201,14 +203,14 @@ combustible preparations .......................................................
 Chapter 37 - Photographic or cinematographic goods ........................................................... 121
 38.
 Chapter 38 - Miscellaneous chemical products ...................................................................... 123
-Section VII
+Section 7
 PLASTICS AND ARTICLES THEREOF; RUBBER AND ARTICLES THEREOF
 128
 39.
 Chapter 39 - Plastics and articles thereof. .............................................................................. 128
 40.
 Chapter 40 - Rubber and articles thereof. .............................................................................. 137
-Section VIII
+Section 8
 RAW HIDES AND SKINS, LEATHER, FURSKINS AND ARTICLES THEREOF; SADDLERY
 AND HARNESS; TRAVEL GOODS, HANDBAGS AND SIMILAR CONTAINERS; ARTICLES
 OF ANIMAL GUT (OTHER THAN SILK-WORM GUT)
@@ -220,7 +222,7 @@ Chapter 42 - Articles of leather; saddlery and harness; travel goods, handbags a
 similar containers; articles of animal gut (other than silk-worm gut) ........................................ 145
 43.
 Chapter 43 - Furskins and artificial fur; manufactures thereof. ............................................... 148
-Section IX
+Section 9
 WOOD AND ARTICLES OF WOOD; WOOD CHARCOAL; CORK AND ARTICLES OF
 CORK; MANUFACTURES OF STRAW, OF ESPARTO OR OF OTHER PLAITING
 MATERIALS; BASKETWARE AND WICKERWORK
@@ -231,7 +233,7 @@ Chapter 44 - Wood and articles of wood; wood charcoal ..........................
 Chapter 45 - Cork and articles of cork .................................................................................... 155
 46 . Chapter 46 - Manufactures of straw, of esparto or of other plaiting materials; basketware
 and wickerwork ...................................................................................................................... 156
-Section X
+Section 10
 PULP OF WOOD OR OF OTHER FIBROUS CELLULOSIC MATERIAL; RECOVERED
 (WASTE AND SCRAP) PAPER OR PAPERBOARD; PAPER AND PAPERBOARD AND
 ARTICLES THEREOF
@@ -243,13 +245,13 @@ scrap) paper or paperboard .....................................................
 Chapter 48 - Paper and paperboard; articles of paper pulp, of paper or of paperboard .......... 159
 
 Arrangement of Sections
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 49.
 Chapter 49 - Printed books, newspapers, pictures and other products of the printing
 industry; manuscripts, typescripts and plans .......................................................................... 166
-Section XI
+Section 11
 TEXTILES AND TEXTILE ARTICLES
 169
 50.
@@ -284,7 +286,7 @@ Chapter 62 - Articles of apparel and clothing accessories, not knitted or croche
 63.
 Chapter 63 - Other made up textile articles; sets; worn clothing and worn textile articles;
 rags ....................................................................................................................................... 202
-Section XII
+Section 12
 FOOTWEAR, HEADGEAR, UMBRELLAS, SUN UMBRELLAS, WALKING-STICKS, SEAT-
 STICKS, WHIPS, RIDING-CROPS AND PARTS THEREOF; PREPARED FEATHERS AND
 ARTICLES MADE THEREWITH; ARTIFICIAL FLOWERS; ARTICLES OF HUMAN HAIR
@@ -299,7 +301,7 @@ and parts thereof ..............................................................
 67.
 Chapter 67 - Prepared feathers and down and articles made of feathers or of down;
 artificial flowers; articles of human hair .................................................................................. 208
-Section XIII
+Section 13
 ARTICLES OF STONE, PLASTER, CEMENT, ASBESTOS, MICA OR SIMILAR MATERIALS;
 CERAMIC PRODUCTS; GLASS AND GLASSWARE
 210
@@ -309,20 +311,20 @@ Chapter 68 - Articles of stone, plaster, cement, asbestos, mica or similar mater
 Chapter 69 - Ceramic products .............................................................................................. 214
 70.
 Chapter 70 - Glass and glassware. ........................................................................................ 216
-Section XIV
+Section 14
 NATURAL OR CULTURED PEARLS, PRECIOUS OR SEMI-PRECIOUS STONES,
 PRECIOUS METALS, METALS CLAD WITH PRECIOUS METAL, AND ARTICLES
 THEREOF; IMITATION JEWELLERY; COIN
 220
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 Arrangement of Sections
 
 
 71.
 Chapter 71 - Natural or cultured pearls, precious or semi-precious stones, precious
 metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin ........... 220
-Section XV
+Section 15
 BASE METALS AND ARTICLES OF BASE METAL
 226
 72.
@@ -349,7 +351,7 @@ Chapter 82 - Tools, implements, cutlery, spoons and forks, of base metal; parts 
 base metal ............................................................................................................................. 259
 83.
 Chapter 83 - Miscellaneous articles of base metal ................................................................. 264
-Section XVI
+Section 16
 MACHINERY AND MECHANICAL APPLIANCES; ELECTRICAL EQUIPMENT; PARTS
 THEREOF; SOUND RECORDERS AND REPRODUCERS, TELEVISION IMAGE AND
 SOUND RECORDERS AND REPRODUCERS, AND PARTS AND ACCESSORIES OF SUCH
@@ -362,7 +364,7 @@ thereof ........................................................................
 Chapter 85 - Electrical machinery and equipment and parts thereof; sound recorders and
 reproducers, television image and sound recorders and reproducers, and parts and
 accessories of such articles ................................................................................................... 286
-Section XVII
+Section 17
 VEHICLES, AIRCRAFT, VESSELS AND ASSOCIATED TRANSPORT EQUIPMENT
 299
 86.
@@ -373,81 +375,81 @@ mechanical) traffic signalling equipment of all kinds ..........................
 Chapter 87 - Vehicles other than railway or tramway rolling-stock, and parts and
 accessories thereof ................................................................................................................ 302
 88.
-Chapter 88 - Aircraft, spacecraft, and parts thereof ................................................................ 313
+Chapter 88 - Aircraft, spacecraft, and parts thereof ................................................................ 316
 89.
-Chapter 89 - Ships, boats and floating structures ................................................................... 314
-Section XVIII
+Chapter 89 - Ships, boats and floating structures ................................................................... 317
+Section 18
 OPTICAL, PHOTOGRAPHIC, CINEMATOGRAPHIC, MEASURING, CHECKING,
 PRECISION, MEDICAL OR SURGICAL INSTRUMENTS AND APPARATUS; CLOCKS AND
 WATCHES; MUSICAL INSTRUMENTS; PARTS AND ACCESSORIES THEREOF
-316
+319
 90.
 Chapter 90 - Optical, photographic, cinematographic, measuring, checking, precision,
-medical or surgical instruments and apparatus; parts and accessories thereof ...................... 316
+medical or surgical instruments and apparatus; parts and accessories thereof ...................... 319
 91.
-Chapter 91 - Clocks and watches and parts thereof ............................................................... 328
+Chapter 91 - Clocks and watches and parts thereof ............................................................... 331
 
 Arrangement of Sections
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 92.
-Chapter 92 - Musical instruments; parts and accessories of such articles .............................. 331
-Section XIX
+Chapter 92 - Musical instruments; parts and accessories of such articles .............................. 334
+Section 19
 ARMS AND AMMUNITION; PARTS AND ACCESSORIES THEREOF
-333
-93.
-Chapter 93 - Arms and ammunition; parts and accessories thereof ....................................... 333
-Section XX
-MISCELLANEOUS MANUFACTURED ARTICLES
 336
+93.
+Chapter 93 - Arms and ammunition; parts and accessories thereof ....................................... 336
+Section 20
+MISCELLANEOUS MANUFACTURED ARTICLES
+339
 94.
 Chapter 94 - Furniture; bedding, mattresses, mattress supports, cushions and similar
 stuffed furnishings; lamps and lighting fittings, not elsewhere specified or included;
-illuminated signs, illuminated name-plates and the like; prefabricated buildings ..................... 336
+illuminated signs, illuminated name-plates and the like; prefabricated buildings ..................... 339
 95.
-Chapter 95 - Toys, games and sports requisites; parts and accessories thereof .................... 340
+Chapter 95 - Toys, games and sports requisites; parts and accessories thereof .................... 343
 96.
-Chapter 96 - Miscellaneous manufactured articles ................................................................. 344
-Section XXI
+Chapter 96 - Miscellaneous manufactured articles ................................................................. 347
+Section 21
 WORKS OF ART, COLLECTORS PIECES AND ANTIQUES
-348
+351
 97.
-Chapter 97 - Works of art, collectors pieces and antiques ...................................................... 348
-Section XXII
+Chapter 97 - Works of art, collectors pieces and antiques ...................................................... 351
+Section 22
 OTHER SPECIAL CLASSIFICATION PROVISIONS
-350
+353
 98.
-Chapter 98 - Other special classification provisions ............................................................... 350
+Chapter 98 - Other special classification provisions ............................................................... 353
 SCHEDULE 2
-351
+354
 Duty Free Imported Goods
-351
+354
 SCHEDULE 3
-358
+361
 Rates of Package Tax
-358
+361
 SCHEDULE 4
-359
-Transit Shed and Warehouse Fees
-359
-SCHEDULE 5
-361
-Imported Goods – EnvironmentalTax and Inspection Fee
-361
-SCHEDULE 6
 362
+Transit Shed and Warehouse Fees
+362
+SCHEDULE 5
+364
+Imported Goods – EnvironmentalTax and Inspection Fee
+364
+SCHEDULE 6
+366
 Rules for the Classification and Interpretation of Schedule 1 shall be governed by the
 following rules
-362
+366
 Rules for the Interpretation of the Tariff set out in Schedule 1
-363
-ENDNOTES
 367
-Table of Legislation history: ............................................................................................................. 367
+ENDNOTES
+371
+Table of Legislation history: ............................................................................................................. 371
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 Section 1
 
 
@@ -455,4 +457,4 @@ CAYMAN ISLANDS
 
 
 CUSTOMS TARIFF ACT
-(2023 Revision)
+(2026 Revision)

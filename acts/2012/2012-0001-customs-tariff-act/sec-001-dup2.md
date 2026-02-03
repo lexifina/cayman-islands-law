@@ -37,7 +37,7 @@ NO
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -52,7 +52,10 @@ Other
 NO
 17%
 01.03
+
 Live swine: Pigs
+
+
 0103.10.00
 Pure-bred breeding animals
 NO
@@ -67,7 +70,10 @@ Live sheep and goats:
 NO
 17%
 01.05
+
 Live poultry of the following kinds:
+
+
 0105.10.00
  Chickens, ducks, geese, turkeys and
 guineas:
@@ -96,6 +102,7 @@ Other:
 NO
 17%
 Reptiles (including snakes):
+
 0106.20.10
 Turtles, live
 NO
@@ -120,11 +127,16 @@ NO
 Other
 NO
 17%
+
+
 Other:
+
+
 0106.90.10
 Cats
 NO
 0%
+
 0106.90.20
 Dogs
 NO
@@ -136,6 +148,6 @@ NO
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1

@@ -33,6 +33,7 @@ fresh or dried, whether or not shelled or
 peeled:
 
 
+
 0801.10.00
 Coconuts:
 KG
@@ -111,7 +112,7 @@ Dates. (Dried)
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -128,7 +129,10 @@ SCHEDULE 1
 Dates. (Fresh)
 KG
 17%
+
+
 Figs
+
 
 
 0804.20.10
@@ -199,6 +203,8 @@ KG
 Oranges: Fresh
 KG
 17%
+
+
 Mandarins (including tangerines and
 satsumas); clementines, wilkings and
 similar citrus hybrids:
@@ -254,7 +260,7 @@ KG
 17%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -270,6 +276,7 @@ Other
 KG
 22%
 08.06
+
 Grapes, fresh or dried:
 
 
@@ -401,7 +408,7 @@ Strawberries
 KG
 22%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -487,4 +494,4 @@ KG
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)

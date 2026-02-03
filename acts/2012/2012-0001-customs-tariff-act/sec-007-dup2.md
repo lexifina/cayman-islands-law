@@ -52,8 +52,10 @@ Tomatoes, fresh or chilled:
 KG
 17%
 07.03
+
 Onions, shallots, garlic, leeks and other
 alliaceous vegetables, fresh or chilled:
+
 
 0703.10.00
 Onions and shallots:
@@ -90,7 +92,7 @@ KG
 17%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -104,7 +106,10 @@ Customs Tariff Act (2023 Revision)
 Lettuce (Lactuca sativa) and chicory
 (Cichorium spp.) fresh or chilled:
 
+
+
 Lettuce:
+
 
 0705.11.00
 Cabbage lettuce (head lettuce)
@@ -178,7 +183,9 @@ Other leguminous vegetables
 KG
 17%
 07.09
+
 Other vegetables, fresh or chilled:
+
 
 
 0709.10.00
@@ -242,7 +249,7 @@ Peas (Pisum sativum)
 KG
 17%
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -318,9 +325,11 @@ Other vegetables; mixtures of vegetables:
 KG
 17%
 07.12
+
 Dried vegetables, whole, cut, sliced,
 broken or in powder, but not further
 prepared.
+
 
 
 0712.20.00
@@ -382,4 +391,4 @@ Other:
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)

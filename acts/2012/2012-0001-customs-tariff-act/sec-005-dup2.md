@@ -8,7 +8,7 @@ and pieces thereof, and animal blood, liquid or dried);
 parings and similar waste of raw hides or skins of heading 05.11 (Chapter
 41 or 43);
 (c)  Animal textile materials, other than horsehair and horsehair waste (Section
-XI); or
+11); or
 (d)  Prepared knots or tufts for broom or brush making (heading 96.03).
 2.
 For the purposes of heading 05.01, the sorting of hair by length (provided the
@@ -74,7 +74,7 @@ KG
 22%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -94,11 +94,13 @@ products:
 KG
 22%
 05.07
+
 Ivory, tortoise-shell, whalebone and
 whalebone hair, horns, antlers, hooves,
 nails, claws and beaks, unworked or
 simply prepared but not cut to shape,
 powder and waste of these products:
+
 
 
 0507.10.10
@@ -168,16 +170,15 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
 
 
 
-Section II
+Section 2
 VEGETABLE PRODUCTS
-
 Note.
 1.
 In this Section the term "pellets" means products which have been agglomerated
@@ -250,19 +251,19 @@ Roses, grafted or not
 NO.
 12%
 
-SCHEDULE 1
-Customs Tariff Act (2023 Revision)
-
-
-
-
-
-
-
-
-
-
 Other:
+
+
+SCHEDULE 1
+Customs Tariff Act (2026 Revision)
+
+
+
+
+
+
+
+
 
 
 0602.90.10
@@ -299,12 +300,11 @@ suitable for bouquets or for
 ornamental purposes, fresh, dried,
 dyed, bleached, impregnated or
 otherwise prepared:
-
 NO.
 12%
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1

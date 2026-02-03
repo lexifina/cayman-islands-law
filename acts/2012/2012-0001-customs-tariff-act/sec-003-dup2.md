@@ -31,6 +31,7 @@ Duty
 Live Fish:
 
 
+
 0301.10.00
 Ornamental fish
 X
@@ -97,7 +98,7 @@ other fish meat of heading
 
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -235,7 +236,7 @@ dried, salted or in brine; flours, meals
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -366,7 +367,7 @@ KG
 17%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -436,7 +437,7 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
 
@@ -506,7 +507,7 @@ KG
 0%
 
 SCHEDULE 1
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 
 
@@ -604,6 +605,6 @@ KG
 
 
 
-Customs Tariff Act (2023 Revision)
+Customs Tariff Act (2026 Revision)
 
 SCHEDULE 1
