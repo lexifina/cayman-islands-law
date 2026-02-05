@@ -1,39 +1,47 @@
 CAYMAN ISLANDS
 
 
-HUMAN TISSUE TRANSPLANT LAW,
-2013
-
-(Law 15 of 2013)
+HUMAN TISSUE TRANSPLANT ACT
+(2026 Revision)
 
 
 
 
-Law 15 of 2013
+
 
 PUBLISHING DETAILS
-UNCOMMENCED
+The Human Tissue Transplant Law, 2013 [Law 15 of 2013], as amended by the Citation
+of Acts of Parliament Act, 2020 [Act 56 of 2020].
 
-Human Tissue Transplant Law, 2013
+Revised under the authority of the Law Revision Act (2020 Revision).
+
+
+Originally enacted —
+Law 15 of 2013-25th March, 2013
+Act 56 of 2020-7th December, 2020.
+
+
+Consolidated and revised this 31st day of December, 2025.
+
+Human Tissue Transplant Act (2026 Revision)
 Arrangement of Sections
 
-Law 15 of 2013
 
 CAYMAN ISLANDS
 
 
-HUMAN TISSUE TRANSPLANT LAW, 2013
-(Law 15 of 2013)
+HUMAN TISSUE TRANSPLANT ACT
+(2026 Revision)
 Arrangement of Sections
 Section
 Page
 PART 1 - PRELIMINARY
 1.
-Short title and commencement ..................................................................................................5
+Short title ...................................................................................................................................5
 2.
 Interpretation .............................................................................................................................5
 3.
-Non-application of the Law ........................................................................................................8
+Non-application of this Act .........................................................................................................7
 PART 2 - THE HUMAN TISSUE TRANSPLANT COUNCIL
 4.
 The Human Tissue Transplant Council ......................................................................................8
@@ -45,9 +53,9 @@ Donations by adults
 6.
 Consent by adult donor to removal of regenerative human tissue ..............................................9
 7.
-Consent by adult donor to removal of non-regenerative human tissue ..................................... 10
+Consent by adult donor to removal of non-regenerative human tissue .......................................9
 8.
-Prohibition on removal of tissue from living adult who lacks capacity to consent ...................... 10
+Prohibition on removal of tissue from living adult who lacks capacity to consent ........................9
 9.
 Certificate of consent ............................................................................................................... 10
 10.
@@ -66,9 +74,8 @@ Revocation of consent or agreement
 12
 
 Arrangement of Sections
-Human Tissue Transplant Law, 2013
+Human Tissue Transplant Act (2026 Revision)
 
-Law 15 of 2013
 
 15.
 Revocation of consent ............................................................................................................. 12
@@ -76,7 +83,7 @@ Revocation of consent ..........................................................
 Child or adult no longer in agreement ...................................................................................... 13
 PART 4 - DONATIONS OF TISSUE AFTER DEATH
 17.
-Effect of authority under section 25 .......................................................................................... 14
+Effect of authority under section 25 .......................................................................................... 13
 18.
 Authority to remove tissue after death ...................................................................................... 14
 19.
@@ -104,25 +111,21 @@ SCHEDULE
 THE HUMAN TISSUE TRANSPLANT COUNCIL
 21
 Composition of Council ..................................................................................................................... 21
-Procedure of Council ......................................................................................................................... 22
+Procedure of Council ......................................................................................................................... 21
 Remuneration of members ................................................................................................................ 22
+ENDNOTES
+23
+Table of Legislation history: ............................................................................................................... 23
 
 
-Human Tissue Transplant Law, 2013
+Human Tissue Transplant Act (2026 Revision)
 Section 1
 
-Law 15 of 2013
 
 CAYMAN ISLANDS
 
 
-HUMAN TISSUE TRANSPLANT LAW, 2013
-(Law 15 of 2013)
-A LAW TO ESTABLISH A HUMAN TISSUE TRANSPLANT COUNCIL FOR THE
-PURPOSE OF MONITORING THE DONATION OF TISSUE BY LIVING PERSONS AND
-THE REMOVAL OF TISSUE FROM DECEASED PERSONS; TO REGULATE THE
-COLLECTION AND USE OF HUMAN TISSUE FOR MEDICAL PURPOSES; TO
-REGULATE COMMERCIAL DEALINGS IN HUMAN TISSUE; AND FOR INCIDENTAL
-AND CONNECTED PURPOSES
-ENACTED by the Legislature of the Cayman Islands.
+HUMAN TISSUE TRANSPLANT ACT
+(2026 Revision)
+
 PART 1 - PRELIMINARY
