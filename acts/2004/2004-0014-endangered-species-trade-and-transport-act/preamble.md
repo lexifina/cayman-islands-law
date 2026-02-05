@@ -2,35 +2,40 @@ CAYMAN ISLANDS
 
 
 ENDANGERED SPECIES (TRADE AND
-TRANSPORT) LAW
+TRANSPORT) ACT
+(2026 Revision)
 
-(2017 Revision)
+
 
 
 
 
 PUBLISHING DETAILS
-Law 14 of 2004 consolidated with Law 23 of 2015 and Endangered Species (Trade and
-Transport) (Amendment of Schedule) Order, 2015.
+Revised under the authority of the Law Revision Act (2020 Revision).
 
+Law 14 of 2004 consolidated with Law 23 of 2015, the Endangered Species (Trade and
+Transport) (Amendment of Schedule) Order, 2015 (SL 48 of 2015), the Endangered
+Species (Trade and Transport) (Amendment of Schedule) Order, 2024 (SL 46 of 2024)
+and as amended by the Citation of Acts of Parliament Act, 2020.
 
-Revised under the authority of the Law Revision Law (1999 Revision).
-
-
-Originally enacted-
-
+Originally enacted —
 Law 14 of 2004-16th June, 2004
-Law 23 of 2015-26th November, 2015.
+Law 23 of 2015-26th November, 2015
+Act 56 of 2020-7th December, 2020.
+
+Originally made —
+Order (SL 48 of 2015) – 10th December, 2015
+Order (SL 46 of 2024) – 25th November, 2024.
+
+Consolidated and revised this 31st day of December, 2025.
 
 
-Originally made –
-
-Order – 10th December, 2015.
 
 
-Consolidated and revised this 1st day of May, 2017.
+Note (not forming part of this Act): This revision replaces the 2017 Revision which
+should now be discarded.
 
-Endangered Species (Trade and Transport) Law (2017 Revision)
+Endangered Species (Trade and Transport) Act (2026 Revision)
 Arrangement of Sections
 
 
@@ -38,65 +43,65 @@ CAYMAN ISLANDS
 
 
 ENDANGERED SPECIES (TRADE AND
-TRANSPORT) LAW
-(2017 Revision)
+TRANSPORT) ACT
+(2026 Revision)
 Arrangement of Sections
 Section
 Page
-PART I – Preliminary
+PART 1 – Preliminary
 1.
 Short title ...................................................................................................................................5
 2.
-Effect of this Law .......................................................................................................................5
+Effect of this Act .........................................................................................................................5
 3.
 Definitions ..................................................................................................................................5
-PART II - Management and Scientific Authorities
+PART 2 - Management and Scientific Authorities
 4.
 Management Authority ...............................................................................................................9
 5.
 Scientific Authority ................................................................................................................... 10
-PART III - Documents Required for Trade
+PART 3 - Documents Required for Trade
 6.
-Permits and certificates required .............................................................................................. 12
+Permits and certificates required .............................................................................................. 11
 7.
 Applications ............................................................................................................................. 14
 8.
 Import permits .......................................................................................................................... 14
 9.
-Export permits ......................................................................................................................... 15
+Export permits ......................................................................................................................... 14
 10.
 Re-export certificates ............................................................................................................... 15
 11.
-Certificates of introduction from the sea ................................................................................... 16
+Certificates of introduction from the sea ................................................................................... 15
 12.
 Transport certificate ................................................................................................................. 16
 13.
-Conditions ............................................................................................................................... 17
+Conditions ............................................................................................................................... 16
 
 Arrangement of Sections
-Endangered Species (Trade and Transport) Law
+Endangered Species (Trade and Transport) Act (2026 Revision)
 
 
-PART IV - Registration
+PART 4 - Registration
 14.
 Registrable activities ................................................................................................................ 17
 15.
 Scientific institutions ................................................................................................................ 18
 16.
-Listing of commercially bred specimens and hybrids ................................................................ 19
+Listing of commercially bred specimens and hybrids ................................................................ 18
 17.
 Marking of specimens .............................................................................................................. 19
-PART V - Enforcement and Penalties
+PART 5 - Enforcement and Penalties
 18.
 Powers of authorised officers ................................................................................................... 19
 19.
 Recovery of expenses ............................................................................................................. 20
 20.
-Illegal trade .............................................................................................................................. 21
+Illegal trade .............................................................................................................................. 20
 21.
-Forgery etc. of permits or certificates ....................................................................................... 21
+Forgery etc. of permits or certificates ....................................................................................... 20
 22.
-Offences in connection with applications.................................................................................. 21
+Offences in connection with applications.................................................................................. 20
 23.
 Restricted items ....................................................................................................................... 21
 24.
@@ -106,12 +111,12 @@ Forgery etc. of marks ..........................................................
 26.
 Offences by corporations ......................................................................................................... 22
 27.
-Penalties.................................................................................................................................. 23
+Penalties.................................................................................................................................. 22
 28.
-Other sanctions ....................................................................................................................... 23
+Other sanctions ....................................................................................................................... 22
 29.
-Injunctions ............................................................................................................................... 24
-PART VI - General
+Injunctions ............................................................................................................................... 23
+PART 6 - General
 30.
 Appeal against seizure ............................................................................................................ 24
 31.
@@ -125,16 +130,25 @@ Resolutions of the Conference of the Parties ...................................
 35.
 Existing permits and certificates ............................................................................................... 25
 36.
-Amendments to Schedule ........................................................................................................ 26
+Amendments to Schedule ........................................................................................................ 25
 37.
-Regulations ............................................................................................................................. 27
+Regulations ............................................................................................................................. 26
 38.
 Repeal and transitional arrangements ..................................................................................... 27
 SCHEDULE
 29
+PART 1
+30
+PART 2
+129
+PART 3
+131
+ENDNOTES
+139
+Table of Legislation history: ............................................................................................................. 139
 
 
-Endangered Species (Trade and Transport) Law (2017 Revision)
+Endangered Species (Trade and Transport) Act (2026 Revision)
 Section 1
 
 
@@ -142,13 +156,13 @@ CAYMAN ISLANDS
 
 
 ENDANGERED SPECIES (TRADE AND
-TRANSPORT) LAW
-(2017 Revision)
-ENACTED by the Legislature of the Cayman Islands.
-PART I – Preliminary
+TRANSPORT) ACT
+(2026 Revision)
+
+PART 1 – Preliminary
 1.
 Short title
 
 1.
-This Law may be cited as the Endangered Species (Trade and Transport) Law
-(2017 Revision).
+This Act may be cited as the Endangered Species (Trade and Transport) Act (2026
+Revision).
