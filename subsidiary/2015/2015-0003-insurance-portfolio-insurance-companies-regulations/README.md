@@ -1,5 +1,5 @@
 # Insurance (Portfolio Insurance Companies) Regulations
 
-Item number 2015-0003. Version: SL 3 of 2015. In force from 2015-01-15.
+Item number 2015-0003. Version: 2026 Revision. In force from 2026-02-05.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0003/2015-0003_SL%203%20of%202015.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0003/2015-0003_2026%20Revision.pdf
