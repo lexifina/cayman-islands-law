@@ -1,10 +1,11 @@
 CAYMAN ISLANDS
 
 Private Funds Act
-(2021 Revision)
+(2025 Revision)
 PRIVATE FUNDS (ANNUAL RETURNS)
-REGULATIONS, 2021
-(SL 31 of 2021)
+REGULATIONS
+(2026 Revision)
+
 
 
 
@@ -12,6 +13,19 @@ REGULATIONS, 2021
 
 
 PUBLISHING DETAILS
+ Revised under the authority of the Law Revision Act (2020 Revision).
+
+Private Funds (Annual Returns) Regulations, 2021 made the the 23rd March, 2021
+consolidated with —
+
+Private Funds (Annual Returns) (Amendment) Regulations, 2024 made the 17th
+December, 2024
+Private Funds (Annual Returns) (Amendment) Regulations, 2025 made the 17th
+December, 2025.
+
+
+
+Consolidated and revised this 31st day of December, 2025.
 
 
 
@@ -22,20 +36,17 @@ PUBLISHING DETAILS
 
 
 
-
-
-
-Private Funds (Annual Returns) Regulations, 2021
+Private Funds (Annual Returns) Regulations (2026 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
 Private Funds Act
-(2021 Revision)
+(2025 Revision)
 PRIVATE FUNDS (ANNUAL RETURNS)
-REGULATIONS, 2021
-(SL 31 of 2021)
+REGULATIONS
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
@@ -46,26 +57,26 @@ Definitions ....................................................................
 3.
 Annual return .............................................................................................................................6
 4.
-Fees ..........................................................................................................................................6
+Repealed ...................................................................................................................................6
 5.
-Private fund to confirm compliance with the Act .........................................................................7
+Private fund to confirm compliance with the principal Act ...........................................................6
 SCHEDULE
 9
-
+ENDNOTES
+17
+Table of Legislation history: ............................................................................................................... 17
 
 
 
 
 Regulation 1
-Private Funds (Annual Returns) Regulations, 2021
+Private Funds (Annual Returns) Regulations (2026 Revision)
 
 
 CAYMAN ISLANDS
 
 Private Funds Act
-(2021 Revision)
+(2025 Revision)
 PRIVATE FUNDS (ANNUAL RETURNS)
-REGULATIONS, 2021
-(SL 31 of 2021)
-In exercise of the powers conferred by section 31 of the Private Funds Act (2021 Revision)
-the Cabinet makes the following Regulations —
+REGULATIONS
+(2026 Revision)
