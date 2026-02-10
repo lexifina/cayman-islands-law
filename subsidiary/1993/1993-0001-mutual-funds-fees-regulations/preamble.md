@@ -1,9 +1,9 @@
 CAYMAN ISLANDS
 
 Mutual Funds Act
-(2021 Revision)
+(2025 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2021 Revision)
+(2026 Revision)
 
 
 
@@ -40,55 +40,59 @@ January, 2013
 Mutual Funds (Fees) (Amendment) (No. 3) Regulations, 2012 made the 12th
 December, 2012
 Mutual Funds (Fees) (Amendment) Regulations, 2020 made the 18th day of
-February, 2020.
+February, 2020
+Mutual Funds (Fees) (Amendment) Regulations, 2024 made the 17th day of
+December, 2024.
 
-Consolidated and revised this 31st day of December, 2020.
+Consolidated and revised this 31st day of December, 2025.
 
-Note (not forming part of these Regulations): This revision replaces the 2013 Revision
+Note (not forming part of these Regulations): This revision replaces the 2021 Revision
 which should now be discarded.
 
-Mutual Funds (Fees) Regulations (2021 Revision)
+Mutual Funds (Fees) Regulations (2026 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
 Mutual Funds Act
-(2021 Revision)
+(2025 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2021 Revision)
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
-Citation ......................................................................................................................................... 5
+Citation ......................................................................................................................................5
+1A.
+Definitions ..................................................................................................................................5
 2.
-Fees .............................................................................................................................................. 5
+Fees ..........................................................................................................................................6
 3.
-Reduction of fees .......................................................................................................................... 5
+Reduction of fees .......................................................................................................................6
 4.
-Waiver of fees: Cayman Brac and Little Cayman ......................................................................... 6
+Repealed ...................................................................................................................................6
 4A.
-Fees: mutual fund under section 4(4)(a) ...................................................................................... 6
+Fees: mutual fund under section 4(4)(a) ....................................................................................7
 5.
-Non-refundable fees ..................................................................................................................... 6
+Non-refundable fees ..................................................................................................................7
 SCHEDULE
-7
+9
 TABLE OF FEES
-7
+9
 ENDNOTES
-11
-Table of Legislation history: ................................................................................................................. 11
+13
+Table of Legislation history: ............................................................................................................... 13
 
 
 
-Mutual Funds (Fees) Regulations (2021 Revision)
+Mutual Funds (Fees) Regulations (2026 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
 Mutual Funds Act
-(2021 Revision)
+(2025 Revision)
 MUTUAL FUNDS (FEES) REGULATIONS
-(2021 Revision)
+(2026 Revision)
