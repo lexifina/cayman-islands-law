@@ -1,5 +1,5 @@
 # Private Trust Companies Regulations
 
-Item number 2008-0019. Version: 2020 Revision. In force from 2020-01-16.
+Item number 2008-0019. Version: 2026 Revision. In force from 2026-02-10.
 
-Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2008/2008-0019/2008-0019_2020%20Revision.pdf
+Source: https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2008/2008-0019/2008-0019_2026%20Revision.pdf
