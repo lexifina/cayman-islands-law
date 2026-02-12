@@ -1,10 +1,11 @@
 CAYMAN ISLANDS
 
-Securities Investment Business Law
-(2019 Revision)
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS (REGISTRATION AND
-DEREGISTRATION) REGULATIONS, 2019
-(SL 41 of 2019)
+DEREGISTRATION) REGULATIONS
+(2026 Revision)
+
 
 
 
@@ -12,6 +13,19 @@ DEREGISTRATION) REGULATIONS, 2019
 
 
 PUBLISHING DETAILS
+The Securities Investment Business (Registration and Deregistration) Regulations 2019,
+as amended by the Citation of Acts of Parliament Act, 2020, consolidated with the —
+
+Securities Investment Business (Registration and Deregistration) (Amendment)
+Regulations, 2024
+
+Revised under the authority of the Law Revision Act (2020 Revision)
+
+Originally made —
+Regulations, 2003-22nd Oct, 2019
+Regulations, 2024-17th December, 2024.
+
+Consolidated and revised this 31st day of December, 2025.
 
 
 
@@ -27,22 +41,25 @@ PUBLISHING DETAILS
 
 
 
-
-
+Securities Investment Business (Registration and Deregistration)
+Regulations (2026 Revision)
+Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Securities Investment Business Law
-(2019 Revision)
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS (REGISTRATION AND
-DEREGISTRATION) REGULATIONS, 2019
-(SL 41 of 2019)
+DEREGISTRATION) REGULATIONS
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
 Citation ......................................................................................................................................5
+1A.
+Definitions ..................................................................................................................................5
 2.
 Application for registration .........................................................................................................5
 3.
@@ -58,26 +75,30 @@ Transfer to another jurisdiction ...............................................
 8.
 Registered person that never carried on business .....................................................................8
 9.
-Fees ..........................................................................................................................................9
+Fees for services payable to the Authority .................................................................................9
 SCHEDULE
 10
-
-
+PART A – APPLICANT’S GENERAL INFORMATION
+10
+PART B – SERVICE PROVIDERS
+14
+PART C – ANTI-MONEY LAUNDERING OFFICER
+15
+ENDNOTES
+17
+Table of Legislation history: ............................................................................................................... 17
 
 
 
 Securities Investment Business (Registration and Deregistration)
-Regulations, 2019
+Regulations (2026 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
-Securities Investment Business Law
-(2019 Revision)
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS (REGISTRATION AND
-DEREGISTRATION) REGULATIONS, 2019
-(SL 41 OF 2019)
-In exercise of the powers conferred by section 11 of the Securities Investment Business
-Law (2019 Revision) the Cabinet, after consultation with the Authority, makes the
-following Regulations —
+DEREGISTRATION) REGULATIONS
+(2026 Revision)
