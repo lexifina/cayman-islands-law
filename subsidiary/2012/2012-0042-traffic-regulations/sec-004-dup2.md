@@ -8,7 +8,7 @@ Islands
 Quincentennial in multi-colour logo with
 the prefix “Q”.
 
-Traffic Regulations (2022 Revision)
+Traffic Regulations (2026 Revision)
 
 SCHEDULE 2
 
@@ -19,9 +19,7 @@ cars,
 trucks
 (not
 exceeding 33,000 lbs maximum
-gross
-weight),
-omnibuses
+gross weight), public buses
 (seating capacity not exceeding
 15 seats), trailers not exceeding
 10,000 lbs maximum gross

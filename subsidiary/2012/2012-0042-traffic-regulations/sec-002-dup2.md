@@ -1,4 +1,4 @@
-2. Personalized Plates
+2. Personalised Plates
 
 (i)
 White background consisting of
@@ -24,8 +24,8 @@ black
 letters showing underwater scenery
 of coral.
 3.
-Tour, omnibus, water sports and
-taxi plates (public transport
+Tour, public bus, water sports
+and taxi plates (public transport
 only), school vehicles (public
 transport),
 station

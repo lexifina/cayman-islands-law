@@ -1,9 +1,9 @@
 CAYMAN ISLANDS
 
 Traffic Act
-(2021 Revision)
+(2026 Revision)
 TRAFFIC REGULATIONS
-(2022 Revision)
+(2026 Revision)
 
 
 
@@ -21,7 +21,8 @@ of Acts of Parliament Act, 2020 [Act 56 of 2020], and the Cayman Islands Constit
 Consolidated with —
 Traffic (Amendment) Regulations, 2016 made the 29th December, 2016
 Traffic (Amendment) Regulations, 2019 made the 23rd April, 2019
-Traffic (Amendment) Regulations, 2021 made the 4th May, 2021.
+Traffic (Amendment) Regulations, 2021 made the 4th May, 2021
+Traffic (Amendment) Regulations, 2021 made the 21 November, 2025.
 
 Originally enacted —
 
@@ -31,26 +32,28 @@ Originally made —
 
 U.K. Order 2020-11th November, 2020.
 
-Consolidated and revised this 31st day of December, 2021.
+Consolidated and revised this 31st day of December, 2025.
 
-Note (not forming part of these regulations): This revision replaces the 2021 Revision
+Note (not forming part of these regulations): This revision replaces the 2022 Revision
 which should now be discarded.
 
-Traffic Regulations (2022 Revision)
+Traffic Regulations (2026 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
 Traffic Act
-(2021 Revision)
+(2026 Revision)
 TRAFFIC REGULATIONS
-(2022 Revision)
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
 Citation ......................................................................................................................................5
+1A.
+Definitions ..................................................................................................................................5
 2.
 Forms ........................................................................................................................................5
 3.
@@ -66,9 +69,9 @@ Age qualifications .............................................................
 8.
 Driving test ................................................................................................................................8
 9.
-Photograph ................................................................................................................................9
+Photograph .............................................................................................................................. 10
 10.
-School crossings: wardens and speed .......................................................................................9
+School crossings: wardens and speed ..................................................................................... 10
 11.
 Tyres ....................................................................................................................................... 10
 12.
@@ -82,32 +85,32 @@ Driving mirrors ................................................................
 16.
 Silencers .................................................................................................................................. 13
 17.
-Unsafe loading ......................................................................................................................... 13
+Unsafe loading ......................................................................................................................... 14
 18.
 Overhanging loads................................................................................................................... 14
 19.
-Speedometers and odometers ................................................................................................. 14
+Speedometers and odometers ................................................................................................. 15
 20.
-One way roads ........................................................................................................................ 14
+One way roads ........................................................................................................................ 15
 21.
 Speed limits and other conditions ............................................................................................ 15
 22.
 Radar speed meters ................................................................................................................ 15
 23.
 Disapproval of accessories ...................................................................................................... 15
-24.
-Crash helmets ......................................................................................................................... 16
 
 Arrangement of Regulations
 Traffic Regulations
 
 
+24.
+Crash helmets ......................................................................................................................... 17
 25.
-Liens ........................................................................................................................................ 16
+Liens ........................................................................................................................................ 17
 26.
 Tow ropes ................................................................................................................................ 17
 27.
-Fees for inspection, registration, licensing ............................................................................... 17
+Fees for inspection, registration, licensing,  .............................................................................. 17
 28.
 Fees for storage, towing, driving .............................................................................................. 31
 SCHEDULE 1
@@ -146,7 +149,7 @@ Form T.R. 15 - APPLICATION FOR DRIVING TEST
 53
 Form T.R. 16 - CERTIFICATE OF COMPETENCE TO DRIVE A MOTOR VEHICLE
 55
-Form T.R. 17 - APPLICATION FOR A PERMIT TO DRIVE A TAXI OR OMNIBUS
+Form T.R. 17 - APPLICATION FOR A PERMIT TO DRIVE A TAXI OR public bus
 56
 SCHEDULE 2
 58
@@ -166,13 +169,13 @@ Table of Legislation history: ..................................................
 Table of Endnote references: ............................................................................................................ 63
 
 
-Traffic Regulations (2022 Revision)
+Traffic Regulations (2026 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
 Traffic Act
-(2021 Revision)
+(2026 Revision)
 TRAFFIC REGULATIONS
-(2022 Revision)
+(2026 Revision)
