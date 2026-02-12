@@ -1,35 +1,52 @@
 CAYMAN ISLANDS
 
-Securities Investment Business Law
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS
 (LICENCE APPLICATIONS AND FEES)
-REGULATIONS 2003
+REGULATIONS
+(2026 Revision)
 
-(SL 6 of 2003)
+
+
 
 
 
 
 PUBLISHING DETAILS
 
+The Securities Investment Business (Licence Applications and Fees) Regulations 2003,
+consolidated with the —
+
+Securities Investment Business (Licence Applications and Fees) (Amendment)
+Regulations 2024
+
+Revised under the authority of the Law Revision Act (2020 Revision)
+
+Originally made —
+Regulations, 2003-22nd July, 2003
+Regulations, 2024-17th December, 2024.
+
+Consolidated and revised this 31st day of December, 2025.
 
 Securities Investment Business (Licence Applications and Fees)
-Regulations 2003
+Regulations (2026 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Securities Investment Business Law
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS
 (LICENCE APPLICATIONS AND FEES)
-REGULATIONS 2003
-(SL 6 of 2003)
+REGULATIONS
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
-Citation and commencement .....................................................................................................5
+Citation ......................................................................................................................................5
 2.
 Definitions ..................................................................................................................................5
 3.
@@ -38,27 +55,26 @@ Application for licence ........................................................
 Fees ..........................................................................................................................................6
 5.
 Conditions of licence ..................................................................................................................6
-FIRST SCHEDULE
-PARTICULARS TO BE CONTAINED IN, AND INFORMATION TO
-ACCOMPANY, AN APPLICATION FOR THE GRANT OF A
-SECURITIES INVESTMENT BUSINESS LICENCE
-SECOND SCHEDULE
-FEES PAYABLE IN RESPECT OF A SECURITIES INVESTMENT
-BUSINESS LICENCE
+SCHEDULE 1
+7
+SCHEDULE 2
+16
+ENDNOTES
+19
+Table of Legislation history: ............................................................................................................... 19
 
 
 
 Securities Investment Business (Licence Applications and Fees)
-Regulations 2003
+Regulations (2026 Revision)
 Regulation 1
 
 
 CAYMAN ISLANDS
 
-Securities Investment Business Law
+Securities Investment Business Act
+(2020 Revision)
 SECURITIES INVESTMENT BUSINESS
 (LICENCE APPLICATIONS AND FEES)
-REGULATIONS 2003
-(SL 6 of 2003)
-The Governor in Cabinet, in exercise of the powers conferred by section 11 of the
-Securities Investment Business Law (2003 Revision) makes the following regulations —
+REGULATIONS
+(2026 Revision)
