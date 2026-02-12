@@ -1,10 +1,11 @@
 CAYMAN ISLANDS
 
-Public Service Pensions Law
-(2017 Revision)
+Public Service Pensions Act
+(2023 Revision)
 PUBLIC SERVICE PENSIONS (EX-GRATIA
 PENSIONS) REGULATIONS
-(2019 Revision)
+(2026 Revision)
+
 
 
 
@@ -15,62 +16,80 @@ The Public Service Pensions (Ex-Gratia Pensions) Regulations 2004, consolidated 
 the —
 Public Service Pensions (Ex-Gratia Pensions) (Amendment) Regulations, 2009
 Public Service Pensions (Ex-Gratia Pensions) (Amendment) Regulations, 2011
-Public Service Pensions (Ex-Gratia Pensions) (Amendment) Regulations, 2018.
+Public Service Pensions (Ex-Gratia Pensions) (Amendment) Regulations, 2018
+Public Service Pensions (Ex-Gratia Pensions) (Amendment) Regulations, 2025
+Public Service Pensions (Ex-Gratia Pensions) (Amendment) (No. 2) Regulations,
+2025.
 
-Revised under the authority of the Law Revision Law (1999 Revision)
+Revised under the authority of the Law Revision Act (2020 Revision)
 
 Originally made —
 Regulations, 2004-1st June, 2004
 Regulations, 2009-12th May, 2009
 Regulations, 2011-13th December, 2011
-Regulations, 2018-12th June, 2018.
+Regulations, 2018-12th June, 2018
+Regulations, 2025-21st May, 2025
+Regulations, 2025-22nd October, 2025.
 
-Consolidated and revised this 1st day of January, 2019.
+Consolidated and revised this 31st day of December, 2025.
 
-Note (not forming part of the Law):  This revision replaces the 2012 Revision which
-should now be discarded.
 
-Public Service Pensions (Ex-Gratia Pensions) Regulations (2019
+
+
+
+
+
+
+Note (not forming part of these Regulations):  This revision replaces the 2019 Revision
+which should now be discarded.
+
+Public Service Pensions (Ex-Gratia Pensions) Regulations (2026
 Revision)
 Arrangement of Regulations
 
 
 CAYMAN ISLANDS
 
-Public Service Pensions Law
-(2017 Revision)
+Public Service Pensions Act
+(2023 Revision)
 PUBLIC SERVICE PENSIONS (EX-GRATIA
 PENSIONS) REGULATIONS
-(2019 Revision)
+(2026 Revision)
 Arrangement of Regulations
 Regulation
 Page
 1.
 Citation ......................................................................................................................................5
+1A.
+Definitions ..................................................................................................................................5
 2.
 Eligibility for ex-gratia pensions ..................................................................................................5
+2A.
+Eligibility for ex-gratia defined benefit pensions ..........................................................................6
 3.
-Application for ex-gratia pension and grant ................................................................................6
+Application for ex-gratia pension and grant ................................................................................7
+3A.
+Application for ex-gratia defined benefit pension and grant ........................................................8
 4.
-Savings and transitional provisions ............................................................................................8
+Savings and transitional provisions .......................................................................................... 10
 SCHEDULE
-9
-
+13
 ENDNOTES
-15
-Table of Legislation History: .............................................................................................................. 15
+17
+Table of Legislation history: ............................................................................................................... 17
 
 
 
-Public Service Pensions (Ex-Gratia Pensions) Regulations (2019
+Public Service Pensions (Ex-Gratia Pensions) Regulations (2026
 Revision)
-SCHEDULE
+
+Regulation 1
 
 
 CAYMAN ISLANDS
 
-Public Service Pensions Law
-(2017 Revision)
+Public Service Pensions Act
+(2023 Revision)
 PUBLIC SERVICE PENSIONS (EX-GRATIA
 PENSIONS) REGULATIONS
-(2019 Revision)
+(2026 Revision)
