@@ -9,7 +9,7 @@ The law of the Cayman Islands as a git history: one file per section, one commit
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the Cayman Islands' national law, which global-law reads at `cayman-islands/national/acts/`.
 
-**What is in it now:** the Constitution of the Cayman Islands and the Cayman Islands Constitution Order 2009 that made it, each as made in 2009; and eight Acts in 22 Law Revisions from 1995 to 2026: the Penal Code (5), the Companies Act (6), the Criminal Procedure Code (3), the Evidence Act (3), the Labour Act (2), and the Interpretation Act, the Contracts Act and the Sale of Goods Act (1 each). [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions; each act's `README.md` lists its provisions and when each last changed.
+**What is in it now:** the Constitution of the Cayman Islands and the Cayman Islands Constitution Order 2009 that made it, each as made in 2009; and eight Acts in 22 Law Revisions from 1995 to 2026: the Penal Code (5), the Companies Act (6), the Criminal Procedure Code (3), the Evidence Act (3), the Labour Act (2), and the Interpretation Act, the Contracts Act and the Sale of Goods Act (1 each); and a further 308 principal Acts under `acts/<year>/`, each at its latest Law Revision or as enacted, and 507 regulations and other subsidiary instruments under `subsidiary/<year>/` (some Acts from third-party or archived copies of the official PDFs, named in each commit). [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions; each act's `README.md` lists its provisions and when each last changed.
 
 Each act is a folder named after its short title, with one file per section or schedule: `labour-act/sec-014.md` is section 14 of the Labour Act, vacation leave, and `penal-code/sec-045-a.md` is section 45A of the Penal Code. The Constitution is in `constitution/` (`preamble.md`, then `sec-001.md` to `sec-129.md`), the Order's own articles and Schedule 1 in `constitution-order-2009/`.
 
@@ -63,7 +63,7 @@ The first version of each act is the oldest version available, credited to the p
 
 ## What it does not show
 
-- **Most Cayman law.** Only these eight Acts and the Constitution: no other Acts, no regulations and no case law.
+- **Every Act and its history.** About 450 principal Acts are in force; 316 are here, most at one revision only, and only the eight Acts above with earlier revisions. No case law (see cayman-islands-law-caselaw).
 - **The current Constitution.** The Cayman Islands Constitution (Amendment) Orders 2016 (UKSI 780/2016) and 2020 (UKSI 1283/2020) are not applied, so the text is the Constitution as made in 2009.
 - **The amending Acts.** Each version is a whole Law Revision, so a change is credited to the revision that first carries it, not to the Act that made it.
 - **Earlier revisions.** Revisions before those held (the Penal Code's of 2017 and before, the Companies Act's before 2020, the Criminal Procedure Code's before 2019, the Evidence Act's before 2018, the Labour Act's before 2011) are not included.
