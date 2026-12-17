@@ -1,0 +1,15 @@
+{
+"layout": "law folders inside their kind folder",
+"since": "2026-12-17",
+"note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"paths": {
+"companies-act": "acts/1961/companies-act",
+"contracts-act": "acts/1979/contracts-act",
+"criminal-procedure-code": "acts/1975/criminal-procedure-code",
+"evidence-act": "acts/1978/evidence-act",
+"interpretation-act": "acts/1963/interpretation-act",
+"labour-act": "acts/1987/labour-act",
+"penal-code": "acts/1975/penal-code",
+"sale-of-goods-act": "acts/1979/sale-of-goods-act"
+}
+}

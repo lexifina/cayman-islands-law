@@ -11,7 +11,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution of the Cayman Islands and the Cayman Islands Constitution Order 2009 that made it, each as made in 2009; and eight Acts in 22 Law Revisions from 1995 to 2026: the Penal Code (5), the Companies Act (6), the Criminal Procedure Code (3), the Evidence Act (3), the Labour Act (2), and the Interpretation Act, the Contracts Act and the Sale of Goods Act (1 each); and a further 308 principal Acts under `acts/<year>/`, each at its latest Law Revision or as enacted, and 507 regulations and other subsidiary instruments under `subsidiary/<year>/` (some Acts from third-party or archived copies of the official PDFs, named in each commit). [`REPRODUCE.md`](REPRODUCE.md) lists every act with its versions; each act's `README.md` lists its provisions and when each last changed.
 
-Each act is a folder named after its short title, with one file per section or schedule: `labour-act/sec-014.md` is section 14 of the Labour Act, vacation leave, and `penal-code/sec-045-a.md` is section 45A of the Penal Code. The Constitution is in `constitution/` (`preamble.md`, then `sec-001.md` to `sec-129.md`), the Order's own articles and Schedule 1 in `constitution-order-2009/`.
+Each act is a folder named after its short title, under the year of its principal Law, with one file per section or schedule: `acts/1987/labour-act/sec-014.md` is section 14 of the Labour Act, vacation leave, and `acts/1975/penal-code/sec-045-a.md` is section 45A of the Penal Code. The Constitution is in `constitution/` (`preamble.md`, then `sec-001.md` to `sec-129.md`), the Order's own articles and Schedule 1 in `constitution-order-2009/`.
 
 The text is in English, as legislation.gov.ky prints it in its PDFs.
 
@@ -19,9 +19,9 @@ The text is in English, as legislation.gov.ky prints it in its PDFs.
 
 | Question | Command |
 | --- | --- |
-| Every change to section 14 of the Labour Act | `git log -p --word-diff -- labour-act/sec-014.md` |
-| Which version wrote each line of section 14? | `git blame labour-act/sec-014.md` |
-| Every version of the Labour Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- labour-act ':!*/README.md'` |
+| Every change to section 14 of the Labour Act | `git log -p --word-diff --follow -- acts/1987/labour-act/sec-014.md` |
+| Which version wrote each line of section 14? | `git blame acts/1987/labour-act/sec-014.md` |
+| Every version of the Labour Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- acts/1987/labour-act labour-act ':!*/README.md'` |
 | Section 14 as in force on 1 January 2020 | `python tools/on.py 2020-01-01 labour-act 14` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add cayman-islands/national/acts
-python3 tools/law.py show 2026-01-01 cayman-islands/national/acts/labour-act/sec-014.md
+python3 tools/law.py show 2026-01-01 cayman-islands/national/acts/acts/1987/labour-act/sec-014.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
